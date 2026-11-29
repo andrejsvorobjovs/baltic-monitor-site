@@ -1,20 +1,80 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-11-29T18:51:47.455625+00:00",
+  "last_run_utc": "2026-11-29T21:27:02.796534+00:00",
   "last_level": "WATCH",
-  "freshness_msg": "Last scan: 1.6h ago",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 859,
+  "total_scans": 860,
   "quiet_count": 378,
-  "watch_count": 439,
+  "watch_count": 440,
   "warn_count": 42,
   "correction_count": 4,
-  "generated_at": "2026-11-29 20:28 UTC",
+  "generated_at": "2026-11-29 21:27 UTC",
   "total_sources": 151,
   "tier1_sources": 33,
   "tier2_sources": 109,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-11-29T21:27:02.811323+00:00",
+      "level": "WATCH",
+      "count": 3,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 151,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 201,
+      "stale_count": 6,
+      "alert_id": "1129-2127",
+      "items": [
+        {
+          "title": "poland ready to deploy troops against russia in the baltics without waiting for natos article",
+          "source": "GDELT (united24media.com)",
+          "link": "https://united24media.com/world/poland-ready-to-deploy-troops-against-russia-in-the-baltics-without-waiting-for-natos-article-5-24809",
+          "categories": [
+            "troop_movement",
+            "baltic_specific"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "a threat",
+          "gdelt_subcategory": "Moscow, Moskva, Russia",
+          "gdelt_event_code": "138",
+          "goldstein": -7.0,
+          "route": "gdelt"
+        },
+        {
+          "title": "NATO pareig\u016bnas paai\u0161kino, kas vykt\u0173 Rusijai u\u017epuolus Estij\u0105",
+          "source": "Delfi Lithuania",
+          "link": "https://www.delfi.lt/naujienos/uzsienyje/nato-pareigunas-paaiskino-kas-vyktu-rusijai-uzpuolus-estija-120340925",
+          "categories": [
+            "baltic_specific",
+            "nato_conflict_risk"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "NATO pareig\u016bnas: mes treniruojam\u0117s, kaip atsakytume \u012f Rusijos agresij\u0105",
+          "source": "15min (Lithuania)",
+          "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/nato-pareigunas-mes-treniruojames-kaip-atsakytume-i-rusijos-agresija-57-2817196?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+          "categories": [
+            "baltic_specific",
+            "nato_conflict_risk"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-11-29T18:51:47.429658+00:00",
       "level": "WATCH",
@@ -772,39 +832,57 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-11-26T17:49:59.846952+00:00",
-      "level": "WATCH",
-      "count": 1,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 151,
-      "scan_type": "full",
-      "gdelt_ran": true,
-      "new_items_count": 581,
-      "stale_count": 4,
-      "alert_id": "1126-1749",
-      "items": [
-        {
-          "title": "New Lithuanian Border Guard Chief Says Risk of Provocations on Borders with Belarus and Russia Is Equal - REFORM.news",
-          "source": "Lithuanian State Border Guard Service (coverage, via GNews)",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQzdEQmJwSjZZcFJpZTU4SF9Yay1qZlFScHppNWNmZEZIb19vVXpCcEtRcjN4cDhKV2FQRlEySEdtQzY5U2VPcmxLZFR1ejFTZ0x2Z1o4djJJVXBwVm5hcVdZcGlob0dPbUtwd3c1SFdFTXVsaXcybHY4VUUwZ1Y3VW1hR09oeDlobEotMTFkWEN2N0NlbTNvWUpkN0hZODlxakVxblY3ZjZxanZxT1hNUWItYS1HaWthV21EWHg0dHBqRWtqYnfSAcsBQVVfeXFMTWxSdFAycjJRcGthOEdMQjlkMG5OYkQxWjZNdnVWb3h5Xy1yU1pMdzUzYUZqTXd0ZVFpVFRYZGRjUEtSNC04aDRBb3laazJKYlA1Y3BvaHJnWmZELU1aa3V1dzFLSUp2MUpRSnlCNVBld2xKaDBvb2tsdzR0Y015VHd0ZFQ4anNrUzA1Tl9ITjlVaWlaSXZoVHdkZkZodUhSWGFnelNVMDVzc1NVODhfOWxFVDJKLWlESnd1MnQ4T1RfZ21yWUtOYTI2Y1k?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        }
-      ]
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-11-29T21:27:02.835118+00:00",
+      "level": "WATCH",
+      "title": "NATO pareig\u016bnas: mes treniruojam\u0117s, kaip atsakytume \u012f Rusijos agresij\u0105",
+      "source": "15min (Lithuania)",
+      "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/nato-pareigunas-mes-treniruojames-kaip-atsakytume-i-rusijos-agresija-57-2817196?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+      "categories": [
+        "baltic_specific",
+        "nato_conflict_risk"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
+    {
+      "ts": "2026-11-29T21:27:02.835118+00:00",
+      "level": "WATCH",
+      "title": "NATO pareig\u016bnas paai\u0161kino, kas vykt\u0173 Rusijai u\u017epuolus Estij\u0105",
+      "source": "Delfi Lithuania",
+      "link": "https://www.delfi.lt/naujienos/uzsienyje/nato-pareigunas-paaiskino-kas-vyktu-rusijai-uzpuolus-estija-120340925",
+      "categories": [
+        "baltic_specific",
+        "nato_conflict_risk"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
+    {
+      "ts": "2026-11-29T21:27:02.835118+00:00",
+      "level": "WATCH",
+      "title": "poland ready to deploy troops against russia in the baltics without waiting for natos article",
+      "source": "GDELT (united24media.com)",
+      "link": "https://united24media.com/world/poland-ready-to-deploy-troops-against-russia-in-the-baltics-without-waiting-for-natos-article-5-24809",
+      "categories": [
+        "troop_movement",
+        "baltic_specific"
+      ],
+      "tier": "gdelt",
+      "gdelt_category": "a threat",
+      "gdelt_subcategory": "Moscow, Moskva, Russia",
+      "gdelt_event_code": "138",
+      "goldstein": -7.0
+    },
     {
       "ts": "2026-11-29T16:21:03.177591+00:00",
       "level": "WATCH",
@@ -985,54 +1063,6 @@
       "title": "Nakt\u012b Latvijas gaisa telp\u0101 uz \u012bsu br\u012bdi ielidojis nepaz\u012bstams drons un aktiviz\u0113ti NATO izn\u012bcin\u0101t\u0101ji",
       "source": "Diena (Latvia)",
       "link": "https://diena.lv/raksts/latvija/zinas-71/nakti-latvijas-gaisa-telpa-uz-isu-bridi-ielidojis-nepazistams-drons-un-aktivizeti-nato-iznicinataji?utm_source=rss&utm_campaign=rss&utm_medium=links",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-11-27T09:45:56.470921+00:00",
-      "level": "WARN",
-      "title": "Kucina: ECT spriedums par migrantu atgrie\u0161anu Baltkrievij\u0101 ir Latvijai noz\u012bm\u012bgs",
-      "source": "Diena (Latvia)",
-      "link": "https://diena.lv/raksts/viedokli/latvija-22/kucina-ect-spriedums-par-migrantu-atgriesanu-baltkrievija-ir-latvijai-nozimigs?utm_source=rss&utm_campaign=rss&utm_medium=links",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-11-27T09:45:56.470921+00:00",
-      "level": "WARN",
-      "title": "Neatpa\u017eintas dronas trumpam \u012fskrido \u012f Latvijos oro erdv\u0119",
-      "source": "Delfi Lithuania",
-      "link": "https://www.delfi.lt/zinios-visiems/naujienos/neatpazintas-dronas-trumpam-iskrido-i-latvijos-oro-erdve-120339983",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-11-27T09:45:56.470921+00:00",
-      "level": "WARN",
-      "title": "P\u0113t\u012bjums: Baltijas valstis, V\u0101cija un Polija ar\u012b turpm\u0101k paliks par Krievijas sabot\u0101\u017eas m\u0113r\u0137iem - LSM",
-      "source": "Latvian-language general (via GNews)",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMHNQSVUtT2ZwTVBkZ0JjQlpOTnk4ekI4c29ZN2ZwQ19jYVZMZjlNR1JrUVVRM3Axd2ZUWEdzTm1qSDZrRG9fWk13b0pjWXBhWkFBdmxILW1LVGl1ODZTVGdDYklselVqWTVWOUhHaGNzWk11SDRSMjREVkE3eGdoVEZfRFl4S045REM1WDFlRU5HWUdwU0I2cEpSeEVWMEhVcElMZXRIZGk1WUgwMzVOZWhQWU1fWlpCYVFjMVBTams0aEh4R3lOQzFLSWdNajc5dFZnUkV1Vlc5RFpYN3NwRzlUUWU0cnlS?oc=5",
       "categories": [
         "baltic_specific",
         "hybrid_incident"
@@ -1224,8 +1254,8 @@
   "direct_feed_new_outlets": 26,
   "filter_record": {
     "window_days": 30,
-    "scans": 177,
-    "alerting_scans": 142,
+    "scans": 178,
+    "alerting_scans": 143,
     "held_back_total": 61,
     "held_back_by_reason": [
       {
