@@ -1,20 +1,34 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-11-29T00:34:47.283399+00:00",
-  "last_level": "WATCH",
-  "freshness_msg": "Last scan: 6.8h ago",
+  "last_run_utc": "2026-11-29T08:46:09.657735+00:00",
+  "last_level": "QUIET",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 855,
-  "quiet_count": 377,
+  "total_scans": 856,
+  "quiet_count": 378,
   "watch_count": 436,
   "warn_count": 42,
   "correction_count": 4,
-  "generated_at": "2026-11-29 07:20 UTC",
+  "generated_at": "2026-11-29 08:46 UTC",
   "total_sources": 151,
   "tier1_sources": 33,
   "tier2_sources": 109,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-11-29T08:46:09.668785+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "failed_count": 1,
+      "tier3_count": 0,
+      "sources_scanned": 151,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 289,
+      "stale_count": 1,
+      "alert_id": null,
+      "items": []
+    },
     {
       "ts": "2026-11-29T00:34:47.301032+00:00",
       "level": "WATCH",
@@ -832,36 +846,6 @@
           "route": "gdelt"
         }
       ]
-    },
-    {
-      "ts": "2026-11-25T22:36:28.421024+00:00",
-      "level": "WATCH",
-      "count": 1,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 151,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 277,
-      "stale_count": 13,
-      "alert_id": "1125-2236",
-      "items": [
-        {
-          "title": "Latvija rimtai ruo\u0161iasi dron\u0173 gr\u0117smei \u2013 stato sien\u0105",
-          "source": "15min (Lithuania)",
-          "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/latvija-rimtai-ruosiasi-dronu-gresmei-stato-siena-57-2814648?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
@@ -1283,7 +1267,7 @@
   "direct_feed_new_outlets": 26,
   "filter_record": {
     "window_days": 30,
-    "scans": 175,
+    "scans": 176,
     "alerting_scans": 141,
     "held_back_total": 61,
     "held_back_by_reason": [
