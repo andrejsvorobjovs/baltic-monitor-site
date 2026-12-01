@@ -1,20 +1,50 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-11-30T20:19:09.122562+00:00",
-  "last_level": "WARN",
-  "freshness_msg": "Last scan: 0.0h ago",
+  "last_run_utc": "2026-11-30T23:39:30.898424+00:00",
+  "last_level": "WATCH",
+  "freshness_msg": "Last scan: 2.3h ago",
   "since": "2026-07-19",
-  "total_scans": 864,
+  "total_scans": 865,
   "quiet_count": 379,
-  "watch_count": 441,
+  "watch_count": 442,
   "warn_count": 44,
   "correction_count": 4,
-  "generated_at": "2026-11-30 20:19 UTC",
+  "generated_at": "2026-12-01 01:55 UTC",
   "total_sources": 151,
   "tier1_sources": 33,
   "tier2_sources": 109,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-11-30T23:39:30.866548+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 3,
+      "tier3_count": 0,
+      "sources_scanned": 57,
+      "scan_type": "fast",
+      "gdelt_ran": false,
+      "new_items_count": 128,
+      "stale_count": 0,
+      "alert_id": "1130-2339",
+      "items": [
+        {
+          "title": "Estonia has closed its land border with Russia for at\u00a0least six months. Photos capture the scene at\u00a0crossings before they closed.",
+          "source": "Meduza",
+          "link": "https://meduza.io/en/feature/2026/12/01/estonia-has-closed-its-land-border-with-russia-for-at-least-six-months-photos-capture-the-scene-at-crossings-before-they-closed",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-11-30T20:19:09.143434+00:00",
       "level": "WARN",
@@ -954,66 +984,6 @@
           "route": "gdelt"
         }
       ]
-    },
-    {
-      "ts": "2026-11-27T14:17:37.095053+00:00",
-      "level": "WATCH",
-      "count": 3,
-      "failed_count": 3,
-      "tier3_count": 0,
-      "sources_scanned": 57,
-      "scan_type": "fast",
-      "gdelt_ran": false,
-      "new_items_count": 422,
-      "stale_count": 2,
-      "alert_id": "1127-1417",
-      "items": [
-        {
-          "title": "Estonia's defense tech sector accelerates innovation amid war in Ukraine",
-          "source": "ERR News (Estonia)",
-          "link": "https://news.err.ee/1610208820/estonia-s-defense-tech-sector-accelerates-innovation-amid-war-in-ukraine",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        },
-        {
-          "title": "\u0420\u043e\u0441\u0441\u0438\u044f\u043d \u0445\u043e\u0442\u044f\u0442 \u043b\u0438\u0448\u0430\u0442\u044c \u0441\u0432\u043e\u0431\u043e\u0434\u044b \u0437\u0430 \u0444\u043e\u0442\u043e \u0438 \u0432\u0438\u0434\u0435\u043e \u0430\u0442\u0430\u043a \u0434\u0440\u043e\u043d\u043e\u0432 \u043d\u0430 \u0441\u0440\u043e\u043a \u0434\u043e \u043f\u044f\u0442\u0438 \u043b\u0435\u0442",
-          "source": "Novaya Gazeta Europe",
-          "link": "https://novayagazeta.eu/articles/2026/11/27/rossiian-khotiat-lishat-svobody-za-foto-i-video-atak-dronov-na-srok-do-piati-let",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        },
-        {
-          "title": "VIDEO. Zilupes iedz\u012bvot\u0101js nakt\u012b, kad Latvijas gais\u0101 telp\u0101 ielidoja drons, video iem\u016b\u017ein\u0101jis bied\u0113jo\u0161u d\u016bko\u0146u",
-          "source": "LA.LV (Latvijas Avize)",
-          "link": "https://www.la.lv/video-zilupes-iedzivotajs-nakti-kad-latvijas-gaisa-telpa-ielidoja-drons-video-iemuzinajis-biedejosu-dukonu",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
@@ -1439,7 +1409,7 @@
   "filter_record": {
     "window_days": 30,
     "scans": 178,
-    "alerting_scans": 144,
+    "alerting_scans": 145,
     "held_back_total": 63,
     "held_back_by_reason": [
       {
