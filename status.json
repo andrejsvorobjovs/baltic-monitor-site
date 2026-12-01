@@ -1,20 +1,200 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-01T03:56:38.511883+00:00",
-  "last_level": "WATCH",
+  "last_run_utc": "2026-12-01T09:04:36.044109+00:00",
+  "last_level": "WARN",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 866,
+  "total_scans": 868,
   "quiet_count": 379,
-  "watch_count": 443,
-  "warn_count": 44,
+  "watch_count": 444,
+  "warn_count": 45,
   "correction_count": 4,
-  "generated_at": "2026-12-01 03:56 UTC",
+  "generated_at": "2026-12-01 09:04 UTC",
   "total_sources": 151,
   "tier1_sources": 33,
   "tier2_sources": 109,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-01T09:04:36.060048+00:00",
+      "level": "WARN",
+      "count": 3,
+      "failed_count": 2,
+      "tier3_count": 1,
+      "sources_scanned": 151,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 383,
+      "stale_count": 3,
+      "alert_id": "1201-0904",
+      "items": [
+        {
+          "title": "Estonia closes its border with Russia after officials blame Moscow for sabotage and arson plots - AP News",
+          "source": "AP (via GNews)",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWmtlcjNaQk4yOFNpaVBOUlpnU09lMEY3aWJmN2c5MzFBU0tuMnV6ZU5QX09zUFU0UXAxUXNYV0JPMHJOSmxXdHhsZjJERndOelFtMVRlSWdoc2tENjBna25uLTltZ2pfbklxOHlaMVprTjEzR2tIalRMc1d4aFNmMEkwcHNqWm9tQXFuVE1tcmtRNEZnbUNaa2ljZEVkbFo0WFlFMnVlSW1mRGMxSG5pcnBSR2dDUQ?oc=5",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier1",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "google"
+        },
+        {
+          "title": "estonia closes its border with russia after officials blame moscow for sabotage and arson plots",
+          "source": "GDELT (hindustantimes.com)",
+          "link": "https://www.hindustantimes.com/world-news/estonia-closes-its-border-with-russia-after-officials-blame-moscow-for-sabotage-and-arson-plots-101796104585085.html",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "an assault",
+          "gdelt_subcategory": "Tallinn, Harjumaa, Estonia",
+          "gdelt_event_code": "180",
+          "goldstein": -9.0,
+          "route": "gdelt"
+        },
+        {
+          "title": "26776539.estonia closes border russia officials blame moscow sabotage plots",
+          "source": "GDELT (royston-crow.co.uk)",
+          "link": "https://www.royston-crow.co.uk/news/national/26776539.estonia-closes-border-russia-officials-blame-moscow-sabotage-plots/",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "coercion",
+          "gdelt_subcategory": "Moscow, Moskva, Russia",
+          "gdelt_event_code": "172",
+          "goldstein": -5.0,
+          "route": "gdelt"
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-01T07:15:43.074936+00:00",
+      "level": "WATCH",
+      "count": 7,
+      "failed_count": 1,
+      "tier3_count": 0,
+      "sources_scanned": 59,
+      "scan_type": "fast",
+      "gdelt_ran": false,
+      "new_items_count": 256,
+      "stale_count": 0,
+      "alert_id": "1201-0715",
+      "items": [
+        {
+          "title": "Lietuvoje GPS trikd\u017eiai paveikia \u0161imtus orlaivi\u0173 per savait\u0119: juos galima aptikti savo telefonais",
+          "source": "Delfi Lithuania",
+          "link": "https://www.delfi.lt/saugu/naujienos/lietuvoje-gps-trikdziai-paveikia-simtus-orlaiviu-per-savaite-juos-galima-aptikti-savo-telefonais-120341324",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "Prezident\u016bra pakomentavo Lietuvos ir Baltarusijos diplomat\u0173 susitikim\u0105",
+          "source": "Delfi Lithuania",
+          "link": "https://www.delfi.lt/naujienos/politika/prezidentura-pakomentavo-lietuvos-ir-baltarusijos-diplomatu-susitikima-120341583",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "\u0426\u0435\u043d\u0442\u0440 \u0442\u0440\u0435\u0432\u043e\u0433\u0438 \u042d\u0441\u0442\u043e\u043d\u0438\u0438 \u043d\u0430\u0431\u0438\u0440\u0430\u0435\u0442 200 \u0434\u043e\u0431\u0440\u043e\u0432\u043e\u043b\u044c\u0446\u0435\u0432 \u0434\u043b\u044f \u0440\u0430\u0431\u043e\u0442\u044b \u0432\u043e \u0432\u0440\u0435\u043c\u044f \u043a\u0440\u0438\u0437\u0438\u0441\u043e\u0432",
+          "source": "ERR Russian-language",
+          "link": "https://rus.err.ee/1610211718/centr-trevogi-jestonii-nabiraet-200-dobrovolcev-dlja-raboty-vo-vremja-krizisov",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "Igaunija sl\u0113gusi robe\u017eu ar Krieviju",
+          "source": "Diena (Latvia)",
+          "link": "https://diena.lv/raksts/pasaule/baltijas-valstis/igaunija-slegusi-robezu-ar-krieviju?utm_source=rss&utm_campaign=rss&utm_medium=links",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "Reuters: \u0443 \u0431\u0435\u0440\u0435\u0433\u043e\u0432 \u0415\u0433\u0438\u043f\u0442\u0430 \u043f\u043e\u0441\u043b\u0435 \u0430\u0442\u0430\u043a\u0438 \u0434\u0440\u043e\u043d\u043e\u0432 \u043c\u043e\u0433 \u0437\u0430\u0442\u043e\u043d\u0443\u0442\u044c \u0440\u043e\u0441\u0441\u0438\u0439\u0441\u043a\u0438\u0439 \u0441\u0443\u0445\u043e\u0433\u0440\u0443\u0437",
+          "source": "Novaya Gazeta Europe",
+          "link": "https://novayagazeta.eu/articles/2026/12/01/reuters-u-beregov-egipta-posle-ataki-dronov-mog-zatonut-rossiiskii-sukhogruz-news",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "Estlands st\u00e4ngda gr\u00e4ns mot Ryssland splittrar familjer",
+          "source": "Sveriges Radio Ekot",
+          "link": "https://www.sverigesradio.se/artikel/9353235",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "Closing Estonia\u2019s Border with Russia: A Response to Escalating Russian Hostile Activities",
+          "source": "ICDS (Estonia)",
+          "link": "https://icds.ee/en/closing-estonias-border-with-russia-a-response-to-escalating-russian-hostile-activities/",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-01T03:56:38.527982+00:00",
       "level": "WATCH",
@@ -898,52 +1078,41 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-11-28T02:01:32.145131+00:00",
-      "level": "WATCH",
-      "count": 1,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 151,
-      "scan_type": "full",
-      "gdelt_ran": true,
-      "new_items_count": 193,
-      "stale_count": 4,
-      "alert_id": "1128-0201",
-      "items": [
-        {
-          "title": "romania calls for joint nato action against russian hybrid attacks",
-          "source": "GDELT (bgnes.com)",
-          "link": "http://www.bgnes.com/politics/romania-calls-for-joint-nato-action-against-russian-hybrid-attacks",
-          "categories": [
-            "nato_conflict_risk"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "disapproval",
-          "gdelt_subcategory": "Moscow, Moskva, Russia",
-          "gdelt_event_code": "112",
-          "goldstein": -2.0,
-          "route": "gdelt"
-        }
-      ]
-    },
-    {
-      "ts": "2026-11-27T22:04:43.116815+00:00",
-      "level": "QUIET",
-      "count": 0,
-      "failed_count": 1,
-      "tier3_count": 0,
-      "sources_scanned": 151,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 280,
-      "stale_count": 1,
-      "alert_id": null,
-      "items": []
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-01T09:04:36.088114+00:00",
+      "level": "WARN",
+      "title": "26776539.estonia closes border russia officials blame moscow sabotage plots",
+      "source": "GDELT (royston-crow.co.uk)",
+      "link": "https://www.royston-crow.co.uk/news/national/26776539.estonia-closes-border-russia-officials-blame-moscow-sabotage-plots/",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "gdelt",
+      "gdelt_category": "coercion",
+      "gdelt_subcategory": "Moscow, Moskva, Russia",
+      "gdelt_event_code": "172",
+      "goldstein": -5.0
+    },
+    {
+      "ts": "2026-12-01T09:04:36.088114+00:00",
+      "level": "WARN",
+      "title": "Estonia closes its border with Russia after officials blame Moscow for sabotage and arson plots - AP News",
+      "source": "AP (via GNews)",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWmtlcjNaQk4yOFNpaVBOUlpnU09lMEY3aWJmN2c5MzFBU0tuMnV6ZU5QX09zUFU0UXAxUXNYV0JPMHJOSmxXdHhsZjJERndOelFtMVRlSWdoc2tENjBna25uLTltZ2pfbklxOHlaMVprTjEzR2tIalRMc1d4aFNmMEkwcHNqWm9tQXFuVE1tcmtRNEZnbUNaa2ljZEVkbFo0WFlFMnVlSW1mRGMxSG5pcnBSR2dDUQ?oc=5",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier1",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
     {
       "ts": "2026-12-01T03:56:38.552842+00:00",
       "level": "WATCH",
@@ -1151,38 +1320,6 @@
       "gdelt_subcategory": "",
       "gdelt_event_code": "",
       "goldstein": null
-    },
-    {
-      "ts": "2026-11-30T09:55:40.320367+00:00",
-      "level": "WARN",
-      "title": "Polijas ministri neofici\u0101li apstiprina, ka Krievijas uzbrukuma gad\u012bjum\u0101 s\u016bt\u012btu karav\u012brus uz Baltiju",
-      "source": "TVNET (Latvia)",
-      "link": "https://pmo.ee/8592477",
-      "categories": [
-        "baltic_specific",
-        "nato_conflict_risk"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-11-30T09:55:40.320367+00:00",
-      "level": "WARN",
-      "title": "Medijs: Krievijas uzbrukuma gad\u012bjum\u0101 Polija nekav\u0113joties nos\u016bt\u012bs armiju un Baltijas valst\u012bm",
-      "source": "Diena (Latvia)",
-      "link": "https://diena.lv/raksts/pasaule/eiropa/medijs-krievijas-uzbrukuma-gadijuma-polija-nekavejoties-nosutis-armiju-un-baltijas-valstim?utm_source=rss&utm_campaign=rss&utm_medium=links",
-      "categories": [
-        "baltic_specific",
-        "nato_conflict_risk"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
     }
   ],
   "recent_corrections": [
@@ -1365,9 +1502,9 @@
   "direct_feed_new_outlets": 26,
   "filter_record": {
     "window_days": 30,
-    "scans": 179,
-    "alerting_scans": 146,
-    "held_back_total": 64,
+    "scans": 180,
+    "alerting_scans": 148,
+    "held_back_total": 63,
     "held_back_by_reason": [
       {
         "reason": "already alerted",
@@ -1377,7 +1514,7 @@
       {
         "reason": "speculation",
         "label": "Analysis or scenario piece",
-        "count": 27
+        "count": 26
       },
       {
         "reason": "reassurance",
