@@ -6124,6 +6124,20 @@
       "count": 3,
       "tier3_count": 0,
       "tone": -6.001492537313434
+    },
+    {
+      "ts": "2026-12-02T17:49:16.712753+00:00",
+      "level": "WATCH",
+      "count": 2,
+      "tier3_count": 0,
+      "tone": null
+    },
+    {
+      "ts": "2026-12-02T22:47:13.692284+00:00",
+      "level": "WATCH",
+      "count": 2,
+      "tier3_count": 2,
+      "tone": null
     }
   ],
   "gpsjam_points": [
@@ -10482,6 +10496,10 @@
     {
       "ts": "2026-12-02T15:41:25.435746+00:00",
       "count": 4
+    },
+    {
+      "ts": "2026-12-02T22:46:37.869199+00:00",
+      "count": 0
     }
   ],
   "firms_points": [
@@ -12184,6 +12202,10 @@
     {
       "ts": "2026-12-02T15:41:29.540763+00:00",
       "count": 0
+    },
+    {
+      "ts": "2026-12-02T22:46:40.528161+00:00",
+      "count": 0
     }
   ],
   "entsoe_points": [
@@ -13869,6 +13891,10 @@
     },
     {
       "ts": "2026-12-02T15:43:23.687331+00:00",
+      "count": 0
+    },
+    {
+      "ts": "2026-12-02T22:46:43.952339+00:00",
       "count": 0
     }
   ],
@@ -23386,6 +23412,21 @@
     },
     {
       "ts": "2026-12-02T15:43:23.691214+00:00",
+      "deviation_pct": null,
+      "sources_included": 1,
+      "narrative": "GPS jamming steady; AIS vessel activity, military aircraft, thermal hotspots not reporting.",
+      "band": null,
+      "narrative_parts": {
+        "moved": [],
+        "steady": [
+          "gpsjam"
+        ]
+      },
+      "band_key": null,
+      "band_record_scans": null
+    },
+    {
+      "ts": "2026-12-02T22:46:43.956321+00:00",
       "deviation_pct": null,
       "sources_included": 1,
       "narrative": "GPS jamming steady; AIS vessel activity, military aircraft, thermal hotspots not reporting.",
