@@ -1,20 +1,141 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-02T22:47:13.653171+00:00",
+  "last_run_utc": "2026-12-03T09:05:40.447103+00:00",
   "last_level": "WATCH",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 877,
+  "total_scans": 878,
   "quiet_count": 379,
-  "watch_count": 451,
+  "watch_count": 452,
   "warn_count": 47,
   "correction_count": 4,
-  "generated_at": "2026-12-02 22:47 UTC",
+  "generated_at": "2026-12-03 09:05 UTC",
   "total_sources": 151,
   "tier1_sources": 33,
   "tier2_sources": 109,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-03T09:05:40.482740+00:00",
+      "level": "WATCH",
+      "count": 7,
+      "failed_count": 2,
+      "tier3_count": 0,
+      "sources_scanned": 151,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 573,
+      "stale_count": 4,
+      "alert_id": "1203-0905",
+      "items": [
+        {
+          "title": "Estonia would halt Russian attack with heavy losses, IISS wargame finds - Defense News",
+          "source": "Baltic MoDs (via GNews)",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS0FVa0pHek9PcUtGMFpsb2pXSWlCS2FMS3U2XzJrN0dsaVN4dkxjU0xzRGl0ZHduLWh6d0lJa19FZ0dXZ2JkZXl0MlZTc2hKd1AzVThHdWJfSEhNdEZtdC15SC1EdGtEYzZkRlVLYWw2bnZzVV9tV1h2djVDM3NtQTJVemhRMmJGZ2MtdTJhcWgtTk5nUzhVMmpwbTJzMUsyaHdRYUhGakkzUDZqajhfUUJuaklSbUNJUzBIcXlxUDVVUQ?oc=5",
+          "categories": [
+            "troop_movement",
+            "baltic_specific"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "google"
+        },
+        {
+          "title": "estonia blames russia for sabotage attacks closes borders",
+          "source": "GDELT (pakistantelegraph.com)",
+          "link": "http://www.pakistantelegraph.com/news/279477789/estonia-blames-russia-for-sabotage-attacks-closes-borders",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "disapproval",
+          "gdelt_subcategory": "Moscow, Moskva, Russia",
+          "gdelt_event_code": "1124",
+          "goldstein": -2.0,
+          "route": "gdelt"
+        },
+        {
+          "title": "Ambassador: New UK think tank wargame treats Estonia as a fully capable actor",
+          "source": "ERR News (Estonia)",
+          "link": "https://news.err.ee/1610213899/ambassador-new-uk-think-tank-wargame-treats-estonia-as-a-fully-capable-actor",
+          "categories": [
+            "troop_movement",
+            "baltic_specific"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "\u0417\u0430\u043c\u0433\u043b\u0430\u0432\u044b \u043f\u043e\u0441\u043e\u043b\u044c\u0441\u0442\u0432\u0430 \u042d\u0441\u0442\u043e\u043d\u0438\u0438: \u041a\u0438\u0435\u0432 \u0436\u0438\u0432\u0435\u0442 \u0432 \u0441\u0438\u043c\u0431\u0438\u043e\u0437\u0435 \u0436\u0435\u0441\u0442\u043e\u043a\u043e\u0441\u0442\u0438 \u0438 \u043f\u043e\u0432\u0441\u0435\u0434\u043d\u0435\u0432\u043d\u043e\u0441\u0442\u0438",
+          "source": "ERR Russian-language",
+          "link": "https://rus.err.ee/1610213896/zamglavy-posolstva-jestonii-kiev-zhivet-v-simbioze-zhestokosti-i-povsednevnosti",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "Russia sees NATO's restraint as weakness [INTERVIEW]",
+          "source": "Defence24",
+          "link": "https://defence24.com/geopolitics/russia-sees-natos-restraint-as-weakness-interview",
+          "categories": [
+            "hybrid_incident",
+            "diplomatic",
+            "nato_conflict_risk"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "Estonia closes its road border crossings with Russia",
+          "source": "OSW Centre for Eastern Studies",
+          "link": "https://www.osw.waw.pl/en/publikacje/analyses/2026-12-02/estonia-closes-its-road-border-crossings-russia",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "\u201cVi\u0146i zina, kas j\u0101dara.\u201d Tramps t\u0101 atbild uz jaut\u0101jumu, vai ASV aizst\u0101v\u0113s Eiropu no Krievijas uzbrukuma",
+          "source": "LA.LV (Latvijas Avize)",
+          "link": "https://www.la.lv/vini-zina-kas-jadara-tramps-izvairas-no-atbildes-vai-asv-aizstaves-eiropu-krievijas-uzbrukuma-gadijumavini-zina-kas-jadara-ta-tramps-atbild-uz-jautajumu-vai-asv-aizstaves-eiropu-no-kriev",
+          "categories": [
+            "baltic_specific",
+            "nato_conflict_risk"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-02T22:47:13.692284+00:00",
       "level": "WATCH",
@@ -1449,39 +1570,122 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-11-29T16:21:03.150834+00:00",
-      "level": "WATCH",
-      "count": 1,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 151,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 384,
-      "stale_count": 16,
-      "alert_id": "1129-1621",
-      "items": [
-        {
-          "title": "Estonia Plans To Shut Three Road Crossings With Russia After Alleged Gru-Linked Arson Plot - Latin Times",
-          "source": "BNS (via GNews)",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY0x6NndRWUFhckNJRmJfWmE1T2JNaERfZUZZZEVsWlB0UkFIU1Z4MncwbGs2aG9LTXo1Yl9JZUs2V3RsUXVoTUV5QlRyQnVDM3BrSnQ3X3JSY1g0V0M2Y0ZKQXJTNU5qTi02TTVaX1lCaTk2aUFoRHB0ZXVHbWZEYXdIbzFJUkpi?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier1",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        }
-      ]
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-03T09:05:40.509543+00:00",
+      "level": "WATCH",
+      "title": "\u201cVi\u0146i zina, kas j\u0101dara.\u201d Tramps t\u0101 atbild uz jaut\u0101jumu, vai ASV aizst\u0101v\u0113s Eiropu no Krievijas uzbrukuma",
+      "source": "LA.LV (Latvijas Avize)",
+      "link": "https://www.la.lv/vini-zina-kas-jadara-tramps-izvairas-no-atbildes-vai-asv-aizstaves-eiropu-krievijas-uzbrukuma-gadijumavini-zina-kas-jadara-ta-tramps-atbild-uz-jautajumu-vai-asv-aizstaves-eiropu-no-kriev",
+      "categories": [
+        "baltic_specific",
+        "nato_conflict_risk"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
+    {
+      "ts": "2026-12-03T09:05:40.509543+00:00",
+      "level": "WATCH",
+      "title": "Estonia closes its road border crossings with Russia",
+      "source": "OSW Centre for Eastern Studies",
+      "link": "https://www.osw.waw.pl/en/publikacje/analyses/2026-12-02/estonia-closes-its-road-border-crossings-russia",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
+    {
+      "ts": "2026-12-03T09:05:40.509543+00:00",
+      "level": "WATCH",
+      "title": "Russia sees NATO's restraint as weakness [INTERVIEW]",
+      "source": "Defence24",
+      "link": "https://defence24.com/geopolitics/russia-sees-natos-restraint-as-weakness-interview",
+      "categories": [
+        "hybrid_incident",
+        "diplomatic",
+        "nato_conflict_risk"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
+    {
+      "ts": "2026-12-03T09:05:40.509543+00:00",
+      "level": "WATCH",
+      "title": "\u0417\u0430\u043c\u0433\u043b\u0430\u0432\u044b \u043f\u043e\u0441\u043e\u043b\u044c\u0441\u0442\u0432\u0430 \u042d\u0441\u0442\u043e\u043d\u0438\u0438: \u041a\u0438\u0435\u0432 \u0436\u0438\u0432\u0435\u0442 \u0432 \u0441\u0438\u043c\u0431\u0438\u043e\u0437\u0435 \u0436\u0435\u0441\u0442\u043e\u043a\u043e\u0441\u0442\u0438 \u0438 \u043f\u043e\u0432\u0441\u0435\u0434\u043d\u0435\u0432\u043d\u043e\u0441\u0442\u0438",
+      "source": "ERR Russian-language",
+      "link": "https://rus.err.ee/1610213896/zamglavy-posolstva-jestonii-kiev-zhivet-v-simbioze-zhestokosti-i-povsednevnosti",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
+    {
+      "ts": "2026-12-03T09:05:40.509543+00:00",
+      "level": "WATCH",
+      "title": "Ambassador: New UK think tank wargame treats Estonia as a fully capable actor",
+      "source": "ERR News (Estonia)",
+      "link": "https://news.err.ee/1610213899/ambassador-new-uk-think-tank-wargame-treats-estonia-as-a-fully-capable-actor",
+      "categories": [
+        "troop_movement",
+        "baltic_specific"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
+    {
+      "ts": "2026-12-03T09:05:40.509543+00:00",
+      "level": "WATCH",
+      "title": "estonia blames russia for sabotage attacks closes borders",
+      "source": "GDELT (pakistantelegraph.com)",
+      "link": "http://www.pakistantelegraph.com/news/279477789/estonia-blames-russia-for-sabotage-attacks-closes-borders",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "gdelt",
+      "gdelt_category": "disapproval",
+      "gdelt_subcategory": "Moscow, Moskva, Russia",
+      "gdelt_event_code": "1124",
+      "goldstein": -2.0
+    },
+    {
+      "ts": "2026-12-03T09:05:40.509543+00:00",
+      "level": "WATCH",
+      "title": "Estonia would halt Russian attack with heavy losses, IISS wargame finds - Defense News",
+      "source": "Baltic MoDs (via GNews)",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS0FVa0pHek9PcUtGMFpsb2pXSWlCS2FMS3U2XzJrN0dsaVN4dkxjU0xzRGl0ZHduLWh6d0lJa19FZ0dXZ2JkZXl0MlZTc2hKd1AzVThHdWJfSEhNdEZtdC15SC1EdGtEYzZkRlVLYWw2bnZzVV9tV1h2djVDM3NtQTJVemhRMmJGZ2MtdTJhcWgtTk5nUzhVMmpwbTJzMUsyaHdRYUhGakkzUDZqajhfUUJuaklSbUNJUzBIcXlxUDVVUQ?oc=5",
+      "categories": [
+        "troop_movement",
+        "baltic_specific"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
     {
       "ts": "2026-12-02T22:47:13.718635+00:00",
       "level": "WATCH",
@@ -1607,119 +1811,6 @@
       "gdelt_subcategory": "",
       "gdelt_event_code": "",
       "goldstein": null
-    },
-    {
-      "ts": "2026-12-02T11:54:04.930571+00:00",
-      "level": "WARN",
-      "title": "Du jauni lietuviai atsid\u016br\u0117 Lenkijos are\u0161tin\u0117je: sulaikyti nusikaltimo vietoje su \u012fsp\u016bdingu kroviniu",
-      "source": "15min (Lithuania)",
-      "link": "https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/du-jauni-lietuviai-atsidure-lenkijos-arestineje-sulaikyti-nusikaltimo-vietoje-su-ispudingu-kroviniu-59-2819514?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-02T11:54:04.930571+00:00",
-      "level": "WARN",
-      "title": "\u201eLitgrid\u201c peln\u0117 tarptautin\u012f apdovanojim\u0105",
-      "source": "Delfi Lithuania",
-      "link": "https://www.delfi.lt/verslas/naujienos/litgrid-pelne-tarptautini-apdovanojima-120342421",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-02T11:54:04.930571+00:00",
-      "level": "WARN",
-      "title": "Lithuania to reinforce troops along Russia's Kaliningrad border amid threat of provocations - The Kyiv Independent",
-      "source": "Kyiv Independent",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOTNRM0pBQ0phUGR2MmhBVmxUU2NXWlFlMVVuLWFkNzRYZnB2emdFTnRJRE1qa0hLY2xKLVp0RVZPNmJRd3NIdGVNZ29ZNEg4NkdDU1hIV1h4WS05dmo5YzZLb2RrSGpRVUVoS3FkV0k3eDd3ek4xMl85MUNYbVlLSFp6c2pHM2NSUTBQbUtmMlBWSnlHdk5iVXQ0ZnBtMk0yMWFTQVAxd0dzQVNDMTJYM0ZqRDVoajc0V1Jz?oc=5",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-02T11:54:04.930571+00:00",
-      "level": "WARN",
-      "title": "Weather Balloons Carrying Cigarettes Fly Into Lithuania From Belarus Again - REFORM.news",
-      "source": "Lithuanian State Border Guard Service (coverage, via GNews)",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRHRrVmJXSDQ3c21NY29jOGY3U0hUZEw3ZEJZX1RXNHZxM2Y3bDBlUmpReFR1VjBWLXVYVDhzRkcweFA2SklfSmRKRVllNXpLV0luNUhRbVk5NUFvRFRiTXFYQXVyOEJzX0dwN3lramdjQXJQUDhBY0Z2djV3R2FsOXZOVWd3bm1zOXEwZkg0VDljWll3b2V4c0lwRUEwc0NWQ0lweNIBpAFBVV95cUxNRHRrVmJXSDQ3c21NY29jOGY3U0hUZEw3ZEJZX1RXNHZxM2Y3bDBlUmpReFR1VjBWLXVYVDhzRkcweFA2SklfSmRKRVllNXpLV0luNUhRbVk5NUFvRFRiTXFYQXVyOEJzX0dwN3lramdjQXJQUDhBY0Z2djV3R2FsOXZOVWd3bm1zOXEwZkg0VDljWll3b2V4c0lwRUEwc0NWQ0lweA?oc=5",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-02T11:54:04.930571+00:00",
-      "level": "WARN",
-      "title": "Lithuania deploys more troops to Kaliningrad border over threat of Russian provocations - The New Voice of Ukraine",
-      "source": "BNS (via GNews)",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZGFkQXY4LWJ3QUdMRUY1ZTloVGdFZ3djeGJMNlJ4d2h3dDdlN0VHWllPNVdIYUhmQ2ZZWmpTN0pweUdPZ05VOVlTY1JBa1BDUzZXZ3Y0RDYtdkNEelAwXzdPVzdVV2Z6NDR2clZaNks5UWJ6V1lzeXNsRG4yQmFxNU9VMXFSLXZSdHhBMmpiLWlYR1VOUkZKRlQ4REtKVVVJcm83UElZUFJEc3AtY3Uya0RQMldNbE5EbmFtaDJR0gG6AUFVX3lxTFBfQ1ZvbU5taFZqT29VQXU0X1I0TmtIWkp3eTJOTFd0cFNSaDBEZVhWRThnVzFRRVZxQ0JmZ1Z0MEtfakFfQ09lUVB3Qk5kN1hxRmE4Ym0yRWRkYXRCQ214cUdxaUFzREtpdF96MmhrazNUM29KM2U3Z0w1NjBMMi1wcW8tRHltck5zX3ZsTnZNWXBEcXhTcU1kbng4Z09PMlU0X3pGOGpZQWFmUEw4NUpKeDlCc2NsLXJlQQ?oc=5",
-      "categories": [
-        "troop_movement",
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier1",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-02T04:28:21.918608+00:00",
-      "level": "WATCH",
-      "title": "Gynybai \u2013 pinigai. Pramonei \u2013 link\u0117jimai",
-      "source": "Verslo zinios (Lithuania)",
-      "link": "https://www.vz.lt/vz-nuomone/2026/12/02/gynybai-pinigai-pramonei-linkejimai-593552",
-      "categories": [
-        "baltic_specific",
-        "economic_military"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-02T04:28:21.918608+00:00",
-      "level": "WATCH",
-      "title": "estonia closes its border russia over alleged sabotage",
-      "source": "GDELT (morningstaronline.co.uk)",
-      "link": "https://morningstaronline.co.uk/article/estonia-closes-its-border-russia-over-alleged-sabotage",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "gdelt",
-      "gdelt_category": "an assault",
-      "gdelt_subcategory": "Tallinn, Harjumaa, Estonia",
-      "gdelt_event_code": "180",
-      "goldstein": -9.0
     }
   ],
   "recent_corrections": [
@@ -1902,19 +1993,19 @@
   "direct_feed_new_outlets": 26,
   "filter_record": {
     "window_days": 30,
-    "scans": 179,
+    "scans": 178,
     "alerting_scans": 150,
-    "held_back_total": 75,
+    "held_back_total": 76,
     "held_back_by_reason": [
       {
         "reason": "already alerted",
         "label": "Same story already alerted",
-        "count": 43
+        "count": 45
       },
       {
         "reason": "speculation",
         "label": "Analysis or scenario piece",
-        "count": 25
+        "count": 24
       },
       {
         "reason": "reassurance",
