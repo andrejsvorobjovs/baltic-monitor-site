@@ -1,20 +1,171 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-04T02:06:16.574418+00:00",
+  "last_run_utc": "2026-12-04T11:14:33.261483+00:00",
   "last_level": "WATCH",
-  "freshness_msg": "Last scan: 0.0h ago",
+  "freshness_msg": "Last scan: 2.2h ago",
   "since": "2026-07-19",
-  "total_scans": 883,
+  "total_scans": 884,
   "quiet_count": 379,
-  "watch_count": 457,
+  "watch_count": 458,
   "warn_count": 47,
   "correction_count": 4,
-  "generated_at": "2026-12-04 02:06 UTC",
+  "generated_at": "2026-12-04 13:25 UTC",
   "total_sources": 151,
   "tier1_sources": 33,
   "tier2_sources": 109,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-04T11:14:33.226103+00:00",
+      "level": "WATCH",
+      "count": 9,
+      "failed_count": 1,
+      "tier3_count": 0,
+      "sources_scanned": 59,
+      "scan_type": "fast",
+      "gdelt_ran": false,
+      "new_items_count": 509,
+      "stale_count": 0,
+      "alert_id": "1204-1114",
+      "items": [
+        {
+          "title": "British battalion's 2027 Estonia deployment delayed after readiness test failure",
+          "source": "ERR News (Estonia)",
+          "link": "https://news.err.ee/1610215471/british-battalion-s-2027-estonia-deployment-delayed-after-readiness-test-failure",
+          "categories": [
+            "troop_movement",
+            "baltic_specific"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "Tsahkna: Venemaa r\u00fcnnaku korral sulgeme L\u00e4\u00e4nemere",
+          "source": "ERR Eesti (Estonian-language)",
+          "link": "https://www.err.ee/1610215717/tsahkna-venemaa-runnaku-korral-sulgeme-laanemere",
+          "categories": [
+            "baltic_specific",
+            "nato_conflict_risk"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "Military drills in parts of Latvia this weekend",
+          "source": "LSM (Latvia)",
+          "link": "https://eng.lsm.lv/article/society/defence/04.12.2026-military-drills-in-parts-of-latvia-this-weekend.a674698/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+          "categories": [
+            "troop_movement",
+            "baltic_specific"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "\u0412 \u042d\u0441\u0442\u043e\u043d\u0438\u0438 \u043f\u0440\u043e\u0445\u043e\u0434\u044f\u0442 \u0432\u043e\u0435\u043d\u043d\u044b\u0435 \u0443\u0447\u0435\u043d\u0438\u044f \"\u041c\u043e\u043b\u043d\u0438\u044f\"",
+          "source": "ERR Russian-language",
+          "link": "https://rus.err.ee/1610214820/v-jestonii-prohodjat-voennye-uchenija-molnija",
+          "categories": [
+            "troop_movement",
+            "baltic_specific"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "Lithuania suspends deployment of\u00a0additional troops to\u00a0the Kaliningrad border",
+          "source": "Meduza",
+          "link": "https://meduza.io/en/news/2026/12/04/lithuania-suspends-deployment-of-additional-troops-to-the-kaliningrad-border",
+          "categories": [
+            "troop_movement",
+            "baltic_specific"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "\u041b\u0438\u0442\u0432\u0430 \u043f\u0440\u0438\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u0438\u043b\u0430 \u043f\u0435\u0440\u0435\u0431\u0440\u043e\u0441\u043a\u0443 \u0432\u043e\u0435\u043d\u043d\u044b\u0445 \u043a \u0433\u0440\u0430\u043d\u0438\u0446\u0435 \u0441 \u041a\u0430\u043b\u0438\u043d\u0438\u043d\u0433\u0440\u0430\u0434\u0441\u043a\u043e\u0439 \u043e\u0431\u043b\u0430\u0441\u0442\u044c\u044e. \u0420\u0430\u043d\u0435\u0435 \u0432 \u041c\u043e\u0441\u043a\u0432\u0435 \u043d\u0430\u0437\u0432\u0430\u043b\u0438 \u043f\u043b\u0430\u043d\u044b \u0412\u0438\u043b\u044c\u043d\u044e\u0441\u0430 \u043f\u043e\u0434\u0433\u043e\u0442\u043e\u0432\u043a\u043e\u0439 \u043a \u0432\u043e\u0439\u043d\u0435",
+          "source": "The Insider",
+          "link": "https://theins.ru/news/300254",
+          "categories": [
+            "troop_movement",
+            "baltic_specific"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "\u00ab\u0414\u044e\u043d\u0430 3\u00bb \u0438 \u043d\u043e\u0432\u044b\u0435 \u00ab\u041c\u0441\u0442\u0438\u0442\u0435\u043b\u0438\u00bb \u043f\u043e\u044f\u0432\u044f\u0442\u0441\u044f \u0432 \u0440\u043e\u0441\u0441\u0438\u0439\u0441\u043a\u0438\u0445 \u043a\u0438\u043d\u043e\u0442\u0435\u0430\u0442\u0440\u0430\u0445 \u043d\u0435 \u0440\u0430\u043d\u044c\u0448\u0435 \u0432\u0435\u0441\u043d\u044b, \u0437\u0430\u044f\u0432\u0438\u043b \u0433\u043b\u0430\u0432\u0430 \u0430\u0441\u0441\u043e\u0446\u0438\u0430\u0446\u0438\u0438 \u0432\u043b\u0430\u0434\u0435\u043b\u044c\u0446\u0435\u0432 \u043a\u0438\u043d\u043e\u0442\u0435\u0430\u0442\u0440\u043e\u0432",
+          "source": "Novaya Gazeta Europe",
+          "link": "https://novayagazeta.eu/articles/2026/12/04/diuna-3-i-novye-mstiteli-poiaviatsia-v-rossiiskikh-kinoteatrakh-ne-ranshe-vesny-zaiavil-glava-assotsiatsii-vladeltsev-kinoteatrov-news",
+          "categories": [
+            "troop_movement",
+            "baltic_specific"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "\u041b\u0438\u0442\u0432\u0430 \u043f\u0440\u0438\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u0438\u043b\u0430 \u043f\u0435\u0440\u0435\u0431\u0440\u043e\u0441\u043a\u0443 \u0434\u043e\u043f\u043e\u043b\u043d\u0438\u0442\u0435\u043b\u044c\u043d\u044b\u0445 \u0432\u043e\u0439\u0441\u043a \u043a \u0433\u0440\u0430\u043d\u0438\u0446\u0435 \u0441 \u041a\u0430\u043b\u0438\u043d\u0438\u043d\u0433\u0440\u0430\u0434\u0441\u043a\u043e\u0439 \u043e\u0431\u043b\u0430\u0441\u0442\u044c\u044e",
+          "source": "Novaya Gazeta Europe",
+          "link": "https://novayagazeta.eu/articles/2026/12/04/litva-priostanovila-perebrosku-dopolnitelnykh-voisk-k-granitse-s-kaliningradskoi-oblastiu-news",
+          "categories": [
+            "troop_movement",
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "Riigiprokur\u00f6r: Venemaa v\u00f5ib hakata Eesti r\u00fcndamiseks palkama professionaale",
+          "source": "Ohtuleht (Estonia)",
+          "link": "https://www.ohtuleht.ee/1173001/riigiprokuror-venemaa-voib-hakata-eesti-rundamiseks-palkama-professionaale",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-04T02:06:16.596727+00:00",
       "level": "WATCH",
@@ -1315,171 +1466,6 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-11-30T20:19:09.143434+00:00",
-      "level": "WARN",
-      "count": 10,
-      "failed_count": 0,
-      "tier3_count": 1,
-      "sources_scanned": 151,
-      "scan_type": "full",
-      "gdelt_ran": true,
-      "new_items_count": 728,
-      "stale_count": 10,
-      "alert_id": "1130-2019",
-      "items": [
-        {
-          "title": "\u2018We will not be intimidated\u2019: Estonia closes border with Russia over sabotage attacks - The Irish Times",
-          "source": "BNS (via GNews)",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSGNwaFdVb1k4MzZFLXhRUnQ5cVBHNkZlOTVhZmdrcFZzV3ZNZEZDekdtTml1V0VjUXdWdTNNNHBHWHk0X2JKOV9IUzdrdUx5SFBuVnRzdUg1WFlHeVJaTEwzYzZTQ180ZjJKeG1NU21GNXRKMkNiX19nNVN5cmQ3OE9NSGhmY01NSS03VGtHcWN4NkFidUpkOEZRTncwXzVFLW53eUpNanh3OXZtTzgzellHeVg3MXNKc0pYcTQ3bmpEbnFUSS10d1NyQU9nYms?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier1",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        },
-        {
-          "title": "europe failing to confront russian sabotage former estonian president tells euronews",
-          "source": "GDELT (euronews.com)",
-          "link": "https://www.euronews.com/2026/11/30/europe-failing-to-confront-russian-sabotage-former-estonian-president-tells-euronews",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "a demand",
-          "gdelt_subcategory": "Tallinn, Harjumaa, Estonia",
-          "gdelt_event_code": "100",
-          "goldstein": -5.0,
-          "route": "gdelt"
-        },
-        {
-          "title": "estonia shuts russia border over ukraine war alleged sabotage",
-          "source": "GDELT (english.aawsat.com)",
-          "link": "https://english.aawsat.com/world/5347445-estonia-shuts-russia-border-over-ukraine-war-alleged-sabotage",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "reduced relations",
-          "gdelt_subcategory": "Tallinn, Harjumaa, Estonia",
-          "gdelt_event_code": "160",
-          "goldstein": -4.0,
-          "route": "gdelt"
-        },
-        {
-          "title": "poland troops baltic states russia attack nato article",
-          "source": "GDELT (politico.eu)",
-          "link": "https://www.politico.eu/article/poland-troops-baltic-states-russia-attack-nato-article-5/",
-          "categories": [
-            "baltic_specific",
-            "nato_conflict_risk"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "disapproval",
-          "gdelt_subcategory": "Warsaw, (PL67), Poland",
-          "gdelt_event_code": "111",
-          "goldstein": -2.0,
-          "route": "gdelt"
-        },
-        {
-          "title": "poland deploy soldiers baltics nato permission russia escalation",
-          "source": "GDELT (dailymail.com)",
-          "link": "https://www.dailymail.com/news/article-16332191/poland-deploy-soldiers-baltics-nato-permission-russia-escalation.html",
-          "categories": [
-            "troop_movement",
-            "baltic_specific"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "fighting",
-          "gdelt_subcategory": "Kremlin, Moskva, Russia",
-          "gdelt_event_code": "191",
-          "goldstein": -9.5,
-          "route": "gdelt"
-        },
-        {
-          "title": "we will not be intimidated estonia closes border with russia over sabotage attacks",
-          "source": "GDELT (irishtimes.com)",
-          "link": "https://www.irishtimes.com/world/europe/2026/11/30/we-will-not-be-intimidated-estonia-closes-border-with-russia-over-sabotage-attacks/",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "a threat",
-          "gdelt_subcategory": "Moscow, Moskva, Russia",
-          "gdelt_event_code": "130",
-          "goldstein": -4.4,
-          "route": "gdelt"
-        },
-        {
-          "title": "estonia to close border with russia amid sabotage claims",
-          "source": "GDELT (omanobserver.om)",
-          "link": "https://www.omanobserver.om/article/1200465/world/europe/estonia-to-close-border-with-russia-amid-sabotage-claims",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "a rejection",
-          "gdelt_subcategory": "Moscow, Moskva, Russia",
-          "gdelt_event_code": "120",
-          "goldstein": -4.0,
-          "route": "gdelt"
-        },
-        {
-          "title": "estonia shuts russia border over ukraine war alleged sabotage",
-          "source": "GDELT (cp24.com)",
-          "link": "https://www.cp24.com/news/world/2026/11/30/estonia-shuts-russia-border-over-ukraine-war-alleged-sabotage/",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "disapproval",
-          "gdelt_subcategory": "Kremlin, Moskva, Russia",
-          "gdelt_event_code": "112",
-          "goldstein": -2.0,
-          "route": "gdelt"
-        },
-        {
-          "title": "Skraidykle i\u0161 Baltarusijos gabentos dvi d\u0117\u017e\u0117s kontrabandini\u0173 cigare\u010di\u0173",
-          "source": "Delfi Lithuania",
-          "link": "https://www.delfi.lt/naujienos/kriminalai/skraidykle-is-baltarusijos-gabentos-dvi-dezes-kontrabandiniu-cigareciu-120341478",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        },
-        {
-          "title": "Krievij\u0101 sola miljonus par apsardzes darbu: Slaidi\u0146\u0161 atkl\u0101j, kas paties\u012bb\u0101 sl\u0113pjas aiz \u0161\u012b pied\u0101v\u0101juma",
-          "source": "LA.LV (Latvijas Avize)",
-          "link": "https://www.la.lv/krievija-sola-miljonus-par-apsardzes-darbu-slaidins-atklaj-kas-patiesiba-slepjas-aiz-si-piedavajuma",
-          "categories": [
-            "troop_movement",
-            "baltic_specific"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
@@ -1903,19 +1889,19 @@
   "direct_feed_new_outlets": 26,
   "filter_record": {
     "window_days": 30,
-    "scans": 177,
-    "alerting_scans": 150,
-    "held_back_total": 74,
+    "scans": 175,
+    "alerting_scans": 149,
+    "held_back_total": 71,
     "held_back_by_reason": [
       {
         "reason": "already alerted",
         "label": "Same story already alerted",
-        "count": 43
+        "count": 41
       },
       {
         "reason": "speculation",
         "label": "Analysis or scenario piece",
-        "count": 24
+        "count": 23
       },
       {
         "reason": "reassurance",
