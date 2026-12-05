@@ -2,14 +2,14 @@
   "status_text": "Operating normally",
   "last_run_utc": "2026-12-05T09:06:39.076523+00:00",
   "last_level": "WATCH",
-  "freshness_msg": "Last scan: 0.0h ago",
+  "freshness_msg": "Last scan: 4.6h ago",
   "since": "2026-07-19",
   "total_scans": 889,
   "quiet_count": 379,
   "watch_count": 462,
   "warn_count": 48,
   "correction_count": 4,
-  "generated_at": "2026-12-05 09:06 UTC",
+  "generated_at": "2026-12-05 13:42 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
@@ -1890,12 +1890,53 @@
     }
   ],
   "direct_feed_sources": 59,
+  "last_fastscan_utc": "2026-12-05T13:42:51.991519+00:00",
+  "fastscan_feeds_ok": 59,
+  "longterm": {
+    "as_of": "2026-12-04",
+    "window_days": 30,
+    "trend_days": 7,
+    "news": {
+      "level": "ELEVATED",
+      "trend": "up",
+      "since": "2026-11-11",
+      "value": 144,
+      "thresholds": [
+        63.0,
+        116.0
+      ],
+      "baseline_from": "2026-09-14",
+      "baseline_days": 53
+    },
+    "sensors": {
+      "level": "LOW",
+      "trend": "flat",
+      "since": "2026-10-09",
+      "value": 0.89,
+      "thresholds": [
+        0.84,
+        1.21
+      ],
+      "baseline_from": "2026-08-14",
+      "baseline_days": 84,
+      "seasonal_adjusted": false
+    },
+    "breaks": [
+      {
+        "date": "2026-09-14",
+        "parts": [
+          "news"
+        ],
+        "note": "Direct publisher feeds went live; flagged volume rose about five-fold. News before this date is not comparable."
+      }
+    ]
+  },
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 175,
-    "alerting_scans": 150,
-    "held_back_total": 72,
+    "scans": 174,
+    "alerting_scans": 149,
+    "held_back_total": 71,
     "held_back_by_reason": [
       {
         "reason": "already alerted",
@@ -1905,7 +1946,7 @@
       {
         "reason": "speculation",
         "label": "Analysis or scenario piece",
-        "count": 22
+        "count": 21
       },
       {
         "reason": "reassurance",
