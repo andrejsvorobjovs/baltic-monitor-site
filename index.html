@@ -677,6 +677,8 @@
         <details class="rt-why-more" id="rt-why-more" hidden><summary id="rt-why-more-sum"></summary><ul id="rt-why-rest"></ul></details>
         <p class="rt-why-note" id="rt-why-note" hidden></p>
       </div>
+      <div class="rt-row" id="rt-lt-row" hidden><span class="k">Long-term (30 days)</span><span class="v" id="rt-lt">—</span></div>
+      <p class="rt-context rt-lt-note" id="rt-lt-note" hidden></p>
       <div class="rt-row"><span class="k">Last scan</span><span class="v" id="rt-last">—</span></div>
       <div class="rt-row" id="rt-fast-row" hidden><span class="k">Quick check (direct feeds)</span><span class="v" id="rt-fast">—</span></div>
       <div class="rt-row"><span class="k">Since</span><span class="v" id="rt-since">—</span></div>
@@ -1032,6 +1034,13 @@ var NOW_T = {
   lastWarn: function (when) { return ' · last WARN ' + when; }
 };
 
+var LT_T = {
+  label: 'Long-term (30 days)', news: 'News', sensors: 'Sensors',
+  none: 'not enough data yet', err: 'could not be calculated', since: 'since',
+  note: 'A slow 30-day reading, separate from the per-scan level; the arrow compares the last 7 days with the last 30.',
+  season: 'Sensors are not yet adjusted for season (under a year of data).'
+};
+
 var LIVENESS = {
   // A full scan runs every 6 hours, so this fires only after roughly 40
   // consecutive missed scans. Set deliberately high by the project owner,
@@ -1192,6 +1201,36 @@ function nowItem(it) {
   return li;
 }
 
+// Long-term level: a slow 30-day reading per part (News, Sensors),
+// computed by the engine (compute_longterm) and changing at most once a
+// day. Deliberately a plain row: it calibrates the big per-scan level, it
+// must not compete with it. An engine error is shown as an error, never
+// as NORMAL, and a part without four weeks of baseline says so instead of
+// guessing.
+var LT_ARROW = { up: '↑', flat: '→', down: '↓' };
+function renderLongterm(d) {
+  var row = document.getElementById('rt-lt-row');
+  var v = document.getElementById('rt-lt');
+  var note = document.getElementById('rt-lt-note');
+  if (!row || !v || !note) return;
+  var lt = d && d.longterm;
+  if (!lt || LIVENESS.stale) { row.hidden = true; note.hidden = true; return; }
+  row.hidden = false;
+  if (lt.error) { v.textContent = LT_T.err; note.hidden = true; return; }
+  var parts = [], since = [];
+  [['news', LT_T.news], ['sensors', LT_T.sensors]].forEach(function (p) {
+    var x = lt[p[0]] || {};
+    if (!x.level) { parts.push(p[1] + ' — ' + LT_T.none); return; }
+    parts.push(p[1] + ' ' + x.level + (LT_ARROW[x.trend] ? ' ' + LT_ARROW[x.trend] : ''));
+    if (x.since) since.push(p[1] + ' ' + x.level + ' ' + LT_T.since + ' ' + x.since);
+  });
+  v.textContent = parts.join(' · ');
+  var text = LT_T.note + (since.length ? ' ' + since.join(' · ') + '.' : '');
+  if (lt.sensors && lt.sensors.level && lt.sensors.seasonal_adjusted === false) text += ' ' + LT_T.season;
+  note.textContent = text;
+  note.hidden = false;
+}
+
 function renderNow(d) {
   if (d) NOW_DATA = d;
   d = NOW_DATA;
@@ -1273,6 +1312,8 @@ function renderNow(d) {
     ctx.textContent = text;
     ctx.hidden = false;
   }
+
+  renderLongterm(d);
 
   if (m || location.hash === '#now') {
     var card = document.getElementById('now');
