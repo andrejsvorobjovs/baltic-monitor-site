@@ -148,6 +148,10 @@
        past. Reordered to appear first at this width only; desktop's
        side-by-side two-column layout is untouched. */
     .hero .readout { order: -1; margin-bottom: 28px; }
+    /* The 72px top padding is for the desktop headline; on a phone the
+       readout comes first, so it was a blank band between the header
+       and the one thing a visitor came to see. */
+    .hero { padding-top: 16px; }
   }
   .eyebrow {
     font-size: var(--fs-sm); letter-spacing: 0.14em; text-transform: uppercase;
@@ -339,6 +343,17 @@
      --warn is the same red as the border and clears AA on this surface. */
   .safety .em { font-weight: 600; color: var(--warn); }
   .safety a { color: inherit; }
+  /* One-line version of the safety notice, in the hero's left column.
+     Why (2026-12-05): beside a ~670px readout the full notice cannot fit
+     on an 800px-tall desktop screen (it started at 885px), and moving it
+     up would push the level itself down. The three sentences that matter
+     -- not an emergency service, call 112, silence is not an all-clear --
+     are copied verbatim from the full notice below, which they link to,
+     so there is no second wording to drift. */
+  .safety-line { margin: 22px 0 0; padding: 10px 14px; border-left: 3px solid var(--warn);
+                 font-size: var(--fs-md); line-height: 1.5; color: var(--ink-text); max-width: 60ch; }
+  .safety-line a { color: inherit; font-weight: 600; }
+  .safety-line .em { font-weight: 600; color: var(--warn); }
   .not-alert { margin-top: 20px; border: 1px solid var(--border); border-radius: 4px; padding: 18px 20px; background: var(--panel, transparent); }
   .not-alert h3 { font-size: var(--fs-base); margin: 0 0 10px; letter-spacing: 0.01em; }
   .not-alert ul { margin: 0; padding-left: 20px; }
@@ -559,7 +574,9 @@
      the container does not stretch reading lines past comfort. */
   @media (min-width: 1024px) {
     .wrap { max-width: 1140px; }
-    .hero { padding: 88px 0 64px; }
+    /* Was 88/64: trimmed so more of the page's first screen is content
+       (safety notice measured at 885px on an 800px screen, 2026-12-05). */
+    .hero { padding: 48px 0 40px; }
     /* More room for the headline column; the readout stays a sidebar
        rather than a stranded card in open space. */
     .hero .grid { grid-template-columns: 1.3fr 0.9fr; gap: 56px; }
@@ -651,6 +668,7 @@
         tik tavo pačią naršyklę — jokios programėlės, paskyros ar
         trečiosios šalies dalyvavimo.
       </p>
+      <p class="safety-line"><a href="#safety">Tai nėra pagalbos tarnyba.</a> <span class="em">Nelaimės atveju skambink 112.</span> Tyla čia nereiškia, kad viskas gerai.</p>
     </div>
     <div class="readout mono" id="now">
       <div class="rt-label">Dabartinis lygis</div>
@@ -677,7 +695,7 @@
 </div>
 
 <div class="wrap">
-  <div class="safety">
+  <div class="safety" id="safety">
     <h2>Tai nėra pagalbos tarnyba</h2>
     <p><span class="em">Nelaimės atveju skambink 112.</span> Oficialūs įspėjimai ateina iš tavo šalies institucijų — Estijoje <a href="https://www.kriis.ee/en" target="_blank" rel="noopener">kriis.ee</a>, Latvijoje <a href="https://www.vugd.gov.lv" target="_blank" rel="noopener">vugd.gov.lv</a>, Lietuvoje <a href="https://lt72.lt" target="_blank" rel="noopener">lt72.lt</a>. Ši svetainė nėra viena iš jų ir nekalba jokios vyriausybės vardu.</p>
     <p>Tai automatinis monitorius. Jis gali klysti ir yra suklydęs — kiekviena paskelbta klaida išvardyta <a href="#corrections-log">pataisymuose</a>. Jis taip pat gali tylėti, kai kažkas vyksta, nes nuskaitymas gali nepavykti arba vėluoti. <span class="em">Tyla čia nereiškia, kad viskas gerai.</span></p>
