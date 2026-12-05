@@ -1,20 +1,34 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-05T21:24:55.820315+00:00",
+  "last_run_utc": "2026-12-05T23:17:13.748338+00:00",
   "last_level": "QUIET",
-  "freshness_msg": "Last scan: 1.4h ago",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 893,
-  "quiet_count": 382,
+  "total_scans": 894,
+  "quiet_count": 383,
   "watch_count": 463,
   "warn_count": 48,
   "correction_count": 4,
-  "generated_at": "2026-12-05 22:46 UTC",
+  "generated_at": "2026-12-05 23:17 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-05T23:17:13.766718+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "failed_count": 0,
+      "tier3_count": 1,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": false,
+      "new_items_count": 85,
+      "stale_count": 2,
+      "alert_id": null,
+      "items": []
+    },
     {
       "ts": "2026-12-05T21:24:55.833785+00:00",
       "level": "QUIET",
@@ -1192,51 +1206,6 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-12-02T14:06:59.938487+00:00",
-      "level": "WATCH",
-      "count": 2,
-      "failed_count": 1,
-      "tier3_count": 0,
-      "sources_scanned": 59,
-      "scan_type": "fast",
-      "gdelt_ran": false,
-      "new_items_count": 278,
-      "stale_count": 0,
-      "alert_id": "1202-1406",
-      "items": [
-        {
-          "title": "SABOTAA\u017dIOHT! Riigiprokur\u00f6r Taavi Pern: oleme k\u00f5rgendatud valmisolekus",
-          "source": "Ohtuleht (Estonia)",
-          "link": "https://www.ohtuleht.ee/1172856/sabotaazioht-riigiprokuror-taavi-pern-oleme-korgendatud-valmisolekus",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        },
-        {
-          "title": "Kelias Vilnius\u2013Trakai evakuacijos planuose: platinimas iki keturi\u0173 juost\u0173 be datos, kasdien apie 10 t\u016bkst. automobili\u0173",
-          "source": "Vilnius Institute for Policy Analysis",
-          "link": "https://vilniusinstitute.lt/kelias-vilnius-trakai-evakuacijos-planuose-platinimas-iki-keturiu-juostu-be/",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
@@ -1707,7 +1676,7 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 176,
+    "scans": 177,
     "alerting_scans": 148,
     "held_back_total": 73,
     "held_back_by_reason": [

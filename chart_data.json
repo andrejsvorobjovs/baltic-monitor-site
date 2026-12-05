@@ -6250,6 +6250,13 @@
       "count": 0,
       "tier3_count": 0,
       "tone": null
+    },
+    {
+      "ts": "2026-12-05T23:17:13.766718+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "tier3_count": 1,
+      "tone": null
     }
   ],
   "gpsjam_points": [
@@ -8618,6 +8625,10 @@
     {
       "ts": "2026-12-05T21:24:03.921646+00:00",
       "count": 170
+    },
+    {
+      "ts": "2026-12-05T23:16:16.412416+00:00",
+      "count": 164
     }
   ],
   "military_points": [
@@ -10692,6 +10703,10 @@
     {
       "ts": "2026-12-05T21:24:04.293027+00:00",
       "count": 0
+    },
+    {
+      "ts": "2026-12-05T23:16:16.894817+00:00",
+      "count": 0
     }
   ],
   "firms_points": [
@@ -12446,6 +12461,10 @@
     {
       "ts": "2026-12-05T21:24:07.541733+00:00",
       "count": 3
+    },
+    {
+      "ts": "2026-12-05T23:16:20.871413+00:00",
+      "count": 3
     }
   ],
   "entsoe_points": [
@@ -14183,6 +14202,10 @@
     },
     {
       "ts": "2026-12-05T21:24:27.869611+00:00",
+      "count": 1
+    },
+    {
+      "ts": "2026-12-05T23:16:46.044758+00:00",
       "count": 1
     }
   ],
@@ -23963,6 +23986,27 @@
     {
       "ts": "2026-12-05T21:24:27.872121+00:00",
       "deviation_pct": -13.340183949358824,
+      "sources_included": 2,
+      "narrative": "GPS jamming 17% below baseline; AIS vessel activity steady; military aircraft, thermal hotspots not reporting.",
+      "band": "within normal range",
+      "narrative_parts": {
+        "moved": [
+          {
+            "signal": "gpsjam",
+            "pct": 17,
+            "direction": "below"
+          }
+        ],
+        "steady": [
+          "ais"
+        ]
+      },
+      "band_key": "normal",
+      "band_record_scans": null
+    },
+    {
+      "ts": "2026-12-05T23:16:46.048226+00:00",
+      "deviation_pct": -14.841299641095873,
       "sources_included": 2,
       "narrative": "GPS jamming 17% below baseline; AIS vessel activity steady; military aircraft, thermal hotspots not reporting.",
       "band": "within normal range",
