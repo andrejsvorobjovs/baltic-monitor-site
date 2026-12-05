@@ -1,20 +1,34 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-05T17:59:01.087616+00:00",
+  "last_run_utc": "2026-12-05T21:24:55.820315+00:00",
   "last_level": "QUIET",
-  "freshness_msg": "Last scan: 2.4h ago",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 892,
-  "quiet_count": 381,
+  "total_scans": 893,
+  "quiet_count": 382,
   "watch_count": 463,
   "warn_count": 48,
   "correction_count": 4,
-  "generated_at": "2026-12-05 20:25 UTC",
+  "generated_at": "2026-12-05 21:24 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-05T21:24:55.833785+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": false,
+      "new_items_count": 160,
+      "stale_count": 0,
+      "alert_id": null,
+      "items": []
+    },
     {
       "ts": "2026-12-05T17:59:01.102244+00:00",
       "level": "QUIET",
@@ -1223,141 +1237,6 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-12-02T11:54:04.896632+00:00",
-      "level": "WARN",
-      "count": 8,
-      "failed_count": 0,
-      "tier3_count": 1,
-      "sources_scanned": 151,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 490,
-      "stale_count": 4,
-      "alert_id": "1202-1154",
-      "items": [
-        {
-          "title": "Lithuania deploys more troops to Kaliningrad border over threat of Russian provocations - The New Voice of Ukraine",
-          "source": "BNS (via GNews)",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZGFkQXY4LWJ3QUdMRUY1ZTloVGdFZ3djeGJMNlJ4d2h3dDdlN0VHWllPNVdIYUhmQ2ZZWmpTN0pweUdPZ05VOVlTY1JBa1BDUzZXZ3Y0RDYtdkNEelAwXzdPVzdVV2Z6NDR2clZaNks5UWJ6V1lzeXNsRG4yQmFxNU9VMXFSLXZSdHhBMmpiLWlYR1VOUkZKRlQ4REtKVVVJcm83UElZUFJEc3AtY3Uya0RQMldNbE5EbmFtaDJR0gG6AUFVX3lxTFBfQ1ZvbU5taFZqT29VQXU0X1I0TmtIWkp3eTJOTFd0cFNSaDBEZVhWRThnVzFRRVZxQ0JmZ1Z0MEtfakFfQ09lUVB3Qk5kN1hxRmE4Ym0yRWRkYXRCQ214cUdxaUFzREtpdF96MmhrazNUM29KM2U3Z0w1NjBMMi1wcW8tRHltck5zX3ZsTnZNWXBEcXhTcU1kbng4Z09PMlU0X3pGOGpZQWFmUEw4NUpKeDlCc2NsLXJlQQ?oc=5",
-          "categories": [
-            "troop_movement",
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier1",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        },
-        {
-          "title": "Weather Balloons Carrying Cigarettes Fly Into Lithuania From Belarus Again - REFORM.news",
-          "source": "Lithuanian State Border Guard Service (coverage, via GNews)",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRHRrVmJXSDQ3c21NY29jOGY3U0hUZEw3ZEJZX1RXNHZxM2Y3bDBlUmpReFR1VjBWLXVYVDhzRkcweFA2SklfSmRKRVllNXpLV0luNUhRbVk5NUFvRFRiTXFYQXVyOEJzX0dwN3lramdjQXJQUDhBY0Z2djV3R2FsOXZOVWd3bm1zOXEwZkg0VDljWll3b2V4c0lwRUEwc0NWQ0lweNIBpAFBVV95cUxNRHRrVmJXSDQ3c21NY29jOGY3U0hUZEw3ZEJZX1RXNHZxM2Y3bDBlUmpReFR1VjBWLXVYVDhzRkcweFA2SklfSmRKRVllNXpLV0luNUhRbVk5NUFvRFRiTXFYQXVyOEJzX0dwN3lramdjQXJQUDhBY0Z2djV3R2FsOXZOVWd3bm1zOXEwZkg0VDljWll3b2V4c0lwRUEwc0NWQ0lweA?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        },
-        {
-          "title": "Lithuania to reinforce troops along Russia's Kaliningrad border amid threat of provocations - The Kyiv Independent",
-          "source": "Kyiv Independent",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOTNRM0pBQ0phUGR2MmhBVmxUU2NXWlFlMVVuLWFkNzRYZnB2emdFTnRJRE1qa0hLY2xKLVp0RVZPNmJRd3NIdGVNZ29ZNEg4NkdDU1hIV1h4WS05dmo5YzZLb2RrSGpRVUVoS3FkV0k3eDd3ek4xMl85MUNYbVlLSFp6c2pHM2NSUTBQbUtmMlBWSnlHdk5iVXQ0ZnBtMk0yMWFTQVAxd0dzQVNDMTJYM0ZqRDVoajc0V1Jz?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        },
-        {
-          "title": "\u201eLitgrid\u201c peln\u0117 tarptautin\u012f apdovanojim\u0105",
-          "source": "Delfi Lithuania",
-          "link": "https://www.delfi.lt/verslas/naujienos/litgrid-pelne-tarptautini-apdovanojima-120342421",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        },
-        {
-          "title": "Du jauni lietuviai atsid\u016br\u0117 Lenkijos are\u0161tin\u0117je: sulaikyti nusikaltimo vietoje su \u012fsp\u016bdingu kroviniu",
-          "source": "15min (Lithuania)",
-          "link": "https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/du-jauni-lietuviai-atsidure-lenkijos-arestineje-sulaikyti-nusikaltimo-vietoje-su-ispudingu-kroviniu-59-2819514?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        },
-        {
-          "title": "Rubio sureagavo \u012f Kyjivo sm\u016bgius prie Libijos: nenurodin\u0117siu Ukrainai, kaip kariauti kar\u0105, bet...",
-          "source": "15min (Lithuania)",
-          "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/rubio-sureagavo-i-kyjivo-smugius-prie-libijos-nenurodinesiu-ukrainai-kaip-kariauti-kara-57-2819516?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-          "categories": [
-            "nato_conflict_risk"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        },
-        {
-          "title": "\u041b\u0438\u0442\u0432\u0430 \u043f\u0435\u0440\u0435\u0431\u0440\u0430\u0441\u044b\u0432\u0430\u0435\u0442 \u0432\u043e\u0435\u043d\u043d\u044b\u0445 \u043a \u0433\u0440\u0430\u043d\u0438\u0446\u0435 \u0441 \u041a\u0430\u043b\u0438\u043d\u0438\u043d\u0433\u0440\u0430\u0434\u0441\u043a\u043e\u0439 \u043e\u0431\u043b\u0430\u0441\u0442\u044c\u044e \u043d\u0430 \u0444\u043e\u043d\u0435 \u0443\u0433\u0440\u043e\u0437 \u0441\u043e \u0441\u0442\u043e\u0440\u043e\u043d\u044b \u0420\u043e\u0441\u0441\u0438\u0438",
-          "source": "Novaya Gazeta Europe",
-          "link": "https://novayagazeta.eu/articles/2026/12/02/litva-perebrasyvaet-voennykh-k-granitse-s-kaliningradskoi-oblastiu-na-fone-ugroz-so-storony-rossii-news",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        },
-        {
-          "title": "Martin Herem: Eesti ei suuda k\u00f5igi droonide liikumist pidevalt j\u00e4lgida",
-          "source": "Ohtuleht (Estonia)",
-          "link": "https://www.ohtuleht.ee/1172814/martin-herem-eesti-ei-suuda-koigi-droonide-liikumist-pidevalt-jalgida",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
@@ -1829,8 +1708,8 @@
   "filter_record": {
     "window_days": 30,
     "scans": 176,
-    "alerting_scans": 149,
-    "held_back_total": 72,
+    "alerting_scans": 148,
+    "held_back_total": 73,
     "held_back_by_reason": [
       {
         "reason": "already alerted",
@@ -1851,6 +1730,11 @@
         "reason": "scheduled exercise",
         "label": "Announced allied exercise",
         "count": 2
+      },
+      {
+        "reason": "read and judged off-topic",
+        "label": "read and judged off-topic",
+        "count": 1
       }
     ],
     "scans_before_tracking": 0
