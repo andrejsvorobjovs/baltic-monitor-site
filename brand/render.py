@@ -14,6 +14,7 @@ the site is viewed in.
 """
 import asyncio
 import functools
+import glob
 import http.server
 import io
 import os
@@ -26,10 +27,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 
 # Chromium as shipped by the image; Playwright's own download is disabled.
-CHROME_CANDIDATES = [
-    "/opt/pw-browsers/chromium-1194/chrome-linux/chrome",
-    "/opt/pw-browsers/chromium/chrome-linux/chrome",
-]
+# The versioned directory changes when the image is rebuilt (1194 -> 1243
+# between 2026-11 and 2026-12, and the old hard-coded path silently
+# stopped existing), so look the binary up instead of pinning one build.
+# /opt/pw-browsers/chromium is the image's own stable link to the binary.
+CHROME_CANDIDATES = ["/opt/pw-browsers/chromium"] + sorted(
+    glob.glob("/opt/pw-browsers/chromium-*/chrome-linux*/chrome"), reverse=True)
 
 # (svg source, output png, pixel size)
 TARGETS = [
@@ -45,7 +48,7 @@ TARGETS = [
 
 def chrome():
     for path in CHROME_CANDIDATES:
-        if os.path.exists(path):
+        if os.path.isfile(path):
             return path
     raise SystemExit("no Chromium found; looked in %s" % ", ".join(CHROME_CANDIDATES))
 
