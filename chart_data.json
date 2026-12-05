@@ -6215,6 +6215,13 @@
       "count": 1,
       "tier3_count": 0,
       "tone": -5.980952380952381
+    },
+    {
+      "ts": "2026-12-05T09:06:39.092475+00:00",
+      "level": "WATCH",
+      "count": 3,
+      "tier3_count": 0,
+      "tone": null
     }
   ],
   "gpsjam_points": [
@@ -8563,6 +8570,10 @@
     {
       "ts": "2026-11-29T08:45:14.516746+00:00",
       "count": 176
+    },
+    {
+      "ts": "2026-12-05T09:05:26.257964+00:00",
+      "count": 165
     }
   ],
   "military_points": [
@@ -10617,6 +10628,10 @@
     {
       "ts": "2026-12-05T01:49:36.403142+00:00",
       "count": 0
+    },
+    {
+      "ts": "2026-12-05T09:05:26.661122+00:00",
+      "count": 1
     }
   ],
   "firms_points": [
@@ -12351,6 +12366,10 @@
     {
       "ts": "2026-12-05T01:49:40.353143+00:00",
       "count": 0
+    },
+    {
+      "ts": "2026-12-05T09:05:30.460250+00:00",
+      "count": 3
     }
   ],
   "entsoe_points": [
@@ -14069,6 +14088,10 @@
     {
       "ts": "2026-12-05T01:49:51.797311+00:00",
       "count": 0
+    },
+    {
+      "ts": "2026-12-05T09:06:09.804705+00:00",
+      "count": 1
     }
   ],
   "escalation_index_points": [
@@ -23743,6 +23766,32 @@
         "steady": []
       },
       "band_key": "well_below",
+      "band_record_scans": null
+    },
+    {
+      "ts": "2026-12-05T09:06:09.807735+00:00",
+      "deviation_pct": -36.599054817129556,
+      "sources_included": 3,
+      "narrative": "GPS jamming 17% below baseline; military aircraft 79% below baseline; AIS vessel activity steady; thermal hotspots not reporting.",
+      "band": "moderately below normal",
+      "narrative_parts": {
+        "moved": [
+          {
+            "signal": "gpsjam",
+            "pct": 17,
+            "direction": "below"
+          },
+          {
+            "signal": "military",
+            "pct": 79,
+            "direction": "below"
+          }
+        ],
+        "steady": [
+          "ais"
+        ]
+      },
+      "band_key": "moderate_below",
       "band_record_scans": null
     }
   ]
