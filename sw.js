@@ -2,6 +2,23 @@
 // Only handles push display + click routing — no caching/offline logic,
 // this site has no need for it.
 
+// Only ever open a page on this site. The sender (notify.js) already
+// restricts url to the site, and push payloads are encrypted to this
+// browser, so this is defence in depth (2026-12-05 audit): if the push
+// backend or its secret were ever abused, a notification still cannot
+// send a click to a phishing page or a javascript: URL.
+var SITE_ORIGIN = "https://balticsignalmonitor.com";
+var SITE_FALLBACK = SITE_ORIGIN + "/#status";
+function siteUrl(u) {
+  if (typeof u !== "string" || !u) return SITE_FALLBACK;
+  try {
+    var parsed = new URL(u, SITE_ORIGIN);
+    return parsed.origin === SITE_ORIGIN ? parsed.href : SITE_FALLBACK;
+  } catch (e) {
+    return SITE_FALLBACK;
+  }
+}
+
 self.addEventListener("push", function (event) {
   var data = {};
   try {
@@ -11,7 +28,7 @@ self.addEventListener("push", function (event) {
   }
   var title = data.title || "Baltic Signal Monitor";
   var body = data.body || "";
-  var url = data.url || "https://balticsignalmonitor.com/#status";
+  var url = siteUrl(data.url);
 
   event.waitUntil(
     self.registration.showNotification(title, {
@@ -24,9 +41,7 @@ self.addEventListener("push", function (event) {
 
 self.addEventListener("notificationclick", function (event) {
   event.notification.close();
-  var url =
-    (event.notification.data && event.notification.data.url) ||
-    "https://balticsignalmonitor.com/#status";
+  var url = siteUrl(event.notification.data && event.notification.data.url);
 
   event.waitUntil(
     clients.matchAll({ type: "window" }).then(function (clientList) {

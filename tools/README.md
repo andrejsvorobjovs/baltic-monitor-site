@@ -12,6 +12,7 @@ served by Latvian- or Estonian-only sources.
     python3 tools/ru_index.py       # ru/index.html      from lv/index.html
     python3 tools/ru_subpages.py    # ru/privacy, ru/funding
     node tools/check_readout.js   # fail-open checks of the readout, all 5 languages
+    node tools/check_sw.js        # push clicks only ever open this site
 
 Both are idempotent, and both FAIL (non-zero exit, with the offending string
 printed) when any phrase in their tables no longer matches the Latvian source.
