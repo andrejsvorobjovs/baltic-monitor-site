@@ -19,6 +19,7 @@ import http.server
 import io
 import os
 import socketserver
+import struct
 import threading
 
 from playwright.async_api import async_playwright
@@ -42,8 +43,28 @@ TARGETS = [
     ("logo-maskable.svg", "icon-maskable-512.png",    512),
     ("logo-small.svg",    "favicon-32.png",            32),
     ("logo-small.svg",    "favicon-16.png",            16),
+    ("logo-small.svg",    "favicon-48.png",            48),
     ("og-image.svg",      "og-image.png",      (1200, 630)),
 ]
+
+
+def write_ico(out, pngs):
+    """favicon.ico from already-rendered PNGs. Browsers, feed readers and
+    Google's search results request /favicon.ico whether or not the page
+    links it, and the site answered 404 until 2026-12-05. An ICO may hold
+    PNG frames verbatim (Vista+ and every current browser), so this is
+    a 6-byte header, one 16-byte entry per frame, then the PNG bytes:
+    no image library needed, and the pixels are exactly Chromium's."""
+    blobs = [io.open(os.path.join(ROOT, p), "rb").read() for p, _ in pngs]
+    head = struct.pack("<HHH", 0, 1, len(blobs))
+    offset = 6 + 16 * len(blobs)
+    entries = b""
+    for (_, size), blob in zip(pngs, blobs):
+        # width/height 0 means 256 in the ICO format; ours are all smaller.
+        entries += struct.pack("<BBBBHHII", size, size, 0, 0, 1, 32, len(blob), offset)
+        offset += len(blob)
+    io.open(os.path.join(ROOT, out), "wb").write(head + entries + b"".join(blobs))
+    print("%-26s %s" % (out, "+".join(str(s) for _, s in pngs)))
 
 
 def chrome():
@@ -107,6 +128,7 @@ async def main():
             await page.close()
             print("%-26s %sx%s" % (out, width, height))
         await browser.close()
+    write_ico("favicon.ico", [("favicon-16.png", 16), ("favicon-32.png", 32), ("favicon-48.png", 48)])
     os.remove(scratch)
     httpd.shutdown()
 
