@@ -60,7 +60,7 @@ PAIRS = [
 ("Sistēmas stāvoklis", "Состояние системы"),
 ("Rādīt vēl 7 grafikus", "Показать ещё 7 графиков"),
 ("Ātrā pārbaude (tiešās plūsmas)", "Быстрая проверка (прямые ленты)"),
-("Ilgtermiņā (30 dienas)", "Долгосрочно (30 дней)"),
+("30 dienu tendence", "Тренд за 30 дней"),
 ("Kopš", "С"),
 ("Labojumi", "Исправления"),
 # --- safety notice ----------------------------------------------------------
@@ -192,8 +192,8 @@ PAIRS = [
 ("Jaunumi", "Что нового"),
 ("Laika gaitā ieviesto funkciju un labojumu žurnāls vienkāršā valodā.",
  "Журнал внедрённых со временем функций и исправлений простым языком."),
-("Dzīvais statuss īslaicīgi nav pieejams — pārbaudi pašreizējo statusu tieši Telegram kanālā.",
- "Живой статус временно недоступен — проверь текущий статус прямо в Telegram-канале."),
+("Dzīvo statusu neizdevās ielādēt. Tas nenozīmē, ka viss ir kārtībā — pašreizējo līmeni skaties Telegram kanālā.",
+ "Не удалось загрузить текущий статус. Это не значит, что всё спокойно — актуальный уровень смотри в Telegram-канале."),
 # --- FAQ --------------------------------------------------------------------
 ("Pirms jautā", "Прежде чем спросить"),
 ("Biežāk uzdotie jautājumi", "Часто задаваемые вопросы"),

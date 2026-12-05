@@ -6,9 +6,9 @@
 <title>Baltic Signal Monitor — Независимые сигналы безопасности Балтии</title>
 <meta name="description" content="Бесплатный независимый канал раннего предупреждения на основе OSINT (разведка по открытым источникам), который отслеживает сигналы безопасности в регионе Балтийского моря и в России по десяткам надёжных источников — официальным службам, новостным агентствам и трекерам дезинформации. Не связан ни с одним правительством.">
 <link rel="canonical" href="https://balticsignalmonitor.com/ru/">
-<link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">
-<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=2">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=3">
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=2">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
 <!-- PWA install prompt paused, see index.html for why -- re-enable with:
@@ -112,14 +112,18 @@
     border-bottom: 1px solid var(--border);
     padding: 18px 0;
   }
-  header.site .wrap { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+  header.site .wrap { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
   .wordmark { font-size: var(--fs-lg); font-weight: 600; letter-spacing: -0.01em; }
   .wordmark .serif { font-style: italic; }
   /* The wordmark is the way back to the top of the homepage — the shortcut
      every site has and this one did not. Keeps the header's own colour
      rather than the global link accent, so it still reads as a wordmark
      and not as a link in a sentence. */
-  a.wordmark { color: inherit; text-decoration: none; display: inline-block; }
+  /* The mark beside the name (2026-12-05): the header was text-only, so
+     the logo never appeared on the site itself. The favicon cut, because
+     it is drawn for 16-32px and the header shows it at 26. */
+  a.wordmark { color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
+  .wm-logo { display: block; flex: none; }
   a.wordmark:hover { color: var(--accent); }
   a.wordmark:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 3px; }
   nav.top { display: flex; gap: 24px; align-items: baseline; flex-wrap: wrap; }
@@ -189,8 +193,17 @@
     font-size: var(--fs-xs); letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-dim);
     padding-bottom: 12px; margin-bottom: 14px; border-bottom: 1px dashed var(--border);
   }
+  /* Grey and still by default. Green is a claim ("the system checked
+     in and is fine"), so it is earned only once status.json has loaded
+     and says so (.ok). Before 2026-12-05 the default WAS green, so a
+     page whose status failed to load showed "Status unavailable" beside
+     a green, pulsing dot: a false all-clear, the one thing this project
+     must never show. Loading, failed, or unknown is grey or red. */
   .blip {
-    width: 8px; height: 8px; border-radius: 50%; background: var(--ok); flex: none;
+    width: 8px; height: 8px; border-radius: 50%; background: var(--ink-dim); flex: none;
+  }
+  .blip.ok {
+    background: var(--ok);
     box-shadow: 0 0 0 0 color-mix(in srgb, var(--ok) 60%, transparent);
     animation: pulse 2.4s ease-in-out infinite;
   }
@@ -222,6 +235,12 @@
                  text-decoration-color: var(--border); text-underline-offset: 3px; }
   .rt-why li a:hover { text-decoration-color: var(--ink-text); }
   .rt-why .src { color: var(--ink-dim); font-size: var(--fs-sm); }
+  /* 30-day trend fold: same quiet look as "Show N more". */
+  .rt-lt { margin: 4px 0 8px; }
+  .rt-lt[hidden], .rt-lt-note[hidden] { display: none; }
+  .rt-lt summary { cursor: pointer; font-size: var(--fs-sm); color: var(--accent); padding: 4px 0; }
+  .rt-lt ul { list-style: none; margin: 4px 0 0; padding: 0; }
+  .rt-lt li { font-family: var(--font-sans); font-size: var(--fs-md); line-height: 1.4; padding: 3px 0; }
   .rt-why-more summary { cursor: pointer; font-size: var(--fs-sm); color: var(--accent); padding: 4px 0; }
   .rt-why-note { font-family: var(--font-sans); font-size: var(--fs-sm); color: var(--ink-dim); margin: 6px 0 0; }
   .rt-row .k { color: var(--ink-dim); }
@@ -592,7 +611,7 @@
 
 <header class="site">
   <div class="wrap">
-    <a class="wordmark" href="/ru/" aria-label="Baltic Signal Monitor — главная"><span class="serif">Baltic</span> Signal Monitor</a>
+    <a class="wordmark" href="/ru/" aria-label="Baltic Signal Monitor — главная"><img class="wm-logo" src="/brand/logo-small.svg" width="26" height="26" alt=""><span class="serif">Baltic</span> Signal Monitor</a>
     <nav class="top">
       <a href="#how">Метод</a>
       <a href="#status">Статус</a>
@@ -641,8 +660,7 @@
         <details class="rt-why-more" id="rt-why-more" hidden><summary id="rt-why-more-sum"></summary><ul id="rt-why-rest"></ul></details>
         <p class="rt-why-note" id="rt-why-note" hidden></p>
       </div>
-      <div class="rt-row" id="rt-lt-row" hidden><span class="k">Долгосрочно (30 дней)</span><span class="v" id="rt-lt">—</span></div>
-      <p class="rt-context rt-lt-note" id="rt-lt-note" hidden></p>
+      <details class="rt-lt" id="rt-lt-row" hidden><summary id="rt-lt-sum">Тренд за 30 дней</summary><ul id="rt-lt"></ul><p class="rt-context rt-lt-note" id="rt-lt-note" hidden></p></details>
       <div class="rt-row"><span class="k">Последнее сканирование</span><span class="v" id="rt-last">—</span></div>
       <div class="rt-row" id="rt-fast-row" hidden><span class="k">Быстрая проверка (прямые ленты)</span><span class="v" id="rt-fast">—</span></div>
       <div class="rt-row"><span class="k">С</span><span class="v" id="rt-since">—</span></div>
@@ -878,7 +896,7 @@
       <p style="font-size:13px;color:var(--ink-dim);margin:10px 0;">Журнал внедрённых со временем функций и исправлений простым языком.</p>
       <div id="updates-log"><div class="history-empty">Загрузка…</div></div>
     </details>
-    <p id="status-error">Живой статус временно недоступен — проверь текущий статус прямо в Telegram-канале.</p>
+    <p id="status-error">Не удалось загрузить текущий статус. Это не значит, что всё спокойно — актуальный уровень смотри в Telegram-канале.</p>
   </div>
 </section>
 
@@ -989,10 +1007,11 @@ var NOW_T = {
 };
 
 var LT_T = {
-  label: 'Долгосрочно (30 дней)', news: 'Новости', sensors: 'Датчики',
-  none: 'пока недостаточно данных', err: 'не удалось рассчитать', since: 'с',
-  note: 'Медленный 30-дневный показатель, отдельно от уровня каждого сканирования; стрелка сравнивает последние 7 дней с последними 30.',
-  season: 'Датчики пока не скорректированы по сезону (данных меньше чем за год).'
+  label: 'Тренд за 30 дней', news: 'Новости', sensors: 'Датчики',
+  gloss: { ELEVATED: 'больше обычного', NORMAL: 'как обычно', LOW: 'меньше обычного' },
+  since: 'с', err: 'не удалось рассчитать', none: 'пока недостаточно данных',
+  note: 'Медленный показатель за последние 30 дней, отдельно от текущего уровня выше. Стрелка сравнивает последние 7 дней с 30.',
+  season: 'Показания датчиков пока не учитывают сезонные колебания.'
 };
 
 var LIVENESS = {
@@ -1104,7 +1123,7 @@ function markReadoutStale() {
   var text = document.getElementById('status-text');
   if (text) text.textContent = LIVENESS.notUpdating;
   var dot = document.getElementById('status-dot');
-  if (dot) { dot.classList.remove('watch'); dot.classList.add('warn'); }
+  if (dot) { dot.classList.remove('ok', 'watch'); dot.classList.add('warn'); }
 }
 
 // The level is the answer a worried visitor came for: large, in its own
@@ -1172,30 +1191,46 @@ function nowItem(it) {
 }
 
 // Long-term level: a slow 30-day reading per part (News, Sensors),
-// computed by the engine (compute_longterm) and changing at most once a
-// day. Deliberately a plain row: it calibrates the big per-scan level, it
-// must not compete with it. An engine error is shown as an error, never
-// as NORMAL, and a part without four weeks of baseline says so instead of
-// guessing.
+// computed by the engine (compute_longterm), changing at most once a day.
+// FOLDED by default (2026-12-05). Shown open beside the big level, its
+// ELEVATED/LOW read as a second, competing alert system ("WATCH" and
+// "News ELEVATED" side by side), and it pushed the "not an emergency
+// service" notice further down. The summary names the topic only; the
+// levels come with a plain-language gloss ("more than usual") once
+// opened. An engine error is still shown in the summary itself, never
+// hidden and never as NORMAL; hidden entirely on a stale page.
 var LT_ARROW = { up: '↑', flat: '→', down: '↓' };
 function renderLongterm(d) {
-  var row = document.getElementById('rt-lt-row');
-  var v = document.getElementById('rt-lt');
+  var box = document.getElementById('rt-lt-row');
+  var sum = document.getElementById('rt-lt-sum');
+  var list = document.getElementById('rt-lt');
   var note = document.getElementById('rt-lt-note');
-  if (!row || !v || !note) return;
+  if (!box || !sum || !list || !note) return;
   var lt = d && d.longterm;
-  if (!lt || LIVENESS.stale) { row.hidden = true; note.hidden = true; return; }
-  row.hidden = false;
-  if (lt.error) { v.textContent = LT_T.err; note.hidden = true; return; }
-  var parts = [], since = [];
+  if (!lt || LIVENESS.stale) { box.hidden = true; return; }
+  box.hidden = false;
+  list.textContent = '';
+  if (lt.error) {
+    sum.textContent = LT_T.label + ': ' + LT_T.err;
+    note.hidden = true;
+    return;
+  }
+  sum.textContent = LT_T.label;
   [['news', LT_T.news], ['sensors', LT_T.sensors]].forEach(function (p) {
-    var x = lt[p[0]] || {};
-    if (!x.level) { parts.push(p[1] + ' — ' + LT_T.none); return; }
-    parts.push(p[1] + ' ' + x.level + (LT_ARROW[x.trend] ? ' ' + LT_ARROW[x.trend] : ''));
-    if (x.since) since.push(p[1] + ' ' + x.level + ' ' + LT_T.since + ' ' + x.since);
+    var x = lt[p[0]] || {}, li = document.createElement('li');
+    if (!x.level) {
+      li.textContent = p[1] + ': ' + LT_T.none;
+    } else {
+      var b = document.createElement('b');
+      b.textContent = x.level + (LT_ARROW[x.trend] ? ' ' + LT_ARROW[x.trend] : '');
+      li.appendChild(document.createTextNode(p[1] + ': '));
+      li.appendChild(b);
+      li.appendChild(document.createTextNode(' — ' + (LT_T.gloss[x.level] || '') +
+        (x.since ? ', ' + LT_T.since + ' ' + x.since : '')));
+    }
+    list.appendChild(li);
   });
-  v.textContent = parts.join(' · ');
-  var text = LT_T.note + (since.length ? ' ' + since.join(' · ') + '.' : '');
+  var text = LT_T.note;
   if (lt.sensors && lt.sensors.level && lt.sensors.seasonal_adjusted === false) text += ' ' + LT_T.season;
   note.textContent = text;
   note.hidden = false;
@@ -1315,7 +1350,9 @@ function setLevelDisplay(level) {
       // colour, and an amber dot beside "Operating normally" read as
       // a contradiction. The level has its own line (setLevelDisplay).
       var dot = document.getElementById('status-dot');
-      if (d.status_text && d.status_text !== 'Operating normally') dot.classList.add('watch');
+      // Green only on an explicit 'Operating normally'; anything else,
+      // including a missing field, is amber.
+      dot.classList.add(d.status_text === 'Operating normally' ? 'ok' : 'watch');
 
       var STATUS_TEXT_MAP = { 'Operating normally': 'Работает нормально', 'Attention needed': 'Требуется внимание' };
       var statusTextLocalized = STATUS_TEXT_MAP[d.status_text] || d.status_text;
@@ -1682,6 +1719,15 @@ function setLevelDisplay(level) {
     .catch(function () {
       document.getElementById('status-text').textContent = 'Статус недоступен';
       document.getElementById('status-error').style.display = 'block';
+      // Fail open, visibly, at the top of the page: the status-error
+      // paragraph sits far down the page, so the card itself must say
+      // this is not an all-clear. Red dot, and that same sentence
+      // (already in this page's language) under the empty level.
+      var dot = document.getElementById('status-dot');
+      dot.classList.remove('ok', 'watch');
+      dot.classList.add('warn');
+      var meaning = document.getElementById('rt-meaning');
+      if (meaning) meaning.textContent = document.getElementById('status-error').textContent;
     });
 })();
 

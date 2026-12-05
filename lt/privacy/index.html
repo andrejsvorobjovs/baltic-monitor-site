@@ -6,9 +6,9 @@
 <title>Privatumas — Baltic Signal Monitor</title>
 <meta name="description" content="Ką Baltic Signal Monitor renka, ko nerenka ir kas ką mato — paaiškinta paprastai, o ne teisine kalba.">
 <link rel="canonical" href="https://balticsignalmonitor.com/lt/privacy/">
-<link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">
-<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=2">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=3">
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=2">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
 
@@ -64,14 +64,18 @@
   :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
   header.site { border-bottom: 1px solid var(--border); padding: 18px 0; }
-  header.site .wrap { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+  header.site .wrap { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
   .wordmark { font-size: var(--fs-lg); font-weight: 600; letter-spacing: -0.01em; }
   .wordmark .serif { font-style: italic; }
   /* The wordmark is the way back to the top of the homepage — the shortcut
      every site has and this one did not. Keeps the header's own colour
      rather than the global link accent, so it still reads as a wordmark
      and not as a link in a sentence. */
-  a.wordmark { color: inherit; text-decoration: none; display: inline-block; }
+  /* The mark beside the name (2026-12-05): the header was text-only, so
+     the logo never appeared on the site itself. The favicon cut, because
+     it is drawn for 16-32px and the header shows it at 26. */
+  a.wordmark { color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
+  .wm-logo { display: block; flex: none; }
   a.wordmark:hover { color: var(--accent); }
   a.wordmark:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 3px; }
   nav.top { display: flex; gap: 24px; align-items: baseline; }
@@ -108,7 +112,7 @@
 
 <header class="site">
   <div class="wrap">
-    <a class="wordmark" href="/lt/" aria-label="Baltic Signal Monitor — pradinis puslapis"><span class="serif">Baltic</span> Signal Monitor</a>
+    <a class="wordmark" href="/lt/" aria-label="Baltic Signal Monitor — pradinis puslapis"><img class="wm-logo" src="/brand/logo-small.svg" width="26" height="26" alt=""><span class="serif">Baltic</span> Signal Monitor</a>
     <nav class="top">
       <a href="/lt/#how">Metodas</a>
       <a href="/lt/#status">Būsena</a>
