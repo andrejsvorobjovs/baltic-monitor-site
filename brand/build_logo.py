@@ -165,12 +165,67 @@ def mark(features, radius=126):
     )
 
 
+def centroid(rings_):
+    """True area centroid of a set of rings (shoelace), not the mean of
+    their vertices: vertex means drift toward wherever the coastline is
+    most detailed, which measured 3.5px off on the favicon cut."""
+    A = cx = cy = 0.0
+    for r in rings_:
+        for i in range(len(r)):
+            (x0, y0), (x1, y1) = r[i - 1], r[i]
+            c = x0 * y1 - x1 * y0
+            A += c
+            cx += (x0 + x1) * c
+            cy += (y0 + y1) * c
+    return cx / (3 * A), cy / (3 * A)
+
+
+def _state_points(features, proj):
+    """Projected outer-ring points of the three states, unclipped."""
+    pts = []
+    for f in features:
+        if f["properties"]["ADM0_A3"] not in STATES:
+            continue
+        g = f["geometry"]
+        polys = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
+        for poly in polys:
+            ring = [proj(*p) for p in poly[0]]
+            if len(ring) >= 3 and area(ring) >= 1.0:   # skips specks of islands
+                pts.append(ring)
+    return pts
+
+
+def fitted_projection(features, fill_radius):
+    """A projection that puts the three states' area centroid exactly on
+    the canvas centre and scales them so the farthest point sits at
+    `fill_radius`.
+
+    Why derived and not hand-set: the first favicon cut used a hand-picked
+    centre (24.4E 57.0N) and its teal mass landed 7-8px right of and below
+    centre on 256 (3%), which reads as off-centre at 16px. That was the
+    owner's review finding, confirmed by measurement on 2026-12-05.
+    Deriving the centre from the geometry makes it centred by
+    construction, and stays so if the data or the zoom ever changes."""
+    proj = Projection(24.6, 56.8, 20)
+    for _ in range(4):                     # converges in 2; 4 is margin
+        cx, cy = centroid(_state_points(features, proj))
+        lon0 = proj.lon0 + (cx - C) / (proj.k * proj.s)
+        lat0 = proj.lat0 - (cy - C) / proj.s
+        proj = Projection(lon0, lat0, proj.s)
+        far = max(math.hypot(p[0] - C, p[1] - C) for r in _state_points(features, proj) for p in r)
+        proj = Projection(lon0, lat0, proj.s * fill_radius / far)
+    return proj
+
+
 def small_mark(features):
     """Favicon cut for 16-32px. Measured on 2026-12-05: at 16px the full
     mark's islands and internal borders are sub-pixel and turn to mush.
     This cut zooms in, drops the borders, and keeps only what survives:
-    a teal landmass with the sea to its west and the Gulf of Riga notch."""
-    proj = Projection(24.4, 57.0, 30)
+    a teal landmass with the sea to its west and the Gulf of Riga notch.
+    Centre and zoom come from fitted_projection(): the states fill the
+    disc to 112 of its 128 radius, so no part of them is clipped and the
+    teal is as large as it can be while still reading as a coastline."""
+    proj = fitted_projection(features, 112)
     rs = rings(features, proj, 128, eps=1.6, min_area=40.0)
     other = [r for s, r in rs if not s]
     states = [r for s, r in rs if s]
