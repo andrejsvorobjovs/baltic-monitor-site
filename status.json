@@ -1,20 +1,65 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-05T09:06:39.076523+00:00",
+  "last_run_utc": "2026-12-05T16:28:29.521880+00:00",
   "last_level": "WATCH",
-  "freshness_msg": "Last scan: 4.6h ago",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 889,
+  "total_scans": 890,
   "quiet_count": 379,
-  "watch_count": 462,
+  "watch_count": 463,
   "warn_count": 48,
   "correction_count": 4,
-  "generated_at": "2026-12-05 13:42 UTC",
+  "generated_at": "2026-12-05 16:28 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-05T16:28:29.541496+00:00",
+      "level": "WATCH",
+      "count": 2,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 444,
+      "stale_count": 2,
+      "alert_id": "1205-1626",
+      "items": [
+        {
+          "title": "de escalation or cold feet lithuania abruptly suspends troop buildup kaliningrad",
+          "source": "GDELT (zerohedge.com)",
+          "link": "https://www.zerohedge.com/geopolitical/de-escalation-or-cold-feet-lithuania-abruptly-suspends-troop-buildup-kaliningrad",
+          "categories": [
+            "troop_movement",
+            "baltic_specific"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "a force posture",
+          "gdelt_subcategory": "Moscow, Moskva, Russia",
+          "gdelt_event_code": "154",
+          "goldstein": -7.2,
+          "route": "gdelt"
+        },
+        {
+          "title": "Baltic states and France agree to boost cooperation against hybrid threats",
+          "source": "ERR News (Estonia)",
+          "link": "https://news.err.ee/1610216539/baltic-states-and-france-agree-to-boost-cooperation-against-hybrid-threats",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-05T09:06:39.092475+00:00",
       "level": "WATCH",
@@ -1419,54 +1464,41 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-12-01T23:06:29.996501+00:00",
-      "level": "WATCH",
-      "count": 2,
-      "failed_count": 1,
-      "tier3_count": 0,
-      "sources_scanned": 59,
-      "scan_type": "fast",
-      "gdelt_ran": false,
-      "new_items_count": 270,
-      "stale_count": 0,
-      "alert_id": "1201-2306",
-      "items": [
-        {
-          "title": "Gitanas Naus\u0117da su Estijos vadovais aptar\u0117 EST prioritetus, parengt\u012f reaguoti \u012f hibridines gr\u0117smes",
-          "source": "15min (Lithuania)",
-          "link": "https://www.15min.lt/naujiena/aktualu/lietuva/gitanas-nauseda-su-estijos-vadovais-aptare-est-prioritetus-parengti-reaguoti-i-hibridines-gresmes-56-2819010?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        },
-        {
-          "title": "Herem: me ei n\u00e4e Eesti \u00f5huruumis k\u00f5iki droone kogu lennutrajektoori ulatuses. Ei n\u00e4e ka Venemaa ega Ukraina",
-          "source": "Postimees Estonian-language",
-          "link": "https://pmo.ee/8593703",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-05T16:28:29.578451+00:00",
+      "level": "WATCH",
+      "title": "Baltic states and France agree to boost cooperation against hybrid threats",
+      "source": "ERR News (Estonia)",
+      "link": "https://news.err.ee/1610216539/baltic-states-and-france-agree-to-boost-cooperation-against-hybrid-threats",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
+    {
+      "ts": "2026-12-05T16:28:29.578451+00:00",
+      "level": "WATCH",
+      "title": "de escalation or cold feet lithuania abruptly suspends troop buildup kaliningrad",
+      "source": "GDELT (zerohedge.com)",
+      "link": "https://www.zerohedge.com/geopolitical/de-escalation-or-cold-feet-lithuania-abruptly-suspends-troop-buildup-kaliningrad",
+      "categories": [
+        "troop_movement",
+        "baltic_specific"
+      ],
+      "tier": "gdelt",
+      "gdelt_category": "a force posture",
+      "gdelt_subcategory": "Moscow, Moskva, Russia",
+      "gdelt_event_code": "154",
+      "goldstein": -7.2
+    },
     {
       "ts": "2026-12-05T09:06:39.122433+00:00",
       "level": "WATCH",
@@ -1671,38 +1703,6 @@
       "gdelt_subcategory": "Moscow, Moskva, Russia",
       "gdelt_event_code": "193",
       "goldstein": -10.0
-    },
-    {
-      "ts": "2026-12-04T16:01:24.911710+00:00",
-      "level": "WARN",
-      "title": "Estonia Warns It Will Close Baltic Sea to Russia If NATO Is Attacked\u2014and Take War Into Russia - UNITED24 Media",
-      "source": "Baltic MoDs (via GNews)",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaHh4WXpzb3lsVEFGUlNXX3RSMjhCMF9oWFBkN0NlWHYtdlFELTc5MXhMZ1VXQ2pIcHBhdkd0QTNoSlMxbnRnWWVsQkgwSlMybjI3UXEtQm5fU01Gb2VYazJCdk9DT3VHMHMzR0FrczNpNXBJSTRVLVJUbFJaRjNZcUtrbGR3VXJHRUw0elFYT0V2V21ZbVdJTXBMdGlRX3A1Vm9BLWYtT0JZVjZiMXo1akl0R3FxckFpcGloVmp3aEcyREcxMGxrSV9BV1BnWHFXV29CVHNrRQ?oc=5",
-      "categories": [
-        "baltic_specific",
-        "nato_conflict_risk"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-04T16:01:24.911710+00:00",
-      "level": "WARN",
-      "title": "Satellite images show Russia 'expanding military infrastructure near Estonian border' amid growing fears Putin is preparing to invade Nato country - Daily Mail",
-      "source": "Baltic MoDs (via GNews)",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcTFSX3hIbmVCSjlHOGQwM0FDN1hwNlRiMXVjaE9iMXhlMjl5Vjh6eTlxX1JpNjVJaFZOYnFySVFvLTBScURraFdNanB6OW5hRm1hYmFNUFFVLXRDTzlyRk9OaEhlU2JEYW5JU0tWd2VsbVpJeVE3cVNZaVBJUnB6R1cwZU82eGUyZENyMkFvY3JzcXZzY1ZMMXJyeHRlNGJCUkN3NmtkM3hPZC11eG1VQy1nMHBKdGxKZzdfZ1hR0gHDAUFVX3lxTE8wSEswMFlRemNPeHh5WmxMaHhfMXEyczc2TmNJdkRGVUg0ZVZDMmRkeHdocXdRR1QwNHZIV0NlVXBvQmtiMHliLTVNOUU2WlJPR3dfSWxTeEZqdE5kZUIzaWxFV1dXODNjTHhoTjNuenRkUE9maHBSbE1NNTREbWhYTWd3N1B6OWZFRFNOb1RGa3NRNl81YUhkU200VkRuVl9oQ0xYQk5UbDBxZjI3bXZGaXNwUFpVbVg0YlZyOF9UOEZoRQ?oc=5",
-      "categories": [
-        "baltic_specific",
-        "nato_conflict_risk"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
     }
   ],
   "recent_corrections": [
@@ -1936,12 +1936,12 @@
     "window_days": 30,
     "scans": 174,
     "alerting_scans": 149,
-    "held_back_total": 71,
+    "held_back_total": 72,
     "held_back_by_reason": [
       {
         "reason": "already alerted",
         "label": "Same story already alerted",
-        "count": 43
+        "count": 44
       },
       {
         "reason": "speculation",
