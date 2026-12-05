@@ -45,6 +45,12 @@ TARGETS = [
     ("logo-small.svg",    "favicon-16.png",            16),
     ("logo-small.svg",    "favicon-48.png",            48),
     ("og-image.svg",      "og-image.png",      (1200, 630)),
+    # Profile picture for Telegram (channel and bot), Mastodon, Bluesky and
+    # the Discord webhook. Opaque JPEG because Telegram's setMyProfilePhoto
+    # accepts only .jpg; 640px is Telegram's own profile-photo size. Drawn
+    # from the maskable cut, mark inside the middle 80%, because every one
+    # of those services crops avatars to a circle or rounded square.
+    ("logo-maskable.svg", "avatar-640.jpg",             640),
 ]
 
 
@@ -119,12 +125,17 @@ async def main():
             io.open(scratch, "w", encoding="utf-8").write(wrap(svg, width, height))
             await page.goto("http://127.0.0.1:%d/brand/_render.html" % port)
             await page.evaluate("document.fonts.ready")
-            await page.screenshot(
-                path=os.path.join(ROOT, out),
-                omit_background=True,   # keeps real alpha; the old PNGs
-                                        # were saved opaque and carried
-                                        # white square corners.
-            )
+            if out.endswith(".jpg"):
+                # JPEG has no alpha; the maskable source is full-bleed,
+                # so nothing transparent is lost.
+                await page.screenshot(path=os.path.join(ROOT, out), type="jpeg", quality=92)
+            else:
+                await page.screenshot(
+                    path=os.path.join(ROOT, out),
+                    omit_background=True,   # keeps real alpha; the old PNGs
+                                            # were saved opaque and carried
+                                            # white square corners.
+                )
             await page.close()
             print("%-26s %sx%s" % (out, width, height))
         await browser.close()
