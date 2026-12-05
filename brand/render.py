@@ -14,10 +14,12 @@ the site is viewed in.
 """
 import asyncio
 import functools
+import glob
 import http.server
 import io
 import os
 import socketserver
+import struct
 import threading
 
 from playwright.async_api import async_playwright
@@ -26,10 +28,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 
 # Chromium as shipped by the image; Playwright's own download is disabled.
-CHROME_CANDIDATES = [
-    "/opt/pw-browsers/chromium-1194/chrome-linux/chrome",
-    "/opt/pw-browsers/chromium/chrome-linux/chrome",
-]
+# The versioned directory changes when the image is rebuilt (1194 -> 1243
+# between 2026-11 and 2026-12, and the old hard-coded path silently
+# stopped existing), so look the binary up instead of pinning one build.
+# /opt/pw-browsers/chromium is the image's own stable link to the binary.
+CHROME_CANDIDATES = ["/opt/pw-browsers/chromium"] + sorted(
+    glob.glob("/opt/pw-browsers/chromium-*/chrome-linux*/chrome"), reverse=True)
 
 # (svg source, output png, pixel size)
 TARGETS = [
@@ -39,13 +43,33 @@ TARGETS = [
     ("logo-maskable.svg", "icon-maskable-512.png",    512),
     ("logo-small.svg",    "favicon-32.png",            32),
     ("logo-small.svg",    "favicon-16.png",            16),
+    ("logo-small.svg",    "favicon-48.png",            48),
     ("og-image.svg",      "og-image.png",      (1200, 630)),
 ]
 
 
+def write_ico(out, pngs):
+    """favicon.ico from already-rendered PNGs. Browsers, feed readers and
+    Google's search results request /favicon.ico whether or not the page
+    links it, and the site answered 404 until 2026-12-05. An ICO may hold
+    PNG frames verbatim (Vista+ and every current browser), so this is
+    a 6-byte header, one 16-byte entry per frame, then the PNG bytes:
+    no image library needed, and the pixels are exactly Chromium's."""
+    blobs = [io.open(os.path.join(ROOT, p), "rb").read() for p, _ in pngs]
+    head = struct.pack("<HHH", 0, 1, len(blobs))
+    offset = 6 + 16 * len(blobs)
+    entries = b""
+    for (_, size), blob in zip(pngs, blobs):
+        # width/height 0 means 256 in the ICO format; ours are all smaller.
+        entries += struct.pack("<BBBBHHII", size, size, 0, 0, 1, 32, len(blob), offset)
+        offset += len(blob)
+    io.open(os.path.join(ROOT, out), "wb").write(head + entries + b"".join(blobs))
+    print("%-26s %s" % (out, "+".join(str(s) for _, s in pngs)))
+
+
 def chrome():
     for path in CHROME_CANDIDATES:
-        if os.path.exists(path):
+        if os.path.isfile(path):
             return path
     raise SystemExit("no Chromium found; looked in %s" % ", ".join(CHROME_CANDIDATES))
 
@@ -104,6 +128,7 @@ async def main():
             await page.close()
             print("%-26s %sx%s" % (out, width, height))
         await browser.close()
+    write_ico("favicon.ico", [("favicon-16.png", 16), ("favicon-32.png", 32), ("favicon-48.png", 48)])
     os.remove(scratch)
     httpd.shutdown()
 

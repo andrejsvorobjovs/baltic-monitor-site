@@ -16,7 +16,7 @@ self.addEventListener("push", function (event) {
   event.waitUntil(
     self.registration.showNotification(title, {
       body: body,
-      icon: "icon-192.png",
+      icon: "/icon-192.png?v=2",  // versioned with the 2026-12-05 logo so no cached old icon is reused
       data: { url: url },
     })
   );
