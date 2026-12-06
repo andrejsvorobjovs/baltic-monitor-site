@@ -41,3 +41,21 @@ that the main project's health-check workflow updates automatically.
   API and exact filtering used) if it ever needs refreshing.
 
 Served via GitHub Pages, pointed at `balticsignalmonitor.com`.
+
+**2026-12-06 — lockdown banner.** `lockdown.js`, loaded on all 16 pages
+(5 × index, funding, privacy, plus map), reads
+`https://baltic-monitor-push.vercel.app/api/lockdown` on load and every
+60 s. When the owner has sent `/lockdown` + `/confirm_lockdown` to the bot,
+every page shows a red sticky banner in its own language: "THIS MONITOR MAY
+BE COMPROMISED. Do not trust any alert, level or message from it until
+further notice. Follow official government sources." It goes away within a
+minute of `/unlock`, without a reload. Fail open: only `{"locked": true}`
+shows it; a 503, bad JSON or an unreachable Vercel shows nothing, so a
+Vercel outage cannot put a false "compromised" notice on the site. Tested
+in Chromium with the endpoint mocked: locked (all 5 languages, funding,
+map), unlocked, 503, garbage, aborted, and a live lift. `ru/` keeps the tag
+through `tools/ru_index.py` and `ru_subpages.py` (regenerated, checked).
+LV/LT/ET/RU banner wording is machine-drafted and needs a native read.
+Limit, said plainly: an attacker who can push to this repo can delete the
+script. The banner covers a compromise of the engine, the bot or the
+channel, not of this repo; the tripwire alerts on pushes here.
