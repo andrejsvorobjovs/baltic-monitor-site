@@ -1,20 +1,34 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-05T23:17:13.748338+00:00",
+  "last_run_utc": "2026-12-06T01:02:16.499687+00:00",
   "last_level": "QUIET",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 894,
-  "quiet_count": 383,
+  "total_scans": 895,
+  "quiet_count": 384,
   "watch_count": 463,
   "warn_count": 48,
   "correction_count": 4,
-  "generated_at": "2026-12-05 23:17 UTC",
+  "generated_at": "2026-12-06 01:02 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-06T01:02:16.520049+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 111,
+      "stale_count": 2,
+      "alert_id": null,
+      "items": []
+    },
     {
       "ts": "2026-12-05T23:17:13.766718+00:00",
       "level": "QUIET",
@@ -1147,65 +1161,6 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-12-02T15:43:56.513052+00:00",
-      "level": "WATCH",
-      "count": 3,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 151,
-      "scan_type": "full",
-      "gdelt_ran": true,
-      "new_items_count": 462,
-      "stale_count": 9,
-      "alert_id": "1202-1543",
-      "items": [
-        {
-          "title": "estonia seals russia border nato warns moscow over sabotage",
-          "source": "GDELT (hngn.com)",
-          "link": "https://www.hngn.com/articles/274021/20261202/estonia-seals-russia-border-nato-warns-moscow-over-sabotage.htm",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "fighting",
-          "gdelt_subcategory": "Luhamaa, V\u00f5aa, Estonia",
-          "gdelt_event_code": "191",
-          "goldstein": -9.5,
-          "route": "gdelt"
-        },
-        {
-          "title": "nato issues stark warning to putin as russian hybrid attacks can trigger article",
-          "source": "GDELT (londonlovesbusiness.com)",
-          "link": "https://londonlovesbusiness.com/nato-issues-stark-warning-to-putin-as-russian-hybrid-attacks-can-trigger-article-5/",
-          "categories": [
-            "nato_conflict_risk"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "a rejection",
-          "gdelt_subcategory": "Moscow, Moskva, Russia",
-          "gdelt_event_code": "120",
-          "goldstein": -4.0,
-          "route": "gdelt"
-        },
-        {
-          "title": "\u00ab\u0412\u043e\u0437\u043c\u043e\u0436\u043d\u044b\u0445 \u043f\u043e\u043a\u0443\u043f\u0430\u0442\u0435\u043b\u0435\u0439 \u043e\u0442\u0433\u043e\u043d\u044f\u043b\u0438, \u043a\u0430\u043a \u043c\u0443\u0445\u00bb",
-          "source": "Novaya Gazeta Europe",
-          "link": "https://novayagazeta.eu/articles/2026/12/02/vozmozhnykh-pokupatelei-otgoniali-kak-mukh",
-          "categories": [
-            "troop_movement",
-            "baltic_specific"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
@@ -1635,7 +1590,7 @@
   "last_fastscan_utc": "2026-12-05T22:46:21.239813+00:00",
   "fastscan_feeds_ok": 58,
   "longterm": {
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-05",
     "window_days": 30,
     "trend_days": 7,
     "news": {
@@ -1648,19 +1603,19 @@
         116.0
       ],
       "baseline_from": "2026-09-14",
-      "baseline_days": 53
+      "baseline_days": 54
     },
     "sensors": {
       "level": "LOW",
       "trend": "flat",
       "since": "2026-10-09",
-      "value": 0.89,
+      "value": 0.9,
       "thresholds": [
-        0.84,
-        1.21
+        0.85,
+        1.22
       ],
       "baseline_from": "2026-08-14",
-      "baseline_days": 84,
+      "baseline_days": 85,
       "seasonal_adjusted": false
     },
     "breaks": [
@@ -1677,7 +1632,7 @@
   "filter_record": {
     "window_days": 30,
     "scans": 177,
-    "alerting_scans": 148,
+    "alerting_scans": 147,
     "held_back_total": 73,
     "held_back_by_reason": [
       {
