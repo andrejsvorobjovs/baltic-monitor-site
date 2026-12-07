@@ -1,20 +1,50 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-06T19:57:21.930918+00:00",
-  "last_level": "QUIET",
-  "freshness_msg": "Last scan: 2.8h ago",
+  "last_run_utc": "2026-12-07T01:16:06.907676+00:00",
+  "last_level": "WATCH",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 899,
+  "total_scans": 900,
   "quiet_count": 388,
-  "watch_count": 463,
+  "watch_count": 464,
   "warn_count": 48,
   "correction_count": 4,
-  "generated_at": "2026-12-06 22:45 UTC",
+  "generated_at": "2026-12-07 01:16 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-07T01:16:06.926533+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 280,
+      "stale_count": 4,
+      "alert_id": "1207-0114",
+      "items": [
+        {
+          "title": "K\u0119stutis Budrys: Rusija ruo\u0161iasi provokacijoms, bet Baltijos \u0161alims tiesiogin\u0117s gr\u0117sm\u0117s n\u0117ra (nuotraukos) | News - BNS.lt",
+          "source": "Lithuanian-language general (via GNews)",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMTJ1ZVNtemR6cWY5c1Y0UzNuUzQ1VS04MU5fS0hKSXVtYXVKU0JFdktlUktOME5iN3ktREhVcHlkc25vdGJWT3Z5YnpITzZaOFpadEN6Zl9SZWtIRTVHWkkzMXJqUzdhSmdZNkFIX3pENlBvc2hMUUdua0tqdXplUTlldjMwQVJDMGw3UjRESjc4OW9FUnNzYlh3eFYwYzhuSHR1RGtZTEljOGIzUU44NkdOOEJCOGZPQWlGaUZSbGdadnNJNHVaV1RoN29xSTZVdXZF?oc=5",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "google"
+        }
+      ]
+    },
     {
       "ts": "2026-12-06T19:57:21.952229+00:00",
       "level": "QUIET",
@@ -901,54 +931,25 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-12-03T15:57:41.825396+00:00",
-      "level": "WATCH",
-      "count": 2,
-      "failed_count": 0,
-      "tier3_count": 8,
-      "sources_scanned": 151,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 403,
-      "stale_count": 5,
-      "alert_id": "1203-1557",
-      "items": [
-        {
-          "title": "P\u0113c Igaunijas vien\u012bbu iesauk\u0161anas uz \u0101rk\u0101rtas m\u0101c\u012bb\u0101m NBS apdraud\u0113juma l\u012bmenis nav paaugstin\u0101ts",
-          "source": "TVNET (Latvia)",
-          "link": "https://pmo.ee/8594979",
-          "categories": [
-            "baltic_specific",
-            "economic_military"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        },
-        {
-          "title": "Vilniuje per \u201eAmber Grid\u201c pratybas imitavo kibernetin\u0119 atak\u0105, dron\u0173 gr\u0117sm\u0119 ir gaisr\u0105",
-          "source": "Vilnius Institute for Policy Analysis",
-          "link": "https://vilniusinstitute.lt/vilniuje-per-amber-grid-pratybas-imitavo-kibernetine-ataka-dronu-gresme-ir/",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-07T01:16:06.967620+00:00",
+      "level": "WATCH",
+      "title": "K\u0119stutis Budrys: Rusija ruo\u0161iasi provokacijoms, bet Baltijos \u0161alims tiesiogin\u0117s gr\u0117sm\u0117s n\u0117ra (nuotraukos) | News - BNS.lt",
+      "source": "Lithuanian-language general (via GNews)",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMTJ1ZVNtemR6cWY5c1Y0UzNuUzQ1VS04MU5fS0hKSXVtYXVKU0JFdktlUktOME5iN3ktREhVcHlkc25vdGJWT3Z5YnpITzZaOFpadEN6Zl9SZWtIRTVHWkkzMXJqUzdhSmdZNkFIX3pENlBvc2hMUUdua0tqdXplUTlldjMwQVJDMGw3UjRESjc4OW9FUnNzYlh3eFYwYzhuSHR1RGtZTEljOGIzUU44NkdOOEJCOGZPQWlGaUZSbGdadnNJNHVaV1RoN29xSTZVdXZF?oc=5",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
     {
       "ts": "2026-12-05T16:28:29.578451+00:00",
       "level": "WATCH",
@@ -1170,21 +1171,6 @@
       "gdelt_subcategory": "Moscow, Moskva, Russia",
       "gdelt_event_code": "130",
       "goldstein": -4.4
-    },
-    {
-      "ts": "2026-12-04T16:01:24.911710+00:00",
-      "level": "WARN",
-      "title": "polands foreign minister charges russia has already attacked nato",
-      "source": "GDELT (zerohedge.com)",
-      "link": "https://www.zerohedge.com/geopolitical/polands-foreign-minister-charges-russia-has-already-attacked-nato",
-      "categories": [
-        "nato_conflict_risk"
-      ],
-      "tier": "gdelt",
-      "gdelt_category": "fighting",
-      "gdelt_subcategory": "Moscow, Moskva, Russia",
-      "gdelt_event_code": "193",
-      "goldstein": -10.0
     }
   ],
   "recent_corrections": [
@@ -1375,7 +1361,7 @@
   "last_fastscan_utc": "2026-12-06T22:45:57.453424+00:00",
   "fastscan_feeds_ok": 59,
   "longterm": {
-    "as_of": "2026-12-05",
+    "as_of": "2026-12-06",
     "window_days": 30,
     "trend_days": 7,
     "news": {
@@ -1384,11 +1370,11 @@
       "since": "2026-11-11",
       "value": 144,
       "thresholds": [
-        63.0,
+        63.4,
         116.0
       ],
       "baseline_from": "2026-09-14",
-      "baseline_days": 54
+      "baseline_days": 55
     },
     "sensors": {
       "level": "LOW",
@@ -1400,7 +1386,7 @@
         1.22
       ],
       "baseline_from": "2026-08-14",
-      "baseline_days": 85,
+      "baseline_days": 86,
       "seasonal_adjusted": false
     },
     "breaks": [
@@ -1417,8 +1403,8 @@
   "filter_record": {
     "window_days": 30,
     "scans": 176,
-    "alerting_scans": 142,
-    "held_back_total": 78,
+    "alerting_scans": 143,
+    "held_back_total": 79,
     "held_back_by_reason": [
       {
         "reason": "already alerted",
@@ -1433,7 +1419,7 @@
       {
         "reason": "read and judged off-topic",
         "label": "read and judged off-topic",
-        "count": 9
+        "count": 10
       },
       {
         "reason": "reassurance",
