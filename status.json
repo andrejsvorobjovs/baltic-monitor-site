@@ -1,20 +1,50 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-08T07:54:07.629097+00:00",
-  "last_level": "QUIET",
-  "freshness_msg": "Last scan: 2.7h ago",
+  "last_run_utc": "2026-12-08T11:58:27.188824+00:00",
+  "last_level": "WATCH",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 906,
+  "total_scans": 907,
   "quiet_count": 394,
-  "watch_count": 464,
+  "watch_count": 465,
   "warn_count": 48,
   "correction_count": 4,
-  "generated_at": "2026-12-08 10:38 UTC",
+  "generated_at": "2026-12-08 11:58 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-08T11:58:27.208883+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 1,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 477,
+      "stale_count": 1,
+      "alert_id": "1208-1156",
+      "items": [
+        {
+          "title": "Rute atbild\u0113jis uz Krem\u013ca ultim\u0101tu, kas tie\u0161i skar ar\u012b Baltijas valstis - Jauns.lv",
+          "source": "Latvian-language general (via GNews)",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY0ZVMzBjZjhidjk1WklEMUxyZHVHbjVyOGhTVEtqRG4xVF9pUGZDdGhWZGxYSGJ2RkR1c2dQVkRhNWYxb2VTTl9FQWQwRTNvZUdSa2FBNkJJa3FNdGhuS0x1NklIb2J2U3FoVEFKYnV3R3dmQ0pJUEhkbUxHZUdUcmVVQ1FLRGdEVERqVk1Td3o3MW02X0ZwMXVObUdwakRLckNfbmFCaHdybGxsT3c?oc=5",
+          "categories": [
+            "baltic_specific",
+            "diplomatic"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "google"
+        }
+      ]
+    },
     {
       "ts": "2026-12-08T07:54:07.649719+00:00",
       "level": "QUIET",
@@ -388,83 +418,25 @@
           "route": "google"
         }
       ]
-    },
-    {
-      "ts": "2026-12-04T21:36:45.730047+00:00",
-      "level": "WATCH",
-      "count": 4,
-      "failed_count": 2,
-      "tier3_count": 1,
-      "sources_scanned": 151,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 263,
-      "stale_count": 3,
-      "alert_id": "1204-2136",
-      "items": [
-        {
-          "title": "Lithuania halts military deployment near Kaliningrad border after Russian threats - RBC-Ukraine",
-          "source": "General wire coverage",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeTlhS2ltNDJMNGFsVVo3TFkya2F0aTJjZDFaMGU2amRmbFRmT0h2SURGYmZTeHhKVnA1dUE2T3FEa0xhaXBjS20wUkRJTFFFOFVPZ2NZdFVVZnJ0cm5pSXFnbzNodnBmZjVJOWFtNzk5T0NIYjk4bkRFN3U2UnJPVzlqUzFXcW4ySFRRcmN5QS1rdw?oc=5",
-          "categories": [
-            "troop_movement",
-            "baltic_specific"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        },
-        {
-          "title": "Estonia's Foreign Minister Warns Moscow of \u2018Serious Consequences\u2019 Over Possible Attack on NATO - Kyiv Post",
-          "source": "Baltic MoDs (via GNews)",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1MElYQVpWOXItb1BEd05tWmRxaHhrN1dIRjlsSkI4R2M5X2lpYWFOMHN0bU5wc2huM0xwQVBxTW9KZ3lPRnFPNDRkRQ?oc=5",
-          "categories": [
-            "baltic_specific",
-            "nato_conflict_risk"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        },
-        {
-          "title": "FT: Putinas \u012ftikino save, kad Europa rengiasi \u012fsiver\u017eti \u012f Rusij\u0105",
-          "source": "Delfi Lithuania",
-          "link": "https://www.delfi.lt/naujienos/uzsienyje/ft-putinas-itikino-save-kad-europa-rengiasi-isiverzti-i-rusija-120343839",
-          "categories": [
-            "nato_conflict_risk"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        },
-        {
-          "title": "Slaidi\u0146\u0161: Krievijas zaud\u0113jumi front\u0113 pieaug, un Kremlim var n\u0101kties apsv\u0113rt jaunu mobiliz\u0101cijas vilni",
-          "source": "LA.LV (Latvijas Avize)",
-          "link": "https://www.la.lv/slaidins-krievijas-zaudejumi-fronte-pieaug-un-kremlim-var-nakties-apsvert-jaunu-mobilizacijas-vilni",
-          "categories": [
-            "troop_movement",
-            "baltic_specific"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-08T11:58:27.245548+00:00",
+      "level": "WATCH",
+      "title": "Rute atbild\u0113jis uz Krem\u013ca ultim\u0101tu, kas tie\u0161i skar ar\u012b Baltijas valstis - Jauns.lv",
+      "source": "Latvian-language general (via GNews)",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY0ZVMzBjZjhidjk1WklEMUxyZHVHbjVyOGhTVEtqRG4xVF9pUGZDdGhWZGxYSGJ2RkR1c2dQVkRhNWYxb2VTTl9FQWQwRTNvZUdSa2FBNkJJa3FNdGhuS0x1NklIb2J2U3FoVEFKYnV3R3dmQ0pJUEhkbUxHZUdUcmVVQ1FLRGdEVERqVk1Td3o3MW02X0ZwMXVObUdwakRLckNfbmFCaHdybGxsT3c?oc=5",
+      "categories": [
+        "baltic_specific",
+        "diplomatic"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
     {
       "ts": "2026-12-07T01:16:06.967620+00:00",
       "level": "WATCH",
@@ -686,22 +658,6 @@
       "gdelt_subcategory": "",
       "gdelt_event_code": "",
       "goldstein": null
-    },
-    {
-      "ts": "2026-12-04T16:01:24.911710+00:00",
-      "level": "WARN",
-      "title": "estonia warns russia harvesting private phone data to blackmail civilians into carrying out sabotage",
-      "source": "GDELT (londonlovesbusiness.com)",
-      "link": "https://londonlovesbusiness.com/estonia-warns-russia-harvesting-private-phone-data-to-blackmail-civilians-into-carrying-out-sabotage/",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "gdelt",
-      "gdelt_category": "a threat",
-      "gdelt_subcategory": "Moscow, Moskva, Russia",
-      "gdelt_event_code": "130",
-      "goldstein": -4.4
     }
   ],
   "recent_corrections": [
@@ -933,9 +889,9 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 176,
-    "alerting_scans": 141,
-    "held_back_total": 84,
+    "scans": 177,
+    "alerting_scans": 142,
+    "held_back_total": 88,
     "held_back_by_reason": [
       {
         "reason": "already alerted",
@@ -943,14 +899,14 @@
         "count": 42
       },
       {
+        "reason": "read and judged off-topic",
+        "label": "read and judged off-topic",
+        "count": 20
+      },
+      {
         "reason": "speculation",
         "label": "Analysis or scenario piece",
         "count": 19
-      },
-      {
-        "reason": "read and judged off-topic",
-        "label": "read and judged off-topic",
-        "count": 16
       },
       {
         "reason": "reassurance",
