@@ -1,20 +1,34 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-08T11:58:27.188824+00:00",
-  "last_level": "WATCH",
+  "last_run_utc": "2026-12-08T13:48:04.393930+00:00",
+  "last_level": "QUIET",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 907,
-  "quiet_count": 394,
+  "total_scans": 908,
+  "quiet_count": 395,
   "watch_count": 465,
   "warn_count": 48,
   "correction_count": 4,
-  "generated_at": "2026-12-08 11:58 UTC",
+  "generated_at": "2026-12-08 13:48 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-08T13:48:04.408451+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": false,
+      "new_items_count": 282,
+      "stale_count": 2,
+      "alert_id": null,
+      "items": []
+    },
     {
       "ts": "2026-12-08T11:58:27.208883+00:00",
       "level": "WATCH",
@@ -387,35 +401,6 @@
           "gdelt_event_code": "",
           "goldstein": null,
           "route": "direct"
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-05T01:50:21.140122+00:00",
-      "level": "WATCH",
-      "count": 1,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 151,
-      "scan_type": "full",
-      "gdelt_ran": true,
-      "new_items_count": 258,
-      "stale_count": 5,
-      "alert_id": "1205-0150",
-      "items": [
-        {
-          "title": "NATO shouldn\u2019t wait for consensus to counter Russian attacks - Atlantic Council",
-          "source": "Baltic MoDs (via GNews)",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeGcwbHBXNDZnRUpLUGI4dVBmZXFLcGxQNkdodHQzd2JYcWVFWlhKXzIwTEZNTzRSaEdVZHNBY1puMDluM1YyU2QxanVJRmwtRUZTLUliQnZBemltR0dsUXBVZU9lRF9NU2FtQlpTTldUNXZHaTZILVJ0R2c1VmpDZEp2Y3V3QjJqQ2dKZ1FqbjlNal9yd1hjaTIwNGtFY3Z3amplX05R?oc=5",
-          "categories": [
-            "nato_conflict_risk"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
         }
       ]
     }
@@ -889,7 +874,7 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 177,
+    "scans": 178,
     "alerting_scans": 142,
     "held_back_total": 88,
     "held_back_by_reason": [
