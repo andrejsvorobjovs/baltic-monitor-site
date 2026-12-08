@@ -6320,6 +6320,13 @@
       "count": 0,
       "tier3_count": 0,
       "tone": null
+    },
+    {
+      "ts": "2026-12-08T01:16:04.995839+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "tier3_count": 0,
+      "tone": -5.432857142857143
     }
   ],
   "gpsjam_points": [
@@ -6794,6 +6801,10 @@
     {
       "ts": "2026-12-06T00:00:00+00:00",
       "count": 160
+    },
+    {
+      "ts": "2026-12-07T00:00:00+00:00",
+      "count": 130
     }
   ],
   "ais_points": [
@@ -8736,6 +8747,10 @@
     {
       "ts": "2026-12-07T19:57:14.911472+00:00",
       "count": 149
+    },
+    {
+      "ts": "2026-12-08T01:15:03.481066+00:00",
+      "count": 162
     }
   ],
   "military_points": [
@@ -10850,6 +10865,10 @@
     {
       "ts": "2026-12-07T19:57:15.588360+00:00",
       "count": 0
+    },
+    {
+      "ts": "2026-12-08T01:15:04.632977+00:00",
+      "count": 0
     }
   ],
   "firms_points": [
@@ -12644,6 +12663,10 @@
     {
       "ts": "2026-12-07T19:57:21.143086+00:00",
       "count": 15
+    },
+    {
+      "ts": "2026-12-08T01:15:07.452067+00:00",
+      "count": 12
     }
   ],
   "entsoe_points": [
@@ -14421,6 +14444,10 @@
     },
     {
       "ts": "2026-12-07T19:57:53.782035+00:00",
+      "count": 1
+    },
+    {
+      "ts": "2026-12-08T01:15:38.905445+00:00",
       "count": 1
     }
   ],
@@ -24402,6 +24429,27 @@
         "moved": [],
         "steady": [
           "gpsjam",
+          "ais"
+        ]
+      },
+      "band_key": "normal",
+      "band_record_scans": null
+    },
+    {
+      "ts": "2026-12-08T01:15:38.908957+00:00",
+      "deviation_pct": -14.86097215516846,
+      "sources_included": 2,
+      "narrative": "GPS jamming 18% below baseline; AIS vessel activity steady; military aircraft, thermal hotspots not reporting.",
+      "band": "within normal range",
+      "narrative_parts": {
+        "moved": [
+          {
+            "signal": "gpsjam",
+            "pct": 18,
+            "direction": "below"
+          }
+        ],
+        "steady": [
           "ais"
         ]
       },

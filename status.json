@@ -1,20 +1,34 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-07T19:58:21.365240+00:00",
+  "last_run_utc": "2026-12-08T01:16:04.979128+00:00",
   "last_level": "QUIET",
-  "freshness_msg": "Last scan: 2.8h ago",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 903,
-  "quiet_count": 391,
+  "total_scans": 904,
+  "quiet_count": 392,
   "watch_count": 464,
   "warn_count": 48,
   "correction_count": 4,
-  "generated_at": "2026-12-07 22:46 UTC",
+  "generated_at": "2026-12-08 01:16 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-08T01:16:04.995839+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 280,
+      "stale_count": 3,
+      "alert_id": null,
+      "items": []
+    },
     {
       "ts": "2026-12-07T19:58:21.387511+00:00",
       "level": "QUIET",
@@ -674,157 +688,6 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-12-04T11:14:33.226103+00:00",
-      "level": "WATCH",
-      "count": 9,
-      "failed_count": 1,
-      "tier3_count": 0,
-      "sources_scanned": 59,
-      "scan_type": "fast",
-      "gdelt_ran": false,
-      "new_items_count": 509,
-      "stale_count": 0,
-      "alert_id": "1204-1114",
-      "items": [
-        {
-          "title": "British battalion's 2027 Estonia deployment delayed after readiness test failure",
-          "source": "ERR News (Estonia)",
-          "link": "https://news.err.ee/1610215471/british-battalion-s-2027-estonia-deployment-delayed-after-readiness-test-failure",
-          "categories": [
-            "troop_movement",
-            "baltic_specific"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        },
-        {
-          "title": "Tsahkna: Venemaa r\u00fcnnaku korral sulgeme L\u00e4\u00e4nemere",
-          "source": "ERR Eesti (Estonian-language)",
-          "link": "https://www.err.ee/1610215717/tsahkna-venemaa-runnaku-korral-sulgeme-laanemere",
-          "categories": [
-            "baltic_specific",
-            "nato_conflict_risk"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        },
-        {
-          "title": "Military drills in parts of Latvia this weekend",
-          "source": "LSM (Latvia)",
-          "link": "https://eng.lsm.lv/article/society/defence/04.12.2026-military-drills-in-parts-of-latvia-this-weekend.a674698/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-          "categories": [
-            "troop_movement",
-            "baltic_specific"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        },
-        {
-          "title": "\u0412 \u042d\u0441\u0442\u043e\u043d\u0438\u0438 \u043f\u0440\u043e\u0445\u043e\u0434\u044f\u0442 \u0432\u043e\u0435\u043d\u043d\u044b\u0435 \u0443\u0447\u0435\u043d\u0438\u044f \"\u041c\u043e\u043b\u043d\u0438\u044f\"",
-          "source": "ERR Russian-language",
-          "link": "https://rus.err.ee/1610214820/v-jestonii-prohodjat-voennye-uchenija-molnija",
-          "categories": [
-            "troop_movement",
-            "baltic_specific"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        },
-        {
-          "title": "Lithuania suspends deployment of\u00a0additional troops to\u00a0the Kaliningrad border",
-          "source": "Meduza",
-          "link": "https://meduza.io/en/news/2026/12/04/lithuania-suspends-deployment-of-additional-troops-to-the-kaliningrad-border",
-          "categories": [
-            "troop_movement",
-            "baltic_specific"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        },
-        {
-          "title": "\u041b\u0438\u0442\u0432\u0430 \u043f\u0440\u0438\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u0438\u043b\u0430 \u043f\u0435\u0440\u0435\u0431\u0440\u043e\u0441\u043a\u0443 \u0432\u043e\u0435\u043d\u043d\u044b\u0445 \u043a \u0433\u0440\u0430\u043d\u0438\u0446\u0435 \u0441 \u041a\u0430\u043b\u0438\u043d\u0438\u043d\u0433\u0440\u0430\u0434\u0441\u043a\u043e\u0439 \u043e\u0431\u043b\u0430\u0441\u0442\u044c\u044e. \u0420\u0430\u043d\u0435\u0435 \u0432 \u041c\u043e\u0441\u043a\u0432\u0435 \u043d\u0430\u0437\u0432\u0430\u043b\u0438 \u043f\u043b\u0430\u043d\u044b \u0412\u0438\u043b\u044c\u043d\u044e\u0441\u0430 \u043f\u043e\u0434\u0433\u043e\u0442\u043e\u0432\u043a\u043e\u0439 \u043a \u0432\u043e\u0439\u043d\u0435",
-          "source": "The Insider",
-          "link": "https://theins.ru/news/300254",
-          "categories": [
-            "troop_movement",
-            "baltic_specific"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        },
-        {
-          "title": "\u00ab\u0414\u044e\u043d\u0430 3\u00bb \u0438 \u043d\u043e\u0432\u044b\u0435 \u00ab\u041c\u0441\u0442\u0438\u0442\u0435\u043b\u0438\u00bb \u043f\u043e\u044f\u0432\u044f\u0442\u0441\u044f \u0432 \u0440\u043e\u0441\u0441\u0438\u0439\u0441\u043a\u0438\u0445 \u043a\u0438\u043d\u043e\u0442\u0435\u0430\u0442\u0440\u0430\u0445 \u043d\u0435 \u0440\u0430\u043d\u044c\u0448\u0435 \u0432\u0435\u0441\u043d\u044b, \u0437\u0430\u044f\u0432\u0438\u043b \u0433\u043b\u0430\u0432\u0430 \u0430\u0441\u0441\u043e\u0446\u0438\u0430\u0446\u0438\u0438 \u0432\u043b\u0430\u0434\u0435\u043b\u044c\u0446\u0435\u0432 \u043a\u0438\u043d\u043e\u0442\u0435\u0430\u0442\u0440\u043e\u0432",
-          "source": "Novaya Gazeta Europe",
-          "link": "https://novayagazeta.eu/articles/2026/12/04/diuna-3-i-novye-mstiteli-poiaviatsia-v-rossiiskikh-kinoteatrakh-ne-ranshe-vesny-zaiavil-glava-assotsiatsii-vladeltsev-kinoteatrov-news",
-          "categories": [
-            "troop_movement",
-            "baltic_specific"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        },
-        {
-          "title": "\u041b\u0438\u0442\u0432\u0430 \u043f\u0440\u0438\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u0438\u043b\u0430 \u043f\u0435\u0440\u0435\u0431\u0440\u043e\u0441\u043a\u0443 \u0434\u043e\u043f\u043e\u043b\u043d\u0438\u0442\u0435\u043b\u044c\u043d\u044b\u0445 \u0432\u043e\u0439\u0441\u043a \u043a \u0433\u0440\u0430\u043d\u0438\u0446\u0435 \u0441 \u041a\u0430\u043b\u0438\u043d\u0438\u043d\u0433\u0440\u0430\u0434\u0441\u043a\u043e\u0439 \u043e\u0431\u043b\u0430\u0441\u0442\u044c\u044e",
-          "source": "Novaya Gazeta Europe",
-          "link": "https://novayagazeta.eu/articles/2026/12/04/litva-priostanovila-perebrosku-dopolnitelnykh-voisk-k-granitse-s-kaliningradskoi-oblastiu-news",
-          "categories": [
-            "troop_movement",
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        },
-        {
-          "title": "Riigiprokur\u00f6r: Venemaa v\u00f5ib hakata Eesti r\u00fcndamiseks palkama professionaale",
-          "source": "Ohtuleht (Estonia)",
-          "link": "https://www.ohtuleht.ee/1173001/riigiprokuror-venemaa-voib-hakata-eesti-rundamiseks-palkama-professionaale",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
@@ -1255,32 +1118,32 @@
   "last_fastscan_utc": "2026-12-07T22:46:48.409016+00:00",
   "fastscan_feeds_ok": 57,
   "longterm": {
-    "as_of": "2026-12-06",
+    "as_of": "2026-12-07",
     "window_days": 30,
     "trend_days": 7,
     "news": {
       "level": "ELEVATED",
-      "trend": "up",
+      "trend": "down",
       "since": "2026-11-11",
       "value": 144,
       "thresholds": [
-        63.4,
-        116.0
+        63.8,
+        119.0
       ],
       "baseline_from": "2026-09-14",
-      "baseline_days": 55
+      "baseline_days": 56
     },
     "sensors": {
       "level": "LOW",
       "trend": "flat",
       "since": "2026-10-09",
-      "value": 0.9,
+      "value": 0.91,
       "thresholds": [
         0.85,
         1.22
       ],
       "baseline_from": "2026-08-14",
-      "baseline_days": 86,
+      "baseline_days": 87,
       "seasonal_adjusted": false
     },
     "breaks": [
