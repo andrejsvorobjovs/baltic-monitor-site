@@ -1,20 +1,34 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-08T13:48:04.393930+00:00",
+  "last_run_utc": "2026-12-08T19:39:36.312761+00:00",
   "last_level": "QUIET",
-  "freshness_msg": "Last scan: 2.5h ago",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 908,
-  "quiet_count": 395,
+  "total_scans": 909,
+  "quiet_count": 396,
   "watch_count": 465,
   "warn_count": 48,
   "correction_count": 4,
-  "generated_at": "2026-12-08 16:19 UTC",
+  "generated_at": "2026-12-08 19:39 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-08T19:39:36.334810+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "failed_count": 1,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": false,
+      "new_items_count": 506,
+      "stale_count": 2,
+      "alert_id": null,
+      "items": []
+    },
     {
       "ts": "2026-12-08T13:48:04.408451+00:00",
       "level": "QUIET",
@@ -331,66 +345,6 @@
           "title": "Baltic states and France agree to boost cooperation against hybrid threats",
           "source": "ERR News (Estonia)",
           "link": "https://news.err.ee/1610216539/baltic-states-and-france-agree-to-boost-cooperation-against-hybrid-threats",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-05T09:06:39.092475+00:00",
-      "level": "WATCH",
-      "count": 3,
-      "failed_count": 1,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 357,
-      "stale_count": 1,
-      "alert_id": "1205-0906",
-      "items": [
-        {
-          "title": "Lithuania suspends troop reinforcement on Kaliningrad border - TVP World",
-          "source": "Baltic MoDs (via GNews)",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0lMdkxPNzl1d1hsWjZqVWtGbXRLeFNPeGFGUFBULUVDbktKMjA0TDNVMFBFbkhmaFpkaHd2Tk5RWWR2cVJURkxqcHE3Tk0xM2JnN2xOeE5lNVFvemcwRkY3Q0lwWWxXTjB4R0psY3g3aGpWbWEzSDFBQjlEMWtQaVh4MmtQOUdGNUpnN09fbldiZ241Mm9HT0pFQ2pmME0tTmxZVHFkOA?oc=5",
-          "categories": [
-            "troop_movement",
-            "baltic_specific"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        },
-        {
-          "title": "Pranc\u016bzija, Baltijos \u0161alys pasira\u0161\u0117 susitarim\u0105 d\u0117l kovos su Rusijos hibridiniais karo veiksmais - 15min.lt",
-          "source": "Lithuanian-language general (via GNews)",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZEptZ0V5ODB6Ylg4cmFHV01SY2VNMzAwelNlbVZjOFA2Z3A3MFBhX3ZYLXhPZ0Q4ZE5jTHZQTjR1ZHMtdVd4b3VSV2NFeU5CcF82YWdrTUMzVlcwOHFVMnBIZlV1S2pkMDExdldSa2cwNjdEMW1lQkFVMDc3WDMwZTN1M2NXTzJpb2YtWG1UN2tBMTBQZktwaEVJanJuSHBSMTJJR1U1SGl2RXJuQTZUelJ0djM2YVBWTXR0WmVaeFg1TDZUY2dqLUZEVEpRdlAzempkR0hHbWc5Qnh2UEs3bTA1S0NMSGs?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        },
-        {
-          "title": "Pranc\u016bzija, Baltijos \u0161alys pasira\u0161\u0117 susitarim\u0105 d\u0117l kovos su Rusijos hibridiniais karo veiksmais",
-          "source": "15min (Lithuania)",
-          "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/prancuzija-baltijos-salys-pasirase-susitarima-del-kovos-su-rusijos-hibridiniais-karo-veiksmais-57-2821836?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
           "categories": [
             "baltic_specific",
             "hybrid_incident"
@@ -876,7 +830,7 @@
     "window_days": 30,
     "scans": 177,
     "alerting_scans": 141,
-    "held_back_total": 88,
+    "held_back_total": 91,
     "held_back_by_reason": [
       {
         "reason": "already alerted",
@@ -886,7 +840,7 @@
       {
         "reason": "read and judged off-topic",
         "label": "read and judged off-topic",
-        "count": 20
+        "count": 22
       },
       {
         "reason": "speculation",
@@ -901,7 +855,7 @@
       {
         "reason": "scheduled exercise",
         "label": "Announced allied exercise",
-        "count": 2
+        "count": 3
       }
     ],
     "scans_before_tracking": 0
