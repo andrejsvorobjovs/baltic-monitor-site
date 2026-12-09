@@ -6376,6 +6376,13 @@
       "count": 0,
       "tier3_count": 1,
       "tone": -5.485858585858586
+    },
+    {
+      "ts": "2026-12-09T01:17:21.383023+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "tier3_count": 0,
+      "tone": null
     }
   ],
   "gpsjam_points": [
@@ -6854,6 +6861,10 @@
     {
       "ts": "2026-12-07T00:00:00+00:00",
       "count": 130
+    },
+    {
+      "ts": "2026-12-08T00:00:00+00:00",
+      "count": 128
     }
   ],
   "ais_points": [
@@ -8828,6 +8839,10 @@
     {
       "ts": "2026-12-09T00:11:09.199265+00:00",
       "count": 175
+    },
+    {
+      "ts": "2026-12-09T01:15:51.155331+00:00",
+      "count": 149
     }
   ],
   "military_points": [
@@ -10974,6 +10989,10 @@
     {
       "ts": "2026-12-09T00:11:09.941574+00:00",
       "count": 1
+    },
+    {
+      "ts": "2026-12-09T01:15:51.656802+00:00",
+      "count": 0
     }
   ],
   "firms_points": [
@@ -12800,6 +12819,10 @@
     {
       "ts": "2026-12-09T00:11:14.071851+00:00",
       "count": 31
+    },
+    {
+      "ts": "2026-12-09T01:15:54.799291+00:00",
+      "count": 19
     }
   ],
   "entsoe_points": [
@@ -14609,6 +14632,10 @@
     },
     {
       "ts": "2026-12-09T00:11:54.480808+00:00",
+      "count": 1
+    },
+    {
+      "ts": "2026-12-09T01:16:49.569724+00:00",
       "count": 1
     }
   ],
@@ -24770,6 +24797,27 @@
           {
             "signal": "gpsjam",
             "pct": 18,
+            "direction": "below"
+          }
+        ],
+        "steady": [
+          "ais"
+        ]
+      },
+      "band_key": "normal",
+      "band_record_scans": null
+    },
+    {
+      "ts": "2026-12-09T01:16:49.575903+00:00",
+      "deviation_pct": -18.34063137089155,
+      "sources_included": 2,
+      "narrative": "GPS jamming 19% below baseline; AIS vessel activity steady; military aircraft, thermal hotspots not reporting.",
+      "band": "within normal range",
+      "narrative_parts": {
+        "moved": [
+          {
+            "signal": "gpsjam",
+            "pct": 19,
             "direction": "below"
           }
         ],
