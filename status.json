@@ -1,20 +1,34 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-08T19:57:32.236309+00:00",
-  "last_level": "WATCH",
-  "freshness_msg": "Last scan: 3.6h ago",
+  "last_run_utc": "2026-12-09T00:12:22.563435+00:00",
+  "last_level": "QUIET",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 910,
-  "quiet_count": 396,
+  "total_scans": 911,
+  "quiet_count": 397,
   "watch_count": 466,
   "warn_count": 48,
   "correction_count": 4,
-  "generated_at": "2026-12-08 23:30 UTC",
+  "generated_at": "2026-12-09 00:12 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-09T00:12:22.583368+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "failed_count": 0,
+      "tier3_count": 1,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 268,
+      "stale_count": 1,
+      "alert_id": null,
+      "items": []
+    },
     {
       "ts": "2026-12-08T19:57:32.254414+00:00",
       "level": "WATCH",
@@ -324,20 +338,6 @@
       "scan_type": "full",
       "gdelt_ran": false,
       "new_items_count": 47,
-      "stale_count": 0,
-      "alert_id": null,
-      "items": []
-    },
-    {
-      "ts": "2026-12-05T17:09:16.846306+00:00",
-      "level": "QUIET",
-      "count": 0,
-      "failed_count": 0,
-      "tier3_count": 1,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 71,
       "stale_count": 0,
       "alert_id": null,
       "items": []
@@ -770,7 +770,7 @@
   "last_fastscan_utc": "2026-12-08T22:46:03.238565+00:00",
   "fastscan_feeds_ok": 59,
   "longterm": {
-    "as_of": "2026-12-07",
+    "as_of": "2026-12-08",
     "window_days": 30,
     "trend_days": 7,
     "news": {
@@ -779,23 +779,23 @@
       "since": "2026-11-11",
       "value": 144,
       "thresholds": [
-        63.8,
-        119.0
+        64.2,
+        121.4
       ],
       "baseline_from": "2026-09-14",
-      "baseline_days": 56
+      "baseline_days": 57
     },
     "sensors": {
       "level": "LOW",
       "trend": "flat",
       "since": "2026-10-09",
-      "value": 0.91,
+      "value": 0.93,
       "thresholds": [
         0.85,
         1.22
       ],
       "baseline_from": "2026-08-14",
-      "baseline_days": 87,
+      "baseline_days": 88,
       "seasonal_adjusted": false
     },
     "breaks": [
@@ -811,9 +811,9 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 176,
+    "scans": 177,
     "alerting_scans": 141,
-    "held_back_total": 92,
+    "held_back_total": 94,
     "held_back_by_reason": [
       {
         "reason": "already alerted",
@@ -823,12 +823,12 @@
       {
         "reason": "read and judged off-topic",
         "label": "read and judged off-topic",
-        "count": 22
+        "count": 23
       },
       {
         "reason": "speculation",
         "label": "Analysis or scenario piece",
-        "count": 20
+        "count": 21
       },
       {
         "reason": "reassurance",

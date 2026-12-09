@@ -6369,6 +6369,13 @@
       "count": 1,
       "tier3_count": 0,
       "tone": null
+    },
+    {
+      "ts": "2026-12-09T00:12:22.583368+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "tier3_count": 1,
+      "tone": -5.485858585858586
     }
   ],
   "gpsjam_points": [
@@ -8817,6 +8824,10 @@
     {
       "ts": "2026-12-08T19:56:12.673066+00:00",
       "count": 158
+    },
+    {
+      "ts": "2026-12-09T00:11:09.199265+00:00",
+      "count": 175
     }
   ],
   "military_points": [
@@ -10959,6 +10970,10 @@
     {
       "ts": "2026-12-08T19:56:13.362189+00:00",
       "count": 1
+    },
+    {
+      "ts": "2026-12-09T00:11:09.941574+00:00",
+      "count": 1
     }
   ],
   "firms_points": [
@@ -12781,6 +12796,10 @@
     {
       "ts": "2026-12-08T19:56:19.105434+00:00",
       "count": 35
+    },
+    {
+      "ts": "2026-12-09T00:11:14.071851+00:00",
+      "count": 31
     }
   ],
   "entsoe_points": [
@@ -14586,6 +14605,10 @@
     },
     {
       "ts": "2026-12-08T19:56:59.069017+00:00",
+      "count": 1
+    },
+    {
+      "ts": "2026-12-09T00:11:54.480808+00:00",
       "count": 1
     }
   ],
@@ -24718,6 +24741,27 @@
     {
       "ts": "2026-12-08T19:56:59.074239+00:00",
       "deviation_pct": -15.568011574214216,
+      "sources_included": 2,
+      "narrative": "GPS jamming 18% below baseline; AIS vessel activity steady; military aircraft, thermal hotspots not reporting.",
+      "band": "within normal range",
+      "narrative_parts": {
+        "moved": [
+          {
+            "signal": "gpsjam",
+            "pct": 18,
+            "direction": "below"
+          }
+        ],
+        "steady": [
+          "ais"
+        ]
+      },
+      "band_key": "normal",
+      "band_record_scans": null
+    },
+    {
+      "ts": "2026-12-09T00:11:54.485094+00:00",
+      "deviation_pct": -10.797829631436171,
       "sources_included": 2,
       "narrative": "GPS jamming 18% below baseline; AIS vessel activity steady; military aircraft, thermal hotspots not reporting.",
       "band": "within normal range",
