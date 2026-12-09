@@ -1,20 +1,34 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-09T12:48:47.694514+00:00",
-  "last_level": "WATCH",
+  "last_run_utc": "2026-12-09T13:50:17.013470+00:00",
+  "last_level": "QUIET",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 914,
-  "quiet_count": 398,
+  "total_scans": 915,
+  "quiet_count": 399,
   "watch_count": 468,
   "warn_count": 48,
   "correction_count": 4,
-  "generated_at": "2026-12-09 12:48 UTC",
+  "generated_at": "2026-12-09 13:50 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-09T13:50:17.025887+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": false,
+      "new_items_count": 279,
+      "stale_count": 6,
+      "alert_id": null,
+      "items": []
+    },
     {
       "ts": "2026-12-09T12:48:47.713976+00:00",
       "level": "WATCH",
@@ -357,20 +371,6 @@
       "gdelt_ran": false,
       "new_items_count": 18,
       "stale_count": 0,
-      "alert_id": null,
-      "items": []
-    },
-    {
-      "ts": "2026-12-06T01:02:16.520049+00:00",
-      "level": "QUIET",
-      "count": 0,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": true,
-      "new_items_count": 111,
-      "stale_count": 2,
       "alert_id": null,
       "items": []
     }
@@ -835,7 +835,7 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 178,
+    "scans": 179,
     "alerting_scans": 141,
     "held_back_total": 100,
     "held_back_by_reason": [
