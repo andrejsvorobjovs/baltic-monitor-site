@@ -1,20 +1,50 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-09T13:50:17.013470+00:00",
-  "last_level": "QUIET",
-  "freshness_msg": "Last scan: 2.5h ago",
+  "last_run_utc": "2026-12-09T19:57:59.726568+00:00",
+  "last_level": "WATCH",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 915,
+  "total_scans": 916,
   "quiet_count": 399,
-  "watch_count": 468,
+  "watch_count": 469,
   "warn_count": 48,
   "correction_count": 4,
-  "generated_at": "2026-12-09 16:19 UTC",
+  "generated_at": "2026-12-09 19:57 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-09T19:57:59.763646+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 0,
+      "tier3_count": 1,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": false,
+      "new_items_count": 494,
+      "stale_count": 3,
+      "alert_id": "1209-1955",
+      "items": [
+        {
+          "title": "Ryssland vill flytta gr\u00e4nser i \u00d6stersj\u00f6n \u2013 Sveriges beredskap mot ryska hybridkriget - TV4 Nyheterna",
+          "source": "Swedish-language general (via GNews)",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQekV3ZldXdnFwcHhjTW9xbXRXQ3BjRHdNclJkeGN4eHUtV0FqWENnbEh1UFYtaG9BZnBCTVluRGVKVjlLbUdmNjdaZ0ZEN3I1SmtEcktGN3hiVmlUSjNWa2pCVHA1cGI4aHlKV0ZYc0VtUGw3OVJ5d0lWYTZEeEtjeDNMWHlIc3B4aUFCNzJ4S0Vpb3h3WVFab3BjN0VsOHVPNkZvZHVIanQ0cERPQmozUzlFWmxpdFdOckNvNnRKdzE1dDFhZ213Mm1tOA?oc=5",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "google"
+        }
+      ]
+    },
     {
       "ts": "2026-12-09T13:50:17.025887+00:00",
       "level": "QUIET",
@@ -359,23 +389,25 @@
       "stale_count": 3,
       "alert_id": null,
       "items": []
-    },
-    {
-      "ts": "2026-12-06T01:15:32.084632+00:00",
-      "level": "QUIET",
-      "count": 0,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 18,
-      "stale_count": 0,
-      "alert_id": null,
-      "items": []
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-09T19:57:59.788286+00:00",
+      "level": "WATCH",
+      "title": "Ryssland vill flytta gr\u00e4nser i \u00d6stersj\u00f6n \u2013 Sveriges beredskap mot ryska hybridkriget - TV4 Nyheterna",
+      "source": "Swedish-language general (via GNews)",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQekV3ZldXdnFwcHhjTW9xbXRXQ3BjRHdNclJkeGN4eHUtV0FqWENnbEh1UFYtaG9BZnBCTVluRGVKVjlLbUdmNjdaZ0ZEN3I1SmtEcktGN3hiVmlUSjNWa2pCVHA1cGI4aHlKV0ZYc0VtUGw3OVJ5d0lWYTZEeEtjeDNMWHlIc3B4aUFCNzJ4S0Vpb3h3WVFab3BjN0VsOHVPNkZvZHVIanQ0cERPQmozUzlFWmxpdFdOckNvNnRKdzE1dDFhZ213Mm1tOA?oc=5",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
     {
       "ts": "2026-12-09T12:48:47.749464+00:00",
       "level": "WATCH",
@@ -596,22 +628,6 @@
       "gdelt_subcategory": "",
       "gdelt_event_code": "",
       "goldstein": null
-    },
-    {
-      "ts": "2026-12-04T16:01:24.911710+00:00",
-      "level": "WARN",
-      "title": "Tsahkna: kui Venemaa r\u00fcndab NATO riiki, sulgeme L\u00e4\u00e4nemere Vene laevadele",
-      "source": "Ohtuleht (Estonia)",
-      "link": "https://www.ohtuleht.ee/1173067/tsahkna-kui-venemaa-rundab-nato-riiki-sulgeme-laanemere-vene-laevadele",
-      "categories": [
-        "baltic_specific",
-        "nato_conflict_risk"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
     }
   ],
   "recent_corrections": [
@@ -788,8 +804,16 @@
       "text": "New: weekly public summary on Mastodon, Bluesky and Discord."
     }
   ],
-  "entsoe_outage_count": 0,
-  "entsoe_active_outages": [],
+  "entsoe_outage_count": 1,
+  "entsoe_active_outages": [
+    {
+      "zone": "Estonia",
+      "asset": "Auvere kondensatsioonielektrijaam",
+      "start": "2026-11-30T18:52Z",
+      "end": "2026-12-13T23:00Z",
+      "reason": "Leakage in the boiler Auvere primary superheater"
+    }
+  ],
   "direct_feed_sources": 59,
   "last_fastscan_utc": "2026-12-09T16:19:31.984991+00:00",
   "fastscan_feeds_ok": 59,
@@ -837,7 +861,7 @@
     "window_days": 30,
     "scans": 179,
     "alerting_scans": 141,
-    "held_back_total": 100,
+    "held_back_total": 103,
     "held_back_by_reason": [
       {
         "reason": "already alerted",
@@ -847,12 +871,12 @@
       {
         "reason": "read and judged off-topic",
         "label": "read and judged off-topic",
-        "count": 28
+        "count": 32
       },
       {
         "reason": "speculation",
         "label": "Analysis or scenario piece",
-        "count": 22
+        "count": 21
       },
       {
         "reason": "reassurance",
