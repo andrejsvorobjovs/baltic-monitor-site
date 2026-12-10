@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Путь к войне — Baltic Signal Monitor</title>
+<meta name="description" content="Какие из шагов, предшествовавших трём последним войнам России, уже сделаны против стран Балтии. В тестировании и разработке. Не прогноз.">
+<link rel="canonical" href="https://balticsignalmonitor.com/ru/ladder/">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=3">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
+<link rel="alternate" hreflang="en" href="https://balticsignalmonitor.com/ladder/">
+<link rel="alternate" hreflang="et" href="https://balticsignalmonitor.com/et/ladder/">
+<link rel="alternate" hreflang="lv" href="https://balticsignalmonitor.com/lv/ladder/">
+<link rel="alternate" hreflang="lt" href="https://balticsignalmonitor.com/lt/ladder/">
+<link rel="alternate" hreflang="ru" href="https://balticsignalmonitor.com/ru/ladder/">
+<link rel="alternate" hreflang="x-default" href="https://balticsignalmonitor.com/ladder/">
+<meta name="theme-color" content="#0B0F14">
+<!-- noindex while under testing: a page about the road to war should not
+     be what a search engine shows first until it has been run for months. -->
+<meta name="robots" content="noindex, follow">
+<link rel="preload" href="/fonts/IBMPlexSans-normal-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts.css">
+<style>
+  :root {
+    color-scheme: dark;
+    --fs-xs: 11.5px; --fs-sm: 12.5px; --fs-md: 13.5px; --fs-base: 15px; --fs-lg: 17px; --fs-xl: 20px;
+    --ink: #0B0F14; --ink-text: #E7EDF3; --ink-dim: #93A1AF; --border: #1E2831;
+    --card: #111820; --accent: #4E9DAE; --mono: #0A1017;
+    --amber: #D9A441; --amber-bg: #2A2112; --test: #C9A227; --test-bg: #221D0C;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--ink); color: var(--ink-text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  .serif { font-family: "Source Serif 4", "Iowan Old Style", Georgia, serif; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+  a { color: var(--accent); overflow-wrap: anywhere; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  header.site { border-bottom: 1px solid var(--border); padding: 18px 0; }
+  header.site .wrap { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+  a.wordmark { color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; font-size: var(--fs-lg); font-weight: 600; }
+  a.wordmark .serif { font-style: italic; }
+  nav.top { display: flex; gap: 20px; align-items: baseline; flex-wrap: wrap; }
+  nav.top a { color: var(--ink-dim); text-decoration: none; font-size: var(--fs-md); }
+  .lang-switch { font-size: var(--fs-sm); color: var(--ink-dim); }
+  .lang-switch a.active { color: var(--ink-text); font-weight: 700; }
+  main { padding: 40px 0 40px; }
+  .eyebrow { font-size: var(--fs-sm); letter-spacing: 0.12em; text-transform: uppercase; color: var(--test); font-weight: 600; margin: 0 0 12px; }
+  h1 { font-size: clamp(24px, 4vw, 34px); margin: 0 0 16px; letter-spacing: -0.01em; }
+  h2 { font-size: var(--fs-xl); margin: 40px 0 10px; }
+  p, li { color: var(--ink-dim); font-size: var(--fs-base); }
+  p { margin: 0 0 14px; max-width: 66ch; }
+  p.lede { color: var(--ink-text); font-size: var(--fs-lg); }
+  strong { color: var(--ink-text); }
+  .testing { background: var(--test-bg); border: 1px solid var(--test); border-radius: 4px; padding: 14px 18px; margin: 20px 0; }
+  .testing p { margin: 0; color: var(--ink-text); }
+  .card { background: var(--mono); border: 1px solid var(--border); border-radius: 4px; padding: 16px 20px; margin: 20px 0; }
+  .card p { margin: 0; }
+  ul.read { padding-left: 20px; max-width: 66ch; }
+  ul.read li { margin: 0 0 10px; }
+  .sep-mark { color: var(--amber); }
+  .meta { font-size: var(--fs-sm); color: var(--ink-dim); margin: 24px 0 0; }
+  .stale { color: var(--amber); }
+  .stage { border-top: 1px solid var(--border); padding: 18px 0 6px; }
+  .stage-head { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; margin: 0 0 8px; }
+  .stage-head .sid { font-family: ui-monospace, Menlo, monospace; color: var(--ink-dim); }
+  .stage-head .name { font-weight: 600; font-size: var(--fs-lg); }
+  .stage-head .hz { font-size: var(--fs-sm); color: var(--ink-dim); }
+  .step { background: var(--card); border: 1px solid var(--border); border-radius: 4px; padding: 12px 14px; margin: 8px 0; }
+  .step-top { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: baseline; }
+  .step-name { color: var(--ink-text); font-size: var(--fs-base); }
+  .step-name .id { font-family: ui-monospace, Menlo, monospace; color: var(--ink-dim); margin-right: 6px; font-size: var(--fs-sm); }
+  .chip { font-size: var(--fs-xs); border-radius: 3px; padding: 2px 8px; white-space: nowrap; border: 1px solid var(--border); color: var(--ink-dim); }
+  .chip.present { color: var(--amber); background: var(--amber-bg); border-color: #5A4520; }
+  .chip.partial { color: #CDB27A; border-color: #4A3D24; }
+  .sepline { font-size: var(--fs-xs); color: var(--amber); margin: 4px 0 0; }
+  .note { font-size: var(--fs-sm); margin: 6px 0 0; }
+  ul.ev { margin: 6px 0 0; padding-left: 18px; }
+  ul.ev li { font-size: var(--fs-sm); margin: 2px 0; }
+  .gate, .assess { background: var(--card); border: 1px solid var(--border); border-radius: 4px; padding: 12px 14px; margin: 8px 0; }
+  .gate .name, .assess .name { color: var(--ink-text); font-weight: 600; }
+  .error { border: 1px solid var(--amber); background: var(--amber-bg); color: var(--ink-text); border-radius: 4px; padding: 14px 18px; }
+  .back { display: inline-block; margin-top: 24px; }
+  footer { padding: 32px 0 64px; border-top: 1px solid var(--border); margin-top: 24px; }
+  footer p { font-size: var(--fs-md); }
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="wordmark" href="/ru/" aria-label="Baltic Signal Monitor"><img src="/brand/logo-small.svg" width="26" height="26" alt=""><span><span class="serif">Baltic</span> Signal Monitor</span></a>
+    <nav class="top">
+      <a href="/ru/#how">Метод</a>
+      <a href="/ru/#status">Статус</a>
+      <a href="/ru/#faq">Вопросы</a>
+      <span class="lang-switch"><a href="/ladder/">EN</a> · <a href="/et/ladder/">ET</a> · <a href="/lv/ladder/">LV</a> · <a href="/lt/ladder/">LT</a> · <a href="/ru/ladder/" class="active">RU</a></span>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <p class="eyebrow">Лестница эскалации · в тестировании и разработке</p>
+  <h1>Путь к войне: какие шаги уже сделаны</h1>
+  <div class="testing" id="testing-banner"><p><strong>В тестировании и разработке.</strong> Этот раздел новый и экспериментальный. Он может быть неполным или ошибочным, его формулировки и структура могут меняться без предупреждения, и он ещё не проверен месяцами реального использования. Не принимай решений только на его основе.</p></div>
+  <p class="lede">Войны не начинаются на пустом месте. Трём последним войнам России — Грузия 2008, Крым 2014, Украина 2022 — предшествовала узнаваемая последовательность шагов. Эта страница один раз, в неизменном порядке перечисляет эти шаги и показывает, какие из них сделаны против Эстонии, Латвии и Литвы, с источником для каждого.</p>
+
+  <h2>Как это читать</h2>
+  <ul class="read">
+    <li><strong>Это не прогноз и не вероятность.</strong> Россия никогда не нападала на государство НАТО, поэтому не с чем откалибровать число. Поэтому здесь нет ни баллов, ни количества, ни процентов.</li>
+    <li><strong>Большинство шагов происходило и в кризисах, которые не стали войной</strong> (весеннее стягивание войск к Украине в 2021 году, учения «Запад», пограничный кризис с Беларусью в 2021 году, буи на Нарве, залёт МиГ-31 в 2025 году). Эти шаги описывают общий фон. Только шаги, отмеченные <span class="sep-mark">◆</span>, были перед войнами, но не в тех кризисах.</li>
+    <li><strong>«Не сообщалось» не значит «не происходит».</strong> Военную подготовку первыми видят спецслужбы, общество — позже или никогда.</li>
+    <li><strong>Она никогда не меняется сама.</strong> Шаг меняется только тогда, когда добавлен и проверен источник. Одни заголовки её не сдвигают.</li>
+  </ul>
+
+  <div class="card" id="short-road"><p><strong>Чего она не может.</strong> Она не может заранее предупредить о коротком, ограниченном действии. В Крыму в 2014 году от события-триггера до захвата парламента вооружёнными людьми без опознавательных знаков прошло пять дней, и шагом, отличавшим войну от не-войны, было само нападение. Перед вторжением в Украину в 2022 году отличающие шаги появились примерно за шесть недель. Для внезапных событий существуют живые предупреждения этого проекта, а не эта страница.</p></div>
+
+  <p class="meta" id="ladder-meta">Загрузка…</p>
+  <noscript><p class="error">Чтобы показать лестницу, этой странице нужен JavaScript.</p></noscript>
+  <div id="ladder-error" class="error" hidden>Сейчас не удалось загрузить лестницу. Это не сигнал «всё в порядке» — данные просто недоступны.</div>
+
+  <section id="gates-sec" hidden>
+    <h2>Что меняет смысл каждого шага</h2>
+    <p>Два условия находятся вне лестницы. Спецслужбы Эстонии, Литвы и Дании связывают способность России действовать против Балтии с обоими. Прекращение огня в Украине, по их же логике, сократило бы сроки — хотя будет выглядеть как хорошая новость.</p>
+    <div id="gates"></div>
+  </section>
+
+  <section id="stages-sec" hidden>
+    <h2>Лестница</h2>
+    <p class="meta">Названия источников и примечания — на английском языке.</p>
+    <div id="stages"></div>
+  </section>
+
+  <section id="assess-sec" hidden>
+    <h2>Что говорят спецслужбы</h2>
+    <p>Цитаты, а не сводка. Они расходятся, и это расхождение важно: никто не ждёт большой войны в ближайшее время; Дания предупреждает об ограниченном нападении.</p>
+    <div id="assess"></div>
+  </section>
+
+  <h2>Метод</h2>
+  <p>Шаги взяты из датированных хронологий трёх войн и проверены на шести кризисах, которые не стали войной. Шаг считается сделанным только при наличии публичного источника. Список намеренно неизменен: он записан до того, как мы знаем, чем всё закончится, поэтому его нельзя подогнать под события. Основа: Cynthia Grabo, <em>Anticipating Surprise</em> (2002), о признаках и предупреждении.</p>
+
+  <a class="back" href="/ru/">← Назад на главную</a>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Baltic Signal Monitor — независимый, созданный частным лицом инструмент мониторинга, не официальный источник правительства, НАТО или разведки и не связан с ними.</p>
+    <p>Нашёл проблему безопасности? <a href="mailto:security@balticsignalmonitor.com">security@balticsignalmonitor.com</a> · <a href="/ru/funding/">Финансирование</a></p>
+  </div>
+</footer>
+<script>
+(function () {
+  var L = {"reviewed": "Последняя проверка", "stale": "Не проверялось более {d} дней — считай это устаревшим.", "status": {"present": "Есть", "partial": "Частично", "not_reported": "В публичных источниках не сообщалось"}, "trend": {"rising": "растёт", "steady": "стабильно", "falling": "снижается"}, "sep": "был перед войнами, не в контрольных кризисах", "no_source": "Публичного источника пока нет.", "stages": {"A": "Фон", "B": "Давление", "C": "Принудительная дипломатия", "D": "Военная подготовка", "E": "Непосредственно"}, "horizons": {"A": "годы", "B": "месяцы–годы", "C": "месяцы", "D": "недели–месяцы", "E": "дни–недели"}, "gates": {"G1": "Силы России задействованы в Украине", "G2": "Взгляд России на единство НАТО и обязательства США"}, "steps": {"A1": "Отрицание истории или государственности цели", "A2": "Заявления о «защите соотечественников» и правовые инструменты для неё", "A3": "Постоянное наращивание сил у границы", "B1": "Саботаж и гибридная кампания", "B2": "Прощупывание границы и воздушного пространства, споры о пограничных знаках", "B3": "Миграция как оружие", "B4": "Радиоэлектронная борьба (глушение и подмена GPS)", "C1": "Официальные требования или ультиматум цели или её альянсу", "C2": "Создание правового или гуманитарного обоснования для вмешательства", "D1": "Сосредоточение боевых сил у цели сверх норм учений", "D2": "Учения, которые не заканчиваются; части остаются", "D3": "Боевое обеспечение выдвинуто вперёд (кровь, полевые госпитали, топливо)", "D4": "Мобилизация или призыв резервистов", "E1": "Иностранным посольствам или гражданам велят уехать", "E2": "Создание повода: ложный флаг, «эвакуации», признание", "E3": "Разрушительные кибератаки на государственные или критические системы", "E4": "Силы без опознавательных знаков захватывают объекты"}};
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  // Every value from ladder.json goes in through textContent, never
+  // innerHTML, and only https links are rendered.
+  function evidenceList(list) {
+    var ul = el('ul', 'ev');
+    (list || []).forEach(function (ev) {
+      if (!ev || typeof ev.url !== 'string' || ev.url.indexOf('https://') !== 0) return;
+      var li = el('li');
+      li.appendChild(document.createTextNode((ev.date || '') + ' — '));
+      var a = el('a', null, ev.title || ev.url);
+      a.href = ev.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
+      li.appendChild(a);
+      if (ev.source) li.appendChild(document.createTextNode(' (' + ev.source + ')'));
+      ul.appendChild(li);
+    });
+    return ul;
+  }
+  function fail() {
+    document.getElementById('ladder-meta').hidden = true;
+    document.getElementById('ladder-error').hidden = false;
+  }
+  function render(d) {
+    if (!d || d.ok !== true || !Array.isArray(d.stages)) { fail(); return; }
+    var meta = document.getElementById('ladder-meta');
+    meta.textContent = L.reviewed + ': ' + d.as_of;
+    if (d.stale) {
+      var s = el('span', 'stale', ' · ' + L.stale.replace('{d}', d.stale_after_days));
+      meta.appendChild(s);
+    }
+    var gates = document.getElementById('gates');
+    (d.gates || []).forEach(function (g) {
+      var box = el('div', 'gate');
+      box.appendChild(el('div', 'name', g.id + ' · ' + (L.gates[g.id] || g.id)));
+      box.appendChild(el('p', 'note', g.summary || ''));
+      box.appendChild(evidenceList(g.evidence));
+      gates.appendChild(box);
+    });
+    var stages = document.getElementById('stages');
+    d.stages.forEach(function (st) {
+      var sec = el('div', 'stage');
+      var head = el('div', 'stage-head');
+      head.appendChild(el('span', 'sid', st.id));
+      head.appendChild(el('span', 'name', L.stages[st.id] || st.id));
+      head.appendChild(el('span', 'hz', L.horizons[st.id] || ''));
+      sec.appendChild(head);
+      (st.steps || []).forEach(function (sp) {
+        var box = el('div', 'step');
+        var top = el('div', 'step-top');
+        var name = el('div', 'step-name');
+        name.appendChild(el('span', 'id', sp.id));
+        name.appendChild(document.createTextNode((sp.separates ? '◆ ' : '') + (L.steps[sp.id] || sp.id)));
+        top.appendChild(name);
+        var label = L.status[sp.status] || sp.status;
+        if (sp.trend && L.trend[sp.trend] && sp.status !== 'not_reported') label += ' · ' + L.trend[sp.trend];
+        top.appendChild(el('span', 'chip ' + sp.status, label));
+        box.appendChild(top);
+        if (sp.separates) box.appendChild(el('p', 'sepline', '◆ ' + L.sep));
+        if (sp.note) box.appendChild(el('p', 'note', sp.note));
+        if (sp.evidence && sp.evidence.length) box.appendChild(evidenceList(sp.evidence));
+        else if (sp.status !== 'not_reported') box.appendChild(el('p', 'note', L.no_source));
+        sec.appendChild(box);
+      });
+      stages.appendChild(sec);
+    });
+    var assess = document.getElementById('assess');
+    (d.assessments || []).forEach(function (a) {
+      var box = el('div', 'assess');
+      box.appendChild(el('div', 'name', a.agency + ' · ' + a.date));
+      box.appendChild(el('p', 'note', a.summary));
+      box.appendChild(evidenceList([{date: a.date, title: a.url, url: a.url}]));
+      assess.appendChild(box);
+    });
+    ['gates-sec', 'stages-sec', 'assess-sec'].forEach(function (id) {
+      document.getElementById(id).hidden = false;
+    });
+  }
+  fetch('/ladder.json', { cache: 'no-store' })
+    .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function (d) { try { render(d); } catch (e) { console.error(e); fail(); } })
+    .catch(function (e) { console.error(e); fail(); });
+})();
+</script>
+<script src="/lockdown.js" defer></script>
+</body>
+</html>

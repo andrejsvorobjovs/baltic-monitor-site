@@ -233,6 +233,9 @@ PAIRS = [
 ("Atradi drošības problēmu?", "Нашёл проблему безопасности?"),
 ("Privātums", "Приватность"),
 ("Finansējums", "Финансирование"),
+("Jaunums, testēšanā un izstrādē:", "Новое, в тестировании и разработке:"),
+("Ceļš uz karu — kuri no soļiem, kas notika pirms Krievijas pēdējiem trim kariem, ir sperti pret Baltiju →",
+ "Путь к войне — какие из шагов, предшествовавших трём последним войнам России, уже сделаны против Балтии →"),
 ]
 
 # Long FAQ answers, kept out of the list above only for readability.
@@ -382,6 +385,7 @@ def main():
     # Sibling links from this page point at siblings of ru/, not lv/.
     t = t.replace('href="/lv/privacy/"', 'href="/ru/privacy/"')
     t = t.replace('href="/lv/funding/"', 'href="/ru/funding/"')
+    t = t.replace('href="/lv/ladder/"', 'href="/ru/ladder/"')
 
     io.open(DST, "w", encoding="utf-8").write(t)
     print("wrote %s (%d bytes)" % (DST, len(t)))
