@@ -259,3 +259,21 @@ Owner feedback on a phone screenshot: "just a bunch of text", drop
 * Known: in RU the longer note pushes the test-version tag ~110px below
   the first screen; the answer, steps and count are all above it.
 * New translations (lv/lt/et/ru) need native review — part of L2.
+
+### 2026-12-10 — Same top menu on every page
+
+Owner, from a phone: "From this page, Maps is not seen." Checked all 21
+pages: only the five homepages had Method · Status · Map · Ladder · FAQ.
+Ladder, privacy and funding pages (all languages) had no Map or Ladder
+link; the map page had no Ladder link.
+
+* Added the two links everywhere, same order and labels as each
+  language's homepage. Ladder pages via `tools/ladder_pages.py`
+  (`nav_map`, `nav_ladder`); ru privacy/funding via new pairs in
+  `tools/ru_subpages.py` plus `/lv/ladder/` → `/ru/ladder/` rewiring.
+* Found while testing: privacy/funding `nav.top` had no `flex-wrap`, so
+  the longer menu pushed the language switch off-screen (lt/privacy
+  scrollWidth 431 at 390px). Gave them the homepage rule (`flex-wrap`,
+  `white-space: nowrap` on the language switch).
+* Measured: 21 pages × 320/360/390px — 0 horizontal scroll, 0 links off
+  screen, 5 menu links on each, 0 page errors; CSP check 21/0 bad.

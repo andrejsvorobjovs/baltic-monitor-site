@@ -37,6 +37,8 @@ PRIVACY = [
     ("Metode", "Метод"),
     ("Statuss", "Статус"),
     ("BUJ", "Вопросы"),
+    ("Karte", "Карта"),
+    ("Kāpnes (tests)", "Лестница (тест)"),
     ("Privātums", "Приватность"),
     ("Ko šis projekts vāc — un ko nevāc",
      "Что этот проект собирает — и чего не собирает"),
@@ -116,6 +118,8 @@ FUNDING = [
     ("Metode", "Метод"),
     ("Statuss", "Статус"),
     ("BUJ", "Вопросы"),
+    ("Karte", "Карта"),
+    ("Kāpnes (tests)", "Лестница (тест)"),
     ("Kas par to maksā", "Кто за это платит"),
     ("Pašlaik neviens. Šī lapa pastāv tāpēc, ka, ja tas jebkad mainīsies, tu to izlasīsi vispirms šeit — pirms kāds cits tev par to paspēj pastāstīt.",
      "Пока никто. Эта страница существует потому, что, если это когда-нибудь изменится, ты прочитаешь об этом сначала здесь — раньше, чем кто-то другой успеет тебе рассказать."),
@@ -237,7 +241,7 @@ def build(slug, pairs, title_ru):
         t = t.replace(lt_alt, lt_alt + "\n" + ru_alt)
     # Nav, wordmark and footer links stay inside this language.
     for href in ('href="/lv/"', 'href="/lv/#how"', 'href="/lv/#status"',
-                 'href="/lv/#faq"', 'href="/lv/privacy/"', 'href="/lv/funding/"'):
+                 'href="/lv/#faq"', 'href="/lv/ladder/"', 'href="/lv/privacy/"', 'href="/lv/funding/"'):
         t = t.replace(href, href.replace("/lv/", "/ru/"))
     # Language switcher: RU active, and RU added to the row.
     t = re.sub(

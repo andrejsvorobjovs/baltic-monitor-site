@@ -79,10 +79,10 @@
   .wm-logo { display: block; flex: none; }
   a.wordmark:hover { color: var(--accent); }
   a.wordmark:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 3px; }
-  nav.top { display: flex; gap: 24px; align-items: baseline; }
+  nav.top { display: flex; gap: 24px; align-items: baseline; flex-wrap: wrap; }
   nav.top a { color: var(--ink-dim); text-decoration: none; font-size: var(--fs-md); letter-spacing: 0.02em; }
   nav.top a:hover { color: var(--ink-text); }
-  .lang-switch { font-size: var(--fs-sm); color: var(--ink-dim); }
+  .lang-switch { font-size: var(--fs-sm); color: var(--ink-dim); white-space: nowrap; }
   .lang-switch a { color: var(--ink-dim); }
   .lang-switch a.active { color: var(--ink-text); font-weight: 700; }
   .lang-switch a:hover { color: var(--ink-text); }
@@ -117,6 +117,8 @@
     <nav class="top">
       <a href="/lt/#how">Metodas</a>
       <a href="/lt/#status">Būsena</a>
+      <a href="/map/">Žemėlapis</a>
+      <a href="/lt/ladder/">Laiptai (bandymas)</a>
       <a href="/lt/#faq">DUK</a>
       <span class="lang-switch">
         <a href="/privacy/">EN</a> · <a href="/et/privacy/">ET</a> · <a href="/lv/privacy/">LV</a> · <a href="/lt/privacy/" class="active">LT</a> · <a href="/ru/privacy/">RU</a>
