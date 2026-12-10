@@ -46,7 +46,6 @@ T = {
   "act_E": "Follow official advice.",
   "act_stale": "Do not rely on this page.",
   "act_fail": "This does not mean all is well.",
-  "emerg": "Emergency: call 112",
   "test_tag": "Test version — may be wrong.",
   "sum_h_C": "Russia is putting pressure on the Baltic states, but no preparation for war has been reported.",
   "sum_h_D": "Some military preparation has been reported. In the past this has also happened without a war.",
@@ -133,7 +132,6 @@ T = {
   "act_E": "Ievēro oficiālos norādījumus.",
   "act_stale": "Nepaļaujies uz šo lapu.",
   "act_fail": "Tas nenozīmē, ka viss ir kārtībā.",
-  "emerg": "Ārkārtas gadījumā: 112",
   "test_tag": "Testa versija — var kļūdīties.",
   "sum_h_C": "Krievija izdara spiedienu uz Baltijas valstīm, bet par gatavošanos karam nav ziņots.",
   "sum_h_D": "Ir ziņots par zināmu militāro gatavošanos. Agrāk tā ir notikusi arī bez kara.",
@@ -220,7 +218,6 @@ T = {
   "act_E": "Vykdykite oficialius nurodymus.",
   "act_stale": "Nepasikliaukite šiuo puslapiu.",
   "act_fail": "Tai nereiškia, kad viskas gerai.",
-  "emerg": "Nelaimės atveju: 112",
   "test_tag": "Bandomoji versija — gali klysti.",
   "sum_h_C": "Rusija daro spaudimą Baltijos šalims, bet apie pasirengimą karui nepranešta.",
   "sum_h_D": "Pranešta apie tam tikrą karinį pasirengimą. Anksčiau tai yra vykę ir be karo.",
@@ -307,7 +304,6 @@ T = {
   "act_E": "Järgi ametlikke juhiseid.",
   "act_stale": "Ära looda sellele lehele.",
   "act_fail": "See ei tähenda, et kõik on korras.",
-  "emerg": "Hädaolukorras: 112",
   "test_tag": "Testversioon — võib eksida.",
   "sum_h_C": "Venemaa avaldab Balti riikidele survet, kuid sõjaks valmistumisest pole teatatud.",
   "sum_h_D": "On teatatud mõningasest sõjalisest ettevalmistusest. Varem on seda juhtunud ka ilma sõjata.",
@@ -394,7 +390,6 @@ T = {
   "act_E": "Выполняйте официальные указания.",
   "act_stale": "Не полагайтесь на эту страницу.",
   "act_fail": "Это не значит, что всё в порядке.",
-  "emerg": "В экстренной ситуации: 112",
   "test_tag": "Тестовая версия — может ошибаться.",
   "sum_h_C": "Россия оказывает давление на страны Балтии, но о подготовке к войне не сообщалось.",
   "sum_h_D": "Сообщалось о некоторой военной подготовке. В прошлом такое бывало и без войны.",
@@ -563,7 +558,6 @@ PAGE = """<!DOCTYPE html>
   .glance p {{ max-width: none; }}
   .glance .big {{ color: var(--ink-text); font-size: 30px; line-height: 1.25; font-weight: 700; margin: 0 0 12px; }}
   .glance .act {{ color: var(--ink-text); font-size: 23px; line-height: 1.35; font-weight: 600; margin: 0 0 16px; }}
-  .glance .emerg {{ color: var(--ink-text); font-size: 23px; font-weight: 700; margin: 0 0 14px; }}
   .glance .tag {{ color: var(--amber); font-size: 17px; margin: 0; }}
   .summary {{ border: 1px solid var(--border); background: var(--card); border-radius: 6px; padding: 20px 22px; margin: 20px 0 8px; }}
   .summary .label {{ font-size: var(--fs-sm); letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-dim); margin: 0 0 8px; }}
@@ -604,7 +598,11 @@ PAGE = """<!DOCTYPE html>
   <div class="glance" id="summary" aria-live="polite">
     <p class="big" id="sum-big">{loading}</p>
     <p class="act" id="sum-act" hidden></p>
-    <p class="emerg">{emerg}</p>
+    <!-- No "call 112" here (the owner, 2026-12-10). Read top to bottom,
+         "Nothing new to do. Emergency: call 112" looks like a sequence of
+         instructions, and a literal reader may phone 112 because a website
+         said so. 112 is unrelated to what this page measures; the "not an
+         emergency service" sentence lives in the details below. -->
     <p class="tag">{test_tag}</p>
   </div>
 
