@@ -206,3 +206,34 @@ the page derives the number. The action line moved up under the answer
 so answer, action and count are on the first 390×844 screen in all five
 languages (RU count ends at 661px). Tested: today, D2 partial, D2
 present + E1 partial, stale, 500; no page errors, no horizontal scroll.
+
+**2026-12-10 — Content-Security-Policy on every page; Cloudflare
+analytics blocked; logo library out of the public repo.** The owner:
+"Fix everything" (the audit's open items).
+* **CSP.** `tools/csp.py` owns one policy and inserts it as a `<meta>`
+  directly after `<meta charset>` in all 21 pages (`--check` fails on a
+  missing, duplicated, different or late tag); `ladder_pages.py` imports
+  the same tag, and `ru_index.py`/`ru_subpages.py` copy it from `lv/`
+  (checked after regenerating: 21/21). Origins were measured, not
+  guessed: every page loaded in Chromium with every request's origin and
+  type recorded, plus every URL in the site's JS. Allowed: self, the push
+  service (fetch only), unpkg (Leaflet on /map/, SRI-pinned), OSM tiles,
+  data: images. `'unsafe-inline'` stays (every page has inline scripts).
+  Tested locally: all 21 pages, 0 CSP violations, 0 page errors, map
+  tiles load, homepage push-service fetch 200, service worker registers;
+  and the negative case, an injected `https://evil.example.com` script
+  and fetch, both refused.
+* **Cloudflare was injecting analytics.** Measured: every page loaded
+  `static.cloudflareinsights.com/beacon.min.js` (Cloudflare Web
+  Analytics, added at the edge, not in this repo), while the privacy
+  page said "runs no analytics" in five languages. The CSP leaves that
+  origin out, so browsers refuse it and the promise is true again. The
+  privacy page now also lists Cloudflare as a third party (it sees IPs
+  like any host, and its statistics script is blocked), all five
+  languages; RU via a new ru_subpages pair (48/48). Owner: also switch
+  Web Analytics off in the Cloudflare dashboard.
+* **Logo library.** ~1,400 third-party brand SVGs (14 MB, "study only")
+  were public in this repo and served from the domain. The whole
+  `logo-design` skill moved to the private engine repo, where it still
+  works (`search_library.py` checked); removed here. Git history keeps
+  the old files.

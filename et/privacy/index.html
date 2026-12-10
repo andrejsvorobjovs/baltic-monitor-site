@@ -2,6 +2,7 @@
 <html lang="et">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://unpkg.com; style-src 'self' 'unsafe-inline' https://unpkg.com; img-src 'self' data: https://*.tile.openstreetmap.org; font-src 'self'; connect-src 'self' https://baltic-monitor-push.vercel.app; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Privaatsus — Baltic Signal Monitor</title>
 <meta name="description" content="Mida Baltic Signal Monitor kogub, mida mitte, ja kes mida näeb — selgitatud lihtsalt, mitte juriidilises keeles.">
@@ -209,6 +210,7 @@
   <h2>Kolmandad osapooled, kellest see sõltub</h2>
   <ul>
     <li><strong>GitHub Pages</strong> — majutab seda veebisaiti.</li>
+    <li><strong>Cloudflare</strong> — asub sinu ja veebisaidi vahel selle võrguteenuse pakkujana, nii et nagu iga veebimajutaja, näeb see sinu IP-aadressi ja seda, millise lehe avasid. Cloudflare võib saidile lisada ka oma külastajastatistika skripti; see sait blokeerib selle sinu brauseris, nii et see ei käivitu.</li>
     <li><strong>Telegram</strong> — haldab eespool kirjeldatud kanalit.</li>
     <li><strong>Mastodon</strong> — haldab eespool kirjeldatud valikulist
     kontot, mida majutab server, mida kasutad selle jälgimiseks, mitte see

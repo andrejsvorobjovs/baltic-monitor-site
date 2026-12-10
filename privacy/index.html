@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://unpkg.com; style-src 'self' 'unsafe-inline' https://unpkg.com; img-src 'self' data: https://*.tile.openstreetmap.org; font-src 'self'; connect-src 'self' https://baltic-monitor-push.vercel.app; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Privacy — Baltic Signal Monitor</title>
 <meta name="description" content="What Baltic Signal Monitor collects, what it doesn't, and who sees what — explained plainly, not in legal boilerplate.">
@@ -207,6 +208,7 @@
   <h2>Third parties this depends on</h2>
   <ul>
     <li><strong>GitHub Pages</strong> — hosts this website.</li>
+    <li><strong>Cloudflare</strong> — sits in front of the website as its network provider, so, like any web host, it sees your IP address and which page you asked for. Cloudflare can also add its own visitor statistics script to a site; this site blocks that script in your browser, so it does not run.</li>
     <li><strong>Telegram</strong> — runs the channel described above.</li>
     <li><strong>Mastodon</strong> — runs the optional account described
     above, hosted on whichever server you use to follow it, not by this

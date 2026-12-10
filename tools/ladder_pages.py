@@ -33,6 +33,10 @@ native speaker of ET, LV, LT or RU. See the README entry.
 import io
 import json
 import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from csp import TAG as CSP_TAG  # one policy for the whole site, see csp.py
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LANGS = ["en", "et", "lv", "lt", "ru"]
@@ -498,6 +502,7 @@ PAGE = """<!DOCTYPE html>
 <html lang="{lang}">
 <head>
 <meta charset="UTF-8">
+{csp_tag}
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{title}</title>
 <meta name="description" content="{desc}">
@@ -896,7 +901,7 @@ def build(lang):
     # "<" anyway so no future label can close the script block.
     js_text = json.dumps(js, ensure_ascii=False).replace("<", "\\u003c")
     fields = dict(t)
-    fields.update(lang=lang, prefix=PREFIX[lang], home=HOME[lang],
+    fields.update(csp_tag=CSP_TAG, lang=lang, prefix=PREFIX[lang], home=HOME[lang],
                   langs=lang_links(lang), js=js_text)
     for k in ("status", "trend", "stages", "horizons", "gates", "steps"):
         fields.pop(k)
