@@ -1,20 +1,50 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-10T07:55:16.873926+00:00",
-  "last_level": "QUIET",
-  "freshness_msg": "Last scan: 2.7h ago",
+  "last_run_utc": "2026-12-10T13:48:56.345619+00:00",
+  "last_level": "WATCH",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 918,
+  "total_scans": 919,
   "quiet_count": 401,
-  "watch_count": 469,
+  "watch_count": 470,
   "warn_count": 48,
   "correction_count": 4,
-  "generated_at": "2026-12-10 10:38 UTC",
+  "generated_at": "2026-12-10 13:48 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-10T13:48:56.372006+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 633,
+      "stale_count": 6,
+      "alert_id": "1210-1346",
+      "items": [
+        {
+          "title": "Putin announces plans to strengthen Kaliningrad. \u201cAssets will be deployed there\u201d",
+          "source": "Defence24",
+          "link": "https://defence24.com/defence-policy/putin-announces-plans-to-strengthen-kaliningrad-assets-will-be-deployed-there",
+          "categories": [
+            "troop_movement",
+            "baltic_specific"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-10T07:55:16.890288+00:00",
       "level": "QUIET",
@@ -375,23 +405,25 @@
           "route": "google"
         }
       ]
-    },
-    {
-      "ts": "2026-12-06T19:57:21.952229+00:00",
-      "level": "QUIET",
-      "count": 0,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 369,
-      "stale_count": 8,
-      "alert_id": null,
-      "items": []
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-10T13:48:56.400602+00:00",
+      "level": "WATCH",
+      "title": "Putin announces plans to strengthen Kaliningrad. \u201cAssets will be deployed there\u201d",
+      "source": "Defence24",
+      "link": "https://defence24.com/defence-policy/putin-announces-plans-to-strengthen-kaliningrad-assets-will-be-deployed-there",
+      "categories": [
+        "troop_movement",
+        "baltic_specific"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
     {
       "ts": "2026-12-09T19:57:59.788286+00:00",
       "level": "WATCH",
@@ -612,22 +644,6 @@
       "gdelt_subcategory": "",
       "gdelt_event_code": "",
       "goldstein": null
-    },
-    {
-      "ts": "2026-12-04T21:36:45.758106+00:00",
-      "level": "WATCH",
-      "title": "Lithuania halts military deployment near Kaliningrad border after Russian threats - RBC-Ukraine",
-      "source": "General wire coverage",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeTlhS2ltNDJMNGFsVVo3TFkya2F0aTJjZDFaMGU2amRmbFRmT0h2SURGYmZTeHhKVnA1dUE2T3FEa0xhaXBjS20wUkRJTFFFOFVPZ2NZdFVVZnJ0cm5pSXFnbzNodnBmZjVJOWFtNzk5T0NIYjk4bkRFN3U2UnJPVzlqUzFXcW4ySFRRcmN5QS1rdw?oc=5",
-      "categories": [
-        "troop_movement",
-        "baltic_specific"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
     }
   ],
   "recent_corrections": [
@@ -810,7 +826,7 @@
       "zone": "Estonia",
       "asset": "Auvere kondensatsioonielektrijaam",
       "start": "2026-11-30T18:52Z",
-      "end": "2026-12-10T18:00Z",
+      "end": "2026-12-10T13:00Z",
       "reason": "Leakage in the boiler Auvere primary superheater"
     }
   ],
@@ -859,9 +875,9 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 176,
-    "alerting_scans": 137,
-    "held_back_total": 105,
+    "scans": 177,
+    "alerting_scans": 138,
+    "held_back_total": 107,
     "held_back_by_reason": [
       {
         "reason": "already alerted",
@@ -871,7 +887,7 @@
       {
         "reason": "read and judged off-topic",
         "label": "read and judged off-topic",
-        "count": 34
+        "count": 36
       },
       {
         "reason": "speculation",
