@@ -233,6 +233,7 @@ PAIRS = [
 ("Atradi drošības problēmu?", "Нашёл проблему безопасности?"),
 ("Privātums", "Приватность"),
 ("Finansējums", "Финансирование"),
+("Kāpnes (tests)", "Лестница (тест)"),
 ("Jaunums, testēšanā un izstrādē:", "Новое, в тестировании и разработке:"),
 ("Ceļš uz karu — kuri no soļiem, kas notika pirms Krievijas pēdējiem trim kariem, ir sperti pret Baltiju →",
  "Путь к войне — какие из шагов, предшествовавших трём последним войнам России, уже сделаны против Балтии →"),

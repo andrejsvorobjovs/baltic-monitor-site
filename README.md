@@ -91,3 +91,12 @@ this is not an all-clear", never an empty ladder. Tested in Chromium at
 steps, 2 gates, 3 assessments, no page errors, no horizontal scroll. The
 main page links to it under the deviation index. **The ET, LV, LT and RU
 text was written by Claude and has not been reviewed by a native speaker.**
+
+**2026-12-10 — `/ladder/` in the top menu.** The owner reloaded the site
+and could not find the page. The only link was one line under the
+deviation index, easy to miss. Measured: the live page and the link were
+both served. GitHub Pages sends `cache-control: max-age=600`, so a reload
+within 10 minutes of a deploy can also show the old page. Fix: a "Ladder
+(test)" item in the top menu next to Map, in all five languages (RU via a
+new ru_index pair, 230/230). Checked at 390px (EN, LT) and 1280px (LV): no
+horizontal scroll; LT wraps to a second menu line.
