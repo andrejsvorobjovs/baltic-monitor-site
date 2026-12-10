@@ -160,3 +160,29 @@ at 390×844: the box ends at 695px (EN), 656–732px (LV/ET/LT) and 843px
 (RU); on a 667px-tall phone the action line falls below the first screen
 but the answer and the three rows stay on it. No page errors, no
 horizontal scroll.
+
+**2026-12-10 — two fixes from an outside AI audit; the rest checked and
+rejected.** The owner pasted a Gemini audit of the live site. Checked
+each claim against the live site and the engine:
+* *`/ladder/` returns PERMISSION_DENIED*: false. HTTP 200 to a browser,
+  `curl`, and Google user agents; robots.txt allows it. The refusal came
+  from Gemini's own fetcher (the page is `noindex`, which is deliberate
+  while it is under testing).
+* *Scan history and charts stop on 5 Dec; map positions from 23 Nov*:
+  false for the live site. `status.json` generated 16:19 UTC today with
+  history to 13:48 UTC today; `chart_data.json` and `map_data.json` also
+  from today. Gemini read an old cached copy.
+* *Map shows "Live position data temporarily unavailable"*: that text
+  is `display:none` and only shown by JS when the position fetch fails.
+  A fetcher that does not run JS reads the hidden fallback.
+* *Only 2 of 4 index signals reporting*: stale; now 3 of 4, and the
+  narrative already names the one not reporting ("thermal hotspots not
+  reporting").
+* **Real: map said the full sweep runs "3x a day"**; scan.yml has four
+  cron entries and the main page says 4x/day. Fixed.
+* **Real: the Lithuanian emergency link was lrv.lt** (the general
+  government portal) in the main-page FAQ in all five languages and on
+  the map, while the ladder used lt72.lt, the Fire and Rescue
+  Department's preparedness site. Now lt72.lt everywhere (RU via the
+  ru_index pair, 230/230). `vdai.lrv.lt` on the privacy pages is the data
+  protection authority and is correct.
