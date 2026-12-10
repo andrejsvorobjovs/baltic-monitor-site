@@ -2207,6 +2207,36 @@ function eidxBand(point) {
     });
   }
 
+  // Fault isolation (2026-12-10). One fetch feeds every chart, and its
+  // .catch() used to catch errors thrown while DRAWING too: a bug in any
+  // one renderer, or one odd data point, blanked all ten charts with
+  // "temporarily unavailable". An outside review reported exactly that
+  // list. The live site was fine when checked, but the failure mode was
+  // real. Now each chart fails alone, with the same message, and the
+  // .catch() below is left for its real job: the data could not be fetched.
+  function guardChart(fn) {
+    return function (container) {
+      try { return fn.apply(this, arguments); }
+      catch (e) { console.error(e); if (container) emptyChart(container, 'Chart data temporarily unavailable.'); }
+    };
+  }
+  renderIntensityChart = guardChart(renderIntensityChart);
+  renderCountChart = guardChart(renderCountChart);
+  renderEidxChart = guardChart(renderEidxChart);
+  // The series are filtered while each chart's arguments are built, i.e.
+  // before the guarded renderer runs. A malformed series (not a list, a
+  // null point) would throw there and take every chart down again, so a
+  // series that cannot be filtered is handed on as null: its guarded
+  // renderer then throws and shows "unavailable" for that chart only.
+  // Not [] -- an empty list renders as "Not enough history yet", which
+  // would tell readers the data is young when it is in fact broken.
+  var filterPointsByRangeRaw = filterPointsByRange;
+  filterPointsByRange = function (points, days) {
+    if (!Array.isArray(points)) return null;
+    try { return filterPointsByRangeRaw(points, days); }
+    catch (e) { console.error(e); return null; }
+  };
+
   fetch('/chart_data.json', { cache: 'no-store' })
     .then(function (r) { if (!r.ok) throw new Error('bad response'); return r.json(); })
     .then(function (d) {
@@ -2217,11 +2247,11 @@ function eidxBand(point) {
       allFirmsPoints = d.firms_points || [];
       allEntsoePoints = d.entsoe_points || [];
       allEidxPoints = d.escalation_index_points || [];
-      renderEidxCurrent(allEidxPoints);
+      try { renderEidxCurrent(allEidxPoints); } catch (e) { console.error(e); document.getElementById('eidx-value').textContent = '—'; }
       renderEidxChart(document.getElementById('chart-eidx-top'),
         filterPointsByRange(allEidxPoints, EIDX_TOP_WIDGET_DAYS),
         Date.now() - EIDX_TOP_WIDGET_DAYS * 86400000, Date.now());
-      buildRangeSelector();
+      try { buildRangeSelector(); } catch (e) { console.error(e); }
       renderCharts();
     })
     .catch(function () {

@@ -59,3 +59,19 @@ LV/LT/ET/RU banner wording is machine-drafted and needs a native read.
 Limit, said plainly: an attacker who can push to this repo can delete the
 script. The banner covers a compromise of the engine, the bot or the
 channel, not of this repo; the tripwire alerts on pushes here.
+
+**2026-12-10 — charts fail one at a time, and say why honestly.** An
+outside review (Gemini, from the live URL) reported every chart showing
+"Chart data temporarily unavailable". Checked in Chromium the same hour:
+11 charts drawn, no HTTP or JS errors, so not reproducible; that list is
+simply this page's fetch-failure branch, which Gemini's fetcher probably
+hit. The review did expose a real weakness: the fetch's `.catch()` also
+caught errors thrown while drawing, so one bad renderer or data point
+blanked all ten charts. Now each renderer runs guarded and fails alone;
+`filterPointsByRange` hands a malformed series on as `null`, so its chart
+says "unavailable" rather than "Not enough history yet", which would claim
+young data when it is broken. Tested in Chromium (EN/LV/RU) with injected
+corruption: series not a list, null points, broken index points, null
+headline points, fetch HTTP 500. Each hit only its own chart(s); the 500
+still blanks all with "unavailable", as it should. `ru/` regenerated
+(227/227 pairs).
