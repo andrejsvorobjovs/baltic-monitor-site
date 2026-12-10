@@ -83,6 +83,17 @@
   .gate, .assess { background: var(--card); border: 1px solid var(--border); border-radius: 4px; padding: 12px 14px; margin: 8px 0; }
   .gate .name, .assess .name { color: var(--ink-text); font-weight: 600; }
   .error { border: 1px solid var(--amber); background: var(--amber-bg); color: var(--ink-text); border-radius: 4px; padding: 14px 18px; }
+  .summary { border: 1px solid var(--border); background: var(--card); border-radius: 6px; padding: 20px 22px; margin: 20px 0 8px; }
+  .summary .label { font-size: var(--fs-sm); letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-dim); margin: 0 0 8px; }
+  .summary .headline { color: var(--ink-text); font-size: 21px; line-height: 1.4; font-weight: 600; margin: 0 0 14px; max-width: none; }
+  .summary .rows { margin: 0 0 14px; }
+  .summary .row { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 0; border-top: 1px solid var(--border); font-size: 17px; }
+  .summary .row .k { color: var(--ink-text); }
+  .summary .row .v { font-weight: 700; color: var(--ink-text); }
+  .summary .row .v.on { color: var(--amber); }
+  .summary .meaning { color: var(--ink-text); font-size: 17px; margin: 0 0 12px; max-width: none; }
+  .summary .safety { font-size: var(--fs-base); margin: 0; max-width: none; }
+  .summary .stale { font-size: var(--fs-base); }
   .back { display: inline-block; margin-top: 24px; }
   footer { padding: 32px 0 64px; border-top: 1px solid var(--border); margin-top: 24px; }
   footer p { font-size: var(--fs-md); }
@@ -104,6 +115,20 @@
   <p class="eyebrow">Eskalatsiooniredel · testimisel ja arendamisel</p>
   <h1>Tee sõjani: milliseid samme on astutud</h1>
   <div class="testing" id="testing-banner"><p><strong>Testimisel ja arendamisel.</strong> See osa on uus ja katseline. See võib olla puudulik või ekslik, selle sõnastus ja ülesehitus võivad ette teatamata muutuda ning seda pole veel kuude pikkuse tegeliku kasutusega kontrollitud. Ära tee otsuseid ainult selle põhjal.</p></div>
+
+  <div class="summary" id="summary" aria-live="polite">
+    <p class="label">Lühidalt</p>
+    <p class="headline" id="sum-headline">Laadimine…</p>
+    <div class="rows" id="sum-rows" hidden>
+      <div class="row"><span class="k">Surve ja vaenulikud sõnad</span><span class="v" id="sum-r1"></span></div>
+      <div class="row"><span class="k">Sõjavägi valmistub sõjaks</span><span class="v" id="sum-r2"></span></div>
+      <div class="row"><span class="k">Märgid, et rünnak on lähedal</span><span class="v" id="sum-r3"></span></div>
+    </div>
+    <p class="meaning" id="sum-meaning" hidden></p>
+    <p class="safety">See ei ole hädaabiteenus. <strong>Hädaolukorras helista 112.</strong> Ametlikud hoiatused: Eesti <a href="https://www.kriis.ee" target="_blank" rel="noopener">kriis.ee</a>, Läti <a href="https://www.vugd.gov.lv" target="_blank" rel="noopener">vugd.gov.lv</a>, Leedu <a href="https://lt72.lt" target="_blank" rel="noopener">lt72.lt</a>.</p>
+  </div>
+
+  <h2>Üksikasjad</h2>
   <p class="lede">Sõjad ei alga tühjalt kohalt. Venemaa kolmele viimasele sõjale — Gruusia 2008, Krimm 2014, Ukraina 2022 — eelnes äratuntav sammude jada. See leht loetleb need sammud üks kord, kindlas järjekorras, ja näitab, milliseid neist on astutud Eesti, Läti ja Leedu vastu, iga sammu juures allikaga.</p>
 
   <h2>Kuidas seda lugeda</h2>
@@ -151,7 +176,7 @@
 </footer>
 <script>
 (function () {
-  var L = {"reviewed": "Viimati üle vaadatud", "stale": "Pole üle vaadatud üle {d} päeva — pea seda aegunuks.", "status": {"present": "On", "partial": "Osaliselt", "not_reported": "Avalikes allikates pole teatatud"}, "trend": {"rising": "kasvab", "steady": "püsiv", "falling": "väheneb"}, "sep": "eelnes sõdadele, mitte kontrollkriisidele", "no_source": "Avalikku allikat veel pole.", "stages": {"A": "Taust", "B": "Surve", "C": "Sunnidiplomaatia", "D": "Sõjaline ettevalmistus", "E": "Vahetu"}, "horizons": {"A": "aastad", "B": "kuud kuni aastad", "C": "kuud", "D": "nädalad kuni kuud", "E": "päevad kuni nädalad"}, "gates": {"G1": "Venemaa väed seotud Ukrainas", "G2": "Venemaa arusaam NATO ühtsusest ja USA pühendumusest"}, "steps": {"A1": "Sihtriigi ajaloo või riikluse eitamine", "A2": "„Kaasmaalaste kaitse“ väited ja selle õiguslikud tööriistad", "A3": "Alaline vägede väljaehitamine piiri lähedal", "B1": "Sabotaaž ja hübriidkampaania", "B2": "Piiri ja õhuruumi kombamine, vaidlused piirimärkide üle", "B3": "Ränne relvana", "B4": "Elektrooniline sõda (GPS-i segamine ja võltsimine)", "C1": "Ametlikud nõudmised või ultimaatum sihtriigile või selle liidule", "C2": "Õigusliku või humanitaarse põhjenduse loomine sekkumiseks", "D1": "Lahinguvägede koondamine sihtmärgi lähedale üle õppuste normi", "D2": "Õppus, mis ei lõpe; üksused jäävad", "D3": "Lahingu varustamine viidud ette (veri, välihaiglad, kütus)", "D4": "Mobilisatsioon või reservväelaste kutsumine", "E1": "Välissaatkondadel või kodanikel kästakse lahkuda", "E2": "Ettekäände loomine: valelipp, „evakuatsioonid“, tunnustamine", "E3": "Hävitavad küberrünnakud riigi või elutähtsate süsteemide vastu", "E4": "Eraldusmärkideta väed hõivavad objekte"}};
+  var L = {"reviewed": "Viimati üle vaadatud", "stale": "Pole üle vaadatud üle {d} päeva — pea seda aegunuks.", "status": {"present": "On", "partial": "Osaliselt", "not_reported": "Avalikes allikates pole teatatud"}, "trend": {"rising": "kasvab", "steady": "püsiv", "falling": "väheneb"}, "sep": "eelnes sõdadele, mitte kontrollkriisidele", "no_source": "Avalikku allikat veel pole.", "stages": {"A": "Taust", "B": "Surve", "C": "Sunnidiplomaatia", "D": "Sõjaline ettevalmistus", "E": "Vahetu"}, "horizons": {"A": "aastad", "B": "kuud kuni aastad", "C": "kuud", "D": "nädalad kuni kuud", "E": "päevad kuni nädalad"}, "gates": {"G1": "Venemaa väed seotud Ukrainas", "G2": "Venemaa arusaam NATO ühtsusest ja USA pühendumusest"}, "steps": {"A1": "Sihtriigi ajaloo või riikluse eitamine", "A2": "„Kaasmaalaste kaitse“ väited ja selle õiguslikud tööriistad", "A3": "Alaline vägede väljaehitamine piiri lähedal", "B1": "Sabotaaž ja hübriidkampaania", "B2": "Piiri ja õhuruumi kombamine, vaidlused piirimärkide üle", "B3": "Ränne relvana", "B4": "Elektrooniline sõda (GPS-i segamine ja võltsimine)", "C1": "Ametlikud nõudmised või ultimaatum sihtriigile või selle liidule", "C2": "Õigusliku või humanitaarse põhjenduse loomine sekkumiseks", "D1": "Lahinguvägede koondamine sihtmärgi lähedale üle õppuste normi", "D2": "Õppus, mis ei lõpe; üksused jäävad", "D3": "Lahingu varustamine viidud ette (veri, välihaiglad, kütus)", "D4": "Mobilisatsioon või reservväelaste kutsumine", "E1": "Välissaatkondadel või kodanikel kästakse lahkuda", "E2": "Ettekäände loomine: valelipp, „evakuatsioonid“, tunnustamine", "E3": "Hävitavad küberrünnakud riigi või elutähtsate süsteemide vastu", "E4": "Eraldusmärkideta väed hõivavad objekte"}, "sum_h_C": "Venemaa avaldab Balti riikidele survet, kuid sõjaks valmistumisest pole teatatud.", "sum_h_D": "On teatatud mõningasest sõjalisest ettevalmistusest. Varem on seda juhtunud ka ilma sõjata.", "sum_h_E": "On teatatud mõnest tunnusest, mis varem ilmnesid vahetult enne sõdu.", "sum_m_C": "Miski sellel lehel ei nõua täna tegutsemist. See leht muutub aeglaselt, kuude jooksul. Äkilistest sündmustest annavad teada selle projekti hoiatused, mitte see leht.", "sum_m_D": "Paanikaks pole põhjust, kuid jälgi oma valitsuse ametlikke teateid.", "sum_m_E": "Järgi oma valitsuse ametlikke juhiseid. Selle projekti hoiatused annavad teada, mis toimub.", "val_yes": "Jah, käib", "val_partly": "Osaliselt", "val_none": "Pole teatatud", "val_some": "Mõned märgid", "val_rep": "Jah, teatatud", "sum_stale": "Seda kokkuvõtet pole ammu kontrollitud ja see võib olla vale. Ära looda sellele — jälgi ametlikke uudiseid.", "error": "Redelit ei õnnestunud praegu laadida. See ei ole „kõik korras“ märguanne — andmed lihtsalt pole kättesaadavad."};
   function el(tag, cls, text) {
     var e = document.createElement(tag);
     if (cls) e.className = cls;
@@ -177,9 +202,50 @@
   function fail() {
     document.getElementById('ladder-meta').hidden = true;
     document.getElementById('ladder-error').hidden = false;
+    // The summary must say "could not load" too, never keep "Loading…"
+    // or, worse, a calm sentence it never verified.
+    document.getElementById('sum-headline').textContent = L.error;
+  }
+  // The plain-language summary for readers who will not read the ladder
+  // (the owner, 2026-12-10: "for grandparents"). It is DERIVED from the
+  // same statuses shown below, never written by hand, so it cannot say
+  // something calmer or louder than the steps themselves. Three bands,
+  // no number: words and pressure (A-C), preparation (D), imminent (E).
+  function band(d, ids) {
+    var present = false, partial = false;
+    d.stages.forEach(function (st) {
+      if (ids.indexOf(st.id) < 0) return;
+      (st.steps || []).forEach(function (sp) {
+        if (sp.status === 'present') present = true;
+        else if (sp.status === 'partial') partial = true;
+      });
+    });
+    return present ? 'present' : (partial ? 'partial' : 'none');
+  }
+  function renderSummary(d) {
+    var words = band(d, ['A', 'B', 'C']), prep = band(d, ['D']), near = band(d, ['E']);
+    var key = near !== 'none' ? 'E' : (prep !== 'none' ? 'D' : 'C');
+    document.getElementById('sum-headline').textContent = L['sum_h_' + key];
+    var m = document.getElementById('sum-meaning');
+    // A stale summary must not tell anyone what is true "today": the
+    // calm "nothing calls for action today" wording is replaced, not
+    // merely followed, by the warning. Fail open, and say so.
+    if (d.stale) { m.textContent = ''; m.appendChild(el('span', 'stale', L.sum_stale)); }
+    else m.textContent = L['sum_m_' + key];
+    m.hidden = false;
+    function put(id, v, yes) {
+      var e = document.getElementById(id);
+      e.textContent = v === 'present' ? yes : (v === 'partial' ? (yes === L.val_yes ? L.val_partly : L.val_some) : L.val_none);
+      if (v !== 'none') e.className = 'v on';
+    }
+    put('sum-r1', words, L.val_yes);
+    put('sum-r2', prep, L.val_rep);
+    put('sum-r3', near, L.val_rep);
+    document.getElementById('sum-rows').hidden = false;
   }
   function render(d) {
     if (!d || d.ok !== true || !Array.isArray(d.stages)) { fail(); return; }
+    renderSummary(d);
     var meta = document.getElementById('ladder-meta');
     meta.textContent = L.reviewed + ': ' + d.as_of;
     if (d.stale) {

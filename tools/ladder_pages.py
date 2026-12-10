@@ -35,6 +35,24 @@ LANGS = ["en", "et", "lv", "lt", "ru"]
 T = {
 "en": {
   "title": "The road to war — Baltic Signal Monitor",
+  "sum_label": "In short",
+  "sum_h_C": "Russia is putting pressure on the Baltic states, but no preparation for war has been reported.",
+  "sum_h_D": "Some military preparation has been reported. In the past this has also happened without a war.",
+  "sum_h_E": "Some signs that came shortly before past wars have been reported.",
+  "sum_m_C": "Nothing on this page calls for action today. This page changes slowly, over months. Sudden events are reported by this project's alerts, not here.",
+  "sum_m_D": "No reason to panic, but keep an eye on official news from your government.",
+  "sum_m_E": "Follow official advice from your government. This project's alerts report what is happening.",
+  "row1": "Pressure and hostile words",
+  "row2": "Army getting ready for war",
+  "row3": "Signs that an attack is close",
+  "val_yes": "Yes, ongoing",
+  "val_partly": "Partly",
+  "val_none": "Nothing reported",
+  "val_some": "Some signs",
+  "val_rep": "Yes, reported",
+  "sum_stale": "This summary has not been checked for a long time and may be wrong. Do not rely on it — follow official news.",
+  "safety": "This is not an emergency service. <strong>In an emergency, call 112.</strong> Official warnings: Estonia <a href=\"https://www.kriis.ee/en\" target=\"_blank\" rel=\"noopener\">kriis.ee</a>, Latvia <a href=\"https://www.vugd.gov.lv\" target=\"_blank\" rel=\"noopener\">vugd.gov.lv</a>, Lithuania <a href=\"https://lt72.lt\" target=\"_blank\" rel=\"noopener\">lt72.lt</a>.",
+  "details_h": "The details",
   "desc": "Which of the steps that came before Russia's last three wars have been taken against the Baltic states. Under testing and development. Not a forecast.",
   "nav_method": "Method", "nav_status": "Status", "nav_faq": "FAQ",
   "eyebrow": "Escalation ladder · under testing and development",
@@ -92,6 +110,24 @@ T = {
 },
 "lv": {
   "title": "Ceļš uz karu — Baltic Signal Monitor",
+  "sum_label": "Īsumā",
+  "sum_h_C": "Krievija izdara spiedienu uz Baltijas valstīm, bet par gatavošanos karam nav ziņots.",
+  "sum_h_D": "Ir ziņots par zināmu militāro gatavošanos. Agrāk tā ir notikusi arī bez kara.",
+  "sum_h_E": "Ir ziņots par dažām pazīmēm, kas agrāk parādījās neilgi pirms kariem.",
+  "sum_m_C": "Nekas šajā lapā šodien neprasa rīcību. Šī lapa mainās lēni, mēnešu laikā. Par pēkšņiem notikumiem ziņo šī projekta brīdinājumi, nevis šī lapa.",
+  "sum_m_D": "Nav iemesla panikai, bet seko līdzi savas valdības oficiālajām ziņām.",
+  "sum_m_E": "Ievēro savas valdības oficiālos norādījumus. Šī projekta brīdinājumi ziņo par notiekošo.",
+  "row1": "Spiediens un naidīgi vārdi",
+  "row2": "Armija gatavojas karam",
+  "row3": "Pazīmes, ka uzbrukums ir tuvu",
+  "val_yes": "Jā, notiek",
+  "val_partly": "Daļēji",
+  "val_none": "Nekas nav ziņots",
+  "val_some": "Dažas pazīmes",
+  "val_rep": "Jā, ziņots",
+  "sum_stale": "Šis kopsavilkums sen nav pārbaudīts un var būt nepareizs. Nepaļaujies uz to — seko oficiālajām ziņām.",
+  "safety": "Šis nav ārkārtas dienests. <strong>Ārkārtas gadījumā zvani 112.</strong> Oficiālie brīdinājumi: Igaunija <a href=\"https://www.kriis.ee/en\" target=\"_blank\" rel=\"noopener\">kriis.ee</a>, Latvija <a href=\"https://www.vugd.gov.lv\" target=\"_blank\" rel=\"noopener\">vugd.gov.lv</a>, Lietuva <a href=\"https://lt72.lt\" target=\"_blank\" rel=\"noopener\">lt72.lt</a>.",
+  "details_h": "Sīkāk",
   "desc": "Kuri no soļiem, kas notika pirms Krievijas pēdējiem trim kariem, ir sperti pret Baltijas valstīm. Testēšanā un izstrādē. Nav prognoze.",
   "nav_method": "Metode", "nav_status": "Statuss", "nav_faq": "BUJ",
   "eyebrow": "Eskalācijas kāpnes · testēšanā un izstrādē",
@@ -149,6 +185,24 @@ T = {
 },
 "lt": {
   "title": "Kelias į karą — Baltic Signal Monitor",
+  "sum_label": "Trumpai",
+  "sum_h_C": "Rusija daro spaudimą Baltijos šalims, bet apie pasirengimą karui nepranešta.",
+  "sum_h_D": "Pranešta apie tam tikrą karinį pasirengimą. Anksčiau tai yra vykę ir be karo.",
+  "sum_h_E": "Pranešta apie kai kuriuos požymius, kurie anksčiau pasirodydavo neilgai prieš karus.",
+  "sum_m_C": "Niekas šiame puslapyje šiandien nereikalauja veiksmų. Šis puslapis keičiasi lėtai, per mėnesius. Apie staigius įvykius praneša šio projekto įspėjimai, o ne šis puslapis.",
+  "sum_m_D": "Nėra pagrindo panikai, bet sekite oficialias savo vyriausybės žinias.",
+  "sum_m_E": "Laikykitės oficialių savo vyriausybės nurodymų. Šio projekto įspėjimai praneša, kas vyksta.",
+  "row1": "Spaudimas ir priešiški žodžiai",
+  "row2": "Kariuomenė ruošiasi karui",
+  "row3": "Požymiai, kad puolimas arti",
+  "val_yes": "Taip, vyksta",
+  "val_partly": "Iš dalies",
+  "val_none": "Nieko nepranešta",
+  "val_some": "Kai kurie požymiai",
+  "val_rep": "Taip, pranešta",
+  "sum_stale": "Ši santrauka seniai netikrinta ir gali būti klaidinga. Nepasikliaukite ja — sekite oficialias žinias.",
+  "safety": "Tai nėra skubios pagalbos tarnyba. <strong>Nelaimės atveju skambinkite 112.</strong> Oficialūs įspėjimai: Estija <a href=\"https://www.kriis.ee/en\" target=\"_blank\" rel=\"noopener\">kriis.ee</a>, Latvija <a href=\"https://www.vugd.gov.lv\" target=\"_blank\" rel=\"noopener\">vugd.gov.lv</a>, Lietuva <a href=\"https://lt72.lt\" target=\"_blank\" rel=\"noopener\">lt72.lt</a>.",
+  "details_h": "Išsamiau",
   "desc": "Kurie žingsniai, buvę prieš tris paskutinius Rusijos karus, jau žengti prieš Baltijos šalis. Bandoma ir kuriama. Ne prognozė.",
   "nav_method": "Metodas", "nav_status": "Būsena", "nav_faq": "DUK",
   "eyebrow": "Eskalacijos laiptai · bandoma ir kuriama",
@@ -206,6 +260,24 @@ T = {
 },
 "et": {
   "title": "Tee sõjani — Baltic Signal Monitor",
+  "sum_label": "Lühidalt",
+  "sum_h_C": "Venemaa avaldab Balti riikidele survet, kuid sõjaks valmistumisest pole teatatud.",
+  "sum_h_D": "On teatatud mõningasest sõjalisest ettevalmistusest. Varem on seda juhtunud ka ilma sõjata.",
+  "sum_h_E": "On teatatud mõnest tunnusest, mis varem ilmnesid vahetult enne sõdu.",
+  "sum_m_C": "Miski sellel lehel ei nõua täna tegutsemist. See leht muutub aeglaselt, kuude jooksul. Äkilistest sündmustest annavad teada selle projekti hoiatused, mitte see leht.",
+  "sum_m_D": "Paanikaks pole põhjust, kuid jälgi oma valitsuse ametlikke teateid.",
+  "sum_m_E": "Järgi oma valitsuse ametlikke juhiseid. Selle projekti hoiatused annavad teada, mis toimub.",
+  "row1": "Surve ja vaenulikud sõnad",
+  "row2": "Sõjavägi valmistub sõjaks",
+  "row3": "Märgid, et rünnak on lähedal",
+  "val_yes": "Jah, käib",
+  "val_partly": "Osaliselt",
+  "val_none": "Pole teatatud",
+  "val_some": "Mõned märgid",
+  "val_rep": "Jah, teatatud",
+  "sum_stale": "Seda kokkuvõtet pole ammu kontrollitud ja see võib olla vale. Ära looda sellele — jälgi ametlikke uudiseid.",
+  "safety": "See ei ole hädaabiteenus. <strong>Hädaolukorras helista 112.</strong> Ametlikud hoiatused: Eesti <a href=\"https://www.kriis.ee\" target=\"_blank\" rel=\"noopener\">kriis.ee</a>, Läti <a href=\"https://www.vugd.gov.lv\" target=\"_blank\" rel=\"noopener\">vugd.gov.lv</a>, Leedu <a href=\"https://lt72.lt\" target=\"_blank\" rel=\"noopener\">lt72.lt</a>.",
+  "details_h": "Üksikasjad",
   "desc": "Milliseid samme, mis eelnesid Venemaa kolmele viimasele sõjale, on Balti riikide vastu juba astutud. Testimisel ja arendamisel. Ei ole prognoos.",
   "nav_method": "Meetod", "nav_status": "Olek", "nav_faq": "KKK",
   "eyebrow": "Eskalatsiooniredel · testimisel ja arendamisel",
@@ -263,6 +335,24 @@ T = {
 },
 "ru": {
   "title": "Путь к войне — Baltic Signal Monitor",
+  "sum_label": "Коротко",
+  "sum_h_C": "Россия оказывает давление на страны Балтии, но о подготовке к войне не сообщалось.",
+  "sum_h_D": "Сообщалось о некоторой военной подготовке. В прошлом такое бывало и без войны.",
+  "sum_h_E": "Сообщалось о некоторых признаках, которые в прошлом появлялись незадолго до войн.",
+  "sum_m_C": "Ничто на этой странице сегодня не требует действий. Эта страница меняется медленно, месяцами. О внезапных событиях сообщают предупреждения этого проекта, а не эта страница.",
+  "sum_m_D": "Нет причин для паники, но следи за официальными новостями своего правительства.",
+  "sum_m_E": "Следуй официальным указаниям своего правительства. Предупреждения этого проекта сообщают, что происходит.",
+  "row1": "Давление и враждебные слова",
+  "row2": "Армия готовится к войне",
+  "row3": "Признаки, что нападение близко",
+  "val_yes": "Да, продолжается",
+  "val_partly": "Частично",
+  "val_none": "Ничего не сообщалось",
+  "val_some": "Некоторые признаки",
+  "val_rep": "Да, сообщалось",
+  "sum_stale": "Эту сводку давно не проверяли, и она может быть неверной. Не полагайтесь на неё — следите за официальными новостями.",
+  "safety": "Это не экстренная служба. <strong>В экстренной ситуации звоните 112.</strong> Официальные предупреждения: Эстония <a href=\"https://www.kriis.ee/en\" target=\"_blank\" rel=\"noopener\">kriis.ee</a>, Латвия <a href=\"https://www.vugd.gov.lv\" target=\"_blank\" rel=\"noopener\">vugd.gov.lv</a>, Литва <a href=\"https://lt72.lt\" target=\"_blank\" rel=\"noopener\">lt72.lt</a>.",
+  "details_h": "Подробнее",
   "desc": "Какие из шагов, предшествовавших трём последним войнам России, уже сделаны против стран Балтии. В тестировании и разработке. Не прогноз.",
   "nav_method": "Метод", "nav_status": "Статус", "nav_faq": "Вопросы",
   "eyebrow": "Лестница эскалации · в тестировании и разработке",
@@ -409,6 +499,17 @@ PAGE = """<!DOCTYPE html>
   .gate, .assess {{ background: var(--card); border: 1px solid var(--border); border-radius: 4px; padding: 12px 14px; margin: 8px 0; }}
   .gate .name, .assess .name {{ color: var(--ink-text); font-weight: 600; }}
   .error {{ border: 1px solid var(--amber); background: var(--amber-bg); color: var(--ink-text); border-radius: 4px; padding: 14px 18px; }}
+  .summary {{ border: 1px solid var(--border); background: var(--card); border-radius: 6px; padding: 20px 22px; margin: 20px 0 8px; }}
+  .summary .label {{ font-size: var(--fs-sm); letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-dim); margin: 0 0 8px; }}
+  .summary .headline {{ color: var(--ink-text); font-size: 21px; line-height: 1.4; font-weight: 600; margin: 0 0 14px; max-width: none; }}
+  .summary .rows {{ margin: 0 0 14px; }}
+  .summary .row {{ display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 0; border-top: 1px solid var(--border); font-size: 17px; }}
+  .summary .row .k {{ color: var(--ink-text); }}
+  .summary .row .v {{ font-weight: 700; color: var(--ink-text); }}
+  .summary .row .v.on {{ color: var(--amber); }}
+  .summary .meaning {{ color: var(--ink-text); font-size: 17px; margin: 0 0 12px; max-width: none; }}
+  .summary .safety {{ font-size: var(--fs-base); margin: 0; max-width: none; }}
+  .summary .stale {{ font-size: var(--fs-base); }}
   .back {{ display: inline-block; margin-top: 24px; }}
   footer {{ padding: 32px 0 64px; border-top: 1px solid var(--border); margin-top: 24px; }}
   footer p {{ font-size: var(--fs-md); }}
@@ -430,6 +531,20 @@ PAGE = """<!DOCTYPE html>
   <p class="eyebrow">{eyebrow}</p>
   <h1>{h1}</h1>
   <div class="testing" id="testing-banner"><p>{testing}</p></div>
+
+  <div class="summary" id="summary" aria-live="polite">
+    <p class="label">{sum_label}</p>
+    <p class="headline" id="sum-headline">{loading}</p>
+    <div class="rows" id="sum-rows" hidden>
+      <div class="row"><span class="k">{row1}</span><span class="v" id="sum-r1"></span></div>
+      <div class="row"><span class="k">{row2}</span><span class="v" id="sum-r2"></span></div>
+      <div class="row"><span class="k">{row3}</span><span class="v" id="sum-r3"></span></div>
+    </div>
+    <p class="meaning" id="sum-meaning" hidden></p>
+    <p class="safety">{safety}</p>
+  </div>
+
+  <h2>{details_h}</h2>
   <p class="lede">{lede}</p>
 
   <h2>{read_h}</h2>
@@ -503,9 +618,50 @@ PAGE = """<!DOCTYPE html>
   function fail() {{
     document.getElementById('ladder-meta').hidden = true;
     document.getElementById('ladder-error').hidden = false;
+    // The summary must say "could not load" too, never keep "Loading…"
+    // or, worse, a calm sentence it never verified.
+    document.getElementById('sum-headline').textContent = L.error;
+  }}
+  // The plain-language summary for readers who will not read the ladder
+  // (the owner, 2026-12-10: "for grandparents"). It is DERIVED from the
+  // same statuses shown below, never written by hand, so it cannot say
+  // something calmer or louder than the steps themselves. Three bands,
+  // no number: words and pressure (A-C), preparation (D), imminent (E).
+  function band(d, ids) {{
+    var present = false, partial = false;
+    d.stages.forEach(function (st) {{
+      if (ids.indexOf(st.id) < 0) return;
+      (st.steps || []).forEach(function (sp) {{
+        if (sp.status === 'present') present = true;
+        else if (sp.status === 'partial') partial = true;
+      }});
+    }});
+    return present ? 'present' : (partial ? 'partial' : 'none');
+  }}
+  function renderSummary(d) {{
+    var words = band(d, ['A', 'B', 'C']), prep = band(d, ['D']), near = band(d, ['E']);
+    var key = near !== 'none' ? 'E' : (prep !== 'none' ? 'D' : 'C');
+    document.getElementById('sum-headline').textContent = L['sum_h_' + key];
+    var m = document.getElementById('sum-meaning');
+    // A stale summary must not tell anyone what is true "today": the
+    // calm "nothing calls for action today" wording is replaced, not
+    // merely followed, by the warning. Fail open, and say so.
+    if (d.stale) {{ m.textContent = ''; m.appendChild(el('span', 'stale', L.sum_stale)); }}
+    else m.textContent = L['sum_m_' + key];
+    m.hidden = false;
+    function put(id, v, yes) {{
+      var e = document.getElementById(id);
+      e.textContent = v === 'present' ? yes : (v === 'partial' ? (yes === L.val_yes ? L.val_partly : L.val_some) : L.val_none);
+      if (v !== 'none') e.className = 'v on';
+    }}
+    put('sum-r1', words, L.val_yes);
+    put('sum-r2', prep, L.val_rep);
+    put('sum-r3', near, L.val_rep);
+    document.getElementById('sum-rows').hidden = false;
   }}
   function render(d) {{
     if (!d || d.ok !== true || !Array.isArray(d.stages)) {{ fail(); return; }}
+    renderSummary(d);
     var meta = document.getElementById('ladder-meta');
     meta.textContent = L.reviewed + ': ' + d.as_of;
     if (d.stale) {{
@@ -582,7 +738,10 @@ def lang_links(active):
 def build(lang):
     t = T[lang]
     js = {k: t[k] for k in ("reviewed", "stale", "status", "trend", "sep",
-                             "no_source", "stages", "horizons", "gates", "steps")}
+                             "no_source", "stages", "horizons", "gates", "steps",
+                             "sum_h_C", "sum_h_D", "sum_h_E", "sum_m_C", "sum_m_D",
+                             "sum_m_E", "val_yes", "val_partly", "val_none",
+                             "val_some", "val_rep", "sum_stale", "error")}
     # </script> can never appear inside a JSON string we wrote, but escape
     # "<" anyway so no future label can close the script block.
     js_text = json.dumps(js, ensure_ascii=False).replace("<", "\\u003c")
