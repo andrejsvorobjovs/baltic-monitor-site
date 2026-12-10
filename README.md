@@ -119,3 +119,21 @@ not an all-clear". Tested in Chromium at 390px: today, D2 present, E1
 partial, stale (all five languages) and a 500 error; no page errors, no
 horizontal scroll. **The ET, LV, LT and RU summary text is Claude's and
 needs a native speaker's review, like the rest of the page.**
+
+**2026-12-10 — `/ladder/`: a glance box for seniors.** The owner: older
+readers see only the big text, and with less patience for the web than a
+child. The "In short" box above was still about 80 words. Now the first
+thing under the title is a box with three lines in 23–30px type: one
+answer ("No war preparation reported."), one thing to do ("Nothing new
+to do." / "Don't panic. Watch official news." / "Follow official
+advice."), and "Emergency: call 112", plus a one-line "Test version —
+may be wrong" so the testing warning reaches someone who reads nothing
+else. The full testing banner follows, then everything else under "The
+details" (the earlier sentence, yes/no rows and official-site links
+moved there unchanged). Stale data overrides every band ("Not checked
+recently. Do not rely on this page."); a failed load says "Could not
+load. This does not mean all is well." Wording is "reported", never "no
+signs", because the page can only say what has been reported. Tested at
+390×844: today, D, E, stale and 500 in EN; today, stale and 500 in
+LV/ET/LT/RU; no page errors, no horizontal scroll, the whole box on the
+first screen in every case. **Non-English wording needs native review.**

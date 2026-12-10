@@ -83,6 +83,12 @@
   .gate, .assess { background: var(--card); border: 1px solid var(--border); border-radius: 4px; padding: 12px 14px; margin: 8px 0; }
   .gate .name, .assess .name { color: var(--ink-text); font-weight: 600; }
   .error { border: 1px solid var(--amber); background: var(--amber-bg); color: var(--ink-text); border-radius: 4px; padding: 14px 18px; }
+  .glance { border: 2px solid var(--border); background: var(--card); border-radius: 8px; padding: 22px 22px 18px; margin: 20px 0 16px; }
+  .glance p { max-width: none; }
+  .glance .big { color: var(--ink-text); font-size: 30px; line-height: 1.25; font-weight: 700; margin: 0 0 12px; }
+  .glance .act { color: var(--ink-text); font-size: 23px; line-height: 1.35; font-weight: 600; margin: 0 0 16px; }
+  .glance .emerg { color: var(--ink-text); font-size: 23px; font-weight: 700; margin: 0 0 14px; }
+  .glance .tag { color: var(--amber); font-size: 17px; margin: 0; }
   .summary { border: 1px solid var(--border); background: var(--card); border-radius: 6px; padding: 20px 22px; margin: 20px 0 8px; }
   .summary .label { font-size: var(--fs-sm); letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-dim); margin: 0 0 8px; }
   .summary .headline { color: var(--ink-text); font-size: 21px; line-height: 1.4; font-weight: 600; margin: 0 0 14px; max-width: none; }
@@ -114,11 +120,23 @@
 <main class="wrap">
   <p class="eyebrow">Eskalācijas kāpnes · testēšanā un izstrādē</p>
   <h1>Ceļš uz karu: kuri soļi ir sperti</h1>
+  <!-- The glance box comes FIRST and holds almost nothing (the owner,
+       2026-12-10: seniors read only the big text, and less than a child
+       does). One answer, one thing to do, 112, and a one-line test tag so
+       the "under testing" warning is still seen by someone who reads
+       nothing else. The full testing text and everything else follow. -->
+  <div class="glance" id="summary" aria-live="polite">
+    <p class="big" id="sum-big">Ielādē…</p>
+    <p class="act" id="sum-act" hidden></p>
+    <p class="emerg">Ārkārtas gadījumā: 112</p>
+    <p class="tag">Testa versija — var kļūdīties.</p>
+  </div>
+
   <div class="testing" id="testing-banner"><p><strong>Testēšanā un izstrādē.</strong> Šī sadaļa ir jauna un eksperimentāla. Tā var būt nepilnīga vai kļūdaina, tās formulējumi un uzbūve var mainīties bez brīdinājuma, un tā vēl nav pārbaudīta mēnešiem ilgā reālā lietošanā. Nepieņem lēmumus, balstoties tikai uz to.</p></div>
 
-  <div class="summary" id="summary" aria-live="polite">
-    <p class="label">Īsumā</p>
-    <p class="headline" id="sum-headline">Ielādē…</p>
+  <h2>Sīkāk</h2>
+  <div class="summary" id="summary-more">
+    <p class="headline" id="sum-headline" hidden></p>
     <div class="rows" id="sum-rows" hidden>
       <div class="row"><span class="k">Spiediens un naidīgi vārdi</span><span class="v" id="sum-r1"></span></div>
       <div class="row"><span class="k">Armija gatavojas karam</span><span class="v" id="sum-r2"></span></div>
@@ -128,7 +146,6 @@
     <p class="safety">Šis nav ārkārtas dienests. <strong>Ārkārtas gadījumā zvani 112.</strong> Oficiālie brīdinājumi: Igaunija <a href="https://www.kriis.ee/en" target="_blank" rel="noopener">kriis.ee</a>, Latvija <a href="https://www.vugd.gov.lv" target="_blank" rel="noopener">vugd.gov.lv</a>, Lietuva <a href="https://lt72.lt" target="_blank" rel="noopener">lt72.lt</a>.</p>
   </div>
 
-  <h2>Sīkāk</h2>
   <p class="lede">Kari nesākas no zila gaisa. Pirms Krievijas pēdējiem trim kariem — Gruzija 2008, Krima 2014, Ukraina 2022 — vispirms notika atpazīstama soļu virkne. Šī lapa vienreiz, noteiktā secībā uzskaita šos soļus un parāda, kuri no tiem ir sperti pret Igauniju, Latviju un Lietuvu, ar avotu katram.</p>
 
   <h2>Kā to lasīt</h2>
@@ -176,7 +193,7 @@
 </footer>
 <script>
 (function () {
-  var L = {"reviewed": "Pēdējo reizi pārskatīts", "stale": "Nav pārskatīts vairāk nekā {d} dienas — uzskati to par novecojušu.", "status": {"present": "Ir", "partial": "Daļēji", "not_reported": "Publiskos avotos nav ziņots"}, "trend": {"rising": "pieaug", "steady": "stabils", "falling": "mazinās"}, "sep": "notika pirms kariem, ne kontroles krīzēs", "no_source": "Publiska avota vēl nav.", "stages": {"A": "Fons", "B": "Spiediens", "C": "Piespiedu diplomātija", "D": "Militārā gatavošanās", "E": "Tūlītējs"}, "horizons": {"A": "gadi", "B": "mēneši līdz gadi", "C": "mēneši", "D": "nedēļas līdz mēneši", "E": "dienas līdz nedēļas"}, "gates": {"G1": "Krievijas spēki iesaistīti Ukrainā", "G2": "Krievijas priekšstats par NATO vienotību un ASV apņēmību"}, "steps": {"A1": "Mērķa valsts vēstures vai valstiskuma noliegšana", "A2": "„Tautiešu aizsardzības“ apgalvojumi un juridiskie instrumenti tai", "A3": "Pastāvīga spēku izvēršana pie robežas", "B1": "Sabotāža un hibrīdkampaņa", "B2": "Robežas un gaisa telpas pārbaudes, strīdi par robežzīmēm", "B3": "Migrācija kā ierocis", "B4": "Elektroniskā karadarbība (GPS traucēšana un viltošana)", "C1": "Formālas prasības vai ultimāts mērķa valstij vai tās aliansei", "C2": "Juridiska vai humanitāra pamatojuma veidošana iejaukšanās nolūkā", "D1": "Kaujas spēku koncentrācija pie mērķa virs mācību normām", "D2": "Mācības, kas nebeidzas; vienības paliek", "D3": "Kaujas nodrošinājums pārvietots uz priekšu (asinis, lauka hospitāļi, degviela)", "D4": "Mobilizācija vai rezervistu iesaukšana", "E1": "Ārvalstu vēstniecībām vai pilsoņiem liek izbraukt", "E2": "Iegansta radīšana: viltus karogs, „evakuācijas“, atzīšana", "E3": "Destruktīvi kiberuzbrukumi valsts vai kritiskajām sistēmām", "E4": "Spēki bez atšķirības zīmēm ieņem objektus"}, "sum_h_C": "Krievija izdara spiedienu uz Baltijas valstīm, bet par gatavošanos karam nav ziņots.", "sum_h_D": "Ir ziņots par zināmu militāro gatavošanos. Agrāk tā ir notikusi arī bez kara.", "sum_h_E": "Ir ziņots par dažām pazīmēm, kas agrāk parādījās neilgi pirms kariem.", "sum_m_C": "Nekas šajā lapā šodien neprasa rīcību. Šī lapa mainās lēni, mēnešu laikā. Par pēkšņiem notikumiem ziņo šī projekta brīdinājumi, nevis šī lapa.", "sum_m_D": "Nav iemesla panikai, bet seko līdzi savas valdības oficiālajām ziņām.", "sum_m_E": "Ievēro savas valdības oficiālos norādījumus. Šī projekta brīdinājumi ziņo par notiekošo.", "val_yes": "Jā, notiek", "val_partly": "Daļēji", "val_none": "Nekas nav ziņots", "val_some": "Dažas pazīmes", "val_rep": "Jā, ziņots", "sum_stale": "Šis kopsavilkums sen nav pārbaudīts un var būt nepareizs. Nepaļaujies uz to — seko oficiālajām ziņām.", "error": "Kāpnes pašlaik neizdevās ielādēt. Tas nav „viss kārtībā“ signāls — dati vienkārši nav pieejami."};
+  var L = {"reviewed": "Pēdējo reizi pārskatīts", "stale": "Nav pārskatīts vairāk nekā {d} dienas — uzskati to par novecojušu.", "status": {"present": "Ir", "partial": "Daļēji", "not_reported": "Publiskos avotos nav ziņots"}, "trend": {"rising": "pieaug", "steady": "stabils", "falling": "mazinās"}, "sep": "notika pirms kariem, ne kontroles krīzēs", "no_source": "Publiska avota vēl nav.", "stages": {"A": "Fons", "B": "Spiediens", "C": "Piespiedu diplomātija", "D": "Militārā gatavošanās", "E": "Tūlītējs"}, "horizons": {"A": "gadi", "B": "mēneši līdz gadi", "C": "mēneši", "D": "nedēļas līdz mēneši", "E": "dienas līdz nedēļas"}, "gates": {"G1": "Krievijas spēki iesaistīti Ukrainā", "G2": "Krievijas priekšstats par NATO vienotību un ASV apņēmību"}, "steps": {"A1": "Mērķa valsts vēstures vai valstiskuma noliegšana", "A2": "„Tautiešu aizsardzības“ apgalvojumi un juridiskie instrumenti tai", "A3": "Pastāvīga spēku izvēršana pie robežas", "B1": "Sabotāža un hibrīdkampaņa", "B2": "Robežas un gaisa telpas pārbaudes, strīdi par robežzīmēm", "B3": "Migrācija kā ierocis", "B4": "Elektroniskā karadarbība (GPS traucēšana un viltošana)", "C1": "Formālas prasības vai ultimāts mērķa valstij vai tās aliansei", "C2": "Juridiska vai humanitāra pamatojuma veidošana iejaukšanās nolūkā", "D1": "Kaujas spēku koncentrācija pie mērķa virs mācību normām", "D2": "Mācības, kas nebeidzas; vienības paliek", "D3": "Kaujas nodrošinājums pārvietots uz priekšu (asinis, lauka hospitāļi, degviela)", "D4": "Mobilizācija vai rezervistu iesaukšana", "E1": "Ārvalstu vēstniecībām vai pilsoņiem liek izbraukt", "E2": "Iegansta radīšana: viltus karogs, „evakuācijas“, atzīšana", "E3": "Destruktīvi kiberuzbrukumi valsts vai kritiskajām sistēmām", "E4": "Spēki bez atšķirības zīmēm ieņem objektus"}, "sum_h_C": "Krievija izdara spiedienu uz Baltijas valstīm, bet par gatavošanos karam nav ziņots.", "sum_h_D": "Ir ziņots par zināmu militāro gatavošanos. Agrāk tā ir notikusi arī bez kara.", "sum_h_E": "Ir ziņots par dažām pazīmēm, kas agrāk parādījās neilgi pirms kariem.", "sum_m_C": "Nekas šajā lapā šodien neprasa rīcību. Šī lapa mainās lēni, mēnešu laikā. Par pēkšņiem notikumiem ziņo šī projekta brīdinājumi, nevis šī lapa.", "sum_m_D": "Nav iemesla panikai, bet seko līdzi savas valdības oficiālajām ziņām.", "sum_m_E": "Ievēro savas valdības oficiālos norādījumus. Šī projekta brīdinājumi ziņo par notiekošo.", "val_yes": "Jā, notiek", "val_partly": "Daļēji", "val_none": "Nekas nav ziņots", "val_some": "Dažas pazīmes", "val_rep": "Jā, ziņots", "sum_stale": "Šis kopsavilkums sen nav pārbaudīts un var būt nepareizs. Nepaļaujies uz to — seko oficiālajām ziņām.", "error": "Kāpnes pašlaik neizdevās ielādēt. Tas nav „viss kārtībā“ signāls — dati vienkārši nav pieejami.", "big_C": "Par gatavošanos karam nav ziņu.", "big_D": "Ziņots par zināmu gatavošanos karam.", "big_E": "Ziņots par uzbrukuma pazīmēm.", "big_stale": "Sen nav pārbaudīts.", "big_fail": "Neizdevās ielādēt.", "act_C": "Nekas jauns nav jādara.", "act_D": "Nekrīti panikā. Seko oficiālajām ziņām.", "act_E": "Ievēro oficiālos norādījumus.", "act_stale": "Nepaļaujies uz šo lapu.", "act_fail": "Tas nenozīmē, ka viss ir kārtībā."};
   function el(tag, cls, text) {
     var e = document.createElement(tag);
     if (cls) e.className = cls;
@@ -204,7 +221,9 @@
     document.getElementById('ladder-error').hidden = false;
     // The summary must say "could not load" too, never keep "Loading…"
     // or, worse, a calm sentence it never verified.
-    document.getElementById('sum-headline').textContent = L.error;
+    document.getElementById('sum-big').textContent = L.big_fail;
+    var a = document.getElementById('sum-act');
+    a.textContent = L.act_fail; a.hidden = false;
   }
   // The plain-language summary for readers who will not read the ladder
   // (the owner, 2026-12-10: "for grandparents"). It is DERIVED from the
@@ -225,7 +244,14 @@
   function renderSummary(d) {
     var words = band(d, ['A', 'B', 'C']), prep = band(d, ['D']), near = band(d, ['E']);
     var key = near !== 'none' ? 'E' : (prep !== 'none' ? 'D' : 'C');
-    document.getElementById('sum-headline').textContent = L['sum_h_' + key];
+    var h = document.getElementById('sum-headline');
+    h.textContent = L['sum_h_' + key]; h.hidden = false;
+    // Stale wins over every band: the big line must never state a
+    // reading the owner has not checked within stale_after_days.
+    var bk = d.stale ? 'stale' : key;
+    document.getElementById('sum-big').textContent = L['big_' + bk];
+    var a = document.getElementById('sum-act');
+    a.textContent = L['act_' + bk]; a.hidden = false;
     var m = document.getElementById('sum-meaning');
     // A stale summary must not tell anyone what is true "today": the
     // calm "nothing calls for action today" wording is replaced, not
