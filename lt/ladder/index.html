@@ -87,7 +87,6 @@
   .glance p { max-width: none; }
   .glance .big { color: var(--ink-text); font-size: 30px; line-height: 1.25; font-weight: 700; margin: 0 0 12px; }
   .glance .act { color: var(--ink-text); font-size: 23px; line-height: 1.35; font-weight: 600; margin: 0 0 16px; }
-  .glance .emerg { color: var(--ink-text); font-size: 23px; font-weight: 700; margin: 0 0 14px; }
   .glance .tag { color: var(--amber); font-size: 17px; margin: 0; }
   .summary { border: 1px solid var(--border); background: var(--card); border-radius: 6px; padding: 20px 22px; margin: 20px 0 8px; }
   .summary .label { font-size: var(--fs-sm); letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-dim); margin: 0 0 8px; }
@@ -128,7 +127,11 @@
   <div class="glance" id="summary" aria-live="polite">
     <p class="big" id="sum-big">Įkeliama…</p>
     <p class="act" id="sum-act" hidden></p>
-    <p class="emerg">Nelaimės atveju: 112</p>
+    <!-- No "call 112" here (the owner, 2026-12-10). Read top to bottom,
+         "Nothing new to do. Emergency: call 112" looks like a sequence of
+         instructions, and a literal reader may phone 112 because a website
+         said so. 112 is unrelated to what this page measures; the "not an
+         emergency service" sentence lives in the details below. -->
     <p class="tag">Bandomoji versija — gali klysti.</p>
   </div>
 

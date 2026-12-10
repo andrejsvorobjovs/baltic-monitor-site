@@ -137,3 +137,14 @@ signs", because the page can only say what has been reported. Tested at
 390×844: today, D, E, stale and 500 in EN; today, stale and 500 in
 LV/ET/LT/RU; no page errors, no horizontal scroll, the whole box on the
 first screen in every case. **Non-English wording needs native review.**
+
+**2026-12-10 — `/ladder/`: "call 112" out of the glance box.** The owner
+asked whether people would call 112 straight after reading the lines
+above it. Yes, plausibly: read top to bottom, "Nothing new to do.
+Emergency: call 112" looks like a sequence of instructions, and a
+literal reader could phone the emergency line because a website said so.
+112 has nothing to do with what this page measures. Removed from the
+glance box; the "this is not an emergency service, in an emergency call
+112" sentence stays under the details. Box is now answer, action, test
+tag. Retested at 390×844 (EN five cases, other languages three): no page
+errors, no horizontal scroll.
