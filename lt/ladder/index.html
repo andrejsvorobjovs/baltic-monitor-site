@@ -83,6 +83,12 @@
   .gate, .assess { background: var(--card); border: 1px solid var(--border); border-radius: 4px; padding: 12px 14px; margin: 8px 0; }
   .gate .name, .assess .name { color: var(--ink-text); font-weight: 600; }
   .error { border: 1px solid var(--amber); background: var(--amber-bg); color: var(--ink-text); border-radius: 4px; padding: 14px 18px; }
+  .glance { border: 2px solid var(--border); background: var(--card); border-radius: 8px; padding: 22px 22px 18px; margin: 20px 0 16px; }
+  .glance p { max-width: none; }
+  .glance .big { color: var(--ink-text); font-size: 30px; line-height: 1.25; font-weight: 700; margin: 0 0 12px; }
+  .glance .act { color: var(--ink-text); font-size: 23px; line-height: 1.35; font-weight: 600; margin: 0 0 16px; }
+  .glance .emerg { color: var(--ink-text); font-size: 23px; font-weight: 700; margin: 0 0 14px; }
+  .glance .tag { color: var(--amber); font-size: 17px; margin: 0; }
   .summary { border: 1px solid var(--border); background: var(--card); border-radius: 6px; padding: 20px 22px; margin: 20px 0 8px; }
   .summary .label { font-size: var(--fs-sm); letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-dim); margin: 0 0 8px; }
   .summary .headline { color: var(--ink-text); font-size: 21px; line-height: 1.4; font-weight: 600; margin: 0 0 14px; max-width: none; }
@@ -114,11 +120,23 @@
 <main class="wrap">
   <p class="eyebrow">Eskalacijos laiptai · bandoma ir kuriama</p>
   <h1>Kelias į karą: kurie žingsniai jau žengti</h1>
+  <!-- The glance box comes FIRST and holds almost nothing (the owner,
+       2026-12-10: seniors read only the big text, and less than a child
+       does). One answer, one thing to do, 112, and a one-line test tag so
+       the "under testing" warning is still seen by someone who reads
+       nothing else. The full testing text and everything else follow. -->
+  <div class="glance" id="summary" aria-live="polite">
+    <p class="big" id="sum-big">Įkeliama…</p>
+    <p class="act" id="sum-act" hidden></p>
+    <p class="emerg">Nelaimės atveju: 112</p>
+    <p class="tag">Bandomoji versija — gali klysti.</p>
+  </div>
+
   <div class="testing" id="testing-banner"><p><strong>Bandoma ir kuriama.</strong> Šis skyrius naujas ir eksperimentinis. Jis gali būti neišsamus ar klaidingas, jo formuluotės ir struktūra gali keistis be įspėjimo, ir jis dar nepatikrintas mėnesius trunkančiu realiu naudojimu. Nepriimkite sprendimų remdamiesi vien juo.</p></div>
 
-  <div class="summary" id="summary" aria-live="polite">
-    <p class="label">Trumpai</p>
-    <p class="headline" id="sum-headline">Įkeliama…</p>
+  <h2>Išsamiau</h2>
+  <div class="summary" id="summary-more">
+    <p class="headline" id="sum-headline" hidden></p>
     <div class="rows" id="sum-rows" hidden>
       <div class="row"><span class="k">Spaudimas ir priešiški žodžiai</span><span class="v" id="sum-r1"></span></div>
       <div class="row"><span class="k">Kariuomenė ruošiasi karui</span><span class="v" id="sum-r2"></span></div>
@@ -128,7 +146,6 @@
     <p class="safety">Tai nėra skubios pagalbos tarnyba. <strong>Nelaimės atveju skambinkite 112.</strong> Oficialūs įspėjimai: Estija <a href="https://www.kriis.ee/en" target="_blank" rel="noopener">kriis.ee</a>, Latvija <a href="https://www.vugd.gov.lv" target="_blank" rel="noopener">vugd.gov.lv</a>, Lietuva <a href="https://lt72.lt" target="_blank" rel="noopener">lt72.lt</a>.</p>
   </div>
 
-  <h2>Išsamiau</h2>
   <p class="lede">Karai neprasideda iš niekur. Prieš tris paskutinius Rusijos karus — Gruzija 2008, Krymas 2014, Ukraina 2022 — pirmiausia įvyko atpažįstama žingsnių seka. Šiame puslapyje tie žingsniai išvardyti vieną kartą, nustatyta tvarka, ir parodyta, kurie iš jų jau žengti prieš Estiją, Latviją ir Lietuvą, prie kiekvieno nurodant šaltinį.</p>
 
   <h2>Kaip tai skaityti</h2>
@@ -176,7 +193,7 @@
 </footer>
 <script>
 (function () {
-  var L = {"reviewed": "Paskutinį kartą peržiūrėta", "stale": "Neperžiūrėta daugiau nei {d} d. — laikykite tai pasenusiu.", "status": {"present": "Yra", "partial": "Iš dalies", "not_reported": "Viešuose šaltiniuose nepranešta"}, "trend": {"rising": "auga", "steady": "stabilu", "falling": "mažėja"}, "sep": "vyko prieš karus, ne kontrolinėse krizėse", "no_source": "Viešo šaltinio dar nėra.", "stages": {"A": "Fonas", "B": "Spaudimas", "C": "Prievartinė diplomatija", "D": "Karinis pasirengimas", "E": "Neišvengiama"}, "horizons": {"A": "metai", "B": "mėnesiai–metai", "C": "mėnesiai", "D": "savaitės–mėnesiai", "E": "dienos–savaitės"}, "gates": {"G1": "Rusijos pajėgos įsitraukusios Ukrainoje", "G2": "Rusijos požiūris į NATO vienybę ir JAV įsipareigojimą"}, "steps": {"A1": "Taikinio istorijos ar valstybingumo neigimas", "A2": "„Tėvynainių gynimo“ teiginiai ir teisiniai įrankiai tam", "A3": "Nuolatinis pajėgų plėtimas prie sienos", "B1": "Sabotažas ir hibridinė kampanija", "B2": "Sienos ir oro erdvės zondavimas, ginčai dėl sienos ženklų", "B3": "Migracija kaip ginklas", "B4": "Elektroninė kova (GPS slopinimas ir klastojimas)", "C1": "Oficialūs reikalavimai ar ultimatumas taikiniui ar jo aljansui", "C2": "Teisinio ar humanitarinio pagrindo intervencijai kūrimas", "D1": "Kovinių pajėgų telkimas prie taikinio virš pratybų normų", "D2": "Pratybos, kurios nesibaigia; daliniai lieka", "D3": "Kovinis aprūpinimas perkeltas į priekį (kraujas, lauko ligoninės, kuras)", "D4": "Mobilizacija ar rezervistų šaukimas", "E1": "Užsienio ambasadoms ar piliečiams liepiama išvykti", "E2": "Preteksto kūrimas: netikra vėliava, „evakuacijos“, pripažinimas", "E3": "Destruktyvios kibernetinės atakos prieš valstybės ar kritines sistemas", "E4": "Pajėgos be skiriamųjų ženklų užima objektus"}, "sum_h_C": "Rusija daro spaudimą Baltijos šalims, bet apie pasirengimą karui nepranešta.", "sum_h_D": "Pranešta apie tam tikrą karinį pasirengimą. Anksčiau tai yra vykę ir be karo.", "sum_h_E": "Pranešta apie kai kuriuos požymius, kurie anksčiau pasirodydavo neilgai prieš karus.", "sum_m_C": "Niekas šiame puslapyje šiandien nereikalauja veiksmų. Šis puslapis keičiasi lėtai, per mėnesius. Apie staigius įvykius praneša šio projekto įspėjimai, o ne šis puslapis.", "sum_m_D": "Nėra pagrindo panikai, bet sekite oficialias savo vyriausybės žinias.", "sum_m_E": "Laikykitės oficialių savo vyriausybės nurodymų. Šio projekto įspėjimai praneša, kas vyksta.", "val_yes": "Taip, vyksta", "val_partly": "Iš dalies", "val_none": "Nieko nepranešta", "val_some": "Kai kurie požymiai", "val_rep": "Taip, pranešta", "sum_stale": "Ši santrauka seniai netikrinta ir gali būti klaidinga. Nepasikliaukite ja — sekite oficialias žinias.", "error": "Šiuo metu nepavyko įkelti laiptų. Tai nėra signalas „viskas gerai“ — duomenys tiesiog nepasiekiami."};
+  var L = {"reviewed": "Paskutinį kartą peržiūrėta", "stale": "Neperžiūrėta daugiau nei {d} d. — laikykite tai pasenusiu.", "status": {"present": "Yra", "partial": "Iš dalies", "not_reported": "Viešuose šaltiniuose nepranešta"}, "trend": {"rising": "auga", "steady": "stabilu", "falling": "mažėja"}, "sep": "vyko prieš karus, ne kontrolinėse krizėse", "no_source": "Viešo šaltinio dar nėra.", "stages": {"A": "Fonas", "B": "Spaudimas", "C": "Prievartinė diplomatija", "D": "Karinis pasirengimas", "E": "Neišvengiama"}, "horizons": {"A": "metai", "B": "mėnesiai–metai", "C": "mėnesiai", "D": "savaitės–mėnesiai", "E": "dienos–savaitės"}, "gates": {"G1": "Rusijos pajėgos įsitraukusios Ukrainoje", "G2": "Rusijos požiūris į NATO vienybę ir JAV įsipareigojimą"}, "steps": {"A1": "Taikinio istorijos ar valstybingumo neigimas", "A2": "„Tėvynainių gynimo“ teiginiai ir teisiniai įrankiai tam", "A3": "Nuolatinis pajėgų plėtimas prie sienos", "B1": "Sabotažas ir hibridinė kampanija", "B2": "Sienos ir oro erdvės zondavimas, ginčai dėl sienos ženklų", "B3": "Migracija kaip ginklas", "B4": "Elektroninė kova (GPS slopinimas ir klastojimas)", "C1": "Oficialūs reikalavimai ar ultimatumas taikiniui ar jo aljansui", "C2": "Teisinio ar humanitarinio pagrindo intervencijai kūrimas", "D1": "Kovinių pajėgų telkimas prie taikinio virš pratybų normų", "D2": "Pratybos, kurios nesibaigia; daliniai lieka", "D3": "Kovinis aprūpinimas perkeltas į priekį (kraujas, lauko ligoninės, kuras)", "D4": "Mobilizacija ar rezervistų šaukimas", "E1": "Užsienio ambasadoms ar piliečiams liepiama išvykti", "E2": "Preteksto kūrimas: netikra vėliava, „evakuacijos“, pripažinimas", "E3": "Destruktyvios kibernetinės atakos prieš valstybės ar kritines sistemas", "E4": "Pajėgos be skiriamųjų ženklų užima objektus"}, "sum_h_C": "Rusija daro spaudimą Baltijos šalims, bet apie pasirengimą karui nepranešta.", "sum_h_D": "Pranešta apie tam tikrą karinį pasirengimą. Anksčiau tai yra vykę ir be karo.", "sum_h_E": "Pranešta apie kai kuriuos požymius, kurie anksčiau pasirodydavo neilgai prieš karus.", "sum_m_C": "Niekas šiame puslapyje šiandien nereikalauja veiksmų. Šis puslapis keičiasi lėtai, per mėnesius. Apie staigius įvykius praneša šio projekto įspėjimai, o ne šis puslapis.", "sum_m_D": "Nėra pagrindo panikai, bet sekite oficialias savo vyriausybės žinias.", "sum_m_E": "Laikykitės oficialių savo vyriausybės nurodymų. Šio projekto įspėjimai praneša, kas vyksta.", "val_yes": "Taip, vyksta", "val_partly": "Iš dalies", "val_none": "Nieko nepranešta", "val_some": "Kai kurie požymiai", "val_rep": "Taip, pranešta", "sum_stale": "Ši santrauka seniai netikrinta ir gali būti klaidinga. Nepasikliaukite ja — sekite oficialias žinias.", "error": "Šiuo metu nepavyko įkelti laiptų. Tai nėra signalas „viskas gerai“ — duomenys tiesiog nepasiekiami.", "big_C": "Apie pasirengimą karui nepranešta.", "big_D": "Pranešta apie tam tikrą pasirengimą karui.", "big_E": "Pranešta apie puolimo požymius.", "big_stale": "Seniai netikrinta.", "big_fail": "Nepavyko įkelti.", "act_C": "Nieko naujo daryti nereikia.", "act_D": "Nepanikuokite. Sekite oficialias žinias.", "act_E": "Vykdykite oficialius nurodymus.", "act_stale": "Nepasikliaukite šiuo puslapiu.", "act_fail": "Tai nereiškia, kad viskas gerai."};
   function el(tag, cls, text) {
     var e = document.createElement(tag);
     if (cls) e.className = cls;
@@ -204,7 +221,9 @@
     document.getElementById('ladder-error').hidden = false;
     // The summary must say "could not load" too, never keep "Loading…"
     // or, worse, a calm sentence it never verified.
-    document.getElementById('sum-headline').textContent = L.error;
+    document.getElementById('sum-big').textContent = L.big_fail;
+    var a = document.getElementById('sum-act');
+    a.textContent = L.act_fail; a.hidden = false;
   }
   // The plain-language summary for readers who will not read the ladder
   // (the owner, 2026-12-10: "for grandparents"). It is DERIVED from the
@@ -225,7 +244,14 @@
   function renderSummary(d) {
     var words = band(d, ['A', 'B', 'C']), prep = band(d, ['D']), near = band(d, ['E']);
     var key = near !== 'none' ? 'E' : (prep !== 'none' ? 'D' : 'C');
-    document.getElementById('sum-headline').textContent = L['sum_h_' + key];
+    var h = document.getElementById('sum-headline');
+    h.textContent = L['sum_h_' + key]; h.hidden = false;
+    // Stale wins over every band: the big line must never state a
+    // reading the owner has not checked within stale_after_days.
+    var bk = d.stale ? 'stale' : key;
+    document.getElementById('sum-big').textContent = L['big_' + bk];
+    var a = document.getElementById('sum-act');
+    a.textContent = L['act_' + bk]; a.hidden = false;
     var m = document.getElementById('sum-meaning');
     // A stale summary must not tell anyone what is true "today": the
     // calm "nothing calls for action today" wording is replaced, not

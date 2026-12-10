@@ -36,6 +36,18 @@ T = {
 "en": {
   "title": "The road to war — Baltic Signal Monitor",
   "sum_label": "In short",
+  "big_C": "No war preparation reported.",
+  "big_D": "Some war preparation reported.",
+  "big_E": "Signs of an attack reported.",
+  "big_stale": "Not checked recently.",
+  "big_fail": "Could not load.",
+  "act_C": "Nothing new to do.",
+  "act_D": "Don't panic. Watch official news.",
+  "act_E": "Follow official advice.",
+  "act_stale": "Do not rely on this page.",
+  "act_fail": "This does not mean all is well.",
+  "emerg": "Emergency: call 112",
+  "test_tag": "Test version — may be wrong.",
   "sum_h_C": "Russia is putting pressure on the Baltic states, but no preparation for war has been reported.",
   "sum_h_D": "Some military preparation has been reported. In the past this has also happened without a war.",
   "sum_h_E": "Some signs that came shortly before past wars have been reported.",
@@ -111,6 +123,18 @@ T = {
 "lv": {
   "title": "Ceļš uz karu — Baltic Signal Monitor",
   "sum_label": "Īsumā",
+  "big_C": "Par gatavošanos karam nav ziņu.",
+  "big_D": "Ziņots par zināmu gatavošanos karam.",
+  "big_E": "Ziņots par uzbrukuma pazīmēm.",
+  "big_stale": "Sen nav pārbaudīts.",
+  "big_fail": "Neizdevās ielādēt.",
+  "act_C": "Nekas jauns nav jādara.",
+  "act_D": "Nekrīti panikā. Seko oficiālajām ziņām.",
+  "act_E": "Ievēro oficiālos norādījumus.",
+  "act_stale": "Nepaļaujies uz šo lapu.",
+  "act_fail": "Tas nenozīmē, ka viss ir kārtībā.",
+  "emerg": "Ārkārtas gadījumā: 112",
+  "test_tag": "Testa versija — var kļūdīties.",
   "sum_h_C": "Krievija izdara spiedienu uz Baltijas valstīm, bet par gatavošanos karam nav ziņots.",
   "sum_h_D": "Ir ziņots par zināmu militāro gatavošanos. Agrāk tā ir notikusi arī bez kara.",
   "sum_h_E": "Ir ziņots par dažām pazīmēm, kas agrāk parādījās neilgi pirms kariem.",
@@ -186,6 +210,18 @@ T = {
 "lt": {
   "title": "Kelias į karą — Baltic Signal Monitor",
   "sum_label": "Trumpai",
+  "big_C": "Apie pasirengimą karui nepranešta.",
+  "big_D": "Pranešta apie tam tikrą pasirengimą karui.",
+  "big_E": "Pranešta apie puolimo požymius.",
+  "big_stale": "Seniai netikrinta.",
+  "big_fail": "Nepavyko įkelti.",
+  "act_C": "Nieko naujo daryti nereikia.",
+  "act_D": "Nepanikuokite. Sekite oficialias žinias.",
+  "act_E": "Vykdykite oficialius nurodymus.",
+  "act_stale": "Nepasikliaukite šiuo puslapiu.",
+  "act_fail": "Tai nereiškia, kad viskas gerai.",
+  "emerg": "Nelaimės atveju: 112",
+  "test_tag": "Bandomoji versija — gali klysti.",
   "sum_h_C": "Rusija daro spaudimą Baltijos šalims, bet apie pasirengimą karui nepranešta.",
   "sum_h_D": "Pranešta apie tam tikrą karinį pasirengimą. Anksčiau tai yra vykę ir be karo.",
   "sum_h_E": "Pranešta apie kai kuriuos požymius, kurie anksčiau pasirodydavo neilgai prieš karus.",
@@ -261,6 +297,18 @@ T = {
 "et": {
   "title": "Tee sõjani — Baltic Signal Monitor",
   "sum_label": "Lühidalt",
+  "big_C": "Sõjaks valmistumisest pole teateid.",
+  "big_D": "Teatatud on mõningasest sõjaks valmistumisest.",
+  "big_E": "Teatatud on rünnaku märkidest.",
+  "big_stale": "Ammu kontrollimata.",
+  "big_fail": "Laadimine ebaõnnestus.",
+  "act_C": "Midagi uut pole vaja teha.",
+  "act_D": "Ära paanitse. Jälgi ametlikke uudiseid.",
+  "act_E": "Järgi ametlikke juhiseid.",
+  "act_stale": "Ära looda sellele lehele.",
+  "act_fail": "See ei tähenda, et kõik on korras.",
+  "emerg": "Hädaolukorras: 112",
+  "test_tag": "Testversioon — võib eksida.",
   "sum_h_C": "Venemaa avaldab Balti riikidele survet, kuid sõjaks valmistumisest pole teatatud.",
   "sum_h_D": "On teatatud mõningasest sõjalisest ettevalmistusest. Varem on seda juhtunud ka ilma sõjata.",
   "sum_h_E": "On teatatud mõnest tunnusest, mis varem ilmnesid vahetult enne sõdu.",
@@ -336,6 +384,18 @@ T = {
 "ru": {
   "title": "Путь к войне — Baltic Signal Monitor",
   "sum_label": "Коротко",
+  "big_C": "О подготовке к войне не сообщалось.",
+  "big_D": "Сообщалось о некоторой подготовке к войне.",
+  "big_E": "Сообщалось о признаках нападения.",
+  "big_stale": "Давно не проверялось.",
+  "big_fail": "Не удалось загрузить.",
+  "act_C": "Ничего нового делать не нужно.",
+  "act_D": "Без паники. Следите за официальными новостями.",
+  "act_E": "Выполняйте официальные указания.",
+  "act_stale": "Не полагайтесь на эту страницу.",
+  "act_fail": "Это не значит, что всё в порядке.",
+  "emerg": "В экстренной ситуации: 112",
+  "test_tag": "Тестовая версия — может ошибаться.",
   "sum_h_C": "Россия оказывает давление на страны Балтии, но о подготовке к войне не сообщалось.",
   "sum_h_D": "Сообщалось о некоторой военной подготовке. В прошлом такое бывало и без войны.",
   "sum_h_E": "Сообщалось о некоторых признаках, которые в прошлом появлялись незадолго до войн.",
@@ -499,6 +559,12 @@ PAGE = """<!DOCTYPE html>
   .gate, .assess {{ background: var(--card); border: 1px solid var(--border); border-radius: 4px; padding: 12px 14px; margin: 8px 0; }}
   .gate .name, .assess .name {{ color: var(--ink-text); font-weight: 600; }}
   .error {{ border: 1px solid var(--amber); background: var(--amber-bg); color: var(--ink-text); border-radius: 4px; padding: 14px 18px; }}
+  .glance {{ border: 2px solid var(--border); background: var(--card); border-radius: 8px; padding: 22px 22px 18px; margin: 20px 0 16px; }}
+  .glance p {{ max-width: none; }}
+  .glance .big {{ color: var(--ink-text); font-size: 30px; line-height: 1.25; font-weight: 700; margin: 0 0 12px; }}
+  .glance .act {{ color: var(--ink-text); font-size: 23px; line-height: 1.35; font-weight: 600; margin: 0 0 16px; }}
+  .glance .emerg {{ color: var(--ink-text); font-size: 23px; font-weight: 700; margin: 0 0 14px; }}
+  .glance .tag {{ color: var(--amber); font-size: 17px; margin: 0; }}
   .summary {{ border: 1px solid var(--border); background: var(--card); border-radius: 6px; padding: 20px 22px; margin: 20px 0 8px; }}
   .summary .label {{ font-size: var(--fs-sm); letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-dim); margin: 0 0 8px; }}
   .summary .headline {{ color: var(--ink-text); font-size: 21px; line-height: 1.4; font-weight: 600; margin: 0 0 14px; max-width: none; }}
@@ -530,11 +596,23 @@ PAGE = """<!DOCTYPE html>
 <main class="wrap">
   <p class="eyebrow">{eyebrow}</p>
   <h1>{h1}</h1>
+  <!-- The glance box comes FIRST and holds almost nothing (the owner,
+       2026-12-10: seniors read only the big text, and less than a child
+       does). One answer, one thing to do, 112, and a one-line test tag so
+       the "under testing" warning is still seen by someone who reads
+       nothing else. The full testing text and everything else follow. -->
+  <div class="glance" id="summary" aria-live="polite">
+    <p class="big" id="sum-big">{loading}</p>
+    <p class="act" id="sum-act" hidden></p>
+    <p class="emerg">{emerg}</p>
+    <p class="tag">{test_tag}</p>
+  </div>
+
   <div class="testing" id="testing-banner"><p>{testing}</p></div>
 
-  <div class="summary" id="summary" aria-live="polite">
-    <p class="label">{sum_label}</p>
-    <p class="headline" id="sum-headline">{loading}</p>
+  <h2>{details_h}</h2>
+  <div class="summary" id="summary-more">
+    <p class="headline" id="sum-headline" hidden></p>
     <div class="rows" id="sum-rows" hidden>
       <div class="row"><span class="k">{row1}</span><span class="v" id="sum-r1"></span></div>
       <div class="row"><span class="k">{row2}</span><span class="v" id="sum-r2"></span></div>
@@ -544,7 +622,6 @@ PAGE = """<!DOCTYPE html>
     <p class="safety">{safety}</p>
   </div>
 
-  <h2>{details_h}</h2>
   <p class="lede">{lede}</p>
 
   <h2>{read_h}</h2>
@@ -620,7 +697,9 @@ PAGE = """<!DOCTYPE html>
     document.getElementById('ladder-error').hidden = false;
     // The summary must say "could not load" too, never keep "Loading…"
     // or, worse, a calm sentence it never verified.
-    document.getElementById('sum-headline').textContent = L.error;
+    document.getElementById('sum-big').textContent = L.big_fail;
+    var a = document.getElementById('sum-act');
+    a.textContent = L.act_fail; a.hidden = false;
   }}
   // The plain-language summary for readers who will not read the ladder
   // (the owner, 2026-12-10: "for grandparents"). It is DERIVED from the
@@ -641,7 +720,14 @@ PAGE = """<!DOCTYPE html>
   function renderSummary(d) {{
     var words = band(d, ['A', 'B', 'C']), prep = band(d, ['D']), near = band(d, ['E']);
     var key = near !== 'none' ? 'E' : (prep !== 'none' ? 'D' : 'C');
-    document.getElementById('sum-headline').textContent = L['sum_h_' + key];
+    var h = document.getElementById('sum-headline');
+    h.textContent = L['sum_h_' + key]; h.hidden = false;
+    // Stale wins over every band: the big line must never state a
+    // reading the owner has not checked within stale_after_days.
+    var bk = d.stale ? 'stale' : key;
+    document.getElementById('sum-big').textContent = L['big_' + bk];
+    var a = document.getElementById('sum-act');
+    a.textContent = L['act_' + bk]; a.hidden = false;
     var m = document.getElementById('sum-meaning');
     // A stale summary must not tell anyone what is true "today": the
     // calm "nothing calls for action today" wording is replaced, not
@@ -741,7 +827,9 @@ def build(lang):
                              "no_source", "stages", "horizons", "gates", "steps",
                              "sum_h_C", "sum_h_D", "sum_h_E", "sum_m_C", "sum_m_D",
                              "sum_m_E", "val_yes", "val_partly", "val_none",
-                             "val_some", "val_rep", "sum_stale", "error")}
+                             "val_some", "val_rep", "sum_stale", "error",
+                             "big_C", "big_D", "big_E", "big_stale", "big_fail",
+                             "act_C", "act_D", "act_E", "act_stale", "act_fail")}
     # </script> can never appear inside a JSON string we wrote, but escape
     # "<" anyway so no future label can close the script block.
     js_text = json.dumps(js, ensure_ascii=False).replace("<", "\\u003c")
