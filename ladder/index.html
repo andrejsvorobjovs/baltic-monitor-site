@@ -86,6 +86,11 @@
   .glance { border: 2px solid var(--border); background: var(--card); border-radius: 8px; padding: 22px 22px 18px; margin: 20px 0 16px; }
   .glance p { max-width: none; }
   .glance .big { color: var(--ink-text); font-size: 30px; line-height: 1.25; font-weight: 700; margin: 0 0 12px; }
+  .glance .warnsteps { border-top: 1px solid var(--border); padding: 12px 0 4px; margin: 0; }
+  .glance .warnsteps .w { font-size: 22px; line-height: 1.3; color: var(--ink-text); margin: 0 0 4px; }
+  .glance .warnsteps .n { font-weight: 700; white-space: nowrap; }
+  .glance .warnsteps .n.on { color: var(--amber); }
+  .glance .warnsteps .note { font-size: 16px; color: var(--ink-dim); margin: 0 0 8px; }
   .glance .rows { margin: 0 0 16px; }
   .glance .row { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 12px; flex-wrap: wrap; padding: 10px 0; border-top: 1px solid var(--border); font-size: 20px; line-height: 1.3; }
   .glance .row .k { color: var(--ink-text); }
@@ -131,6 +136,14 @@
        nothing else. The full testing text and everything else follow. -->
   <div class="glance" id="summary" aria-live="polite">
     <p class="big" id="sum-big">Loading…</p>
+    <!-- What to do sits right under the answer: in long languages (RU)
+         the whole box no longer fits one phone screen, and these two
+         lines are the ones a senior must see without scrolling. -->
+    <p class="act" id="sum-act" hidden></p>
+    <div class="warnsteps" id="sum-warn" hidden>
+      <p class="w"><span class="k">War-warning steps seen:</span> <span class="n" id="sum-warn-n"></span></p>
+      <p class="note">Steps that, in past cases, appeared only before a real war. Not a chance of war.</p>
+    </div>
     <!-- The three points (the owner, 2026-12-10: "I liked the compact 3
          point ladder ... 3 main points in the big box"). They are the
          same statuses as the steps below, grouped A–C / D / E. -->
@@ -139,7 +152,6 @@
       <div class="row"><span class="k">Army getting ready for war</span><span class="v" id="sum-r2"></span></div>
       <div class="row"><span class="k">Signs that an attack is close</span><span class="v" id="sum-r3"></span></div>
     </div>
-    <p class="act" id="sum-act" hidden></p>
     <!-- No "call 112" here (the owner, 2026-12-10). Read top to bottom,
          "Nothing new to do. Emergency: call 112" looks like a sequence of
          instructions, and a literal reader may phone 112 because a website
@@ -161,7 +173,7 @@
 
   <h2>How to read it</h2>
   <ul class="read">
-    <li><strong>It is not a forecast and not a probability.</strong> Russia has never attacked a NATO state, so there is nothing to calibrate a number against. That is why there is no score, count or percentage here.</li>
+    <li><strong>It is not a forecast and not a probability.</strong> Russia has never attacked a NATO state, so there is nothing to calibrate a number against. That is why there is no score or percentage here. The one count, “war-warning steps seen”, only counts which of the six steps marked ◆ have happened; it is not a chance of war.</li>
     <li><strong>Most steps also happened in crises that did not become war</strong> (the spring-2021 buildup around Ukraine, Zapad exercises, the 2021 Belarus border crisis, the Narva buoys, the 2025 MiG-31 incursion). Those steps describe the climate. Only steps marked <span class="sep-mark">◆</span> came before the wars and not in those crises.</li>
     <li><strong>"Not reported" is not "not happening".</strong> Military preparation is seen by intelligence services first and by the public later or never.</li>
     <li><strong>It never changes on its own.</strong> A step changes only when a source is added and reviewed. Headlines alone do not move it.</li>
@@ -204,7 +216,7 @@
 </footer>
 <script>
 (function () {
-  var L = {"reviewed": "Last reviewed", "stale": "Not reviewed for more than {d} days — treat it as out of date.", "status": {"present": "Present", "partial": "Partly", "not_reported": "Not reported in public sources"}, "trend": {"rising": "rising", "steady": "steady", "falling": "falling"}, "sep": "came before wars, not in the control crises", "no_source": "No public source yet.", "stages": {"A": "Background", "B": "Pressure", "C": "Coercive diplomacy", "D": "Military preparation", "E": "Imminent"}, "horizons": {"A": "years", "B": "months to years", "C": "months", "D": "weeks to months", "E": "days to weeks"}, "gates": {"G1": "Russian forces committed in Ukraine", "G2": "Russia's view of NATO unity and US commitment"}, "steps": {"A1": "Denial of the target's history or statehood", "A2": "\"Compatriot protection\" claims and the legal tools for it", "A3": "Permanent force build-out near the border", "B1": "Sabotage and hybrid campaign", "B2": "Border and airspace probes, border-marker disputes", "B3": "Weaponised migration", "B4": "Electronic warfare (GPS jamming and spoofing)", "C1": "Formal demands or ultimatum aimed at the target or its alliance", "C2": "Building a legal or humanitarian case for intervention", "D1": "Combat forces concentrated near the target beyond exercise norms", "D2": "An exercise that does not end; units stay", "D3": "Combat sustainment moved forward (blood, field hospitals, fuel)", "D4": "Mobilisation or reserve call-up", "E1": "Foreign embassies or citizens told to leave", "E2": "Pretext building: false flags, \"evacuations\", recognition", "E3": "Destructive cyberattacks on state or critical systems", "E4": "Forces without insignia seize objects"}, "sum_h_C": "Russia is putting pressure on the Baltic states, but no preparation for war has been reported.", "sum_h_D": "Some military preparation has been reported. In the past this has also happened without a war.", "sum_h_E": "Some signs that came shortly before past wars have been reported.", "sum_m_C": "Nothing on this page calls for action today. This page changes slowly, over months. Sudden events are reported by this project's alerts, not here.", "sum_m_D": "No reason to panic, but keep an eye on official news from your government.", "sum_m_E": "Follow official advice from your government. This project's alerts report what is happening.", "val_yes": "Yes, ongoing", "val_partly": "Partly", "val_none": "Nothing reported", "val_some": "Some signs", "val_rep": "Yes, reported", "sum_stale": "This summary has not been checked for a long time and may be wrong. Do not rely on it — follow official news.", "error": "Could not load the ladder right now. This is not an all-clear — the data is simply unavailable.", "big_C": "No war preparation reported.", "big_D": "Some war preparation reported.", "big_E": "Signs of an attack reported.", "big_stale": "Not checked recently.", "big_fail": "Could not load.", "act_C": "Nothing new to do.", "act_D": "Don't panic. Watch official news.", "act_E": "Follow official advice.", "act_stale": "Do not rely on this page.", "act_fail": "This does not mean all is well."};
+  var L = {"reviewed": "Last reviewed", "stale": "Not reviewed for more than {d} days — treat it as out of date.", "status": {"present": "Present", "partial": "Partly", "not_reported": "Not reported in public sources"}, "trend": {"rising": "rising", "steady": "steady", "falling": "falling"}, "sep": "came before wars, not in the control crises", "no_source": "No public source yet.", "stages": {"A": "Background", "B": "Pressure", "C": "Coercive diplomacy", "D": "Military preparation", "E": "Imminent"}, "horizons": {"A": "years", "B": "months to years", "C": "months", "D": "weeks to months", "E": "days to weeks"}, "gates": {"G1": "Russian forces committed in Ukraine", "G2": "Russia's view of NATO unity and US commitment"}, "steps": {"A1": "Denial of the target's history or statehood", "A2": "\"Compatriot protection\" claims and the legal tools for it", "A3": "Permanent force build-out near the border", "B1": "Sabotage and hybrid campaign", "B2": "Border and airspace probes, border-marker disputes", "B3": "Weaponised migration", "B4": "Electronic warfare (GPS jamming and spoofing)", "C1": "Formal demands or ultimatum aimed at the target or its alliance", "C2": "Building a legal or humanitarian case for intervention", "D1": "Combat forces concentrated near the target beyond exercise norms", "D2": "An exercise that does not end; units stay", "D3": "Combat sustainment moved forward (blood, field hospitals, fuel)", "D4": "Mobilisation or reserve call-up", "E1": "Foreign embassies or citizens told to leave", "E2": "Pretext building: false flags, \"evacuations\", recognition", "E3": "Destructive cyberattacks on state or critical systems", "E4": "Forces without insignia seize objects"}, "sum_h_C": "Russia is putting pressure on the Baltic states, but no preparation for war has been reported.", "sum_h_D": "Some military preparation has been reported. In the past this has also happened without a war.", "sum_h_E": "Some signs that came shortly before past wars have been reported.", "sum_m_C": "Nothing on this page calls for action today. This page changes slowly, over months. Sudden events are reported by this project's alerts, not here.", "sum_m_D": "No reason to panic, but keep an eye on official news from your government.", "sum_m_E": "Follow official advice from your government. This project's alerts report what is happening.", "val_yes": "Yes, ongoing", "val_partly": "Partly", "val_none": "Nothing reported", "val_some": "Some signs", "val_rep": "Yes, reported", "sum_stale": "This summary has not been checked for a long time and may be wrong. Do not rely on it — follow official news.", "error": "Could not load the ladder right now. This is not an all-clear — the data is simply unavailable.", "big_C": "No war preparation reported.", "big_D": "Some war preparation reported.", "big_E": "Signs of an attack reported.", "big_stale": "Not checked recently.", "big_fail": "Could not load.", "act_C": "Nothing new to do.", "act_D": "Don't panic. Watch official news.", "act_E": "Follow official advice.", "act_stale": "Do not rely on this page.", "act_fail": "This does not mean all is well.", "warn_of": "{n} of {t}", "warn_partly": "{p} partly"};
   function el(tag, cls, text) {
     var e = document.createElement(tag);
     if (cls) e.className = cls;
@@ -260,6 +272,24 @@
     // Stale wins over every band: the big line must never state a
     // reading the owner has not checked within stale_after_days.
     var bk = d.stale ? 'stale' : key;
+    // The one allowed count: the steps flagged `separates` (D2, D3,
+    // E1-E4 today). The total is read from the data, never hardcoded, so
+    // the line stays true if the owner reclassifies a step. Partial marks
+    // are shown separately rather than rounded up or dropped.
+    var sepN = 0, sepP = 0, sepT = 0;
+    d.stages.forEach(function (st) { (st.steps || []).forEach(function (sp) {
+      if (!sp.separates) return;
+      sepT++;
+      if (sp.status === 'present') sepN++; else if (sp.status === 'partial') sepP++;
+    }); });
+    if (sepT > 0) {
+      var wn = document.getElementById('sum-warn-n');
+      var txt = L.warn_of.replace('{n}', sepN).replace('{t}', sepT);
+      if (sepP) txt += ' (' + L.warn_partly.replace('{p}', sepP) + ')';
+      wn.textContent = txt;
+      if (sepN || sepP) wn.className = 'n on';
+      document.getElementById('sum-warn').hidden = false;
+    }
     document.getElementById('sum-big').textContent = L['big_' + bk];
     var a = document.getElementById('sum-act');
     a.textContent = L['act_' + bk]; a.hidden = false;
