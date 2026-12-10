@@ -210,8 +210,8 @@ PAIRS = [
 ("Vai tas paliks bezmaksas?", "Останется ли это бесплатным?"),
 ("finansējuma lapā", "на странице финансирования"),
 ("Vai šī ir oficiāla brīdināšanas sistēma?", "Это официальная система оповещения?"),
-("Nē. Ja uztraucaties par reālu ārkārtas situāciju, vienmēr vispirms pārbaudiet savas valsts oficiālos kanālus: Igaunija — kriis.ee · Latvija — vugd.gov.lv · Lietuva — lrv.lt.",
- "Нет. Если вы обеспокоены реальной чрезвычайной ситуацией, всегда сначала проверяйте официальные каналы своей страны: Эстония — kriis.ee · Латвия — vugd.gov.lv · Литва — lrv.lt."),
+("Nē. Ja uztraucaties par reālu ārkārtas situāciju, vienmēr vispirms pārbaudiet savas valsts oficiālos kanālus: Igaunija — kriis.ee · Latvija — vugd.gov.lv · Lietuva — lt72.lt.",
+ "Нет. Если вы обеспокоены реальной чрезвычайной ситуацией, всегда сначала проверяйте официальные каналы своей страны: Эстония — kriis.ee · Латвия — vugd.gov.lv · Литва — lt72.lt."),
 # --- other ways to follow ---------------------------------------------------
 ("Citi veidi, kā sekot līdzi", "Другие способы следить"),
 ("RSS plūsma", "RSS-лента"),
