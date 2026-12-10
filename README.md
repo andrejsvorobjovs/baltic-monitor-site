@@ -100,3 +100,22 @@ within 10 minutes of a deploy can also show the old page. Fix: a "Ladder
 (test)" item in the top menu next to Map, in all five languages (RU via a
 new ru_index pair, 230/230). Checked at 390px (EN, LT) and 1280px (LV): no
 horizontal scroll; LT wraps to a second menu line.
+
+**2026-12-10 — `/ladder/`: a plain-language "In short" box.** The owner:
+the page was written for analysts, and the project is meant for everyone,
+grandparents included. Added a large-type box at the top (under the
+testing banner) in all five languages, built from the same statuses as
+the detailed ladder, with no extra data and no numbers. It gives one
+sentence, three yes/no rows (pressure and hostile words = stages A–C;
+army getting ready for war = D; signs an attack is close = E), what it
+means, and "not an emergency service, call 112" with the three official
+warning sites. Three wordings, chosen by the highest stage with any mark:
+C "nothing here calls for action today", D "no reason to panic, keep an
+eye on official news", E "follow official advice". Stale data replaces
+the "today" sentence with "not checked for a long time, do not rely on
+it" instead of adding a footnote after it, because a calm claim about
+today should not sit on 45-day-old data. Failure shows "could not load,
+not an all-clear". Tested in Chromium at 390px: today, D2 present, E1
+partial, stale (all five languages) and a 500 error; no page errors, no
+horizontal scroll. **The ET, LV, LT and RU summary text is Claude's and
+needs a native speaker's review, like the rest of the page.**

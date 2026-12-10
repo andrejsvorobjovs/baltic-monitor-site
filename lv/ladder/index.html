@@ -83,6 +83,17 @@
   .gate, .assess { background: var(--card); border: 1px solid var(--border); border-radius: 4px; padding: 12px 14px; margin: 8px 0; }
   .gate .name, .assess .name { color: var(--ink-text); font-weight: 600; }
   .error { border: 1px solid var(--amber); background: var(--amber-bg); color: var(--ink-text); border-radius: 4px; padding: 14px 18px; }
+  .summary { border: 1px solid var(--border); background: var(--card); border-radius: 6px; padding: 20px 22px; margin: 20px 0 8px; }
+  .summary .label { font-size: var(--fs-sm); letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-dim); margin: 0 0 8px; }
+  .summary .headline { color: var(--ink-text); font-size: 21px; line-height: 1.4; font-weight: 600; margin: 0 0 14px; max-width: none; }
+  .summary .rows { margin: 0 0 14px; }
+  .summary .row { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 0; border-top: 1px solid var(--border); font-size: 17px; }
+  .summary .row .k { color: var(--ink-text); }
+  .summary .row .v { font-weight: 700; color: var(--ink-text); }
+  .summary .row .v.on { color: var(--amber); }
+  .summary .meaning { color: var(--ink-text); font-size: 17px; margin: 0 0 12px; max-width: none; }
+  .summary .safety { font-size: var(--fs-base); margin: 0; max-width: none; }
+  .summary .stale { font-size: var(--fs-base); }
   .back { display: inline-block; margin-top: 24px; }
   footer { padding: 32px 0 64px; border-top: 1px solid var(--border); margin-top: 24px; }
   footer p { font-size: var(--fs-md); }
@@ -104,6 +115,20 @@
   <p class="eyebrow">Eskalācijas kāpnes · testēšanā un izstrādē</p>
   <h1>Ceļš uz karu: kuri soļi ir sperti</h1>
   <div class="testing" id="testing-banner"><p><strong>Testēšanā un izstrādē.</strong> Šī sadaļa ir jauna un eksperimentāla. Tā var būt nepilnīga vai kļūdaina, tās formulējumi un uzbūve var mainīties bez brīdinājuma, un tā vēl nav pārbaudīta mēnešiem ilgā reālā lietošanā. Nepieņem lēmumus, balstoties tikai uz to.</p></div>
+
+  <div class="summary" id="summary" aria-live="polite">
+    <p class="label">Īsumā</p>
+    <p class="headline" id="sum-headline">Ielādē…</p>
+    <div class="rows" id="sum-rows" hidden>
+      <div class="row"><span class="k">Spiediens un naidīgi vārdi</span><span class="v" id="sum-r1"></span></div>
+      <div class="row"><span class="k">Armija gatavojas karam</span><span class="v" id="sum-r2"></span></div>
+      <div class="row"><span class="k">Pazīmes, ka uzbrukums ir tuvu</span><span class="v" id="sum-r3"></span></div>
+    </div>
+    <p class="meaning" id="sum-meaning" hidden></p>
+    <p class="safety">Šis nav ārkārtas dienests. <strong>Ārkārtas gadījumā zvani 112.</strong> Oficiālie brīdinājumi: Igaunija <a href="https://www.kriis.ee/en" target="_blank" rel="noopener">kriis.ee</a>, Latvija <a href="https://www.vugd.gov.lv" target="_blank" rel="noopener">vugd.gov.lv</a>, Lietuva <a href="https://lt72.lt" target="_blank" rel="noopener">lt72.lt</a>.</p>
+  </div>
+
+  <h2>Sīkāk</h2>
   <p class="lede">Kari nesākas no zila gaisa. Pirms Krievijas pēdējiem trim kariem — Gruzija 2008, Krima 2014, Ukraina 2022 — vispirms notika atpazīstama soļu virkne. Šī lapa vienreiz, noteiktā secībā uzskaita šos soļus un parāda, kuri no tiem ir sperti pret Igauniju, Latviju un Lietuvu, ar avotu katram.</p>
 
   <h2>Kā to lasīt</h2>
@@ -151,7 +176,7 @@
 </footer>
 <script>
 (function () {
-  var L = {"reviewed": "Pēdējo reizi pārskatīts", "stale": "Nav pārskatīts vairāk nekā {d} dienas — uzskati to par novecojušu.", "status": {"present": "Ir", "partial": "Daļēji", "not_reported": "Publiskos avotos nav ziņots"}, "trend": {"rising": "pieaug", "steady": "stabils", "falling": "mazinās"}, "sep": "notika pirms kariem, ne kontroles krīzēs", "no_source": "Publiska avota vēl nav.", "stages": {"A": "Fons", "B": "Spiediens", "C": "Piespiedu diplomātija", "D": "Militārā gatavošanās", "E": "Tūlītējs"}, "horizons": {"A": "gadi", "B": "mēneši līdz gadi", "C": "mēneši", "D": "nedēļas līdz mēneši", "E": "dienas līdz nedēļas"}, "gates": {"G1": "Krievijas spēki iesaistīti Ukrainā", "G2": "Krievijas priekšstats par NATO vienotību un ASV apņēmību"}, "steps": {"A1": "Mērķa valsts vēstures vai valstiskuma noliegšana", "A2": "„Tautiešu aizsardzības“ apgalvojumi un juridiskie instrumenti tai", "A3": "Pastāvīga spēku izvēršana pie robežas", "B1": "Sabotāža un hibrīdkampaņa", "B2": "Robežas un gaisa telpas pārbaudes, strīdi par robežzīmēm", "B3": "Migrācija kā ierocis", "B4": "Elektroniskā karadarbība (GPS traucēšana un viltošana)", "C1": "Formālas prasības vai ultimāts mērķa valstij vai tās aliansei", "C2": "Juridiska vai humanitāra pamatojuma veidošana iejaukšanās nolūkā", "D1": "Kaujas spēku koncentrācija pie mērķa virs mācību normām", "D2": "Mācības, kas nebeidzas; vienības paliek", "D3": "Kaujas nodrošinājums pārvietots uz priekšu (asinis, lauka hospitāļi, degviela)", "D4": "Mobilizācija vai rezervistu iesaukšana", "E1": "Ārvalstu vēstniecībām vai pilsoņiem liek izbraukt", "E2": "Iegansta radīšana: viltus karogs, „evakuācijas“, atzīšana", "E3": "Destruktīvi kiberuzbrukumi valsts vai kritiskajām sistēmām", "E4": "Spēki bez atšķirības zīmēm ieņem objektus"}};
+  var L = {"reviewed": "Pēdējo reizi pārskatīts", "stale": "Nav pārskatīts vairāk nekā {d} dienas — uzskati to par novecojušu.", "status": {"present": "Ir", "partial": "Daļēji", "not_reported": "Publiskos avotos nav ziņots"}, "trend": {"rising": "pieaug", "steady": "stabils", "falling": "mazinās"}, "sep": "notika pirms kariem, ne kontroles krīzēs", "no_source": "Publiska avota vēl nav.", "stages": {"A": "Fons", "B": "Spiediens", "C": "Piespiedu diplomātija", "D": "Militārā gatavošanās", "E": "Tūlītējs"}, "horizons": {"A": "gadi", "B": "mēneši līdz gadi", "C": "mēneši", "D": "nedēļas līdz mēneši", "E": "dienas līdz nedēļas"}, "gates": {"G1": "Krievijas spēki iesaistīti Ukrainā", "G2": "Krievijas priekšstats par NATO vienotību un ASV apņēmību"}, "steps": {"A1": "Mērķa valsts vēstures vai valstiskuma noliegšana", "A2": "„Tautiešu aizsardzības“ apgalvojumi un juridiskie instrumenti tai", "A3": "Pastāvīga spēku izvēršana pie robežas", "B1": "Sabotāža un hibrīdkampaņa", "B2": "Robežas un gaisa telpas pārbaudes, strīdi par robežzīmēm", "B3": "Migrācija kā ierocis", "B4": "Elektroniskā karadarbība (GPS traucēšana un viltošana)", "C1": "Formālas prasības vai ultimāts mērķa valstij vai tās aliansei", "C2": "Juridiska vai humanitāra pamatojuma veidošana iejaukšanās nolūkā", "D1": "Kaujas spēku koncentrācija pie mērķa virs mācību normām", "D2": "Mācības, kas nebeidzas; vienības paliek", "D3": "Kaujas nodrošinājums pārvietots uz priekšu (asinis, lauka hospitāļi, degviela)", "D4": "Mobilizācija vai rezervistu iesaukšana", "E1": "Ārvalstu vēstniecībām vai pilsoņiem liek izbraukt", "E2": "Iegansta radīšana: viltus karogs, „evakuācijas“, atzīšana", "E3": "Destruktīvi kiberuzbrukumi valsts vai kritiskajām sistēmām", "E4": "Spēki bez atšķirības zīmēm ieņem objektus"}, "sum_h_C": "Krievija izdara spiedienu uz Baltijas valstīm, bet par gatavošanos karam nav ziņots.", "sum_h_D": "Ir ziņots par zināmu militāro gatavošanos. Agrāk tā ir notikusi arī bez kara.", "sum_h_E": "Ir ziņots par dažām pazīmēm, kas agrāk parādījās neilgi pirms kariem.", "sum_m_C": "Nekas šajā lapā šodien neprasa rīcību. Šī lapa mainās lēni, mēnešu laikā. Par pēkšņiem notikumiem ziņo šī projekta brīdinājumi, nevis šī lapa.", "sum_m_D": "Nav iemesla panikai, bet seko līdzi savas valdības oficiālajām ziņām.", "sum_m_E": "Ievēro savas valdības oficiālos norādījumus. Šī projekta brīdinājumi ziņo par notiekošo.", "val_yes": "Jā, notiek", "val_partly": "Daļēji", "val_none": "Nekas nav ziņots", "val_some": "Dažas pazīmes", "val_rep": "Jā, ziņots", "sum_stale": "Šis kopsavilkums sen nav pārbaudīts un var būt nepareizs. Nepaļaujies uz to — seko oficiālajām ziņām.", "error": "Kāpnes pašlaik neizdevās ielādēt. Tas nav „viss kārtībā“ signāls — dati vienkārši nav pieejami."};
   function el(tag, cls, text) {
     var e = document.createElement(tag);
     if (cls) e.className = cls;
@@ -177,9 +202,50 @@
   function fail() {
     document.getElementById('ladder-meta').hidden = true;
     document.getElementById('ladder-error').hidden = false;
+    // The summary must say "could not load" too, never keep "Loading…"
+    // or, worse, a calm sentence it never verified.
+    document.getElementById('sum-headline').textContent = L.error;
+  }
+  // The plain-language summary for readers who will not read the ladder
+  // (the owner, 2026-12-10: "for grandparents"). It is DERIVED from the
+  // same statuses shown below, never written by hand, so it cannot say
+  // something calmer or louder than the steps themselves. Three bands,
+  // no number: words and pressure (A-C), preparation (D), imminent (E).
+  function band(d, ids) {
+    var present = false, partial = false;
+    d.stages.forEach(function (st) {
+      if (ids.indexOf(st.id) < 0) return;
+      (st.steps || []).forEach(function (sp) {
+        if (sp.status === 'present') present = true;
+        else if (sp.status === 'partial') partial = true;
+      });
+    });
+    return present ? 'present' : (partial ? 'partial' : 'none');
+  }
+  function renderSummary(d) {
+    var words = band(d, ['A', 'B', 'C']), prep = band(d, ['D']), near = band(d, ['E']);
+    var key = near !== 'none' ? 'E' : (prep !== 'none' ? 'D' : 'C');
+    document.getElementById('sum-headline').textContent = L['sum_h_' + key];
+    var m = document.getElementById('sum-meaning');
+    // A stale summary must not tell anyone what is true "today": the
+    // calm "nothing calls for action today" wording is replaced, not
+    // merely followed, by the warning. Fail open, and say so.
+    if (d.stale) { m.textContent = ''; m.appendChild(el('span', 'stale', L.sum_stale)); }
+    else m.textContent = L['sum_m_' + key];
+    m.hidden = false;
+    function put(id, v, yes) {
+      var e = document.getElementById(id);
+      e.textContent = v === 'present' ? yes : (v === 'partial' ? (yes === L.val_yes ? L.val_partly : L.val_some) : L.val_none);
+      if (v !== 'none') e.className = 'v on';
+    }
+    put('sum-r1', words, L.val_yes);
+    put('sum-r2', prep, L.val_rep);
+    put('sum-r3', near, L.val_rep);
+    document.getElementById('sum-rows').hidden = false;
   }
   function render(d) {
     if (!d || d.ok !== true || !Array.isArray(d.stages)) { fail(); return; }
+    renderSummary(d);
     var meta = document.getElementById('ladder-meta');
     meta.textContent = L.reviewed + ': ' + d.as_of;
     if (d.stale) {

@@ -83,6 +83,17 @@
   .gate, .assess { background: var(--card); border: 1px solid var(--border); border-radius: 4px; padding: 12px 14px; margin: 8px 0; }
   .gate .name, .assess .name { color: var(--ink-text); font-weight: 600; }
   .error { border: 1px solid var(--amber); background: var(--amber-bg); color: var(--ink-text); border-radius: 4px; padding: 14px 18px; }
+  .summary { border: 1px solid var(--border); background: var(--card); border-radius: 6px; padding: 20px 22px; margin: 20px 0 8px; }
+  .summary .label { font-size: var(--fs-sm); letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-dim); margin: 0 0 8px; }
+  .summary .headline { color: var(--ink-text); font-size: 21px; line-height: 1.4; font-weight: 600; margin: 0 0 14px; max-width: none; }
+  .summary .rows { margin: 0 0 14px; }
+  .summary .row { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 0; border-top: 1px solid var(--border); font-size: 17px; }
+  .summary .row .k { color: var(--ink-text); }
+  .summary .row .v { font-weight: 700; color: var(--ink-text); }
+  .summary .row .v.on { color: var(--amber); }
+  .summary .meaning { color: var(--ink-text); font-size: 17px; margin: 0 0 12px; max-width: none; }
+  .summary .safety { font-size: var(--fs-base); margin: 0; max-width: none; }
+  .summary .stale { font-size: var(--fs-base); }
   .back { display: inline-block; margin-top: 24px; }
   footer { padding: 32px 0 64px; border-top: 1px solid var(--border); margin-top: 24px; }
   footer p { font-size: var(--fs-md); }
@@ -104,6 +115,20 @@
   <p class="eyebrow">Лестница эскалации · в тестировании и разработке</p>
   <h1>Путь к войне: какие шаги уже сделаны</h1>
   <div class="testing" id="testing-banner"><p><strong>В тестировании и разработке.</strong> Этот раздел новый и экспериментальный. Он может быть неполным или ошибочным, его формулировки и структура могут меняться без предупреждения, и он ещё не проверен месяцами реального использования. Не принимай решений только на его основе.</p></div>
+
+  <div class="summary" id="summary" aria-live="polite">
+    <p class="label">Коротко</p>
+    <p class="headline" id="sum-headline">Загрузка…</p>
+    <div class="rows" id="sum-rows" hidden>
+      <div class="row"><span class="k">Давление и враждебные слова</span><span class="v" id="sum-r1"></span></div>
+      <div class="row"><span class="k">Армия готовится к войне</span><span class="v" id="sum-r2"></span></div>
+      <div class="row"><span class="k">Признаки, что нападение близко</span><span class="v" id="sum-r3"></span></div>
+    </div>
+    <p class="meaning" id="sum-meaning" hidden></p>
+    <p class="safety">Это не экстренная служба. <strong>В экстренной ситуации звоните 112.</strong> Официальные предупреждения: Эстония <a href="https://www.kriis.ee/en" target="_blank" rel="noopener">kriis.ee</a>, Латвия <a href="https://www.vugd.gov.lv" target="_blank" rel="noopener">vugd.gov.lv</a>, Литва <a href="https://lt72.lt" target="_blank" rel="noopener">lt72.lt</a>.</p>
+  </div>
+
+  <h2>Подробнее</h2>
   <p class="lede">Войны не начинаются на пустом месте. Трём последним войнам России — Грузия 2008, Крым 2014, Украина 2022 — предшествовала узнаваемая последовательность шагов. Эта страница один раз, в неизменном порядке перечисляет эти шаги и показывает, какие из них сделаны против Эстонии, Латвии и Литвы, с источником для каждого.</p>
 
   <h2>Как это читать</h2>
@@ -151,7 +176,7 @@
 </footer>
 <script>
 (function () {
-  var L = {"reviewed": "Последняя проверка", "stale": "Не проверялось более {d} дней — считай это устаревшим.", "status": {"present": "Есть", "partial": "Частично", "not_reported": "В публичных источниках не сообщалось"}, "trend": {"rising": "растёт", "steady": "стабильно", "falling": "снижается"}, "sep": "был перед войнами, не в контрольных кризисах", "no_source": "Публичного источника пока нет.", "stages": {"A": "Фон", "B": "Давление", "C": "Принудительная дипломатия", "D": "Военная подготовка", "E": "Непосредственно"}, "horizons": {"A": "годы", "B": "месяцы–годы", "C": "месяцы", "D": "недели–месяцы", "E": "дни–недели"}, "gates": {"G1": "Силы России задействованы в Украине", "G2": "Взгляд России на единство НАТО и обязательства США"}, "steps": {"A1": "Отрицание истории или государственности цели", "A2": "Заявления о «защите соотечественников» и правовые инструменты для неё", "A3": "Постоянное наращивание сил у границы", "B1": "Саботаж и гибридная кампания", "B2": "Прощупывание границы и воздушного пространства, споры о пограничных знаках", "B3": "Миграция как оружие", "B4": "Радиоэлектронная борьба (глушение и подмена GPS)", "C1": "Официальные требования или ультиматум цели или её альянсу", "C2": "Создание правового или гуманитарного обоснования для вмешательства", "D1": "Сосредоточение боевых сил у цели сверх норм учений", "D2": "Учения, которые не заканчиваются; части остаются", "D3": "Боевое обеспечение выдвинуто вперёд (кровь, полевые госпитали, топливо)", "D4": "Мобилизация или призыв резервистов", "E1": "Иностранным посольствам или гражданам велят уехать", "E2": "Создание повода: ложный флаг, «эвакуации», признание", "E3": "Разрушительные кибератаки на государственные или критические системы", "E4": "Силы без опознавательных знаков захватывают объекты"}};
+  var L = {"reviewed": "Последняя проверка", "stale": "Не проверялось более {d} дней — считай это устаревшим.", "status": {"present": "Есть", "partial": "Частично", "not_reported": "В публичных источниках не сообщалось"}, "trend": {"rising": "растёт", "steady": "стабильно", "falling": "снижается"}, "sep": "был перед войнами, не в контрольных кризисах", "no_source": "Публичного источника пока нет.", "stages": {"A": "Фон", "B": "Давление", "C": "Принудительная дипломатия", "D": "Военная подготовка", "E": "Непосредственно"}, "horizons": {"A": "годы", "B": "месяцы–годы", "C": "месяцы", "D": "недели–месяцы", "E": "дни–недели"}, "gates": {"G1": "Силы России задействованы в Украине", "G2": "Взгляд России на единство НАТО и обязательства США"}, "steps": {"A1": "Отрицание истории или государственности цели", "A2": "Заявления о «защите соотечественников» и правовые инструменты для неё", "A3": "Постоянное наращивание сил у границы", "B1": "Саботаж и гибридная кампания", "B2": "Прощупывание границы и воздушного пространства, споры о пограничных знаках", "B3": "Миграция как оружие", "B4": "Радиоэлектронная борьба (глушение и подмена GPS)", "C1": "Официальные требования или ультиматум цели или её альянсу", "C2": "Создание правового или гуманитарного обоснования для вмешательства", "D1": "Сосредоточение боевых сил у цели сверх норм учений", "D2": "Учения, которые не заканчиваются; части остаются", "D3": "Боевое обеспечение выдвинуто вперёд (кровь, полевые госпитали, топливо)", "D4": "Мобилизация или призыв резервистов", "E1": "Иностранным посольствам или гражданам велят уехать", "E2": "Создание повода: ложный флаг, «эвакуации», признание", "E3": "Разрушительные кибератаки на государственные или критические системы", "E4": "Силы без опознавательных знаков захватывают объекты"}, "sum_h_C": "Россия оказывает давление на страны Балтии, но о подготовке к войне не сообщалось.", "sum_h_D": "Сообщалось о некоторой военной подготовке. В прошлом такое бывало и без войны.", "sum_h_E": "Сообщалось о некоторых признаках, которые в прошлом появлялись незадолго до войн.", "sum_m_C": "Ничто на этой странице сегодня не требует действий. Эта страница меняется медленно, месяцами. О внезапных событиях сообщают предупреждения этого проекта, а не эта страница.", "sum_m_D": "Нет причин для паники, но следи за официальными новостями своего правительства.", "sum_m_E": "Следуй официальным указаниям своего правительства. Предупреждения этого проекта сообщают, что происходит.", "val_yes": "Да, продолжается", "val_partly": "Частично", "val_none": "Ничего не сообщалось", "val_some": "Некоторые признаки", "val_rep": "Да, сообщалось", "sum_stale": "Эту сводку давно не проверяли, и она может быть неверной. Не полагайтесь на неё — следите за официальными новостями.", "error": "Сейчас не удалось загрузить лестницу. Это не сигнал «всё в порядке» — данные просто недоступны."};
   function el(tag, cls, text) {
     var e = document.createElement(tag);
     if (cls) e.className = cls;
@@ -177,9 +202,50 @@
   function fail() {
     document.getElementById('ladder-meta').hidden = true;
     document.getElementById('ladder-error').hidden = false;
+    // The summary must say "could not load" too, never keep "Loading…"
+    // or, worse, a calm sentence it never verified.
+    document.getElementById('sum-headline').textContent = L.error;
+  }
+  // The plain-language summary for readers who will not read the ladder
+  // (the owner, 2026-12-10: "for grandparents"). It is DERIVED from the
+  // same statuses shown below, never written by hand, so it cannot say
+  // something calmer or louder than the steps themselves. Three bands,
+  // no number: words and pressure (A-C), preparation (D), imminent (E).
+  function band(d, ids) {
+    var present = false, partial = false;
+    d.stages.forEach(function (st) {
+      if (ids.indexOf(st.id) < 0) return;
+      (st.steps || []).forEach(function (sp) {
+        if (sp.status === 'present') present = true;
+        else if (sp.status === 'partial') partial = true;
+      });
+    });
+    return present ? 'present' : (partial ? 'partial' : 'none');
+  }
+  function renderSummary(d) {
+    var words = band(d, ['A', 'B', 'C']), prep = band(d, ['D']), near = band(d, ['E']);
+    var key = near !== 'none' ? 'E' : (prep !== 'none' ? 'D' : 'C');
+    document.getElementById('sum-headline').textContent = L['sum_h_' + key];
+    var m = document.getElementById('sum-meaning');
+    // A stale summary must not tell anyone what is true "today": the
+    // calm "nothing calls for action today" wording is replaced, not
+    // merely followed, by the warning. Fail open, and say so.
+    if (d.stale) { m.textContent = ''; m.appendChild(el('span', 'stale', L.sum_stale)); }
+    else m.textContent = L['sum_m_' + key];
+    m.hidden = false;
+    function put(id, v, yes) {
+      var e = document.getElementById(id);
+      e.textContent = v === 'present' ? yes : (v === 'partial' ? (yes === L.val_yes ? L.val_partly : L.val_some) : L.val_none);
+      if (v !== 'none') e.className = 'v on';
+    }
+    put('sum-r1', words, L.val_yes);
+    put('sum-r2', prep, L.val_rep);
+    put('sum-r3', near, L.val_rep);
+    document.getElementById('sum-rows').hidden = false;
   }
   function render(d) {
     if (!d || d.ok !== true || !Array.isArray(d.stages)) { fail(); return; }
+    renderSummary(d);
     var meta = document.getElementById('ladder-meta');
     meta.textContent = L.reviewed + ': ' + d.as_of;
     if (d.stale) {
