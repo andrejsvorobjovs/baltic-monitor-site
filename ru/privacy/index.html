@@ -2,6 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://unpkg.com; style-src 'self' 'unsafe-inline' https://unpkg.com; img-src 'self' data: https://*.tile.openstreetmap.org; font-src 'self'; connect-src 'self' https://baltic-monitor-push.vercel.app; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Приватность — Baltic Signal Monitor</title>
 <meta name="description" content="Что Baltic Signal Monitor собирает, чего не собирает и кто что видит — объяснено простым языком, а не юридическим.">
@@ -166,6 +167,7 @@
   <h2>Третьи стороны, от которых зависит этот проект</h2>
   <ul>
     <li><strong>GitHub Pages</strong> — размещает этот сайт.</li>
+    <li><strong>Cloudflare</strong> — находится между тобой и сайтом как его сетевой провайдер, поэтому, как и любой веб-хостинг, видит твой IP-адрес и то, какую страницу ты открыл. Cloudflare может также добавить на сайт свой скрипт статистики посетителей; этот сайт блокирует его в твоём браузере, поэтому он не работает.</li>
     <li><strong>Telegram</strong> — обеспечивает описанный выше канал.</li>
     <li><strong>Mastodon</strong> — обеспечивает описанный выше необязательный аккаунт, размещённый на сервере, который выбирает тот, кто подписывается, а не этот проект.</li>
     <li><strong>Vercel + Upstash</strong> — размещает и хранит push-подписки браузера ровно так, как описано выше.</li>

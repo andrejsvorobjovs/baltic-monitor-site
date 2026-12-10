@@ -2,6 +2,7 @@
 <html lang="lv">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://unpkg.com; style-src 'self' 'unsafe-inline' https://unpkg.com; img-src 'self' data: https://*.tile.openstreetmap.org; font-src 'self'; connect-src 'self' https://baltic-monitor-push.vercel.app; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Privātums — Baltic Signal Monitor</title>
 <meta name="description" content="Ko Baltic Signal Monitor vāc, ko nevāc un kas ko redz — izskaidrots vienkārši, nevis juridiskā valodā.">
@@ -210,6 +211,7 @@
   <h2>Trešās puses, no kurām šis projekts ir atkarīgs</h2>
   <ul>
     <li><strong>GitHub Pages</strong> — mitina šo vietni.</li>
+    <li><strong>Cloudflare</strong> — atrodas starp tevi un vietni kā tās tīkla pakalpojumu sniedzējs, tāpēc, tāpat kā jebkurš tīmekļa mitinātājs, redz tavu IP adresi un to, kuru lapu tu atvēri. Cloudflare var vietnei pievienot arī savu apmeklētāju statistikas skriptu; šī vietne to tavā pārlūkā bloķē, tāpēc tas nedarbojas.</li>
     <li><strong>Telegram</strong> — nodrošina iepriekš aprakstīto
     kanālu.</li>
     <li><strong>Mastodon</strong> — nodrošina iepriekš aprakstīto izvēles

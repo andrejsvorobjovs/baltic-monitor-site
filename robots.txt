@@ -1,8 +1,10 @@
 User-agent: *
 Allow: /
-# .nojekyll makes GitHub Pages serve dot-folders, so the Claude Code
-# skills in .claude/ (~7 MB of design references and scripts) are
-# publicly reachable. Keep them out of search results.
+# .nojekyll makes GitHub Pages serve dot-folders (needed for
+# /.well-known/security.txt), so the Claude Code skills in .claude/
+# (text and scripts only since 2026-12-10, when the third-party logo
+# library moved to the private repo) are reachable. Keep them out of
+# search results.
 Disallow: /.claude/
 
 Sitemap: https://balticsignalmonitor.com/sitemap.xml

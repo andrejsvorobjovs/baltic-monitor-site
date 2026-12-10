@@ -69,6 +69,8 @@ PRIVACY = [
     ("Trešās puses, no kurām šis projekts ir atkarīgs",
      "Третьи стороны, от которых зависит этот проект"),
     ("— mitina šo vietni.", "— размещает этот сайт."),
+    ("— atrodas starp tevi un vietni kā tās tīkla pakalpojumu sniedzējs, tāpēc, tāpat kā jebkurš tīmekļa mitinātājs, redz tavu IP adresi un to, kuru lapu tu atvēri. Cloudflare var vietnei pievienot arī savu apmeklētāju statistikas skriptu; šī vietne to tavā pārlūkā bloķē, tāpēc tas nedarbojas.",
+     "— находится между тобой и сайтом как его сетевой провайдер, поэтому, как и любой веб-хостинг, видит твой IP-адрес и то, какую страницу ты открыл. Cloudflare может также добавить на сайт свой скрипт статистики посетителей; этот сайт блокирует его в твоём браузере, поэтому он не работает."),
     ("— nodrošina iepriekš aprakstīto kanālu.",
      "— обеспечивает описанный выше канал."),
     ("— nodrošina iepriekš aprakstīto izvēles kontu, ko mitina serveris, kuru izmanto tā sekošanai, nevis šis projekts.",
