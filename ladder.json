@@ -1,0 +1,310 @@
+{
+  "schema": 1,
+  "status": "testing",
+  "generated_at": "2026-12-10T18:22:32Z",
+  "ok": true,
+  "as_of": "2026-12-10",
+  "stale": false,
+  "stale_after_days": 45,
+  "stages": [
+    {
+      "id": "A",
+      "steps": [
+        {
+          "id": "A1",
+          "status": "present",
+          "trend": "steady",
+          "separates": false,
+          "note": "Long-running. The Russian MFA's 2026 report on 'compatriots' accuses Latvia of 'falsifying history'.",
+          "evidence": [
+            {
+              "date": "2026-12-08",
+              "title": "Russian MFA report: On Violations of the Rights of Russian Citizens and Compatriots in Foreign Countries (2026)",
+              "url": "https://mid.ru/upload/medialibrary/afa/grf002t3e7vseidqtvno12lemjgo030c/On%20Violations%20of%20the%20Rights%20of%20Russian%20Citizens%20and%20Compatriots%20in%20Foreign%20Countries%202026%20eng.pdf",
+              "source": "Russian MFA (state source; counted only as proof the statement was made)"
+            }
+          ]
+        },
+        {
+          "id": "A2",
+          "status": "present",
+          "trend": "rising",
+          "separates": false,
+          "note": "Duma figures speak of the 'humiliation' of Russians in the Baltics after Estonia moved to close its road border.",
+          "evidence": [
+            {
+              "date": "2026-11-27",
+              "title": "Russian lawmaker accuses Baltic states of 'constantly humiliating' Russians as borders tighten",
+              "url": "https://united24media.com/world/russian-lawmaker-accuses-baltic-states-of-constantly-humiliating-russians-as-borders-tighten-24776",
+              "source": "UNITED24 Media"
+            },
+            {
+              "date": "2026-09-28",
+              "title": "Putin is laying legal groundwork that should worry NATO's eastern flank (analysis)",
+              "url": "https://tvpworld.com/95629399/putins-baltic-warning-raises-nato-fears-over-russian-lawfare",
+              "source": "TVP World"
+            }
+          ]
+        },
+        {
+          "id": "A3",
+          "status": "present",
+          "trend": "rising",
+          "separates": false,
+          "note": "Leningrad Military District re-created in 2024; new 44th Army Corps near Estonia; garrison expansion on the Finnish border reported in November 2026.",
+          "evidence": [
+            {
+              "date": "2024-02-27",
+              "title": "Russia restructures military districts amid warnings of NATO war",
+              "url": "https://www.euronews.com/2024/02/27/russia-restructures-military-districts-amid-warnings-of-nato-war",
+              "source": "Euronews"
+            },
+            {
+              "date": "2026-11-23",
+              "title": "Russia expands its largest garrison on the Finnish border",
+              "url": "https://ru.themoscowtimes.com/2026/11/23/rossiya-rasshiryaet-krupneyshiy-garnizon-na-granice-s-finlyandiey-i-perebrosit-a812562",
+              "source": "The Moscow Times (Russian edition)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "steps": [
+        {
+          "id": "B1",
+          "status": "present",
+          "trend": "rising",
+          "separates": false,
+          "note": "IISS: sabotage in Europe up about 16% in the 12 months to September 2026. One outlet gives 18 Baltic incidents (arson, weaponised migration, balloons); not yet seen in a second source.",
+          "evidence": [
+            {
+              "date": "2026-11-27",
+              "title": "Russia's hybrid war on Europe evolving, but failing: IISS",
+              "url": "https://aljazeera.com/news/2026/11/27/russias-hybrid-war-on-europe-evolving-but-failing-iiss",
+              "source": "Al Jazeera"
+            },
+            {
+              "date": "2026-11-28",
+              "title": "IISS: Russian sabotage in Europe",
+              "url": "https://thedefensepost.com/2026/11/28/iiss-russian-sabotage-europe/",
+              "source": "The Defense Post"
+            }
+          ]
+        },
+        {
+          "id": "B2",
+          "status": "present",
+          "trend": "steady",
+          "separates": false,
+          "note": "Not every 2026 airspace incident is a Russian probe: many were Ukrainian drones pushed off course by Russian jamming. Only deliberate Russian acts are counted here.",
+          "evidence": [
+            {
+              "date": "2024-05-23",
+              "title": "Border guard of the Russian Federation removed light buoys from Narva River",
+              "url": "https://www.politsei.ee/en/news/border-guard-of-the-russian-federation-removed-light-buoys-from-narva-river-11981",
+              "source": "Estonian Police and Border Guard"
+            },
+            {
+              "date": "2025-09-19",
+              "title": "Estonia requests NATO Article 4 discussions following Russian airspace violations",
+              "url": "https://news.err.ee/1609806488/estonia-requests-nato-article-4-discussions-following-russian-airspace-violations",
+              "source": "ERR"
+            }
+          ]
+        },
+        {
+          "id": "B3",
+          "status": "present",
+          "trend": "steady",
+          "separates": false,
+          "note": "Ongoing since the 2021 Belarus border crisis; named again in the IISS 2026 Baltic figures.",
+          "evidence": [
+            {
+              "date": "2026-11-27",
+              "title": "Russia's hybrid war on Europe evolving, but failing: IISS",
+              "url": "https://aljazeera.com/news/2026/11/27/russias-hybrid-war-on-europe-evolving-but-failing-iiss",
+              "source": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "id": "B4",
+          "status": "present",
+          "trend": "rising",
+          "separates": false,
+          "note": "Lithuania's regulator: GPS-spoofing antennas in Kaliningrad grew from 3 in early 2025 to 36 by May 2026, reach about 450 km. This project measures jamming daily (GPSJam chart).",
+          "evidence": [
+            {
+              "date": "2026-05-26",
+              "title": "Russia can falsify GPS signals deep into Europe, Lithuania says (Reuters)",
+              "url": "https://www.thestar.com.my/news/world/2026/05/26/russia-can-falsify-gps-signals-deep-into-europe-lithuania-says",
+              "source": "Reuters via The Star"
+            },
+            {
+              "date": "2026-03-09",
+              "title": "GPS jamming incidents reported by pilots continue in Lithuania, regulator says",
+              "url": "https://www.lrt.lt/en/news-in-english/19/2862230/gps-jamming-incidents-reported-by-pilots-continue-in-lithuania-regulator-says",
+              "source": "LRT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "steps": [
+        {
+          "id": "C1",
+          "status": "not_reported",
+          "trend": null,
+          "separates": false,
+          "note": "No sourced 2026 ultimatum or deadline aimed at the Baltic states. The December 2021 Russian draft treaties demanded no NATO forces in states that joined after 1997, which includes all three, and were never withdrawn; that alone does not mark this step.",
+          "evidence": []
+        },
+        {
+          "id": "C2",
+          "status": "partial",
+          "trend": "rising",
+          "separates": false,
+          "note": "The Russian MFA alleges Baltic plans for 'mass deportations' of Russian speakers and says it will go to the International Court of Justice. Rhetoric and legal threats only; no formal case found.",
+          "evidence": [
+            {
+              "date": "2026-07-07",
+              "title": "Russia's Foreign Ministry accuses Baltic states of preparing for mass deportation of Russian speakers",
+              "url": "https://news.am/en/news/1048384",
+              "source": "NEWS.am"
+            },
+            {
+              "date": "2026-09-28",
+              "title": "Putin is laying legal groundwork that should worry NATO's eastern flank (analysis)",
+              "url": "https://tvpworld.com/95629399/putins-baltic-warning-raises-nato-fears-over-russian-lawfare",
+              "source": "TVP World"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "steps": [
+        {
+          "id": "D1",
+          "status": "not_reported",
+          "trend": null,
+          "separates": false,
+          "note": "Military preparation is seen by intelligence services first, by the public later or never. 'Not reported' is not 'not happening'.",
+          "evidence": []
+        },
+        {
+          "id": "D2",
+          "status": "not_reported",
+          "trend": null,
+          "separates": true,
+          "note": "Zapad 2025 (12-16 Sep 2025) was scaled down, moved inland, and ended.",
+          "evidence": []
+        },
+        {
+          "id": "D3",
+          "status": "not_reported",
+          "trend": null,
+          "separates": true,
+          "note": "Rarely visible publicly in real time.",
+          "evidence": []
+        },
+        {
+          "id": "D4",
+          "status": "not_reported",
+          "trend": null,
+          "separates": false,
+          "note": "Russia did not mobilise before invading Ukraine in 2022, so absence of mobilisation is not reassurance.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "steps": [
+        {
+          "id": "E1",
+          "status": "not_reported",
+          "trend": null,
+          "separates": true,
+          "note": "US travel advice is at Level 1 for all three states (this project checks it every scan).",
+          "evidence": []
+        },
+        {
+          "id": "E2",
+          "status": "not_reported",
+          "trend": null,
+          "separates": true,
+          "note": "",
+          "evidence": []
+        },
+        {
+          "id": "E3",
+          "status": "not_reported",
+          "trend": null,
+          "separates": true,
+          "note": "Disruptive DDoS attacks are constant background and are not counted; only destructive attacks on state or critical systems mark this step.",
+          "evidence": []
+        },
+        {
+          "id": "E4",
+          "status": "not_reported",
+          "trend": null,
+          "separates": true,
+          "note": "",
+          "evidence": []
+        }
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "G1",
+      "summary": "No ceasefire in Ukraine. The last trilateral round (Abu Dhabi, 10-11 Nov 2026) produced a prisoner exchange only; on 7 Dec the Kremlin said no new round is agreed before the New Year. Russia's forces remain committed in Ukraine. By the Lithuanian and Danish services' own logic, a ceasefire would shorten the timelines for the Baltics.",
+      "evidence": [
+        {
+          "date": "2026-12-07",
+          "title": "Kremlin says no deal on new round of Russia-Ukraine talks before year-end",
+          "url": "https://caspianpost.com/politics/kremlin-says-no-deal-on-new-round-of-russia-ukraine-talks-before-year-end",
+          "source": "Caspian Post"
+        }
+      ]
+    },
+    {
+      "id": "G2",
+      "summary": "Not assessed by this project: it is a political judgement, not something sensors can see. Denmark's service says Moscow may be more willing to test NATO if it sees members as divided or doubts US support.",
+      "evidence": [
+        {
+          "date": "2026-09-24",
+          "title": "Denmark says Russian invasion of NATO country 'highly unlikely' but cannot be ruled out",
+          "url": "https://euronews.com/2026/09/24/denmark-says-russian-invasion-of-nato-country-highly-unlikely-but-cannot-be-ruled-out",
+          "source": "Euronews"
+        }
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "agency": "Estonian Foreign Intelligence Service",
+      "date": "2026-02-11",
+      "summary": "Russia does not intend to launch a military strike against Estonia or any other NATO member in the near future, while it enlarges its forces and restocks artillery ammunition.",
+      "url": "https://www.euronews.com/2026/02/11/russia-has-no-intention-of-attacking-estonia-or-nato-this-year-says-estonian-intelligence-"
+    },
+    {
+      "agency": "Lithuanian intelligence (VSD and AOTD)",
+      "date": "2026-03-06",
+      "summary": "While the war continues, Russia's ability to threaten NATO directly remains limited. Worst case, a peace deal with most sanctions lifted: ready for a limited conflict in the Baltic region within 1-2 years, a large-scale conflict with NATO within 6-10 years. (The Baltic Times also reports 3-5 years after a ceasefire and 6-10 years for a limited conflict if the war continues.)",
+      "url": "https://www.lrt.lt/en/news-in-english/19/2859104/lithuanian-intelligence-says-russia-won-t-threaten-nato-while-ukraine-war-continues"
+    },
+    {
+      "agency": "Danish Defence Intelligence Service",
+      "date": "2026-09-24",
+      "summary": "A low but growing risk of a limited Russian attack on one or several NATO countries, potentially in the coming months; an invasion is highly unlikely. A build-up of forces would take several months and be difficult to conceal.",
+      "url": "https://euronews.com/2026/09/24/denmark-says-russian-invasion-of-nato-country-highly-unlikely-but-cannot-be-ruled-out"
+    }
+  ]
+}

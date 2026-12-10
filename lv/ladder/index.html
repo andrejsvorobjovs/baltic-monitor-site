@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ceļš uz karu — Baltic Signal Monitor</title>
+<meta name="description" content="Kuri no soļiem, kas notika pirms Krievijas pēdējiem trim kariem, ir sperti pret Baltijas valstīm. Testēšanā un izstrādē. Nav prognoze.">
+<link rel="canonical" href="https://balticsignalmonitor.com/lv/ladder/">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=3">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
+<link rel="alternate" hreflang="en" href="https://balticsignalmonitor.com/ladder/">
+<link rel="alternate" hreflang="et" href="https://balticsignalmonitor.com/et/ladder/">
+<link rel="alternate" hreflang="lv" href="https://balticsignalmonitor.com/lv/ladder/">
+<link rel="alternate" hreflang="lt" href="https://balticsignalmonitor.com/lt/ladder/">
+<link rel="alternate" hreflang="ru" href="https://balticsignalmonitor.com/ru/ladder/">
+<link rel="alternate" hreflang="x-default" href="https://balticsignalmonitor.com/ladder/">
+<meta name="theme-color" content="#0B0F14">
+<!-- noindex while under testing: a page about the road to war should not
+     be what a search engine shows first until it has been run for months. -->
+<meta name="robots" content="noindex, follow">
+<link rel="preload" href="/fonts/IBMPlexSans-normal-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts.css">
+<style>
+  :root {
+    color-scheme: dark;
+    --fs-xs: 11.5px; --fs-sm: 12.5px; --fs-md: 13.5px; --fs-base: 15px; --fs-lg: 17px; --fs-xl: 20px;
+    --ink: #0B0F14; --ink-text: #E7EDF3; --ink-dim: #93A1AF; --border: #1E2831;
+    --card: #111820; --accent: #4E9DAE; --mono: #0A1017;
+    --amber: #D9A441; --amber-bg: #2A2112; --test: #C9A227; --test-bg: #221D0C;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--ink); color: var(--ink-text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  .serif { font-family: "Source Serif 4", "Iowan Old Style", Georgia, serif; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+  a { color: var(--accent); overflow-wrap: anywhere; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  header.site { border-bottom: 1px solid var(--border); padding: 18px 0; }
+  header.site .wrap { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+  a.wordmark { color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; font-size: var(--fs-lg); font-weight: 600; }
+  a.wordmark .serif { font-style: italic; }
+  nav.top { display: flex; gap: 20px; align-items: baseline; flex-wrap: wrap; }
+  nav.top a { color: var(--ink-dim); text-decoration: none; font-size: var(--fs-md); }
+  .lang-switch { font-size: var(--fs-sm); color: var(--ink-dim); }
+  .lang-switch a.active { color: var(--ink-text); font-weight: 700; }
+  main { padding: 40px 0 40px; }
+  .eyebrow { font-size: var(--fs-sm); letter-spacing: 0.12em; text-transform: uppercase; color: var(--test); font-weight: 600; margin: 0 0 12px; }
+  h1 { font-size: clamp(24px, 4vw, 34px); margin: 0 0 16px; letter-spacing: -0.01em; }
+  h2 { font-size: var(--fs-xl); margin: 40px 0 10px; }
+  p, li { color: var(--ink-dim); font-size: var(--fs-base); }
+  p { margin: 0 0 14px; max-width: 66ch; }
+  p.lede { color: var(--ink-text); font-size: var(--fs-lg); }
+  strong { color: var(--ink-text); }
+  .testing { background: var(--test-bg); border: 1px solid var(--test); border-radius: 4px; padding: 14px 18px; margin: 20px 0; }
+  .testing p { margin: 0; color: var(--ink-text); }
+  .card { background: var(--mono); border: 1px solid var(--border); border-radius: 4px; padding: 16px 20px; margin: 20px 0; }
+  .card p { margin: 0; }
+  ul.read { padding-left: 20px; max-width: 66ch; }
+  ul.read li { margin: 0 0 10px; }
+  .sep-mark { color: var(--amber); }
+  .meta { font-size: var(--fs-sm); color: var(--ink-dim); margin: 24px 0 0; }
+  .stale { color: var(--amber); }
+  .stage { border-top: 1px solid var(--border); padding: 18px 0 6px; }
+  .stage-head { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; margin: 0 0 8px; }
+  .stage-head .sid { font-family: ui-monospace, Menlo, monospace; color: var(--ink-dim); }
+  .stage-head .name { font-weight: 600; font-size: var(--fs-lg); }
+  .stage-head .hz { font-size: var(--fs-sm); color: var(--ink-dim); }
+  .step { background: var(--card); border: 1px solid var(--border); border-radius: 4px; padding: 12px 14px; margin: 8px 0; }
+  .step-top { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: baseline; }
+  .step-name { color: var(--ink-text); font-size: var(--fs-base); }
+  .step-name .id { font-family: ui-monospace, Menlo, monospace; color: var(--ink-dim); margin-right: 6px; font-size: var(--fs-sm); }
+  .chip { font-size: var(--fs-xs); border-radius: 3px; padding: 2px 8px; white-space: nowrap; border: 1px solid var(--border); color: var(--ink-dim); }
+  .chip.present { color: var(--amber); background: var(--amber-bg); border-color: #5A4520; }
+  .chip.partial { color: #CDB27A; border-color: #4A3D24; }
+  .sepline { font-size: var(--fs-xs); color: var(--amber); margin: 4px 0 0; }
+  .note { font-size: var(--fs-sm); margin: 6px 0 0; }
+  ul.ev { margin: 6px 0 0; padding-left: 18px; }
+  ul.ev li { font-size: var(--fs-sm); margin: 2px 0; }
+  .gate, .assess { background: var(--card); border: 1px solid var(--border); border-radius: 4px; padding: 12px 14px; margin: 8px 0; }
+  .gate .name, .assess .name { color: var(--ink-text); font-weight: 600; }
+  .error { border: 1px solid var(--amber); background: var(--amber-bg); color: var(--ink-text); border-radius: 4px; padding: 14px 18px; }
+  .back { display: inline-block; margin-top: 24px; }
+  footer { padding: 32px 0 64px; border-top: 1px solid var(--border); margin-top: 24px; }
+  footer p { font-size: var(--fs-md); }
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="wordmark" href="/lv/" aria-label="Baltic Signal Monitor"><img src="/brand/logo-small.svg" width="26" height="26" alt=""><span><span class="serif">Baltic</span> Signal Monitor</span></a>
+    <nav class="top">
+      <a href="/lv/#how">Metode</a>
+      <a href="/lv/#status">Statuss</a>
+      <a href="/lv/#faq">BUJ</a>
+      <span class="lang-switch"><a href="/ladder/">EN</a> · <a href="/et/ladder/">ET</a> · <a href="/lv/ladder/" class="active">LV</a> · <a href="/lt/ladder/">LT</a> · <a href="/ru/ladder/">RU</a></span>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <p class="eyebrow">Eskalācijas kāpnes · testēšanā un izstrādē</p>
+  <h1>Ceļš uz karu: kuri soļi ir sperti</h1>
+  <div class="testing" id="testing-banner"><p><strong>Testēšanā un izstrādē.</strong> Šī sadaļa ir jauna un eksperimentāla. Tā var būt nepilnīga vai kļūdaina, tās formulējumi un uzbūve var mainīties bez brīdinājuma, un tā vēl nav pārbaudīta mēnešiem ilgā reālā lietošanā. Nepieņem lēmumus, balstoties tikai uz to.</p></div>
+  <p class="lede">Kari nesākas no zila gaisa. Pirms Krievijas pēdējiem trim kariem — Gruzija 2008, Krima 2014, Ukraina 2022 — vispirms notika atpazīstama soļu virkne. Šī lapa vienreiz, noteiktā secībā uzskaita šos soļus un parāda, kuri no tiem ir sperti pret Igauniju, Latviju un Lietuvu, ar avotu katram.</p>
+
+  <h2>Kā to lasīt</h2>
+  <ul class="read">
+    <li><strong>Tā nav prognoze un nav varbūtība.</strong> Krievija nekad nav uzbrukusi NATO valstij, tāpēc nav ar ko kalibrēt skaitli. Tādēļ šeit nav ne punktu, ne skaita, ne procentu.</li>
+    <li><strong>Lielākā daļa soļu notika arī krīzēs, kas nekļuva par karu</strong> (2021. gada pavasara karaspēka koncentrācija pie Ukrainas, „Zapad“ mācības, 2021. gada Baltkrievijas robežkrīze, Narvas bojas, 2025. gada MiG-31 ielidojums). Šie soļi raksturo vispārējo gaisotni. Tikai ar <span class="sep-mark">◆</span> atzīmētie soļi notika pirms kariem, bet ne šajās krīzēs.</li>
+    <li><strong>„Nav ziņots“ nenozīmē „nenotiek“.</strong> Militāro gatavošanos vispirms ierauga izlūkdienesti, sabiedrība — vēlāk vai nekad.</li>
+    <li><strong>Tā nekad nemainās pati no sevis.</strong> Solis mainās tikai tad, kad pievienots un pārskatīts avots. Ar virsrakstiem vien to nevar pakustināt.</li>
+  </ul>
+
+  <div class="card" id="short-road"><p><strong>Ko tā nespēj.</strong> Tā nespēj laikus brīdināt par īsu, ierobežotu darbību. Krimā 2014. gadā no ierosinātāja notikuma līdz brīdim, kad bruņoti vīri bez atšķirības zīmēm ieņēma parlamentu, pagāja piecas dienas, un solis, kas atšķīra karu no ne-kara, bija pats uzbrukums. Pirms 2022. gada iebrukuma Ukrainā atšķirošie soļi parādījās apmēram sešas nedēļas iepriekš. Pēkšņiem notikumiem ir paredzēti šī projekta tiešraides brīdinājumi, nevis šī lapa.</p></div>
+
+  <p class="meta" id="ladder-meta">Ielādē…</p>
+  <noscript><p class="error">Lai parādītu kāpnes, šai lapai nepieciešams JavaScript.</p></noscript>
+  <div id="ladder-error" class="error" hidden>Kāpnes pašlaik neizdevās ielādēt. Tas nav „viss kārtībā“ signāls — dati vienkārši nav pieejami.</div>
+
+  <section id="gates-sec" hidden>
+    <h2>Kas maina katra soļa nozīmi</h2>
+    <p>Divi nosacījumi ir ārpus kāpnēm. Igaunijas, Lietuvas un Dānijas izlūkdienesti Krievijas spēju rīkoties pret Baltiju saista ar abiem. Pamiers Ukrainā pēc viņu pašu loģikas saīsinātu termiņus — lai gan tas izskatīsies pēc labas ziņas.</p>
+    <div id="gates"></div>
+  </section>
+
+  <section id="stages-sec" hidden>
+    <h2>Kāpnes</h2>
+    <p class="meta">Avotu nosaukumi un piezīmes ir angļu valodā.</p>
+    <div id="stages"></div>
+  </section>
+
+  <section id="assess-sec" hidden>
+    <h2>Ko saka izlūkdienesti</h2>
+    <p>Citēti, nevis apvienoti. Tie atšķiras, un atšķirība ir svarīga: neviens negaida lielu karu drīzumā; Dānija brīdina par ierobežotu uzbrukumu.</p>
+    <div id="assess"></div>
+  </section>
+
+  <h2>Metode</h2>
+  <p>Soļi ņemti no trīs karu datētām hronoloģijām un pārbaudīti pret sešām krīzēm, kas nekļuva par karu. Solis skaitās sperts tikai ar publisku avotu. Saraksts ir apzināti nemainīgs: tas tika pierakstīts, pirms zinām, kā tas beigsies, tāpēc to nevar pielāgot notikumiem. Pamatā: Cynthia Grabo, <em>Anticipating Surprise</em> (2002), par pazīmēm un brīdināšanu.</p>
+
+  <a class="back" href="/lv/">← Atpakaļ uz galveno lapu</a>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Baltic Signal Monitor ir neatkarīgs, personīgi izveidots monitoringa rīks — nav oficiāls valdības, NATO vai izlūkošanas avots un nav ar tiem saistīts.</p>
+    <p>Atradi drošības problēmu? <a href="mailto:security@balticsignalmonitor.com">security@balticsignalmonitor.com</a> · <a href="/lv/funding/">Finansējums</a></p>
+  </div>
+</footer>
+<script>
+(function () {
+  var L = {"reviewed": "Pēdējo reizi pārskatīts", "stale": "Nav pārskatīts vairāk nekā {d} dienas — uzskati to par novecojušu.", "status": {"present": "Ir", "partial": "Daļēji", "not_reported": "Publiskos avotos nav ziņots"}, "trend": {"rising": "pieaug", "steady": "stabils", "falling": "mazinās"}, "sep": "notika pirms kariem, ne kontroles krīzēs", "no_source": "Publiska avota vēl nav.", "stages": {"A": "Fons", "B": "Spiediens", "C": "Piespiedu diplomātija", "D": "Militārā gatavošanās", "E": "Tūlītējs"}, "horizons": {"A": "gadi", "B": "mēneši līdz gadi", "C": "mēneši", "D": "nedēļas līdz mēneši", "E": "dienas līdz nedēļas"}, "gates": {"G1": "Krievijas spēki iesaistīti Ukrainā", "G2": "Krievijas priekšstats par NATO vienotību un ASV apņēmību"}, "steps": {"A1": "Mērķa valsts vēstures vai valstiskuma noliegšana", "A2": "„Tautiešu aizsardzības“ apgalvojumi un juridiskie instrumenti tai", "A3": "Pastāvīga spēku izvēršana pie robežas", "B1": "Sabotāža un hibrīdkampaņa", "B2": "Robežas un gaisa telpas pārbaudes, strīdi par robežzīmēm", "B3": "Migrācija kā ierocis", "B4": "Elektroniskā karadarbība (GPS traucēšana un viltošana)", "C1": "Formālas prasības vai ultimāts mērķa valstij vai tās aliansei", "C2": "Juridiska vai humanitāra pamatojuma veidošana iejaukšanās nolūkā", "D1": "Kaujas spēku koncentrācija pie mērķa virs mācību normām", "D2": "Mācības, kas nebeidzas; vienības paliek", "D3": "Kaujas nodrošinājums pārvietots uz priekšu (asinis, lauka hospitāļi, degviela)", "D4": "Mobilizācija vai rezervistu iesaukšana", "E1": "Ārvalstu vēstniecībām vai pilsoņiem liek izbraukt", "E2": "Iegansta radīšana: viltus karogs, „evakuācijas“, atzīšana", "E3": "Destruktīvi kiberuzbrukumi valsts vai kritiskajām sistēmām", "E4": "Spēki bez atšķirības zīmēm ieņem objektus"}};
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  // Every value from ladder.json goes in through textContent, never
+  // innerHTML, and only https links are rendered.
+  function evidenceList(list) {
+    var ul = el('ul', 'ev');
+    (list || []).forEach(function (ev) {
+      if (!ev || typeof ev.url !== 'string' || ev.url.indexOf('https://') !== 0) return;
+      var li = el('li');
+      li.appendChild(document.createTextNode((ev.date || '') + ' — '));
+      var a = el('a', null, ev.title || ev.url);
+      a.href = ev.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
+      li.appendChild(a);
+      if (ev.source) li.appendChild(document.createTextNode(' (' + ev.source + ')'));
+      ul.appendChild(li);
+    });
+    return ul;
+  }
+  function fail() {
+    document.getElementById('ladder-meta').hidden = true;
+    document.getElementById('ladder-error').hidden = false;
+  }
+  function render(d) {
+    if (!d || d.ok !== true || !Array.isArray(d.stages)) { fail(); return; }
+    var meta = document.getElementById('ladder-meta');
+    meta.textContent = L.reviewed + ': ' + d.as_of;
+    if (d.stale) {
+      var s = el('span', 'stale', ' · ' + L.stale.replace('{d}', d.stale_after_days));
+      meta.appendChild(s);
+    }
+    var gates = document.getElementById('gates');
+    (d.gates || []).forEach(function (g) {
+      var box = el('div', 'gate');
+      box.appendChild(el('div', 'name', g.id + ' · ' + (L.gates[g.id] || g.id)));
+      box.appendChild(el('p', 'note', g.summary || ''));
+      box.appendChild(evidenceList(g.evidence));
+      gates.appendChild(box);
+    });
+    var stages = document.getElementById('stages');
+    d.stages.forEach(function (st) {
+      var sec = el('div', 'stage');
+      var head = el('div', 'stage-head');
+      head.appendChild(el('span', 'sid', st.id));
+      head.appendChild(el('span', 'name', L.stages[st.id] || st.id));
+      head.appendChild(el('span', 'hz', L.horizons[st.id] || ''));
+      sec.appendChild(head);
+      (st.steps || []).forEach(function (sp) {
+        var box = el('div', 'step');
+        var top = el('div', 'step-top');
+        var name = el('div', 'step-name');
+        name.appendChild(el('span', 'id', sp.id));
+        name.appendChild(document.createTextNode((sp.separates ? '◆ ' : '') + (L.steps[sp.id] || sp.id)));
+        top.appendChild(name);
+        var label = L.status[sp.status] || sp.status;
+        if (sp.trend && L.trend[sp.trend] && sp.status !== 'not_reported') label += ' · ' + L.trend[sp.trend];
+        top.appendChild(el('span', 'chip ' + sp.status, label));
+        box.appendChild(top);
+        if (sp.separates) box.appendChild(el('p', 'sepline', '◆ ' + L.sep));
+        if (sp.note) box.appendChild(el('p', 'note', sp.note));
+        if (sp.evidence && sp.evidence.length) box.appendChild(evidenceList(sp.evidence));
+        else if (sp.status !== 'not_reported') box.appendChild(el('p', 'note', L.no_source));
+        sec.appendChild(box);
+      });
+      stages.appendChild(sec);
+    });
+    var assess = document.getElementById('assess');
+    (d.assessments || []).forEach(function (a) {
+      var box = el('div', 'assess');
+      box.appendChild(el('div', 'name', a.agency + ' · ' + a.date));
+      box.appendChild(el('p', 'note', a.summary));
+      box.appendChild(evidenceList([{date: a.date, title: a.url, url: a.url}]));
+      assess.appendChild(box);
+    });
+    ['gates-sec', 'stages-sec', 'assess-sec'].forEach(function (id) {
+      document.getElementById(id).hidden = false;
+    });
+  }
+  fetch('/ladder.json', { cache: 'no-store' })
+    .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function (d) { try { render(d); } catch (e) { console.error(e); fail(); } })
+    .catch(function (e) { console.error(e); fail(); });
+})();
+</script>
+<script src="/lockdown.js" defer></script>
+</body>
+</html>
