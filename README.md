@@ -148,3 +148,15 @@ glance box; the "this is not an emergency service, in an emergency call
 112" sentence stays under the details. Box is now answer, action, test
 tag. Retested at 390×844 (EN five cases, other languages three): no page
 errors, no horizontal scroll.
+
+**2026-12-10 — `/ladder/`: the three points back, inside the big box.**
+The owner preferred the compact three-row version. The glance box is now:
+answer, the three yes/no rows (pressure and hostile words = A–C; army
+getting ready for war = D; signs an attack is close = E) at 20px with
+marked values in amber, the action line, the test tag. The rows moved out
+of the details rather than being duplicated. On a failed load the rows
+stay hidden, so no old statuses show next to "could not load". Measured
+at 390×844: the box ends at 695px (EN), 656–732px (LV/ET/LT) and 843px
+(RU); on a 667px-tall phone the action line falls below the first screen
+but the answer and the three rows stay on it. No page errors, no
+horizontal scroll.
