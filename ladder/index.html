@@ -87,16 +87,24 @@
   .glance { border: 2px solid var(--border); background: var(--card); border-radius: 8px; padding: 22px 22px 18px; margin: 20px 0 16px; }
   .glance p { max-width: none; }
   .glance .big { color: var(--ink-text); font-size: 30px; line-height: 1.25; font-weight: 700; margin: 0 0 12px; }
-  .glance .warnsteps { border-top: 1px solid var(--border); padding: 12px 0 4px; margin: 0; }
-  .glance .warnsteps .w { font-size: 22px; line-height: 1.3; color: var(--ink-text); margin: 0 0 4px; }
-  .glance .warnsteps .n { font-weight: 700; white-space: nowrap; }
-  .glance .warnsteps .n.on { color: var(--amber); }
-  .glance .warnsteps .note { font-size: 16px; color: var(--ink-dim); margin: 0 0 8px; }
-  .glance .rows { margin: 0 0 16px; }
-  .glance .row { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 12px; flex-wrap: wrap; padding: 10px 0; border-top: 1px solid var(--border); font-size: 20px; line-height: 1.3; }
-  .glance .row .k { color: var(--ink-text); }
-  .glance .row .v { font-weight: 700; color: var(--ink-text); }
-  .glance .row .v.on { color: var(--amber); }
+  .glance .steps { list-style: none; margin: 4px 0 6px; padding: 0; }
+  .glance .steps li { position: relative; display: flex; align-items: flex-start; gap: 14px; padding: 0 0 18px; }
+  .glance .steps li:not(:last-child)::after { content: ""; position: absolute; left: 16px; top: 36px; bottom: 2px; width: 2px; background: var(--border); }
+  .glance .steps .dot { flex: 0 0 34px; height: 34px; border-radius: 50%; border: 2px solid var(--ink-dim); color: var(--ink-dim); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 17px; box-sizing: border-box; }
+  .glance .steps li.on .dot { background: var(--amber); border-color: var(--amber); color: #0B0F14; }
+  .glance .steps .txt { display: flex; flex-direction: column; font-size: 20px; line-height: 1.3; padding-top: 3px; }
+  .glance .steps strong { color: var(--ink-text); font-weight: 700; }
+  .glance .steps .v { color: var(--ink-dim); font-weight: 400; font-size: 19px; }
+  .glance .steps li.on .v { color: var(--amber); }
+  .glance .warnsteps { border-top: 1px solid var(--border); padding: 14px 0 4px; margin: 0; }
+  .glance .warnsteps .w { font-size: 20px; color: var(--ink-text); margin: 0 0 6px; }
+  .glance .sixdots { font-size: 19px; color: var(--ink-text); margin: 0 0 6px; }
+  .glance .sixdots .d { display: inline-block; width: 16px; height: 16px; border-radius: 50%; border: 2px solid var(--ink-dim); margin-right: 5px; vertical-align: -2px; box-sizing: border-box; }
+  .glance .sixdots .d.on { background: var(--amber); border-color: var(--amber); }
+  .glance .sixdots .d.part { border-color: var(--amber); background: linear-gradient(90deg, var(--amber) 50%, transparent 50%); }
+  .glance .sixdots .n { white-space: nowrap; }
+  .glance .sixdots .n.on { color: var(--amber); }
+  .glance .warnsteps .note { font-size: 16px; color: var(--ink-dim); margin: 0 0 12px; }
   .glance .act { color: var(--ink-text); font-size: 23px; line-height: 1.35; font-weight: 600; margin: 0 0 16px; }
   .glance .tag { color: var(--amber); font-size: 17px; margin: 0; }
   .summary { border: 1px solid var(--border); background: var(--card); border-radius: 6px; padding: 20px 22px; margin: 20px 0 8px; }
@@ -141,17 +149,21 @@
          the whole box no longer fits one phone screen, and these two
          lines are the ones a senior must see without scrolling. -->
     <p class="act" id="sum-act" hidden></p>
+    <!-- The three points as a small ladder (the owner, 2026-12-10: "more
+         eye catching and self-explanatory ... more human like"). Numbered
+         circles joined by a line, filled amber when that step is
+         happening, so the reader sees how far up before reading a word.
+         Step names bold, answers plain (the owner's request). Same
+         statuses as the full ladder below, grouped A–C / D / E. -->
+    <ol class="steps" id="sum-rows" hidden>
+      <li id="st1"><span class="dot" aria-hidden="true">1</span><span class="txt"><strong>Threats and pressure</strong><span class="v" id="sum-r1"></span></span></li>
+      <li id="st2"><span class="dot" aria-hidden="true">2</span><span class="txt"><strong>Army preparing for war</strong><span class="v" id="sum-r2"></span></span></li>
+      <li id="st3"><span class="dot" aria-hidden="true">3</span><span class="txt"><strong>Signs an attack is near</strong><span class="v" id="sum-r3"></span></span></li>
+    </ol>
     <div class="warnsteps" id="sum-warn" hidden>
-      <p class="w"><span class="k">War-warning steps seen:</span> <span class="n" id="sum-warn-n"></span></p>
-      <p class="note">Steps that, in past cases, appeared only before a real war. Not a chance of war.</p>
-    </div>
-    <!-- The three points (the owner, 2026-12-10: "I liked the compact 3
-         point ladder ... 3 main points in the big box"). They are the
-         same statuses as the steps below, grouped A–C / D / E. -->
-    <div class="rows" id="sum-rows" hidden>
-      <div class="row"><span class="k">Pressure and hostile words</span><span class="v" id="sum-r1"></span></div>
-      <div class="row"><span class="k">Army getting ready for war</span><span class="v" id="sum-r2"></span></div>
-      <div class="row"><span class="k">Signs that an attack is close</span><span class="v" id="sum-r3"></span></div>
+      <p class="w"><strong>Warning signs of war</strong></p>
+      <p class="sixdots"><span id="sum-warn-dots" aria-hidden="true"></span> <span class="n" id="sum-warn-n"></span></p>
+      <p class="note">In the past, these six signs appeared only before a real war. This is a count, not a forecast.</p>
     </div>
     <!-- No "call 112" here (the owner, 2026-12-10). Read top to bottom,
          "Nothing new to do. Emergency: call 112" looks like a sequence of
@@ -174,7 +186,7 @@
 
   <h2>How to read it</h2>
   <ul class="read">
-    <li><strong>It is not a forecast and not a probability.</strong> Russia has never attacked a NATO state, so there is nothing to calibrate a number against. That is why there is no score or percentage here. The one count, “war-warning steps seen”, only counts which of the six steps marked ◆ have happened; it is not a chance of war.</li>
+    <li><strong>It is not a forecast and not a probability.</strong> Russia has never attacked a NATO state, so there is nothing to calibrate a number against. That is why there is no score or percentage here. The one count, “warning signs of war”, only counts which of the six steps marked ◆ have happened; it is not a chance of war.</li>
     <li><strong>Most steps also happened in crises that did not become war</strong> (the spring-2021 buildup around Ukraine, Zapad exercises, the 2021 Belarus border crisis, the Narva buoys, the 2025 MiG-31 incursion). Those steps describe the climate. Only steps marked <span class="sep-mark">◆</span> came before the wars and not in those crises.</li>
     <li><strong>"Not reported" is not "not happening".</strong> Military preparation is seen by intelligence services first and by the public later or never.</li>
     <li><strong>It never changes on its own.</strong> A step changes only when a source is added and reviewed. Headlines alone do not move it.</li>
@@ -217,7 +229,7 @@
 </footer>
 <script>
 (function () {
-  var L = {"reviewed": "Last reviewed", "stale": "Not reviewed for more than {d} days — treat it as out of date.", "status": {"present": "Present", "partial": "Partly", "not_reported": "Not reported in public sources"}, "trend": {"rising": "rising", "steady": "steady", "falling": "falling"}, "sep": "came before wars, not in the control crises", "no_source": "No public source yet.", "stages": {"A": "Background", "B": "Pressure", "C": "Coercive diplomacy", "D": "Military preparation", "E": "Imminent"}, "horizons": {"A": "years", "B": "months to years", "C": "months", "D": "weeks to months", "E": "days to weeks"}, "gates": {"G1": "Russian forces committed in Ukraine", "G2": "Russia's view of NATO unity and US commitment"}, "steps": {"A1": "Denial of the target's history or statehood", "A2": "\"Compatriot protection\" claims and the legal tools for it", "A3": "Permanent force build-out near the border", "B1": "Sabotage and hybrid campaign", "B2": "Border and airspace probes, border-marker disputes", "B3": "Weaponised migration", "B4": "Electronic warfare (GPS jamming and spoofing)", "C1": "Formal demands or ultimatum aimed at the target or its alliance", "C2": "Building a legal or humanitarian case for intervention", "D1": "Combat forces concentrated near the target beyond exercise norms", "D2": "An exercise that does not end; units stay", "D3": "Combat sustainment moved forward (blood, field hospitals, fuel)", "D4": "Mobilisation or reserve call-up", "E1": "Foreign embassies or citizens told to leave", "E2": "Pretext building: false flags, \"evacuations\", recognition", "E3": "Destructive cyberattacks on state or critical systems", "E4": "Forces without insignia seize objects"}, "sum_h_C": "Russia is putting pressure on the Baltic states, but no preparation for war has been reported.", "sum_h_D": "Some military preparation has been reported. In the past this has also happened without a war.", "sum_h_E": "Some signs that came shortly before past wars have been reported.", "sum_m_C": "Nothing on this page calls for action today. This page changes slowly, over months. Sudden events are reported by this project's alerts, not here.", "sum_m_D": "No reason to panic, but keep an eye on official news from your government.", "sum_m_E": "Follow official advice from your government. This project's alerts report what is happening.", "val_yes": "Yes, ongoing", "val_partly": "Partly", "val_none": "Nothing reported", "val_some": "Some signs", "val_rep": "Yes, reported", "sum_stale": "This summary has not been checked for a long time and may be wrong. Do not rely on it — follow official news.", "error": "Could not load the ladder right now. This is not an all-clear — the data is simply unavailable.", "big_C": "No war preparation reported.", "big_D": "Some war preparation reported.", "big_E": "Signs of an attack reported.", "big_stale": "Not checked recently.", "big_fail": "Could not load.", "act_C": "Nothing new to do.", "act_D": "Don't panic. Watch official news.", "act_E": "Follow official advice.", "act_stale": "Do not rely on this page.", "act_fail": "This does not mean all is well.", "warn_of": "{n} of {t}", "warn_partly": "{p} partly"};
+  var L = {"reviewed": "Last reviewed", "stale": "Not reviewed for more than {d} days — treat it as out of date.", "status": {"present": "Present", "partial": "Partly", "not_reported": "Not reported in public sources"}, "trend": {"rising": "rising", "steady": "steady", "falling": "falling"}, "sep": "came before wars, not in the control crises", "no_source": "No public source yet.", "stages": {"A": "Background", "B": "Pressure", "C": "Coercive diplomacy", "D": "Military preparation", "E": "Imminent"}, "horizons": {"A": "years", "B": "months to years", "C": "months", "D": "weeks to months", "E": "days to weeks"}, "gates": {"G1": "Russian forces committed in Ukraine", "G2": "Russia's view of NATO unity and US commitment"}, "steps": {"A1": "Denial of the target's history or statehood", "A2": "\"Compatriot protection\" claims and the legal tools for it", "A3": "Permanent force build-out near the border", "B1": "Sabotage and hybrid campaign", "B2": "Border and airspace probes, border-marker disputes", "B3": "Weaponised migration", "B4": "Electronic warfare (GPS jamming and spoofing)", "C1": "Formal demands or ultimatum aimed at the target or its alliance", "C2": "Building a legal or humanitarian case for intervention", "D1": "Combat forces concentrated near the target beyond exercise norms", "D2": "An exercise that does not end; units stay", "D3": "Combat sustainment moved forward (blood, field hospitals, fuel)", "D4": "Mobilisation or reserve call-up", "E1": "Foreign embassies or citizens told to leave", "E2": "Pretext building: false flags, \"evacuations\", recognition", "E3": "Destructive cyberattacks on state or critical systems", "E4": "Forces without insignia seize objects"}, "sum_h_C": "Russia is putting pressure on the Baltic states, but no preparation for war has been reported.", "sum_h_D": "Some military preparation has been reported. In the past this has also happened without a war.", "sum_h_E": "Some signs that came shortly before past wars have been reported.", "sum_m_C": "Nothing on this page calls for action today. This page changes slowly, over months. Sudden events are reported by this project's alerts, not here.", "sum_m_D": "No reason to panic, but keep an eye on official news from your government.", "sum_m_E": "Follow official advice from your government. This project's alerts report what is happening.", "val_yes": "Happening now", "val_partly": "Partly", "val_none": "None reported", "val_some": "Some signs", "val_rep": "Reported", "sum_stale": "This summary has not been checked for a long time and may be wrong. Do not rely on it — follow official news.", "error": "Could not load the ladder right now. This is not an all-clear — the data is simply unavailable.", "big_C": "No war preparation reported.", "big_D": "Some war preparation reported.", "big_E": "Signs of an attack reported.", "big_stale": "Not checked recently.", "big_fail": "Could not load.", "act_C": "", "act_D": "Don't panic. Watch official news.", "act_E": "Follow official advice.", "act_stale": "Do not rely on this page.", "act_fail": "This does not mean all is well.", "warn_of": "{n} of {t} seen", "warn_partly": "{p} partly"};
   function el(tag, cls, text) {
     var e = document.createElement(tag);
     if (cls) e.className = cls;
@@ -289,11 +301,20 @@
       if (sepP) txt += ' (' + L.warn_partly.replace('{p}', sepP) + ')';
       wn.textContent = txt;
       if (sepN || sepP) wn.className = 'n on';
+      // One dot per step: filled = present, half = partial, empty = none.
+      var dots = document.getElementById('sum-warn-dots');
+      for (var di = 0; di < sepT; di++) {
+        dots.appendChild(el('span', 'd' + (di < sepN ? ' on' : (di < sepN + sepP ? ' part' : ''))));
+      }
       document.getElementById('sum-warn').hidden = false;
     }
     document.getElementById('sum-big').textContent = L['big_' + bk];
     var a = document.getElementById('sum-act');
-    a.textContent = L['act_' + bk]; a.hidden = false;
+    // Calm state has no action line (the owner, 2026-12-10: delete
+    // "Nothing new to do"); every other state keeps one, because those
+    // lines are instructions: follow official advice, do not rely on
+    // stale data.
+    a.textContent = L['act_' + bk]; a.hidden = !L['act_' + bk];
     var m = document.getElementById('sum-meaning');
     // A stale summary must not tell anyone what is true "today": the
     // calm "nothing calls for action today" wording is replaced, not
@@ -304,7 +325,7 @@
     function put(id, v, yes) {
       var e = document.getElementById(id);
       e.textContent = v === 'present' ? yes : (v === 'partial' ? (yes === L.val_yes ? L.val_partly : L.val_some) : L.val_none);
-      if (v !== 'none') e.className = 'v on';
+      if (v !== 'none') e.parentNode.parentNode.className = 'on';
     }
     put('sum-r1', words, L.val_yes);
     put('sum-r2', prep, L.val_rep);

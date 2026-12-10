@@ -87,16 +87,24 @@
   .glance { border: 2px solid var(--border); background: var(--card); border-radius: 8px; padding: 22px 22px 18px; margin: 20px 0 16px; }
   .glance p { max-width: none; }
   .glance .big { color: var(--ink-text); font-size: 30px; line-height: 1.25; font-weight: 700; margin: 0 0 12px; }
-  .glance .warnsteps { border-top: 1px solid var(--border); padding: 12px 0 4px; margin: 0; }
-  .glance .warnsteps .w { font-size: 22px; line-height: 1.3; color: var(--ink-text); margin: 0 0 4px; }
-  .glance .warnsteps .n { font-weight: 700; white-space: nowrap; }
-  .glance .warnsteps .n.on { color: var(--amber); }
-  .glance .warnsteps .note { font-size: 16px; color: var(--ink-dim); margin: 0 0 8px; }
-  .glance .rows { margin: 0 0 16px; }
-  .glance .row { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 12px; flex-wrap: wrap; padding: 10px 0; border-top: 1px solid var(--border); font-size: 20px; line-height: 1.3; }
-  .glance .row .k { color: var(--ink-text); }
-  .glance .row .v { font-weight: 700; color: var(--ink-text); }
-  .glance .row .v.on { color: var(--amber); }
+  .glance .steps { list-style: none; margin: 4px 0 6px; padding: 0; }
+  .glance .steps li { position: relative; display: flex; align-items: flex-start; gap: 14px; padding: 0 0 18px; }
+  .glance .steps li:not(:last-child)::after { content: ""; position: absolute; left: 16px; top: 36px; bottom: 2px; width: 2px; background: var(--border); }
+  .glance .steps .dot { flex: 0 0 34px; height: 34px; border-radius: 50%; border: 2px solid var(--ink-dim); color: var(--ink-dim); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 17px; box-sizing: border-box; }
+  .glance .steps li.on .dot { background: var(--amber); border-color: var(--amber); color: #0B0F14; }
+  .glance .steps .txt { display: flex; flex-direction: column; font-size: 20px; line-height: 1.3; padding-top: 3px; }
+  .glance .steps strong { color: var(--ink-text); font-weight: 700; }
+  .glance .steps .v { color: var(--ink-dim); font-weight: 400; font-size: 19px; }
+  .glance .steps li.on .v { color: var(--amber); }
+  .glance .warnsteps { border-top: 1px solid var(--border); padding: 14px 0 4px; margin: 0; }
+  .glance .warnsteps .w { font-size: 20px; color: var(--ink-text); margin: 0 0 6px; }
+  .glance .sixdots { font-size: 19px; color: var(--ink-text); margin: 0 0 6px; }
+  .glance .sixdots .d { display: inline-block; width: 16px; height: 16px; border-radius: 50%; border: 2px solid var(--ink-dim); margin-right: 5px; vertical-align: -2px; box-sizing: border-box; }
+  .glance .sixdots .d.on { background: var(--amber); border-color: var(--amber); }
+  .glance .sixdots .d.part { border-color: var(--amber); background: linear-gradient(90deg, var(--amber) 50%, transparent 50%); }
+  .glance .sixdots .n { white-space: nowrap; }
+  .glance .sixdots .n.on { color: var(--amber); }
+  .glance .warnsteps .note { font-size: 16px; color: var(--ink-dim); margin: 0 0 12px; }
   .glance .act { color: var(--ink-text); font-size: 23px; line-height: 1.35; font-weight: 600; margin: 0 0 16px; }
   .glance .tag { color: var(--amber); font-size: 17px; margin: 0; }
   .summary { border: 1px solid var(--border); background: var(--card); border-radius: 6px; padding: 20px 22px; margin: 20px 0 8px; }
@@ -141,17 +149,21 @@
          the whole box no longer fits one phone screen, and these two
          lines are the ones a senior must see without scrolling. -->
     <p class="act" id="sum-act" hidden></p>
+    <!-- The three points as a small ladder (the owner, 2026-12-10: "more
+         eye catching and self-explanatory ... more human like"). Numbered
+         circles joined by a line, filled amber when that step is
+         happening, so the reader sees how far up before reading a word.
+         Step names bold, answers plain (the owner's request). Same
+         statuses as the full ladder below, grouped A–C / D / E. -->
+    <ol class="steps" id="sum-rows" hidden>
+      <li id="st1"><span class="dot" aria-hidden="true">1</span><span class="txt"><strong>Draudi un spiediens</strong><span class="v" id="sum-r1"></span></span></li>
+      <li id="st2"><span class="dot" aria-hidden="true">2</span><span class="txt"><strong>Armija gatavojas karam</strong><span class="v" id="sum-r2"></span></span></li>
+      <li id="st3"><span class="dot" aria-hidden="true">3</span><span class="txt"><strong>Pazīmes, ka uzbrukums ir tuvu</strong><span class="v" id="sum-r3"></span></span></li>
+    </ol>
     <div class="warnsteps" id="sum-warn" hidden>
-      <p class="w"><span class="k">Novērotie kara brīdinājuma soļi:</span> <span class="n" id="sum-warn-n"></span></p>
-      <p class="note">Soļi, kas pagātnē parādījās tikai pirms īsta kara. Tā nav kara varbūtība.</p>
-    </div>
-    <!-- The three points (the owner, 2026-12-10: "I liked the compact 3
-         point ladder ... 3 main points in the big box"). They are the
-         same statuses as the steps below, grouped A–C / D / E. -->
-    <div class="rows" id="sum-rows" hidden>
-      <div class="row"><span class="k">Spiediens un naidīgi vārdi</span><span class="v" id="sum-r1"></span></div>
-      <div class="row"><span class="k">Armija gatavojas karam</span><span class="v" id="sum-r2"></span></div>
-      <div class="row"><span class="k">Pazīmes, ka uzbrukums ir tuvu</span><span class="v" id="sum-r3"></span></div>
+      <p class="w"><strong>Kara brīdinājuma pazīmes</strong></p>
+      <p class="sixdots"><span id="sum-warn-dots" aria-hidden="true"></span> <span class="n" id="sum-warn-n"></span></p>
+      <p class="note">Pagātnē šīs sešas pazīmes parādījās tikai pirms īsta kara. Tas ir skaits, nevis prognoze.</p>
     </div>
     <!-- No "call 112" here (the owner, 2026-12-10). Read top to bottom,
          "Nothing new to do. Emergency: call 112" looks like a sequence of
@@ -174,7 +186,7 @@
 
   <h2>Kā to lasīt</h2>
   <ul class="read">
-    <li><strong>Tā nav prognoze un nav varbūtība.</strong> Krievija nekad nav uzbrukusi NATO valstij, tāpēc nav ar ko kalibrēt skaitli. Tādēļ šeit nav ne punktu, ne procentu. Vienīgais skaitlis, „novērotie kara brīdinājuma soļi“, tikai skaita, kuri no sešiem ar ◆ atzīmētajiem soļiem ir notikuši; tā nav kara varbūtība.</li>
+    <li><strong>Tā nav prognoze un nav varbūtība.</strong> Krievija nekad nav uzbrukusi NATO valstij, tāpēc nav ar ko kalibrēt skaitli. Tādēļ šeit nav ne punktu, ne procentu. Vienīgais skaitlis, „kara brīdinājuma pazīmes“, tikai skaita, kuri no sešiem ar ◆ atzīmētajiem soļiem ir notikuši; tā nav kara varbūtība.</li>
     <li><strong>Lielākā daļa soļu notika arī krīzēs, kas nekļuva par karu</strong> (2021. gada pavasara karaspēka koncentrācija pie Ukrainas, „Zapad“ mācības, 2021. gada Baltkrievijas robežkrīze, Narvas bojas, 2025. gada MiG-31 ielidojums). Šie soļi raksturo vispārējo gaisotni. Tikai ar <span class="sep-mark">◆</span> atzīmētie soļi notika pirms kariem, bet ne šajās krīzēs.</li>
     <li><strong>„Nav ziņots“ nenozīmē „nenotiek“.</strong> Militāro gatavošanos vispirms ierauga izlūkdienesti, sabiedrība — vēlāk vai nekad.</li>
     <li><strong>Tā nekad nemainās pati no sevis.</strong> Solis mainās tikai tad, kad pievienots un pārskatīts avots. Ar virsrakstiem vien to nevar pakustināt.</li>
@@ -217,7 +229,7 @@
 </footer>
 <script>
 (function () {
-  var L = {"reviewed": "Pēdējo reizi pārskatīts", "stale": "Nav pārskatīts vairāk nekā {d} dienas — uzskati to par novecojušu.", "status": {"present": "Ir", "partial": "Daļēji", "not_reported": "Publiskos avotos nav ziņots"}, "trend": {"rising": "pieaug", "steady": "stabils", "falling": "mazinās"}, "sep": "notika pirms kariem, ne kontroles krīzēs", "no_source": "Publiska avota vēl nav.", "stages": {"A": "Fons", "B": "Spiediens", "C": "Piespiedu diplomātija", "D": "Militārā gatavošanās", "E": "Tūlītējs"}, "horizons": {"A": "gadi", "B": "mēneši līdz gadi", "C": "mēneši", "D": "nedēļas līdz mēneši", "E": "dienas līdz nedēļas"}, "gates": {"G1": "Krievijas spēki iesaistīti Ukrainā", "G2": "Krievijas priekšstats par NATO vienotību un ASV apņēmību"}, "steps": {"A1": "Mērķa valsts vēstures vai valstiskuma noliegšana", "A2": "„Tautiešu aizsardzības“ apgalvojumi un juridiskie instrumenti tai", "A3": "Pastāvīga spēku izvēršana pie robežas", "B1": "Sabotāža un hibrīdkampaņa", "B2": "Robežas un gaisa telpas pārbaudes, strīdi par robežzīmēm", "B3": "Migrācija kā ierocis", "B4": "Elektroniskā karadarbība (GPS traucēšana un viltošana)", "C1": "Formālas prasības vai ultimāts mērķa valstij vai tās aliansei", "C2": "Juridiska vai humanitāra pamatojuma veidošana iejaukšanās nolūkā", "D1": "Kaujas spēku koncentrācija pie mērķa virs mācību normām", "D2": "Mācības, kas nebeidzas; vienības paliek", "D3": "Kaujas nodrošinājums pārvietots uz priekšu (asinis, lauka hospitāļi, degviela)", "D4": "Mobilizācija vai rezervistu iesaukšana", "E1": "Ārvalstu vēstniecībām vai pilsoņiem liek izbraukt", "E2": "Iegansta radīšana: viltus karogs, „evakuācijas“, atzīšana", "E3": "Destruktīvi kiberuzbrukumi valsts vai kritiskajām sistēmām", "E4": "Spēki bez atšķirības zīmēm ieņem objektus"}, "sum_h_C": "Krievija izdara spiedienu uz Baltijas valstīm, bet par gatavošanos karam nav ziņots.", "sum_h_D": "Ir ziņots par zināmu militāro gatavošanos. Agrāk tā ir notikusi arī bez kara.", "sum_h_E": "Ir ziņots par dažām pazīmēm, kas agrāk parādījās neilgi pirms kariem.", "sum_m_C": "Nekas šajā lapā šodien neprasa rīcību. Šī lapa mainās lēni, mēnešu laikā. Par pēkšņiem notikumiem ziņo šī projekta brīdinājumi, nevis šī lapa.", "sum_m_D": "Nav iemesla panikai, bet seko līdzi savas valdības oficiālajām ziņām.", "sum_m_E": "Ievēro savas valdības oficiālos norādījumus. Šī projekta brīdinājumi ziņo par notiekošo.", "val_yes": "Jā, notiek", "val_partly": "Daļēji", "val_none": "Nekas nav ziņots", "val_some": "Dažas pazīmes", "val_rep": "Jā, ziņots", "sum_stale": "Šis kopsavilkums sen nav pārbaudīts un var būt nepareizs. Nepaļaujies uz to — seko oficiālajām ziņām.", "error": "Kāpnes pašlaik neizdevās ielādēt. Tas nav „viss kārtībā“ signāls — dati vienkārši nav pieejami.", "big_C": "Par gatavošanos karam nav ziņu.", "big_D": "Ziņots par zināmu gatavošanos karam.", "big_E": "Ziņots par uzbrukuma pazīmēm.", "big_stale": "Sen nav pārbaudīts.", "big_fail": "Neizdevās ielādēt.", "act_C": "Nekas jauns nav jādara.", "act_D": "Nekrīti panikā. Seko oficiālajām ziņām.", "act_E": "Ievēro oficiālos norādījumus.", "act_stale": "Nepaļaujies uz šo lapu.", "act_fail": "Tas nenozīmē, ka viss ir kārtībā.", "warn_of": "{n} no {t}", "warn_partly": "{p} daļēji"};
+  var L = {"reviewed": "Pēdējo reizi pārskatīts", "stale": "Nav pārskatīts vairāk nekā {d} dienas — uzskati to par novecojušu.", "status": {"present": "Ir", "partial": "Daļēji", "not_reported": "Publiskos avotos nav ziņots"}, "trend": {"rising": "pieaug", "steady": "stabils", "falling": "mazinās"}, "sep": "notika pirms kariem, ne kontroles krīzēs", "no_source": "Publiska avota vēl nav.", "stages": {"A": "Fons", "B": "Spiediens", "C": "Piespiedu diplomātija", "D": "Militārā gatavošanās", "E": "Tūlītējs"}, "horizons": {"A": "gadi", "B": "mēneši līdz gadi", "C": "mēneši", "D": "nedēļas līdz mēneši", "E": "dienas līdz nedēļas"}, "gates": {"G1": "Krievijas spēki iesaistīti Ukrainā", "G2": "Krievijas priekšstats par NATO vienotību un ASV apņēmību"}, "steps": {"A1": "Mērķa valsts vēstures vai valstiskuma noliegšana", "A2": "„Tautiešu aizsardzības“ apgalvojumi un juridiskie instrumenti tai", "A3": "Pastāvīga spēku izvēršana pie robežas", "B1": "Sabotāža un hibrīdkampaņa", "B2": "Robežas un gaisa telpas pārbaudes, strīdi par robežzīmēm", "B3": "Migrācija kā ierocis", "B4": "Elektroniskā karadarbība (GPS traucēšana un viltošana)", "C1": "Formālas prasības vai ultimāts mērķa valstij vai tās aliansei", "C2": "Juridiska vai humanitāra pamatojuma veidošana iejaukšanās nolūkā", "D1": "Kaujas spēku koncentrācija pie mērķa virs mācību normām", "D2": "Mācības, kas nebeidzas; vienības paliek", "D3": "Kaujas nodrošinājums pārvietots uz priekšu (asinis, lauka hospitāļi, degviela)", "D4": "Mobilizācija vai rezervistu iesaukšana", "E1": "Ārvalstu vēstniecībām vai pilsoņiem liek izbraukt", "E2": "Iegansta radīšana: viltus karogs, „evakuācijas“, atzīšana", "E3": "Destruktīvi kiberuzbrukumi valsts vai kritiskajām sistēmām", "E4": "Spēki bez atšķirības zīmēm ieņem objektus"}, "sum_h_C": "Krievija izdara spiedienu uz Baltijas valstīm, bet par gatavošanos karam nav ziņots.", "sum_h_D": "Ir ziņots par zināmu militāro gatavošanos. Agrāk tā ir notikusi arī bez kara.", "sum_h_E": "Ir ziņots par dažām pazīmēm, kas agrāk parādījās neilgi pirms kariem.", "sum_m_C": "Nekas šajā lapā šodien neprasa rīcību. Šī lapa mainās lēni, mēnešu laikā. Par pēkšņiem notikumiem ziņo šī projekta brīdinājumi, nevis šī lapa.", "sum_m_D": "Nav iemesla panikai, bet seko līdzi savas valdības oficiālajām ziņām.", "sum_m_E": "Ievēro savas valdības oficiālos norādījumus. Šī projekta brīdinājumi ziņo par notiekošo.", "val_yes": "Notiek tagad", "val_partly": "Daļēji", "val_none": "Nav ziņots", "val_some": "Dažas pazīmes", "val_rep": "Ziņots", "sum_stale": "Šis kopsavilkums sen nav pārbaudīts un var būt nepareizs. Nepaļaujies uz to — seko oficiālajām ziņām.", "error": "Kāpnes pašlaik neizdevās ielādēt. Tas nav „viss kārtībā“ signāls — dati vienkārši nav pieejami.", "big_C": "Par gatavošanos karam nav ziņu.", "big_D": "Ziņots par zināmu gatavošanos karam.", "big_E": "Ziņots par uzbrukuma pazīmēm.", "big_stale": "Sen nav pārbaudīts.", "big_fail": "Neizdevās ielādēt.", "act_C": "", "act_D": "Nekrīti panikā. Seko oficiālajām ziņām.", "act_E": "Ievēro oficiālos norādījumus.", "act_stale": "Nepaļaujies uz šo lapu.", "act_fail": "Tas nenozīmē, ka viss ir kārtībā.", "warn_of": "{n} no {t} novērotas", "warn_partly": "{p} daļēji"};
   function el(tag, cls, text) {
     var e = document.createElement(tag);
     if (cls) e.className = cls;
@@ -289,11 +301,20 @@
       if (sepP) txt += ' (' + L.warn_partly.replace('{p}', sepP) + ')';
       wn.textContent = txt;
       if (sepN || sepP) wn.className = 'n on';
+      // One dot per step: filled = present, half = partial, empty = none.
+      var dots = document.getElementById('sum-warn-dots');
+      for (var di = 0; di < sepT; di++) {
+        dots.appendChild(el('span', 'd' + (di < sepN ? ' on' : (di < sepN + sepP ? ' part' : ''))));
+      }
       document.getElementById('sum-warn').hidden = false;
     }
     document.getElementById('sum-big').textContent = L['big_' + bk];
     var a = document.getElementById('sum-act');
-    a.textContent = L['act_' + bk]; a.hidden = false;
+    // Calm state has no action line (the owner, 2026-12-10: delete
+    // "Nothing new to do"); every other state keeps one, because those
+    // lines are instructions: follow official advice, do not rely on
+    // stale data.
+    a.textContent = L['act_' + bk]; a.hidden = !L['act_' + bk];
     var m = document.getElementById('sum-meaning');
     // A stale summary must not tell anyone what is true "today": the
     // calm "nothing calls for action today" wording is replaced, not
@@ -304,7 +325,7 @@
     function put(id, v, yes) {
       var e = document.getElementById(id);
       e.textContent = v === 'present' ? yes : (v === 'partial' ? (yes === L.val_yes ? L.val_partly : L.val_some) : L.val_none);
-      if (v !== 'none') e.className = 'v on';
+      if (v !== 'none') e.parentNode.parentNode.className = 'on';
     }
     put('sum-r1', words, L.val_yes);
     put('sum-r2', prep, L.val_rep);

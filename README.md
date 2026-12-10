@@ -237,3 +237,25 @@ analytics blocked; logo library out of the public repo.** The owner:
   `logo-design` skill moved to the private engine repo, where it still
   works (`search_library.py` checked); removed here. Git history keeps
   the old files.
+
+### 2026-12-10 — Ladder glance box: a picture, not a paragraph
+
+Owner feedback on a phone screenshot: "just a bunch of text", drop
+"Nothing new to do", bold the three step titles but not their answers.
+
+* The three steps are now a numbered 1-2-3 mini-ladder: circles joined by a
+  line, a circle turns amber when that step is happening. Step titles bold,
+  answers plain weight (amber when on). Plainer titles: "Threats and
+  pressure", "Army preparing for war", "Signs an attack is near".
+* The calm-state action line is gone (empty `act_C`; the element is hidden
+  when the string is empty). D, E, stale and could-not-load keep theirs —
+  those are the states where an instruction matters.
+* "Warning signs of war": six dots (filled = seen, half = partly) plus
+  "0 of 6 seen" and a one-line note that this is a count, not a forecast.
+  Still the only count on the page; the payload stays count-free.
+* Measured at 390×844, all 5 languages, scenarios today / D2+E1-partial /
+  stale / 500: 0 page errors, 0 CSP violations, no horizontal scroll,
+  dots render as expected (D scenario: on,part,-,-,-,-).
+* Known: in RU the longer note pushes the test-version tag ~110px below
+  the first screen; the answer, steps and count are all above it.
+* New translations (lv/lt/et/ru) need native review — part of L2.
