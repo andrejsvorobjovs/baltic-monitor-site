@@ -186,3 +186,23 @@ each claim against the live site and the engine:
   Department's preparedness site. Now lt72.lt everywhere (RU via the
   ru_index pair, 230/230). `vdai.lrv.lt` on the privacy pages is the data
   protection authority and is correct.
+
+**2026-12-10 — `/ladder/`: "War-warning steps seen: 0 of 6".** The owner
+asked for a percentage of how close war is. Refused, with reasons: two
+wars in the case set cannot calibrate a probability, steps are not
+additive (spring 2021 reached D without war), a % would read lowest
+exactly before a short surprise action, and seniors read "15%" as a
+chance of war. Agreed instead: one count, of the six steps flagged
+`separates` (D2, D3, E1–E4) that in the past cases appeared only before
+a real war. It counts what happened, each with a source; it is not a
+prediction, and the line says so ("Not a chance of war"). The total is
+read from ladder.json, not hardcoded; partial marks show separately
+("0 of 6 (1 partly)") rather than being rounded up or dropped; hidden on
+a failed load. The generator's rule and the "how to read" text in all
+five languages now allow exactly this one count and still forbid a score,
+a percentage, or a count of all 17 steps. The engine payload is
+unchanged (still no count; `test_public_payload_has_no_score` holds);
+the page derives the number. The action line moved up under the answer
+so answer, action and count are on the first 390×844 screen in all five
+languages (RU count ends at 661px). Tested: today, D2 partial, D2
+present + E1 partial, stale, 500; no page errors, no horizontal scroll.

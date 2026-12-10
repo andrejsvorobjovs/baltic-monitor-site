@@ -17,7 +17,12 @@ generated pages are overwritten on the next run.
 What the page must always do (the owner's rule: "state on public page that
 that specific section is under testing and development"):
   * say, before anything else, that it is under testing and development;
-  * never show a count, score or percentage of steps;
+  * never show a score or percentage, and never a count of ALL steps
+    ("7 of 17" reads as "41% of the way to war", which nothing can
+    calibrate). The one count allowed (the owner, 2026-12-10) is of the
+    six steps that, in the past cases, appeared only before a real war:
+    "War-warning steps seen: 0 of 6". It counts what happened, each with
+    a source, and predicts nothing;
   * show the short-road caveat (Crimea 2014: 5 days) on the page itself;
   * fail open: if ladder.json cannot be loaded or says ok:false, say "could
     not check", never show an empty ladder that reads as calm.
@@ -36,6 +41,10 @@ T = {
 "en": {
   "title": "The road to war — Baltic Signal Monitor",
   "sum_label": "In short",
+  "warn_label": "War-warning steps seen",
+  "warn_of": "{n} of {t}",
+  "warn_partly": "{p} partly",
+  "warn_note": "Steps that, in past cases, appeared only before a real war. Not a chance of war.",
   "big_C": "No war preparation reported.",
   "big_D": "Some war preparation reported.",
   "big_E": "Signs of an attack reported.",
@@ -71,7 +80,7 @@ T = {
   "lede": "Wars do not start out of nowhere. Before Russia's last three wars — Georgia 2008, Crimea 2014, Ukraine 2022 — a recognisable set of steps came first. This page lists those steps once, in a fixed order, and shows which of them have been taken against Estonia, Latvia and Lithuania, with a source for every one.",
   "testing": "<strong>Under testing and development.</strong> This section is new and experimental. It may be incomplete or wrong, its wording and structure may change without notice, and it has not yet been checked over months of real use. Do not make decisions on it alone.",
   "read_h": "How to read it",
-  "read_1": "<strong>It is not a forecast and not a probability.</strong> Russia has never attacked a NATO state, so there is nothing to calibrate a number against. That is why there is no score, count or percentage here.",
+  "read_1": "<strong>It is not a forecast and not a probability.</strong> Russia has never attacked a NATO state, so there is nothing to calibrate a number against. That is why there is no score or percentage here. The one count, “war-warning steps seen”, only counts which of the six steps marked ◆ have happened; it is not a chance of war.",
   "read_2": "<strong>Most steps also happened in crises that did not become war</strong> (the spring-2021 buildup around Ukraine, Zapad exercises, the 2021 Belarus border crisis, the Narva buoys, the 2025 MiG-31 incursion). Those steps describe the climate. Only steps marked <span class=\"sep-mark\">◆</span> came before the wars and not in those crises.",
   "read_3": "<strong>\"Not reported\" is not \"not happening\".</strong> Military preparation is seen by intelligence services first and by the public later or never.",
   "read_4": "<strong>It never changes on its own.</strong> A step changes only when a source is added and reviewed. Headlines alone do not move it.",
@@ -122,6 +131,10 @@ T = {
 "lv": {
   "title": "Ceļš uz karu — Baltic Signal Monitor",
   "sum_label": "Īsumā",
+  "warn_label": "Novērotie kara brīdinājuma soļi",
+  "warn_of": "{n} no {t}",
+  "warn_partly": "{p} daļēji",
+  "warn_note": "Soļi, kas pagātnē parādījās tikai pirms īsta kara. Tā nav kara varbūtība.",
   "big_C": "Par gatavošanos karam nav ziņu.",
   "big_D": "Ziņots par zināmu gatavošanos karam.",
   "big_E": "Ziņots par uzbrukuma pazīmēm.",
@@ -157,7 +170,7 @@ T = {
   "lede": "Kari nesākas no zila gaisa. Pirms Krievijas pēdējiem trim kariem — Gruzija 2008, Krima 2014, Ukraina 2022 — vispirms notika atpazīstama soļu virkne. Šī lapa vienreiz, noteiktā secībā uzskaita šos soļus un parāda, kuri no tiem ir sperti pret Igauniju, Latviju un Lietuvu, ar avotu katram.",
   "testing": "<strong>Testēšanā un izstrādē.</strong> Šī sadaļa ir jauna un eksperimentāla. Tā var būt nepilnīga vai kļūdaina, tās formulējumi un uzbūve var mainīties bez brīdinājuma, un tā vēl nav pārbaudīta mēnešiem ilgā reālā lietošanā. Nepieņem lēmumus, balstoties tikai uz to.",
   "read_h": "Kā to lasīt",
-  "read_1": "<strong>Tā nav prognoze un nav varbūtība.</strong> Krievija nekad nav uzbrukusi NATO valstij, tāpēc nav ar ko kalibrēt skaitli. Tādēļ šeit nav ne punktu, ne skaita, ne procentu.",
+  "read_1": "<strong>Tā nav prognoze un nav varbūtība.</strong> Krievija nekad nav uzbrukusi NATO valstij, tāpēc nav ar ko kalibrēt skaitli. Tādēļ šeit nav ne punktu, ne procentu. Vienīgais skaitlis, „novērotie kara brīdinājuma soļi“, tikai skaita, kuri no sešiem ar ◆ atzīmētajiem soļiem ir notikuši; tā nav kara varbūtība.",
   "read_2": "<strong>Lielākā daļa soļu notika arī krīzēs, kas nekļuva par karu</strong> (2021. gada pavasara karaspēka koncentrācija pie Ukrainas, „Zapad“ mācības, 2021. gada Baltkrievijas robežkrīze, Narvas bojas, 2025. gada MiG-31 ielidojums). Šie soļi raksturo vispārējo gaisotni. Tikai ar <span class=\"sep-mark\">◆</span> atzīmētie soļi notika pirms kariem, bet ne šajās krīzēs.",
   "read_3": "<strong>„Nav ziņots“ nenozīmē „nenotiek“.</strong> Militāro gatavošanos vispirms ierauga izlūkdienesti, sabiedrība — vēlāk vai nekad.",
   "read_4": "<strong>Tā nekad nemainās pati no sevis.</strong> Solis mainās tikai tad, kad pievienots un pārskatīts avots. Ar virsrakstiem vien to nevar pakustināt.",
@@ -208,6 +221,10 @@ T = {
 "lt": {
   "title": "Kelias į karą — Baltic Signal Monitor",
   "sum_label": "Trumpai",
+  "warn_label": "Pastebėti karo įspėjimo žingsniai",
+  "warn_of": "{n} iš {t}",
+  "warn_partly": "{p} iš dalies",
+  "warn_note": "Žingsniai, kurie anksčiau pasirodė tik prieš tikrą karą. Tai nėra karo tikimybė.",
   "big_C": "Apie pasirengimą karui nepranešta.",
   "big_D": "Pranešta apie tam tikrą pasirengimą karui.",
   "big_E": "Pranešta apie puolimo požymius.",
@@ -243,7 +260,7 @@ T = {
   "lede": "Karai neprasideda iš niekur. Prieš tris paskutinius Rusijos karus — Gruzija 2008, Krymas 2014, Ukraina 2022 — pirmiausia įvyko atpažįstama žingsnių seka. Šiame puslapyje tie žingsniai išvardyti vieną kartą, nustatyta tvarka, ir parodyta, kurie iš jų jau žengti prieš Estiją, Latviją ir Lietuvą, prie kiekvieno nurodant šaltinį.",
   "testing": "<strong>Bandoma ir kuriama.</strong> Šis skyrius naujas ir eksperimentinis. Jis gali būti neišsamus ar klaidingas, jo formuluotės ir struktūra gali keistis be įspėjimo, ir jis dar nepatikrintas mėnesius trunkančiu realiu naudojimu. Nepriimkite sprendimų remdamiesi vien juo.",
   "read_h": "Kaip tai skaityti",
-  "read_1": "<strong>Tai ne prognozė ir ne tikimybė.</strong> Rusija niekada nėra užpuolusi NATO valstybės, todėl nėra su kuo kalibruoti skaičiaus. Todėl čia nėra nei balų, nei skaičiaus, nei procentų.",
+  "read_1": "<strong>Tai ne prognozė ir ne tikimybė.</strong> Rusija niekada nėra užpuolusi NATO valstybės, todėl nėra su kuo kalibruoti skaičiaus. Todėl čia nėra nei balų, nei procentų. Vienintelis skaičius, „pastebėti karo įspėjimo žingsniai“, tik skaičiuoja, kurie iš šešių ◆ pažymėtų žingsnių įvyko; tai nėra karo tikimybė.",
   "read_2": "<strong>Dauguma žingsnių vyko ir krizėse, kurios netapo karu</strong> (2021 m. pavasario kariuomenės telkimas prie Ukrainos, „Zapad“ pratybos, 2021 m. Baltarusijos pasienio krizė, Narvos plūdurai, 2025 m. MiG-31 įskridimas). Tie žingsniai apibūdina bendrą atmosferą. Tik <span class=\"sep-mark\">◆</span> pažymėti žingsniai vyko prieš karus, bet ne tose krizėse.",
   "read_3": "<strong>„Nepranešta“ nereiškia „nevyksta“.</strong> Karinį pasirengimą pirmiausia pamato žvalgybos tarnybos, visuomenė — vėliau arba niekada.",
   "read_4": "<strong>Jis niekada nesikeičia savaime.</strong> Žingsnis keičiasi tik tada, kai pridedamas ir peržiūrimas šaltinis. Vien antraštės jo nepajudina.",
@@ -294,6 +311,10 @@ T = {
 "et": {
   "title": "Tee sõjani — Baltic Signal Monitor",
   "sum_label": "Lühidalt",
+  "warn_label": "Nähtud sõjahoiatuse sammud",
+  "warn_of": "{n} / {t}",
+  "warn_partly": "{p} osaliselt",
+  "warn_note": "Sammud, mis varem ilmnesid ainult enne päris sõda. See ei ole sõja tõenäosus.",
   "big_C": "Sõjaks valmistumisest pole teateid.",
   "big_D": "Teatatud on mõningasest sõjaks valmistumisest.",
   "big_E": "Teatatud on rünnaku märkidest.",
@@ -329,7 +350,7 @@ T = {
   "lede": "Sõjad ei alga tühjalt kohalt. Venemaa kolmele viimasele sõjale — Gruusia 2008, Krimm 2014, Ukraina 2022 — eelnes äratuntav sammude jada. See leht loetleb need sammud üks kord, kindlas järjekorras, ja näitab, milliseid neist on astutud Eesti, Läti ja Leedu vastu, iga sammu juures allikaga.",
   "testing": "<strong>Testimisel ja arendamisel.</strong> See osa on uus ja katseline. See võib olla puudulik või ekslik, selle sõnastus ja ülesehitus võivad ette teatamata muutuda ning seda pole veel kuude pikkuse tegeliku kasutusega kontrollitud. Ära tee otsuseid ainult selle põhjal.",
   "read_h": "Kuidas seda lugeda",
-  "read_1": "<strong>See ei ole prognoos ega tõenäosus.</strong> Venemaa pole kunagi rünnanud NATO riiki, seega pole millegagi arvu kalibreerida. Seepärast pole siin punkte, arvu ega protsente.",
+  "read_1": "<strong>See ei ole prognoos ega tõenäosus.</strong> Venemaa pole kunagi rünnanud NATO riiki, seega pole millegagi arvu kalibreerida. Seepärast pole siin punkte ega protsente. Ainus arv, „nähtud sõjahoiatuse sammud“, loeb ainult, millised kuuest ◆-ga märgitud sammust on toimunud; see ei ole sõja tõenäosus.",
   "read_2": "<strong>Enamik samme toimus ka kriisides, millest sõda ei saanud</strong> (2021. aasta kevadine vägede koondamine Ukraina lähedale, Zapadi õppused, 2021. aasta Valgevene piirikriis, Narva poid, 2025. aasta MiG-31 sissetung). Need sammud kirjeldavad üldist õhkkonda. Ainult märgiga <span class=\"sep-mark\">◆</span> sammud eelnesid sõdadele, aga mitte neile kriisidele.",
   "read_3": "<strong>„Pole teatatud“ ei tähenda „ei toimu“.</strong> Sõjalist ettevalmistust näevad esimesena luureteenistused, avalikkus hiljem või mitte kunagi.",
   "read_4": "<strong>See ei muutu kunagi iseenesest.</strong> Samm muutub ainult siis, kui allikas lisatakse ja üle vaadatakse. Pealkirjad üksi seda ei liiguta.",
@@ -380,6 +401,10 @@ T = {
 "ru": {
   "title": "Путь к войне — Baltic Signal Monitor",
   "sum_label": "Коротко",
+  "warn_label": "Замечено шагов-предупреждений о войне",
+  "warn_of": "{n} из {t}",
+  "warn_partly": "{p} частично",
+  "warn_note": "Шаги, которые в прошлом появлялись только перед настоящей войной. Это не вероятность войны.",
   "big_C": "О подготовке к войне не сообщалось.",
   "big_D": "Сообщалось о некоторой подготовке к войне.",
   "big_E": "Сообщалось о признаках нападения.",
@@ -415,7 +440,7 @@ T = {
   "lede": "Войны не начинаются на пустом месте. Трём последним войнам России — Грузия 2008, Крым 2014, Украина 2022 — предшествовала узнаваемая последовательность шагов. Эта страница один раз, в неизменном порядке перечисляет эти шаги и показывает, какие из них сделаны против Эстонии, Латвии и Литвы, с источником для каждого.",
   "testing": "<strong>В тестировании и разработке.</strong> Этот раздел новый и экспериментальный. Он может быть неполным или ошибочным, его формулировки и структура могут меняться без предупреждения, и он ещё не проверен месяцами реального использования. Не принимай решений только на его основе.",
   "read_h": "Как это читать",
-  "read_1": "<strong>Это не прогноз и не вероятность.</strong> Россия никогда не нападала на государство НАТО, поэтому не с чем откалибровать число. Поэтому здесь нет ни баллов, ни количества, ни процентов.",
+  "read_1": "<strong>Это не прогноз и не вероятность.</strong> Россия никогда не нападала на государство НАТО, поэтому не с чем откалибровать число. Поэтому здесь нет ни баллов, ни процентов. Единственное число, «замечено шагов-предупреждений о войне», лишь считает, какие из шести шагов, отмеченных ◆, произошли; это не вероятность войны.",
   "read_2": "<strong>Большинство шагов происходило и в кризисах, которые не стали войной</strong> (весеннее стягивание войск к Украине в 2021 году, учения «Запад», пограничный кризис с Беларусью в 2021 году, буи на Нарве, залёт МиГ-31 в 2025 году). Эти шаги описывают общий фон. Только шаги, отмеченные <span class=\"sep-mark\">◆</span>, были перед войнами, но не в тех кризисах.",
   "read_3": "<strong>«Не сообщалось» не значит «не происходит».</strong> Военную подготовку первыми видят спецслужбы, общество — позже или никогда.",
   "read_4": "<strong>Она никогда не меняется сама.</strong> Шаг меняется только тогда, когда добавлен и проверен источник. Одни заголовки её не сдвигают.",
@@ -557,6 +582,11 @@ PAGE = """<!DOCTYPE html>
   .glance {{ border: 2px solid var(--border); background: var(--card); border-radius: 8px; padding: 22px 22px 18px; margin: 20px 0 16px; }}
   .glance p {{ max-width: none; }}
   .glance .big {{ color: var(--ink-text); font-size: 30px; line-height: 1.25; font-weight: 700; margin: 0 0 12px; }}
+  .glance .warnsteps {{ border-top: 1px solid var(--border); padding: 12px 0 4px; margin: 0; }}
+  .glance .warnsteps .w {{ font-size: 22px; line-height: 1.3; color: var(--ink-text); margin: 0 0 4px; }}
+  .glance .warnsteps .n {{ font-weight: 700; white-space: nowrap; }}
+  .glance .warnsteps .n.on {{ color: var(--amber); }}
+  .glance .warnsteps .note {{ font-size: 16px; color: var(--ink-dim); margin: 0 0 8px; }}
   .glance .rows {{ margin: 0 0 16px; }}
   .glance .row {{ display: flex; justify-content: space-between; align-items: baseline; gap: 4px 12px; flex-wrap: wrap; padding: 10px 0; border-top: 1px solid var(--border); font-size: 20px; line-height: 1.3; }}
   .glance .row .k {{ color: var(--ink-text); }}
@@ -602,6 +632,14 @@ PAGE = """<!DOCTYPE html>
        nothing else. The full testing text and everything else follow. -->
   <div class="glance" id="summary" aria-live="polite">
     <p class="big" id="sum-big">{loading}</p>
+    <!-- What to do sits right under the answer: in long languages (RU)
+         the whole box no longer fits one phone screen, and these two
+         lines are the ones a senior must see without scrolling. -->
+    <p class="act" id="sum-act" hidden></p>
+    <div class="warnsteps" id="sum-warn" hidden>
+      <p class="w"><span class="k">{warn_label}:</span> <span class="n" id="sum-warn-n"></span></p>
+      <p class="note">{warn_note}</p>
+    </div>
     <!-- The three points (the owner, 2026-12-10: "I liked the compact 3
          point ladder ... 3 main points in the big box"). They are the
          same statuses as the steps below, grouped A–C / D / E. -->
@@ -610,7 +648,6 @@ PAGE = """<!DOCTYPE html>
       <div class="row"><span class="k">{row2}</span><span class="v" id="sum-r2"></span></div>
       <div class="row"><span class="k">{row3}</span><span class="v" id="sum-r3"></span></div>
     </div>
-    <p class="act" id="sum-act" hidden></p>
     <!-- No "call 112" here (the owner, 2026-12-10). Read top to bottom,
          "Nothing new to do. Emergency: call 112" looks like a sequence of
          instructions, and a literal reader may phone 112 because a website
@@ -731,6 +768,24 @@ PAGE = """<!DOCTYPE html>
     // Stale wins over every band: the big line must never state a
     // reading the owner has not checked within stale_after_days.
     var bk = d.stale ? 'stale' : key;
+    // The one allowed count: the steps flagged `separates` (D2, D3,
+    // E1-E4 today). The total is read from the data, never hardcoded, so
+    // the line stays true if the owner reclassifies a step. Partial marks
+    // are shown separately rather than rounded up or dropped.
+    var sepN = 0, sepP = 0, sepT = 0;
+    d.stages.forEach(function (st) {{ (st.steps || []).forEach(function (sp) {{
+      if (!sp.separates) return;
+      sepT++;
+      if (sp.status === 'present') sepN++; else if (sp.status === 'partial') sepP++;
+    }}); }});
+    if (sepT > 0) {{
+      var wn = document.getElementById('sum-warn-n');
+      var txt = L.warn_of.replace('{{n}}', sepN).replace('{{t}}', sepT);
+      if (sepP) txt += ' (' + L.warn_partly.replace('{{p}}', sepP) + ')';
+      wn.textContent = txt;
+      if (sepN || sepP) wn.className = 'n on';
+      document.getElementById('sum-warn').hidden = false;
+    }}
     document.getElementById('sum-big').textContent = L['big_' + bk];
     var a = document.getElementById('sum-act');
     a.textContent = L['act_' + bk]; a.hidden = false;
@@ -835,7 +890,8 @@ def build(lang):
                              "sum_m_E", "val_yes", "val_partly", "val_none",
                              "val_some", "val_rep", "sum_stale", "error",
                              "big_C", "big_D", "big_E", "big_stale", "big_fail",
-                             "act_C", "act_D", "act_E", "act_stale", "act_fail")}
+                             "act_C", "act_D", "act_E", "act_stale", "act_fail",
+                             "warn_of", "warn_partly")}
     # </script> can never appear inside a JSON string we wrote, but escape
     # "<" anyway so no future label can close the script block.
     js_text = json.dumps(js, ensure_ascii=False).replace("<", "\\u003c")

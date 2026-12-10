@@ -86,6 +86,11 @@
   .glance { border: 2px solid var(--border); background: var(--card); border-radius: 8px; padding: 22px 22px 18px; margin: 20px 0 16px; }
   .glance p { max-width: none; }
   .glance .big { color: var(--ink-text); font-size: 30px; line-height: 1.25; font-weight: 700; margin: 0 0 12px; }
+  .glance .warnsteps { border-top: 1px solid var(--border); padding: 12px 0 4px; margin: 0; }
+  .glance .warnsteps .w { font-size: 22px; line-height: 1.3; color: var(--ink-text); margin: 0 0 4px; }
+  .glance .warnsteps .n { font-weight: 700; white-space: nowrap; }
+  .glance .warnsteps .n.on { color: var(--amber); }
+  .glance .warnsteps .note { font-size: 16px; color: var(--ink-dim); margin: 0 0 8px; }
   .glance .rows { margin: 0 0 16px; }
   .glance .row { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 12px; flex-wrap: wrap; padding: 10px 0; border-top: 1px solid var(--border); font-size: 20px; line-height: 1.3; }
   .glance .row .k { color: var(--ink-text); }
@@ -131,6 +136,14 @@
        nothing else. The full testing text and everything else follow. -->
   <div class="glance" id="summary" aria-live="polite">
     <p class="big" id="sum-big">Laadimine…</p>
+    <!-- What to do sits right under the answer: in long languages (RU)
+         the whole box no longer fits one phone screen, and these two
+         lines are the ones a senior must see without scrolling. -->
+    <p class="act" id="sum-act" hidden></p>
+    <div class="warnsteps" id="sum-warn" hidden>
+      <p class="w"><span class="k">Nähtud sõjahoiatuse sammud:</span> <span class="n" id="sum-warn-n"></span></p>
+      <p class="note">Sammud, mis varem ilmnesid ainult enne päris sõda. See ei ole sõja tõenäosus.</p>
+    </div>
     <!-- The three points (the owner, 2026-12-10: "I liked the compact 3
          point ladder ... 3 main points in the big box"). They are the
          same statuses as the steps below, grouped A–C / D / E. -->
@@ -139,7 +152,6 @@
       <div class="row"><span class="k">Sõjavägi valmistub sõjaks</span><span class="v" id="sum-r2"></span></div>
       <div class="row"><span class="k">Märgid, et rünnak on lähedal</span><span class="v" id="sum-r3"></span></div>
     </div>
-    <p class="act" id="sum-act" hidden></p>
     <!-- No "call 112" here (the owner, 2026-12-10). Read top to bottom,
          "Nothing new to do. Emergency: call 112" looks like a sequence of
          instructions, and a literal reader may phone 112 because a website
@@ -161,7 +173,7 @@
 
   <h2>Kuidas seda lugeda</h2>
   <ul class="read">
-    <li><strong>See ei ole prognoos ega tõenäosus.</strong> Venemaa pole kunagi rünnanud NATO riiki, seega pole millegagi arvu kalibreerida. Seepärast pole siin punkte, arvu ega protsente.</li>
+    <li><strong>See ei ole prognoos ega tõenäosus.</strong> Venemaa pole kunagi rünnanud NATO riiki, seega pole millegagi arvu kalibreerida. Seepärast pole siin punkte ega protsente. Ainus arv, „nähtud sõjahoiatuse sammud“, loeb ainult, millised kuuest ◆-ga märgitud sammust on toimunud; see ei ole sõja tõenäosus.</li>
     <li><strong>Enamik samme toimus ka kriisides, millest sõda ei saanud</strong> (2021. aasta kevadine vägede koondamine Ukraina lähedale, Zapadi õppused, 2021. aasta Valgevene piirikriis, Narva poid, 2025. aasta MiG-31 sissetung). Need sammud kirjeldavad üldist õhkkonda. Ainult märgiga <span class="sep-mark">◆</span> sammud eelnesid sõdadele, aga mitte neile kriisidele.</li>
     <li><strong>„Pole teatatud“ ei tähenda „ei toimu“.</strong> Sõjalist ettevalmistust näevad esimesena luureteenistused, avalikkus hiljem või mitte kunagi.</li>
     <li><strong>See ei muutu kunagi iseenesest.</strong> Samm muutub ainult siis, kui allikas lisatakse ja üle vaadatakse. Pealkirjad üksi seda ei liiguta.</li>
@@ -204,7 +216,7 @@
 </footer>
 <script>
 (function () {
-  var L = {"reviewed": "Viimati üle vaadatud", "stale": "Pole üle vaadatud üle {d} päeva — pea seda aegunuks.", "status": {"present": "On", "partial": "Osaliselt", "not_reported": "Avalikes allikates pole teatatud"}, "trend": {"rising": "kasvab", "steady": "püsiv", "falling": "väheneb"}, "sep": "eelnes sõdadele, mitte kontrollkriisidele", "no_source": "Avalikku allikat veel pole.", "stages": {"A": "Taust", "B": "Surve", "C": "Sunnidiplomaatia", "D": "Sõjaline ettevalmistus", "E": "Vahetu"}, "horizons": {"A": "aastad", "B": "kuud kuni aastad", "C": "kuud", "D": "nädalad kuni kuud", "E": "päevad kuni nädalad"}, "gates": {"G1": "Venemaa väed seotud Ukrainas", "G2": "Venemaa arusaam NATO ühtsusest ja USA pühendumusest"}, "steps": {"A1": "Sihtriigi ajaloo või riikluse eitamine", "A2": "„Kaasmaalaste kaitse“ väited ja selle õiguslikud tööriistad", "A3": "Alaline vägede väljaehitamine piiri lähedal", "B1": "Sabotaaž ja hübriidkampaania", "B2": "Piiri ja õhuruumi kombamine, vaidlused piirimärkide üle", "B3": "Ränne relvana", "B4": "Elektrooniline sõda (GPS-i segamine ja võltsimine)", "C1": "Ametlikud nõudmised või ultimaatum sihtriigile või selle liidule", "C2": "Õigusliku või humanitaarse põhjenduse loomine sekkumiseks", "D1": "Lahinguvägede koondamine sihtmärgi lähedale üle õppuste normi", "D2": "Õppus, mis ei lõpe; üksused jäävad", "D3": "Lahingu varustamine viidud ette (veri, välihaiglad, kütus)", "D4": "Mobilisatsioon või reservväelaste kutsumine", "E1": "Välissaatkondadel või kodanikel kästakse lahkuda", "E2": "Ettekäände loomine: valelipp, „evakuatsioonid“, tunnustamine", "E3": "Hävitavad küberrünnakud riigi või elutähtsate süsteemide vastu", "E4": "Eraldusmärkideta väed hõivavad objekte"}, "sum_h_C": "Venemaa avaldab Balti riikidele survet, kuid sõjaks valmistumisest pole teatatud.", "sum_h_D": "On teatatud mõningasest sõjalisest ettevalmistusest. Varem on seda juhtunud ka ilma sõjata.", "sum_h_E": "On teatatud mõnest tunnusest, mis varem ilmnesid vahetult enne sõdu.", "sum_m_C": "Miski sellel lehel ei nõua täna tegutsemist. See leht muutub aeglaselt, kuude jooksul. Äkilistest sündmustest annavad teada selle projekti hoiatused, mitte see leht.", "sum_m_D": "Paanikaks pole põhjust, kuid jälgi oma valitsuse ametlikke teateid.", "sum_m_E": "Järgi oma valitsuse ametlikke juhiseid. Selle projekti hoiatused annavad teada, mis toimub.", "val_yes": "Jah, käib", "val_partly": "Osaliselt", "val_none": "Pole teatatud", "val_some": "Mõned märgid", "val_rep": "Jah, teatatud", "sum_stale": "Seda kokkuvõtet pole ammu kontrollitud ja see võib olla vale. Ära looda sellele — jälgi ametlikke uudiseid.", "error": "Redelit ei õnnestunud praegu laadida. See ei ole „kõik korras“ märguanne — andmed lihtsalt pole kättesaadavad.", "big_C": "Sõjaks valmistumisest pole teateid.", "big_D": "Teatatud on mõningasest sõjaks valmistumisest.", "big_E": "Teatatud on rünnaku märkidest.", "big_stale": "Ammu kontrollimata.", "big_fail": "Laadimine ebaõnnestus.", "act_C": "Midagi uut pole vaja teha.", "act_D": "Ära paanitse. Jälgi ametlikke uudiseid.", "act_E": "Järgi ametlikke juhiseid.", "act_stale": "Ära looda sellele lehele.", "act_fail": "See ei tähenda, et kõik on korras."};
+  var L = {"reviewed": "Viimati üle vaadatud", "stale": "Pole üle vaadatud üle {d} päeva — pea seda aegunuks.", "status": {"present": "On", "partial": "Osaliselt", "not_reported": "Avalikes allikates pole teatatud"}, "trend": {"rising": "kasvab", "steady": "püsiv", "falling": "väheneb"}, "sep": "eelnes sõdadele, mitte kontrollkriisidele", "no_source": "Avalikku allikat veel pole.", "stages": {"A": "Taust", "B": "Surve", "C": "Sunnidiplomaatia", "D": "Sõjaline ettevalmistus", "E": "Vahetu"}, "horizons": {"A": "aastad", "B": "kuud kuni aastad", "C": "kuud", "D": "nädalad kuni kuud", "E": "päevad kuni nädalad"}, "gates": {"G1": "Venemaa väed seotud Ukrainas", "G2": "Venemaa arusaam NATO ühtsusest ja USA pühendumusest"}, "steps": {"A1": "Sihtriigi ajaloo või riikluse eitamine", "A2": "„Kaasmaalaste kaitse“ väited ja selle õiguslikud tööriistad", "A3": "Alaline vägede väljaehitamine piiri lähedal", "B1": "Sabotaaž ja hübriidkampaania", "B2": "Piiri ja õhuruumi kombamine, vaidlused piirimärkide üle", "B3": "Ränne relvana", "B4": "Elektrooniline sõda (GPS-i segamine ja võltsimine)", "C1": "Ametlikud nõudmised või ultimaatum sihtriigile või selle liidule", "C2": "Õigusliku või humanitaarse põhjenduse loomine sekkumiseks", "D1": "Lahinguvägede koondamine sihtmärgi lähedale üle õppuste normi", "D2": "Õppus, mis ei lõpe; üksused jäävad", "D3": "Lahingu varustamine viidud ette (veri, välihaiglad, kütus)", "D4": "Mobilisatsioon või reservväelaste kutsumine", "E1": "Välissaatkondadel või kodanikel kästakse lahkuda", "E2": "Ettekäände loomine: valelipp, „evakuatsioonid“, tunnustamine", "E3": "Hävitavad küberrünnakud riigi või elutähtsate süsteemide vastu", "E4": "Eraldusmärkideta väed hõivavad objekte"}, "sum_h_C": "Venemaa avaldab Balti riikidele survet, kuid sõjaks valmistumisest pole teatatud.", "sum_h_D": "On teatatud mõningasest sõjalisest ettevalmistusest. Varem on seda juhtunud ka ilma sõjata.", "sum_h_E": "On teatatud mõnest tunnusest, mis varem ilmnesid vahetult enne sõdu.", "sum_m_C": "Miski sellel lehel ei nõua täna tegutsemist. See leht muutub aeglaselt, kuude jooksul. Äkilistest sündmustest annavad teada selle projekti hoiatused, mitte see leht.", "sum_m_D": "Paanikaks pole põhjust, kuid jälgi oma valitsuse ametlikke teateid.", "sum_m_E": "Järgi oma valitsuse ametlikke juhiseid. Selle projekti hoiatused annavad teada, mis toimub.", "val_yes": "Jah, käib", "val_partly": "Osaliselt", "val_none": "Pole teatatud", "val_some": "Mõned märgid", "val_rep": "Jah, teatatud", "sum_stale": "Seda kokkuvõtet pole ammu kontrollitud ja see võib olla vale. Ära looda sellele — jälgi ametlikke uudiseid.", "error": "Redelit ei õnnestunud praegu laadida. See ei ole „kõik korras“ märguanne — andmed lihtsalt pole kättesaadavad.", "big_C": "Sõjaks valmistumisest pole teateid.", "big_D": "Teatatud on mõningasest sõjaks valmistumisest.", "big_E": "Teatatud on rünnaku märkidest.", "big_stale": "Ammu kontrollimata.", "big_fail": "Laadimine ebaõnnestus.", "act_C": "Midagi uut pole vaja teha.", "act_D": "Ära paanitse. Jälgi ametlikke uudiseid.", "act_E": "Järgi ametlikke juhiseid.", "act_stale": "Ära looda sellele lehele.", "act_fail": "See ei tähenda, et kõik on korras.", "warn_of": "{n} / {t}", "warn_partly": "{p} osaliselt"};
   function el(tag, cls, text) {
     var e = document.createElement(tag);
     if (cls) e.className = cls;
@@ -260,6 +272,24 @@
     // Stale wins over every band: the big line must never state a
     // reading the owner has not checked within stale_after_days.
     var bk = d.stale ? 'stale' : key;
+    // The one allowed count: the steps flagged `separates` (D2, D3,
+    // E1-E4 today). The total is read from the data, never hardcoded, so
+    // the line stays true if the owner reclassifies a step. Partial marks
+    // are shown separately rather than rounded up or dropped.
+    var sepN = 0, sepP = 0, sepT = 0;
+    d.stages.forEach(function (st) { (st.steps || []).forEach(function (sp) {
+      if (!sp.separates) return;
+      sepT++;
+      if (sp.status === 'present') sepN++; else if (sp.status === 'partial') sepP++;
+    }); });
+    if (sepT > 0) {
+      var wn = document.getElementById('sum-warn-n');
+      var txt = L.warn_of.replace('{n}', sepN).replace('{t}', sepT);
+      if (sepP) txt += ' (' + L.warn_partly.replace('{p}', sepP) + ')';
+      wn.textContent = txt;
+      if (sepN || sepP) wn.className = 'n on';
+      document.getElementById('sum-warn').hidden = false;
+    }
     document.getElementById('sum-big').textContent = L['big_' + bk];
     var a = document.getElementById('sum-act');
     a.textContent = L['act_' + bk]; a.hidden = false;
