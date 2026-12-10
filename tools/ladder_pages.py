@@ -78,7 +78,7 @@ T = {
   "safety": "This is not an emergency service. <strong>In an emergency, call 112.</strong> Official warnings: Estonia <a href=\"https://www.kriis.ee/en\" target=\"_blank\" rel=\"noopener\">kriis.ee</a>, Latvia <a href=\"https://www.vugd.gov.lv\" target=\"_blank\" rel=\"noopener\">vugd.gov.lv</a>, Lithuania <a href=\"https://lt72.lt\" target=\"_blank\" rel=\"noopener\">lt72.lt</a>.",
   "details_h": "The details",
   "desc": "Which of the steps that came before Russia's last three wars have been taken against the Baltic states. Under testing and development. Not a forecast.",
-  "nav_method": "Method", "nav_status": "Status", "nav_faq": "FAQ",
+  "nav_method": "Method", "nav_map": "Map", "nav_ladder": "Ladder (test)", "nav_status": "Status", "nav_faq": "FAQ",
   "eyebrow": "Escalation ladder · under testing and development",
   "h1": "The road to war: which steps have been taken",
   "lede": "Wars do not start out of nowhere. Before Russia's last three wars — Georgia 2008, Crimea 2014, Ukraine 2022 — a recognisable set of steps came first. This page lists those steps once, in a fixed order, and shows which of them have been taken against Estonia, Latvia and Lithuania, with a source for every one.",
@@ -168,7 +168,7 @@ T = {
   "safety": "Šis nav ārkārtas dienests. <strong>Ārkārtas gadījumā zvani 112.</strong> Oficiālie brīdinājumi: Igaunija <a href=\"https://www.kriis.ee/en\" target=\"_blank\" rel=\"noopener\">kriis.ee</a>, Latvija <a href=\"https://www.vugd.gov.lv\" target=\"_blank\" rel=\"noopener\">vugd.gov.lv</a>, Lietuva <a href=\"https://lt72.lt\" target=\"_blank\" rel=\"noopener\">lt72.lt</a>.",
   "details_h": "Sīkāk",
   "desc": "Kuri no soļiem, kas notika pirms Krievijas pēdējiem trim kariem, ir sperti pret Baltijas valstīm. Testēšanā un izstrādē. Nav prognoze.",
-  "nav_method": "Metode", "nav_status": "Statuss", "nav_faq": "BUJ",
+  "nav_method": "Metode", "nav_map": "Karte", "nav_ladder": "Kāpnes (tests)", "nav_status": "Statuss", "nav_faq": "BUJ",
   "eyebrow": "Eskalācijas kāpnes · testēšanā un izstrādē",
   "h1": "Ceļš uz karu: kuri soļi ir sperti",
   "lede": "Kari nesākas no zila gaisa. Pirms Krievijas pēdējiem trim kariem — Gruzija 2008, Krima 2014, Ukraina 2022 — vispirms notika atpazīstama soļu virkne. Šī lapa vienreiz, noteiktā secībā uzskaita šos soļus un parāda, kuri no tiem ir sperti pret Igauniju, Latviju un Lietuvu, ar avotu katram.",
@@ -258,7 +258,7 @@ T = {
   "safety": "Tai nėra skubios pagalbos tarnyba. <strong>Nelaimės atveju skambinkite 112.</strong> Oficialūs įspėjimai: Estija <a href=\"https://www.kriis.ee/en\" target=\"_blank\" rel=\"noopener\">kriis.ee</a>, Latvija <a href=\"https://www.vugd.gov.lv\" target=\"_blank\" rel=\"noopener\">vugd.gov.lv</a>, Lietuva <a href=\"https://lt72.lt\" target=\"_blank\" rel=\"noopener\">lt72.lt</a>.",
   "details_h": "Išsamiau",
   "desc": "Kurie žingsniai, buvę prieš tris paskutinius Rusijos karus, jau žengti prieš Baltijos šalis. Bandoma ir kuriama. Ne prognozė.",
-  "nav_method": "Metodas", "nav_status": "Būsena", "nav_faq": "DUK",
+  "nav_method": "Metodas", "nav_map": "Žemėlapis", "nav_ladder": "Laiptai (bandymas)", "nav_status": "Būsena", "nav_faq": "DUK",
   "eyebrow": "Eskalacijos laiptai · bandoma ir kuriama",
   "h1": "Kelias į karą: kurie žingsniai jau žengti",
   "lede": "Karai neprasideda iš niekur. Prieš tris paskutinius Rusijos karus — Gruzija 2008, Krymas 2014, Ukraina 2022 — pirmiausia įvyko atpažįstama žingsnių seka. Šiame puslapyje tie žingsniai išvardyti vieną kartą, nustatyta tvarka, ir parodyta, kurie iš jų jau žengti prieš Estiją, Latviją ir Lietuvą, prie kiekvieno nurodant šaltinį.",
@@ -348,7 +348,7 @@ T = {
   "safety": "See ei ole hädaabiteenus. <strong>Hädaolukorras helista 112.</strong> Ametlikud hoiatused: Eesti <a href=\"https://www.kriis.ee\" target=\"_blank\" rel=\"noopener\">kriis.ee</a>, Läti <a href=\"https://www.vugd.gov.lv\" target=\"_blank\" rel=\"noopener\">vugd.gov.lv</a>, Leedu <a href=\"https://lt72.lt\" target=\"_blank\" rel=\"noopener\">lt72.lt</a>.",
   "details_h": "Üksikasjad",
   "desc": "Milliseid samme, mis eelnesid Venemaa kolmele viimasele sõjale, on Balti riikide vastu juba astutud. Testimisel ja arendamisel. Ei ole prognoos.",
-  "nav_method": "Meetod", "nav_status": "Olek", "nav_faq": "KKK",
+  "nav_method": "Meetod", "nav_map": "Kaart", "nav_ladder": "Redel (test)", "nav_status": "Olek", "nav_faq": "KKK",
   "eyebrow": "Eskalatsiooniredel · testimisel ja arendamisel",
   "h1": "Tee sõjani: milliseid samme on astutud",
   "lede": "Sõjad ei alga tühjalt kohalt. Venemaa kolmele viimasele sõjale — Gruusia 2008, Krimm 2014, Ukraina 2022 — eelnes äratuntav sammude jada. See leht loetleb need sammud üks kord, kindlas järjekorras, ja näitab, milliseid neist on astutud Eesti, Läti ja Leedu vastu, iga sammu juures allikaga.",
@@ -438,7 +438,7 @@ T = {
   "safety": "Это не экстренная служба. <strong>В экстренной ситуации звоните 112.</strong> Официальные предупреждения: Эстония <a href=\"https://www.kriis.ee/en\" target=\"_blank\" rel=\"noopener\">kriis.ee</a>, Латвия <a href=\"https://www.vugd.gov.lv\" target=\"_blank\" rel=\"noopener\">vugd.gov.lv</a>, Литва <a href=\"https://lt72.lt\" target=\"_blank\" rel=\"noopener\">lt72.lt</a>.",
   "details_h": "Подробнее",
   "desc": "Какие из шагов, предшествовавших трём последним войнам России, уже сделаны против стран Балтии. В тестировании и разработке. Не прогноз.",
-  "nav_method": "Метод", "nav_status": "Статус", "nav_faq": "Вопросы",
+  "nav_method": "Метод", "nav_map": "Карта", "nav_ladder": "Лестница (тест)", "nav_status": "Статус", "nav_faq": "Вопросы",
   "eyebrow": "Лестница эскалации · в тестировании и разработке",
   "h1": "Путь к войне: какие шаги уже сделаны",
   "lede": "Войны не начинаются на пустом месте. Трём последним войнам России — Грузия 2008, Крым 2014, Украина 2022 — предшествовала узнаваемая последовательность шагов. Эта страница один раз, в неизменном порядке перечисляет эти шаги и показывает, какие из них сделаны против Эстонии, Латвии и Литвы, с источником для каждого.",
@@ -630,6 +630,8 @@ PAGE = """<!DOCTYPE html>
     <nav class="top">
       <a href="{home}#how">{nav_method}</a>
       <a href="{home}#status">{nav_status}</a>
+      <a href="/map/">{nav_map}</a>
+      <a href="{home}ladder/" class="active">{nav_ladder}</a>
       <a href="{home}#faq">{nav_faq}</a>
       <span class="lang-switch">{langs}</span>
     </nav>
