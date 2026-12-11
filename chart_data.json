@@ -6446,6 +6446,13 @@
       "count": 1,
       "tier3_count": 0,
       "tone": -5.483116883116883
+    },
+    {
+      "ts": "2026-12-11T01:15:48.860505+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "tier3_count": 0,
+      "tone": null
     }
   ],
   "gpsjam_points": [
@@ -6932,6 +6939,10 @@
     {
       "ts": "2026-12-09T00:00:00+00:00",
       "count": 134
+    },
+    {
+      "ts": "2026-12-10T00:00:00+00:00",
+      "count": 145
     }
   ],
   "ais_points": [
@@ -8946,6 +8957,10 @@
     {
       "ts": "2026-12-11T00:09:03.054919+00:00",
       "count": 170
+    },
+    {
+      "ts": "2026-12-11T01:14:58.513139+00:00",
+      "count": 154
     }
   ],
   "military_points": [
@@ -11132,6 +11147,10 @@
     {
       "ts": "2026-12-11T00:09:03.649010+00:00",
       "count": 0
+    },
+    {
+      "ts": "2026-12-11T01:14:59.295452+00:00",
+      "count": 0
     }
   ],
   "firms_points": [
@@ -12998,6 +13017,10 @@
     {
       "ts": "2026-12-11T00:09:07.282782+00:00",
       "count": 4
+    },
+    {
+      "ts": "2026-12-11T01:15:01.761556+00:00",
+      "count": 1
     }
   ],
   "entsoe_points": [
@@ -14843,6 +14866,10 @@
     },
     {
       "ts": "2026-12-11T00:09:29.544699+00:00",
+      "count": 0
+    },
+    {
+      "ts": "2026-12-11T01:15:19.291183+00:00",
       "count": 0
     }
   ],
@@ -25213,6 +25240,22 @@
     {
       "ts": "2026-12-11T00:09:29.549538+00:00",
       "deviation_pct": -9.431388523373089,
+      "sources_included": 2,
+      "narrative": "GPS jamming, AIS vessel activity steady; military aircraft, thermal hotspots not reporting.",
+      "band": "within normal range",
+      "narrative_parts": {
+        "moved": [],
+        "steady": [
+          "gpsjam",
+          "ais"
+        ]
+      },
+      "band_key": "normal",
+      "band_record_scans": null
+    },
+    {
+      "ts": "2026-12-11T01:15:19.294948+00:00",
+      "deviation_pct": -10.1806234602299,
       "sources_included": 2,
       "narrative": "GPS jamming, AIS vessel activity steady; military aircraft, thermal hotspots not reporting.",
       "band": "within normal range",
