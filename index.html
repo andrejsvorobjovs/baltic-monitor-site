@@ -1955,7 +1955,7 @@ function setLevelDisplay(level) {
       });
       bar.appendChild(svgEl('title', {})).textContent = opts.tooltipField
         ? shortDate(p.ts) + ' — ' + opts.tooltipField(p)
-        : shortDate(p.ts) + ' — ' + count + ' ' + opts.tooltipSuffix;
+        : shortDate(p.ts) + ' — ' + count + ' ' + (count === 1 && opts.tooltipOne ? opts.tooltipOne : opts.tooltipSuffix);
       svg.appendChild(bar);
       // A zero-count bar collapses to a sub-pixel sliver sitting exactly on
       // the baseline gridline -- honest (it really is zero), but on a
@@ -2171,18 +2171,18 @@ function eidxBand(point) {
       colorField: function (p) { return p.level === 'WARN' ? 'var(--warn)' : 'var(--watch)'; },
       tooltipField: function (p) { return (p.level || 'unknown') + ' — ' + plural(p.count || 0, 'item', 'items'); },
       ariaLabel: 'WATCH and WARN alerts over time',
-      tooltipSuffix: 'items',
+      tooltipSuffix: 'items', tooltipOne: 'item',
     });
     renderCountChart(document.getElementById('chart-rumors'), filtered, rangeStart, rangeEnd, opt.days, {
       countField: function (p) { return p.tier3_count || 0; },
       ariaLabel: 'Rumor and disinformation tracking over time',
-      tooltipSuffix: 'rumor/disinfo items',
+      tooltipSuffix: 'rumor/disinfo items', tooltipOne: 'rumor/disinfo item',
     });
     renderCountChart(document.getElementById('chart-gpsjam'),
       filterPointsByRange(allGpsjamPoints, opt.days), rangeStart, rangeEnd, opt.days, {
         countField: function (p) { return p.count || 0; },
         ariaLabel: 'GPS-jamming intensity over time',
-        tooltipSuffix: 'high-interference cells',
+        tooltipSuffix: 'high-interference cells', tooltipOne: 'high-interference cell',
         maxSuffix: '/day',
         slotsPerDay: 1, // GPSJam publishes once/day, not per scan — see chart_data.json
       });
@@ -2190,7 +2190,7 @@ function eidxBand(point) {
       filterPointsByRange(allAisPoints, opt.days), rangeStart, rangeEnd, opt.days, {
         countField: function (p) { return p.count || 0; },
         ariaLabel: 'AIS vessel count over time',
-        tooltipSuffix: 'vessels observed',
+        tooltipSuffix: 'vessels observed', tooltipOne: 'vessel observed',
       });
     renderCountChart(document.getElementById('chart-military'),
       filterPointsByRange(allMilitaryPoints, opt.days), rangeStart, rangeEnd, opt.days, {
@@ -2202,13 +2202,13 @@ function eidxBand(point) {
       filterPointsByRange(allFirmsPoints, opt.days), rangeStart, rangeEnd, opt.days, {
         countField: function (p) { return p.count || 0; },
         ariaLabel: 'Thermal hotspots over time',
-        tooltipSuffix: 'thermal hotspots',
+        tooltipSuffix: 'thermal hotspots', tooltipOne: 'thermal hotspot',
       });
     renderCountChart(document.getElementById('chart-entsoe'),
       filterPointsByRange(allEntsoePoints, opt.days), rangeStart, rangeEnd, opt.days, {
         countField: function (p) { return p.count || 0; },
         ariaLabel: 'Power grid outages over time',
-        tooltipSuffix: 'forced outages',
+        tooltipSuffix: 'forced outages', tooltipOne: 'forced outage',
       });
     renderEidxChart(document.getElementById('chart-escalation-index'),
       filterPointsByRange(allEidxPoints, opt.days), rangeStart, rangeEnd);
