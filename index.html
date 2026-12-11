@@ -1419,7 +1419,16 @@ function setLevelDisplay(level) {
 }
 
 (function () {
-  fetch('/status.json', { cache: 'no-store' })
+  // Every data fetch carries ?t=<now>, so its URL has never been seen
+  // before and no cache anywhere (browser, CDN, proxy) can answer it.
+  // cache:'no-store' alone was not enough: 2026-12-11 the owner's phone,
+  // reopening Chrome after a few hours, showed a status.json from July
+  // (0 corrections, last scan "138 days ago") and with it the "Nobody has
+  // run this in over 10 days" banner, while the live file was 2h old.
+  // A reload fixed it. Chrome prefers its cache when it restores a closed
+  // tab; a URL that is new on every load leaves it nothing to prefer.
+  // The cost is that the CDN never caches these files; they are small.
+  fetch('/status.json?t=' + Date.now(), { cache: 'no-store' })
     .then(function (r) { if (!r.ok) throw new Error('bad response'); return r.json(); })
     .then(function (d) {
       // The dot sits beside the SYSTEM status, so it reports system
@@ -2300,7 +2309,7 @@ function eidxBand(point) {
     catch (e) { console.error(e); return null; }
   };
 
-  fetch('/chart_data.json', { cache: 'no-store' })
+  fetch('/chart_data.json?t=' + Date.now(), { cache: 'no-store' })
     .then(function (r) { if (!r.ok) throw new Error('bad response'); return r.json(); })
     .then(function (d) {
       allChartPoints = d.points || [];
