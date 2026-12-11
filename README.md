@@ -399,3 +399,32 @@ Measured after: 25 pages, 50 page loads (2 widths), 0 errors, 0 failed
 requests, 0 horizontal scroll; CSP 25/0; readout and sw pass; ru
 generators 232/232, 50/50, 63/63; map generator 37/37 pairs × 4.
 Translations are Claude's drafts: owner item L2b.
+
+### 2026-12-11 — A restored tab showed July's data and the "nobody has run this" banner
+
+* **Seen (owner, phone, Chrome):** after swiping Chrome away and reopening
+  it hours later, the homepage showed the red "Nobody has run this in
+  over 10 days" banner, "Last scan 138 days ago", "Corrections 0". A
+  reload showed live data. That is the worst false alarm this site can
+  raise, because the banner says the operator may be dead.
+* **Measured:** the data was a months-old status.json. The live file has
+  `correction_count` 4, and the oldest status.json in this repo's history
+  (2026-10-26) already has 4, so the zero-corrections copy predates it,
+  i.e. late July (138 days before 12-11).
+  * Not the service worker: sw.js has never had a fetch handler (all three
+    commits checked).
+  * Not Cloudflare: `cf-cache-status: DYNAMIC`.
+  * Not the Internet Archive: no snapshot exists.
+  * Not GitHub's CDN: `max-age=600`.
+  * That leaves the phone's own Chrome cache. Chrome prefers cached copies
+    when it restores closed tabs, and the fetch's `cache:'no-store'` did
+    not stop it. **This last step is inferred, not reproduced.** I cannot
+    inspect the phone, and headless Chromium does not do session restore.
+* **Fix:** every data fetch (status, chart, map, ladder; 15 pages) now
+  requests `?t=<Date.now()>`, a URL no cache has ever seen. The
+  generators carry it too (map_pages, ladder_pages, ru via lv).
+  Cost: the CDN no longer caches these small JSON files.
+* **Falsifier:** if the banner or a months-old "Last scan" appears again
+  on a page loaded after this deploy, the cause is not the HTTP cache. The
+  next suspect is Chrome restoring the page's JS state. Report it with the
+  time; judge on any recurrence.

@@ -409,7 +409,7 @@
       document.getElementById(id).hidden = false;
     });
   }
-  fetch('/ladder.json', { cache: 'no-store' })
+  fetch('/ladder.json?t=' + Date.now(), { cache: 'no-store' })  // ?t=: see the homepage's status.json fetch (restored tabs got months-old cached data)
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function (d) { try { render(d); } catch (e) { console.error(e); fail(); } })
     .catch(function (e) { console.error(e); fail(); });
