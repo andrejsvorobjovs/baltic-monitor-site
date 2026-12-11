@@ -2,14 +2,14 @@
   "status_text": "Operating normally",
   "last_run_utc": "2026-12-11T07:53:59.600779+00:00",
   "last_level": "QUIET",
-  "freshness_msg": "Last scan: 0.0h ago",
+  "freshness_msg": "Last scan: 2.7h ago",
   "since": "2026-07-19",
   "total_scans": 925,
   "quiet_count": 403,
   "watch_count": 474,
   "warn_count": 48,
   "correction_count": 4,
-  "generated_at": "2026-12-11 07:53 UTC",
+  "generated_at": "2026-12-11 10:38 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
@@ -735,160 +735,520 @@
   ],
   "recent_updates": [
     {
+      "ts": "2026-12-11T11:00:00+00:00",
+      "title": "Headlines rebuilt from web addresses are readable again",
+      "text": "Some items have no headline of their own, so one is rebuilt from the article's web address. Those showed in lower case and lost their numbers (\"deploy troops\" where the source said 40,000 troops). They now keep numbers and capital letters. Only the display changed, so no alert was re-sent.",
+      "title_i18n": {
+        "et": "Veebiaadressidest taastatud pealkirjad on j\u00e4lle loetavad",
+        "lv": "Virsraksti, kas atjaunoti no t\u012bmek\u013ca adres\u0113m, atkal ir salas\u0101mi",
+        "lt": "Antra\u0161t\u0117s, atkurtos i\u0161 interneto adres\u0173, v\u0117l \u012fskaitomos",
+        "ru": "\u0417\u0430\u0433\u043e\u043b\u043e\u0432\u043a\u0438, \u0432\u043e\u0441\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u043d\u044b\u0435 \u0438\u0437 \u0432\u0435\u0431-\u0430\u0434\u0440\u0435\u0441\u043e\u0432, \u0441\u043d\u043e\u0432\u0430 \u0447\u0438\u0442\u0430\u0435\u043c\u044b"
+      },
+      "text_i18n": {
+        "et": "M\u00f5nel \u00fcksusel pole oma pealkirja, seega taastatakse see artikli veebiaadressist. Need n\u00e4itasid v\u00e4iket\u00e4htedega ja kaotasid numbrid (\u201epaigutab v\u00e4gesid\u201d, kus allikas oli 40 000 s\u00f5durit). N\u00fc\u00fcd s\u00e4ilivad numbrid ja suurt\u00e4hed. Muutus ainult kuvamine, seega \u00fchtegi hoiatust uuesti ei saadetud.",
+        "lv": "Da\u017e\u0101m vien\u012bb\u0101m nav sava virsraksta, t\u0101p\u0113c to atjauno no raksta t\u012bmek\u013ca adreses. Tie tika r\u0101d\u012bti ar mazajiem burtiem un zaud\u0113ja skait\u013cus (\u201eizvieto karasp\u0113ku\u201d, kur avot\u0101 bija 40 000 karav\u012bru). Tagad tie saglab\u0101 skait\u013cus un lielos burtus. Main\u012bts tikai att\u0113lojums, t\u0101p\u0113c neviens br\u012bdin\u0101jums netika nos\u016bt\u012bts atk\u0101rtoti.",
+        "lt": "Kai kurie elementai neturi savo antra\u0161t\u0117s, tod\u0117l ji atkuriama i\u0161 straipsnio interneto adreso. Jos buvo rodomos ma\u017eosiomis raid\u0117mis ir prarasdavo skai\u010dius (\u201edislokuoja karius\u201c, kai \u0161altinyje buvo 40 000 kari\u0173). Dabar i\u0161laikomi skai\u010diai ir did\u017eiosios raid\u0117s. Pakeistas tik rodymas, tod\u0117l joks persp\u0117jimas nebuvo i\u0161si\u0173stas pakartotinai.",
+        "ru": "\u0423 \u043d\u0435\u043a\u043e\u0442\u043e\u0440\u044b\u0445 \u043c\u0430\u0442\u0435\u0440\u0438\u0430\u043b\u043e\u0432 \u043d\u0435\u0442 \u0441\u043e\u0431\u0441\u0442\u0432\u0435\u043d\u043d\u043e\u0433\u043e \u0437\u0430\u0433\u043e\u043b\u043e\u0432\u043a\u0430, \u043f\u043e\u044d\u0442\u043e\u043c\u0443 \u043e\u043d \u0432\u043e\u0441\u0441\u0442\u0430\u043d\u0430\u0432\u043b\u0438\u0432\u0430\u0435\u0442\u0441\u044f \u0438\u0437 \u0432\u0435\u0431-\u0430\u0434\u0440\u0435\u0441\u0430 \u0441\u0442\u0430\u0442\u044c\u0438. \u0422\u0430\u043a\u0438\u0435 \u0437\u0430\u0433\u043e\u043b\u043e\u0432\u043a\u0438 \u043f\u043e\u043a\u0430\u0437\u044b\u0432\u0430\u043b\u0438\u0441\u044c \u0441\u0442\u0440\u043e\u0447\u043d\u044b\u043c\u0438 \u0431\u0443\u043a\u0432\u0430\u043c\u0438 \u0438 \u0442\u0435\u0440\u044f\u043b\u0438 \u0446\u0438\u0444\u0440\u044b (\u00ab\u0440\u0430\u0437\u0432\u0435\u0440\u043d\u0443\u0442\u044c \u0432\u043e\u0439\u0441\u043a\u0430\u00bb, \u0433\u0434\u0435 \u0432 \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u0435 \u0431\u044b\u043b\u043e 40 000 \u0432\u043e\u0435\u043d\u043d\u044b\u0445). \u0422\u0435\u043f\u0435\u0440\u044c \u0446\u0438\u0444\u0440\u044b \u0438 \u0437\u0430\u0433\u043b\u0430\u0432\u043d\u044b\u0435 \u0431\u0443\u043a\u0432\u044b \u0441\u043e\u0445\u0440\u0430\u043d\u044f\u044e\u0442\u0441\u044f. \u0418\u0437\u043c\u0435\u043d\u0438\u043b\u043e\u0441\u044c \u0442\u043e\u043b\u044c\u043a\u043e \u043e\u0442\u043e\u0431\u0440\u0430\u0436\u0435\u043d\u0438\u0435, \u043f\u043e\u044d\u0442\u043e\u043c\u0443 \u043d\u0438 \u043e\u0434\u043d\u043e \u043f\u0440\u0435\u0434\u0443\u043f\u0440\u0435\u0436\u0434\u0435\u043d\u0438\u0435 \u043d\u0435 \u0431\u044b\u043b\u043e \u043e\u0442\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u043e \u043f\u043e\u0432\u0442\u043e\u0440\u043d\u043e."
+      }
+    },
+    {
+      "ts": "2026-12-11T10:00:00+00:00",
+      "title": "Easier to read on a phone",
+      "text": "Chart labels were rendering at about 4 pixels on phones and are now readable at any width. An emergency notice that appeared twice on small screens now appears once, and the map's fire markers have readable numbers.",
+      "title_i18n": {
+        "et": "Telefonis lihtsam lugeda",
+        "lv": "Viegl\u0101k las\u0101ms telefon\u0101",
+        "lt": "Lengviau skaityti telefone",
+        "ru": "\u0423\u0434\u043e\u0431\u043d\u0435\u0435 \u0447\u0438\u0442\u0430\u0442\u044c \u0441 \u0442\u0435\u043b\u0435\u0444\u043e\u043d\u0430"
+      },
+      "text_i18n": {
+        "et": "Graafikute sildid olid telefonides umbes 4 piksli suurused, n\u00fc\u00fcd on need loetavad igal laiusel. H\u00e4daolukorra teade, mis v\u00e4ikestel ekraanidel ilmus kaks korda, ilmub n\u00fc\u00fcd \u00fcks kord, ja kaardi tulemarkeritel on loetavad numbrid.",
+        "lv": "Grafiku uzraksti telefonos bija aptuveni 4 pikse\u013cus lieli, tagad tie ir salas\u0101mi jebkur\u0101 platum\u0101. \u0100rk\u0101rtas pazi\u0146ojums, kas mazos ekr\u0101nos par\u0101d\u012bj\u0101s divreiz, tagad par\u0101d\u0101s vienreiz, un kartes uguns mar\u0137ieriem ir salas\u0101mi skait\u013ci.",
+        "lt": "Grafik\u0173 u\u017era\u0161ai telefonuose buvo ma\u017edaug 4 pikseli\u0173 dyd\u017eio, dabar jie \u012fskaitomi bet kokio plo\u010dio ekrane. Ekstremalios situacijos prane\u0161imas, kuris ma\u017euose ekranuose rodytas du kartus, dabar rodomas vien\u0105 kart\u0105, o \u017eem\u0117lapio gaisr\u0173 \u017eymekliai turi \u012fskaitomus skai\u010dius.",
+        "ru": "\u041f\u043e\u0434\u043f\u0438\u0441\u0438 \u043d\u0430 \u0433\u0440\u0430\u0444\u0438\u043a\u0430\u0445 \u043d\u0430 \u0442\u0435\u043b\u0435\u0444\u043e\u043d\u0430\u0445 \u043e\u0442\u043e\u0431\u0440\u0430\u0436\u0430\u043b\u0438\u0441\u044c \u0440\u0430\u0437\u043c\u0435\u0440\u043e\u043c \u043e\u043a\u043e\u043b\u043e 4 \u043f\u0438\u043a\u0441\u0435\u043b\u0435\u0439, \u0442\u0435\u043f\u0435\u0440\u044c \u043e\u043d\u0438 \u0447\u0438\u0442\u0430\u044e\u0442\u0441\u044f \u043f\u0440\u0438 \u043b\u044e\u0431\u043e\u0439 \u0448\u0438\u0440\u0438\u043d\u0435 \u044d\u043a\u0440\u0430\u043d\u0430. \u042d\u043a\u0441\u0442\u0440\u0435\u043d\u043d\u043e\u0435 \u0443\u0432\u0435\u0434\u043e\u043c\u043b\u0435\u043d\u0438\u0435, \u043a\u043e\u0442\u043e\u0440\u043e\u0435 \u043d\u0430 \u043c\u0430\u043b\u0435\u043d\u044c\u043a\u0438\u0445 \u044d\u043a\u0440\u0430\u043d\u0430\u0445 \u043f\u043e\u043a\u0430\u0437\u044b\u0432\u0430\u043b\u043e\u0441\u044c \u0434\u0432\u0430\u0436\u0434\u044b, \u0442\u0435\u043f\u0435\u0440\u044c \u043f\u043e\u043a\u0430\u0437\u044b\u0432\u0430\u0435\u0442\u0441\u044f \u043e\u0434\u0438\u043d \u0440\u0430\u0437, \u0430 \u0443 \u043e\u0442\u043c\u0435\u0442\u043e\u043a \u043f\u043e\u0436\u0430\u0440\u043e\u0432 \u043d\u0430 \u043a\u0430\u0440\u0442\u0435 \u0447\u0438\u0442\u0430\u0435\u043c\u044b\u0435 \u0446\u0438\u0444\u0440\u044b."
+      }
+    },
+    {
+      "ts": "2026-12-11T09:00:00+00:00",
+      "title": "The map, the ladder and this list in Estonian, Latvian, Lithuanian and Russian",
+      "text": "The live map, the ladder's step notes and these updates are now translated. A translation is withdrawn automatically when the English it came from is corrected, so no language shows an older claim than another. The translations are drafts awaiting a native speaker's check.",
+      "title_i18n": {
+        "et": "Kaart, redel ja see loend eesti, l\u00e4ti, leedu ja vene keeles",
+        "lv": "Karte, k\u0101pnes un \u0161is saraksts igau\u0146u, latvie\u0161u, lietuvie\u0161u un krievu valod\u0101",
+        "lt": "\u017dem\u0117lapis, laiptai ir \u0161is s\u0105ra\u0161as est\u0173, latvi\u0173, lietuvi\u0173 ir rus\u0173 kalbomis",
+        "ru": "\u041a\u0430\u0440\u0442\u0430, \u043b\u0435\u0441\u0442\u043d\u0438\u0446\u0430 \u0438 \u044d\u0442\u043e\u0442 \u0441\u043f\u0438\u0441\u043e\u043a \u043d\u0430 \u044d\u0441\u0442\u043e\u043d\u0441\u043a\u043e\u043c, \u043b\u0430\u0442\u044b\u0448\u0441\u043a\u043e\u043c, \u043b\u0438\u0442\u043e\u0432\u0441\u043a\u043e\u043c \u0438 \u0440\u0443\u0441\u0441\u043a\u043e\u043c"
+      },
+      "text_i18n": {
+        "et": "Reaalajas kaart, redeli sammude m\u00e4rkused ja need uudised on n\u00fc\u00fcd t\u00f5lgitud. T\u00f5lge v\u00f5etakse automaatselt tagasi, kui selle aluseks olnud ingliskeelset teksti parandatakse, nii et \u00fckski keel ei n\u00e4ita vanemat v\u00e4idet kui teine. T\u00f5lked on mustandid, mis ootavad emakeelse k\u00f5neleja kontrolli.",
+        "lv": "Tie\u0161saistes karte, k\u0101p\u0146u so\u013cu piez\u012bmes un \u0161ie jaunumi tagad ir tulkoti. Tulkojums tiek autom\u0101tiski atsaukts, ja ang\u013cu teksts, no kura tas veidots, tiek labots, t\u0101p\u0113c neviena valoda ner\u0101da vec\u0101ku apgalvojumu nek\u0101 cita. Tulkojumi ir melnraksti, kas gaida dzimt\u0101s valodas run\u0101t\u0101ja p\u0101rbaudi.",
+        "lt": "Tiesioginis \u017eem\u0117lapis, laipt\u0173 \u017eingsni\u0173 pastabos ir \u0161ios naujienos dabar i\u0161verstos. Vertimas automati\u0161kai at\u0161aukiamas, kai pataisomas angl\u0173 tekstas, i\u0161 kurio jis padarytas, tod\u0117l jokia kalba nerodo senesnio teiginio nei kita. Vertimai yra juodra\u0161\u010diai, laukiantys gimtakalbio patikrinimo.",
+        "ru": "\u041a\u0430\u0440\u0442\u0430, \u0437\u0430\u043c\u0435\u0442\u043a\u0438 \u043a \u0448\u0430\u0433\u0430\u043c \u043b\u0435\u0441\u0442\u043d\u0438\u0446\u044b \u0438 \u044d\u0442\u0438 \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u044f \u0442\u0435\u043f\u0435\u0440\u044c \u043f\u0435\u0440\u0435\u0432\u0435\u0434\u0435\u043d\u044b. \u041f\u0435\u0440\u0435\u0432\u043e\u0434 \u0430\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0447\u0435\u0441\u043a\u0438 \u0441\u043d\u0438\u043c\u0430\u0435\u0442\u0441\u044f, \u043a\u043e\u0433\u0434\u0430 \u0438\u0441\u043f\u0440\u0430\u0432\u043b\u044f\u0435\u0442\u0441\u044f \u0430\u043d\u0433\u043b\u0438\u0439\u0441\u043a\u0438\u0439 \u0442\u0435\u043a\u0441\u0442, \u0441 \u043a\u043e\u0442\u043e\u0440\u043e\u0433\u043e \u043e\u043d \u0441\u0434\u0435\u043b\u0430\u043d, \u043f\u043e\u044d\u0442\u043e\u043c\u0443 \u043d\u0438 \u043e\u0434\u0438\u043d \u044f\u0437\u044b\u043a \u043d\u0435 \u043f\u043e\u043a\u0430\u0437\u044b\u0432\u0430\u0435\u0442 \u0431\u043e\u043b\u0435\u0435 \u0441\u0442\u0430\u0440\u043e\u0435 \u0443\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043d\u0438\u0435, \u0447\u0435\u043c \u0434\u0440\u0443\u0433\u043e\u0439. \u041f\u0435\u0440\u0435\u0432\u043e\u0434\u044b \u2014 \u0447\u0435\u0440\u043d\u043e\u0432\u0438\u043a\u0438, \u043e\u0436\u0438\u0434\u0430\u044e\u0449\u0438\u0435 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0438 \u043d\u043e\u0441\u0438\u0442\u0435\u043b\u0435\u043c \u044f\u0437\u044b\u043a\u0430."
+      }
+    },
+    {
+      "ts": "2026-12-10T18:00:00+00:00",
+      "title": "New, under testing: the road to war",
+      "text": "A new page lists the steps that came before Russia's last three wars and shows which of them have been taken against the Baltic states, each with its public source. It gives no score and no prediction. It is reviewed by hand and marks itself out of date if a review is missed.",
+      "title_i18n": {
+        "et": "Uus, testimisel: tee s\u00f5jani",
+        "lv": "Jaunums, test\u0113\u0161an\u0101: ce\u013c\u0161 uz karu",
+        "lt": "Nauja, bandoma: kelias \u012f kar\u0105",
+        "ru": "\u041d\u043e\u0432\u043e\u0435, \u0432 \u0442\u0435\u0441\u0442\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u0438: \u043f\u0443\u0442\u044c \u043a \u0432\u043e\u0439\u043d\u0435"
+      },
+      "text_i18n": {
+        "et": "Uus leht loetleb sammud, mis eelnesid Venemaa kolmele viimasele s\u00f5jale, ja n\u00e4itab, milliseid neist on Balti riikide vastu astutud, iga\u00fchel avalik allikas. See ei anna hinnet ega prognoosi. Lehte vaadatakse \u00fcle k\u00e4sitsi ja kui \u00fclevaatus j\u00e4\u00e4b vahele, m\u00e4rgib see end aegunuks.",
+        "lv": "Jauna lapa uzskaita so\u013cus, kas notika pirms Krievijas p\u0113d\u0113jiem trim kariem, un par\u0101da, kuri no tiem ir sperti pret Baltijas valst\u012bm, katram ar publisku avotu. T\u0101 nedod ne v\u0113rt\u0113jumu, ne prognozi. To p\u0101rskata manu\u0101li, un, ja p\u0101rskats tiek nokav\u0113ts, lapa pati sevi atz\u012bm\u0113 k\u0101 novecoju\u0161u.",
+        "lt": "Naujas puslapis i\u0161vardija \u017eingsnius, buvusius prie\u0161 paskutinius tris Rusijos karus, ir parodo, kurie i\u0161 j\u0173 \u017eengti prie\u0161 Baltijos valstybes, kiekvienam nurodant vie\u0161\u0105 \u0161altin\u012f. Jis neduoda nei balo, nei prognoz\u0117s. J\u012f per\u017ei\u016bri \u017emogus, o jei per\u017ei\u016bra praleid\u017eiama, puslapis pats pa\u017eymi save kaip pasenus\u012f.",
+        "ru": "\u041d\u043e\u0432\u0430\u044f \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0430 \u043f\u0435\u0440\u0435\u0447\u0438\u0441\u043b\u044f\u0435\u0442 \u0448\u0430\u0433\u0438, \u043a\u043e\u0442\u043e\u0440\u044b\u0435 \u043f\u0440\u0435\u0434\u0448\u0435\u0441\u0442\u0432\u043e\u0432\u0430\u043b\u0438 \u0442\u0440\u0451\u043c \u043f\u043e\u0441\u043b\u0435\u0434\u043d\u0438\u043c \u0432\u043e\u0439\u043d\u0430\u043c \u0420\u043e\u0441\u0441\u0438\u0438, \u0438 \u043f\u043e\u043a\u0430\u0437\u044b\u0432\u0430\u0435\u0442, \u043a\u0430\u043a\u0438\u0435 \u0438\u0437 \u043d\u0438\u0445 \u0443\u0436\u0435 \u0441\u0434\u0435\u043b\u0430\u043d\u044b \u0432 \u043e\u0442\u043d\u043e\u0448\u0435\u043d\u0438\u0438 \u0441\u0442\u0440\u0430\u043d \u0411\u0430\u043b\u0442\u0438\u0438, \u2014 \u043a\u0430\u0436\u0434\u044b\u0439 \u0441 \u043f\u0443\u0431\u043b\u0438\u0447\u043d\u044b\u043c \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u043e\u043c. \u041e\u043d\u0430 \u043d\u0435 \u0434\u0430\u0451\u0442 \u043d\u0438 \u043e\u0446\u0435\u043d\u043a\u0438, \u043d\u0438 \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u0430. \u0415\u0451 \u043f\u0440\u043e\u0432\u0435\u0440\u044f\u044e\u0442 \u0432\u0440\u0443\u0447\u043d\u0443\u044e, \u0438 \u0435\u0441\u043b\u0438 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0430 \u043f\u0440\u043e\u043f\u0443\u0449\u0435\u043d\u0430, \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0430 \u0441\u0430\u043c\u0430 \u043f\u043e\u043c\u0435\u0447\u0430\u0435\u0442 \u0441\u0435\u0431\u044f \u0443\u0441\u0442\u0430\u0440\u0435\u0432\u0448\u0435\u0439."
+      }
+    },
+    {
+      "ts": "2026-12-05T18:00:00+00:00",
+      "title": "A new logo drawn from the real coastline",
+      "text": "The old logo was a shapeless blob traced from a low-resolution image. The new one is drawn from real map data of the Baltic coast.",
+      "title_i18n": {
+        "et": "Uus logo, joonistatud tegeliku rannajoone j\u00e4rgi",
+        "lv": "Jauns logo, z\u012bm\u0113ts p\u0113c \u012bst\u0101s krasta l\u012bnijas",
+        "lt": "Naujas logotipas, nupie\u0161tas pagal tikr\u0105 pakrant\u0117s linij\u0105",
+        "ru": "\u041d\u043e\u0432\u044b\u0439 \u043b\u043e\u0433\u043e\u0442\u0438\u043f, \u043d\u0430\u0440\u0438\u0441\u043e\u0432\u0430\u043d\u043d\u044b\u0439 \u043f\u043e \u043d\u0430\u0441\u0442\u043e\u044f\u0449\u0435\u0439 \u0431\u0435\u0440\u0435\u0433\u043e\u0432\u043e\u0439 \u043b\u0438\u043d\u0438\u0438"
+      },
+      "text_i18n": {
+        "et": "Vana logo oli vormitu laik, mis oli \u00fcle joonistatud madala eraldusv\u00f5imega pildilt. Uus on joonistatud Balti ranniku tegelike kaardiandmete j\u00e4rgi.",
+        "lv": "Vecais logo bija bezveid\u012bgs plankums, p\u0101rz\u012bm\u0113ts no zemas iz\u0161\u0137irtsp\u0113jas att\u0113la. Jaunais ir z\u012bm\u0113ts p\u0113c \u012bstiem Baltijas krasta kartes datiem.",
+        "lt": "Senasis logotipas buvo beform\u0117 d\u0117m\u0117, perpie\u0161ta i\u0161 ma\u017eos rai\u0161kos vaizdo. Naujasis nupie\u0161tas pagal tikrus Baltijos pakrant\u0117s \u017eem\u0117lapio duomenis.",
+        "ru": "\u0421\u0442\u0430\u0440\u044b\u0439 \u043b\u043e\u0433\u043e\u0442\u0438\u043f \u0431\u044b\u043b \u0431\u0435\u0441\u0444\u043e\u0440\u043c\u0435\u043d\u043d\u044b\u043c \u043f\u044f\u0442\u043d\u043e\u043c, \u043e\u0431\u0432\u0435\u0434\u0451\u043d\u043d\u044b\u043c \u0441 \u0438\u0437\u043e\u0431\u0440\u0430\u0436\u0435\u043d\u0438\u044f \u043d\u0438\u0437\u043a\u043e\u0433\u043e \u0440\u0430\u0437\u0440\u0435\u0448\u0435\u043d\u0438\u044f. \u041d\u043e\u0432\u044b\u0439 \u043d\u0430\u0440\u0438\u0441\u043e\u0432\u0430\u043d \u043f\u043e \u0440\u0435\u0430\u043b\u044c\u043d\u044b\u043c \u043a\u0430\u0440\u0442\u043e\u0433\u0440\u0430\u0444\u0438\u0447\u0435\u0441\u043a\u0438\u043c \u0434\u0430\u043d\u043d\u044b\u043c \u043f\u043e\u0431\u0435\u0440\u0435\u0436\u044c\u044f \u0411\u0430\u043b\u0442\u0438\u043a\u0438."
+      }
+    },
+    {
+      "ts": "2026-12-05T15:00:00+00:00",
+      "title": "New: a long-term level, separate for news and sensors",
+      "text": "The scan level can change four times a day. A new row answers a slower question, \"is this month worse than usual?\", as ELEVATED, NORMAL or LOW, with news and sensors kept apart so one cannot hide the other. Repeat coverage of one story does not count twice.",
+      "title_i18n": {
+        "et": "Uus: pikaajaline tase, eraldi uudistele ja anduritele",
+        "lv": "Jaunums: ilgtermi\u0146a l\u012bmenis, atsevi\u0161\u0137i zi\u0146\u0101m un sensoriem",
+        "lt": "Nauja: ilgalaikis lygis, atskirai naujienoms ir jutikliams",
+        "ru": "\u041d\u043e\u0432\u043e\u0435: \u0434\u043e\u043b\u0433\u043e\u0441\u0440\u043e\u0447\u043d\u044b\u0439 \u0443\u0440\u043e\u0432\u0435\u043d\u044c, \u043e\u0442\u0434\u0435\u043b\u044c\u043d\u043e \u0434\u043b\u044f \u043d\u043e\u0432\u043e\u0441\u0442\u0435\u0439 \u0438 \u0434\u0430\u0442\u0447\u0438\u043a\u043e\u0432"
+      },
+      "text_i18n": {
+        "et": "Skanni tase v\u00f5ib muutuda neli korda p\u00e4evas. Uus rida vastab aeglasemale k\u00fcsimusele \u2014 \u201ekas see kuu on tavalisest halvem?\u201d \u2014 tasemega ELEVATED, NORMAL v\u00f5i LOW, hoides uudised ja andurid lahus, et \u00fcks ei saaks teist varjata. Sama loo korduvat kajastust ei loeta kaks korda.",
+        "lv": "Sken\u0113juma l\u012bmenis var main\u012bties \u010detras reizes dien\u0101. Jauna rinda atbild uz l\u0113n\u0101ku jaut\u0101jumu \u2014 \u201evai \u0161is m\u0113nesis ir slikt\u0101ks nek\u0101 parasti?\u201d \u2014 ar ELEVATED, NORMAL vai LOW, zi\u0146as un sensorus turot atsevi\u0161\u0137i, lai viens nevar\u0113tu nosl\u0113pt otru. Viena st\u0101sta atk\u0101rtota atspogu\u013co\u0161ana netiek skait\u012bta divreiz.",
+        "lt": "Nuskaitymo lygis gali keistis keturis kartus per dien\u0105. Nauja eilut\u0117 atsako \u012f l\u0117tesn\u012f klausim\u0105 \u2014 \u201ear \u0161is m\u0117nuo blogesnis nei \u012fprastai?\u201c \u2014 lygiu ELEVATED, NORMAL arba LOW, naujienas ir jutiklius laikant atskirai, kad vieni negal\u0117t\u0173 pasl\u0117pti kit\u0173. Pakartotinis tos pa\u010dios istorijos nu\u0161vietimas neskai\u010diuojamas du kartus.",
+        "ru": "\u0423\u0440\u043e\u0432\u0435\u043d\u044c \u0441\u043a\u0430\u043d\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u044f \u043c\u043e\u0436\u0435\u0442 \u043c\u0435\u043d\u044f\u0442\u044c\u0441\u044f \u0447\u0435\u0442\u044b\u0440\u0435 \u0440\u0430\u0437\u0430 \u0432 \u0441\u0443\u0442\u043a\u0438. \u041d\u043e\u0432\u0430\u044f \u0441\u0442\u0440\u043e\u043a\u0430 \u043e\u0442\u0432\u0435\u0447\u0430\u0435\u0442 \u043d\u0430 \u0431\u043e\u043b\u0435\u0435 \u043c\u0435\u0434\u043b\u0435\u043d\u043d\u044b\u0439 \u0432\u043e\u043f\u0440\u043e\u0441 \u2014 \u00ab\u044d\u0442\u043e\u0442 \u043c\u0435\u0441\u044f\u0446 \u0445\u0443\u0436\u0435 \u043e\u0431\u044b\u0447\u043d\u043e\u0433\u043e?\u00bb \u2014 \u0443\u0440\u043e\u0432\u043d\u0435\u043c ELEVATED, NORMAL \u0438\u043b\u0438 LOW, \u043f\u0440\u0438\u0447\u0451\u043c \u043d\u043e\u0432\u043e\u0441\u0442\u0438 \u0438 \u0434\u0430\u0442\u0447\u0438\u043a\u0438 \u0443\u0447\u0438\u0442\u044b\u0432\u0430\u044e\u0442\u0441\u044f \u0440\u0430\u0437\u0434\u0435\u043b\u044c\u043d\u043e, \u0447\u0442\u043e\u0431\u044b \u043e\u0434\u043d\u043e \u043d\u0435 \u0441\u043a\u0440\u044b\u0432\u0430\u043b\u043e \u0434\u0440\u0443\u0433\u043e\u0435. \u041f\u043e\u0432\u0442\u043e\u0440\u043d\u043e\u0435 \u043e\u0441\u0432\u0435\u0449\u0435\u043d\u0438\u0435 \u043e\u0434\u043d\u043e\u0439 \u0438\u0441\u0442\u043e\u0440\u0438\u0438 \u043d\u0435 \u0443\u0447\u0438\u0442\u044b\u0432\u0430\u0435\u0442\u0441\u044f \u0434\u0432\u0430\u0436\u0434\u044b."
+      }
+    },
+    {
+      "ts": "2026-12-05T12:00:00+00:00",
+      "title": "The current level is now the first thing on the page",
+      "text": "QUIET, WATCH or WARN is now the largest thing on the page, with what it means, which reports caused it and when. Alert links from Telegram, browser notifications and social posts now open on it instead of halfway down the page.",
+      "title_i18n": {
+        "et": "Praegune tase on n\u00fc\u00fcd lehel esimene asi",
+        "lv": "Pa\u0161reiz\u0113jais l\u012bmenis tagad ir pirmais, ko lap\u0101 redz",
+        "lt": "Dabartinis lygis dabar yra pirmas dalykas puslapyje",
+        "ru": "\u0422\u0435\u043a\u0443\u0449\u0438\u0439 \u0443\u0440\u043e\u0432\u0435\u043d\u044c \u0442\u0435\u043f\u0435\u0440\u044c \u043f\u0435\u0440\u0432\u043e\u0435, \u0447\u0442\u043e \u0432\u0438\u0434\u043d\u043e \u043d\u0430 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435"
+      },
+      "text_i18n": {
+        "et": "QUIET, WATCH v\u00f5i WARN on n\u00fc\u00fcd lehel suurim element koos selgitusega, mida see t\u00e4hendab, millised teated selle p\u00f5hjustasid ja millal. Hoiatuste lingid Telegramist, brauseri teavitustest ja sotsiaalmeedia postitustest avanevad n\u00fc\u00fcd otse selle juures, mitte lehe keskel.",
+        "lv": "QUIET, WATCH vai WARN tagad ir liel\u0101kais elements lap\u0101, ar skaidrojumu, ko tas noz\u012bm\u0113, kuri zi\u0146ojumi to izrais\u012bja un kad. Br\u012bdin\u0101jumu saites no Telegram, p\u0101rl\u016bka pazi\u0146ojumiem un soci\u0101lo t\u012bklu ierakstiem tagad atveras tie\u0161i pie t\u0101, nevis lapas vid\u016b.",
+        "lt": "QUIET, WATCH arba WARN dabar yra did\u017eiausias elementas puslapyje, su paai\u0161kinimu, k\u0105 tai rei\u0161kia, kokie prane\u0161imai tai suk\u0117l\u0117 ir kada. Persp\u0117jim\u0173 nuorodos i\u0161 Telegram, nar\u0161ykl\u0117s prane\u0161im\u0173 ir socialini\u0173 tinkl\u0173 \u012fra\u0161\u0173 dabar atsidaro ties juo, o ne puslapio viduryje.",
+        "ru": "QUIET, WATCH \u0438\u043b\u0438 WARN \u0442\u0435\u043f\u0435\u0440\u044c \u0441\u0430\u043c\u044b\u0439 \u043a\u0440\u0443\u043f\u043d\u044b\u0439 \u044d\u043b\u0435\u043c\u0435\u043d\u0442 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u044b, \u0441 \u043f\u043e\u044f\u0441\u043d\u0435\u043d\u0438\u0435\u043c, \u0447\u0442\u043e \u043e\u043d \u0437\u043d\u0430\u0447\u0438\u0442, \u043a\u0430\u043a\u0438\u0435 \u0441\u043e\u043e\u0431\u0449\u0435\u043d\u0438\u044f \u0435\u0433\u043e \u0432\u044b\u0437\u0432\u0430\u043b\u0438 \u0438 \u043a\u043e\u0433\u0434\u0430. \u0421\u0441\u044b\u043b\u043a\u0438 \u0438\u0437 \u043f\u0440\u0435\u0434\u0443\u043f\u0440\u0435\u0436\u0434\u0435\u043d\u0438\u0439 \u0432 Telegram, \u0443\u0432\u0435\u0434\u043e\u043c\u043b\u0435\u043d\u0438\u0439 \u0431\u0440\u0430\u0443\u0437\u0435\u0440\u0430 \u0438 \u043f\u043e\u0441\u0442\u043e\u0432 \u0432 \u0441\u043e\u0446\u0441\u0435\u0442\u044f\u0445 \u0442\u0435\u043f\u0435\u0440\u044c \u043e\u0442\u043a\u0440\u044b\u0432\u0430\u044e\u0442\u0441\u044f \u043f\u0440\u044f\u043c\u043e \u043d\u0430 \u043d\u0451\u043c, \u0430 \u043d\u0435 \u043f\u043e\u0441\u0440\u0435\u0434\u0438 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u044b."
+      }
+    },
+    {
+      "ts": "2026-12-04T18:00:00+00:00",
+      "title": "Ship positions are back, and a dark signal is now noticed",
+      "text": "Ship (AIS) data had stopped arriving for a week because the provider became slower to connect. The page said \"not reporting\" rather than \"normal\" the whole time, but nothing raised an alarm. Fixed, and every signal is now checked for going dark.",
+      "title_i18n": {
+        "et": "Laevade asukohad on tagasi ja vaikinud signaal m\u00e4rgatakse n\u00fc\u00fcd",
+        "lv": "Ku\u0123u poz\u012bcijas atgriezu\u0161\u0101s, un apklusis sign\u0101ls tagad tiek paman\u012bts",
+        "lt": "Laiv\u0173 pad\u0117tys gr\u012f\u017eo, o nutil\u0119s signalas dabar pastebimas",
+        "ru": "\u041f\u043e\u0437\u0438\u0446\u0438\u0438 \u0441\u0443\u0434\u043e\u0432 \u0432\u0435\u0440\u043d\u0443\u043b\u0438\u0441\u044c, \u0430 \u0437\u0430\u043c\u043e\u043b\u0447\u0430\u0432\u0448\u0438\u0439 \u0441\u0438\u0433\u043d\u0430\u043b \u0442\u0435\u043f\u0435\u0440\u044c \u0437\u0430\u043c\u0435\u0447\u0430\u0435\u0442\u0441\u044f"
+      },
+      "text_i18n": {
+        "et": "Laevade (AIS) andmed ei saabunud n\u00e4dal aega, sest teenusepakkuja \u00fchendus muutus aeglasemaks. Leht n\u00e4itas kogu aeg \u201eei anna andmeid\u201d, mitte \u201enormaalne\u201d, kuid miski ei andnud h\u00e4iret. Parandatud ja n\u00fc\u00fcd kontrollitakse iga signaali, kas see pole vaikinud.",
+        "lv": "Ku\u0123u (AIS) dati ned\u0113\u013cu nepien\u0101ca, jo pakalpojuma sniedz\u0113js k\u013cuva l\u0113n\u0101ks savienojuma izveid\u0113. Lapa visu laiku r\u0101d\u012bja \u201enesniedz datus\u201d, nevis \u201enorm\u0101li\u201d, ta\u010du nekas nec\u0113la trauksmi. Izlabots, un tagad katrs sign\u0101ls tiek p\u0101rbaud\u012bts, vai tas nav apklusis.",
+        "lt": "Laiv\u0173 (AIS) duomenys savait\u0119 negaunami, nes teik\u0117jas \u0117m\u0117 l\u0117\u010diau jungtis. Puslapis vis\u0105 laik\u0105 rod\u0117 \u201enepateikia duomen\u0173\u201c, o ne \u201enormalu\u201c, bet niekas nesuk\u0117l\u0117 pavojaus signalo. I\u0161taisyta, ir dabar kiekvienas signalas tikrinamas, ar nenutilo.",
+        "ru": "\u0414\u0430\u043d\u043d\u044b\u0435 \u043e \u0441\u0443\u0434\u0430\u0445 (AIS) \u043d\u0435\u0434\u0435\u043b\u044e \u043d\u0435 \u043f\u043e\u0441\u0442\u0443\u043f\u0430\u043b\u0438, \u043f\u043e\u0442\u043e\u043c\u0443 \u0447\u0442\u043e \u043f\u0440\u043e\u0432\u0430\u0439\u0434\u0435\u0440 \u0441\u0442\u0430\u043b \u043c\u0435\u0434\u043b\u0435\u043d\u043d\u0435\u0435 \u0443\u0441\u0442\u0430\u043d\u0430\u0432\u043b\u0438\u0432\u0430\u0442\u044c \u0441\u043e\u0435\u0434\u0438\u043d\u0435\u043d\u0438\u0435. \u0421\u0442\u0440\u0430\u043d\u0438\u0446\u0430 \u0432\u0441\u0451 \u044d\u0442\u043e \u0432\u0440\u0435\u043c\u044f \u043f\u043e\u043a\u0430\u0437\u044b\u0432\u0430\u043b\u0430 \u00ab\u043d\u0435\u0442 \u0434\u0430\u043d\u043d\u044b\u0445\u00bb, \u0430 \u043d\u0435 \u00ab\u043d\u043e\u0440\u043c\u0430\u00bb, \u043d\u043e \u0442\u0440\u0435\u0432\u043e\u0433\u0443 \u043d\u0438\u0447\u0442\u043e \u043d\u0435 \u043f\u043e\u0434\u043d\u044f\u043b\u043e. \u0418\u0441\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u043e, \u0438 \u0442\u0435\u043f\u0435\u0440\u044c \u043a\u0430\u0436\u0434\u044b\u0439 \u0441\u0438\u0433\u043d\u0430\u043b \u043f\u0440\u043e\u0432\u0435\u0440\u044f\u0435\u0442\u0441\u044f \u043d\u0430 \u0442\u043e, \u043d\u0435 \u0437\u0430\u043c\u043e\u043b\u0447\u0430\u043b \u043b\u0438 \u043e\u043d."
+      }
+    },
+    {
+      "ts": "2026-11-24T18:00:00+00:00",
+      "title": "Thermal hotspots are back after a satellite was retired",
+      "text": "The satellite behind the thermal-hotspot signal was switched off on 2 November, and its feed kept answering with empty data, which read as \"nothing burning\". It now uses a working satellite, and a signal that goes quiet like this is caught.",
+      "title_i18n": {
+        "et": "Termilised kuumkohad on tagasi p\u00e4rast satelliidi t\u00f6\u00f6st k\u00f5rvaldamist",
+        "lv": "Termiskie karstie punkti atgriezu\u0161ies p\u0113c satel\u012bta darb\u012bbas izbeig\u0161anas",
+        "lt": "\u0160iluminiai kar\u0161tieji ta\u0161kai gr\u012f\u017eo po palydovo i\u0161jungimo",
+        "ru": "\u0422\u0435\u043f\u043b\u043e\u0432\u044b\u0435 \u0442\u043e\u0447\u043a\u0438 \u0432\u0435\u0440\u043d\u0443\u043b\u0438\u0441\u044c \u043f\u043e\u0441\u043b\u0435 \u0432\u044b\u0432\u043e\u0434\u0430 \u0441\u043f\u0443\u0442\u043d\u0438\u043a\u0430 \u0438\u0437 \u044d\u043a\u0441\u043f\u043b\u0443\u0430\u0442\u0430\u0446\u0438\u0438"
+      },
+      "text_i18n": {
+        "et": "Termiliste kuumkohtade signaali aluseks olnud satelliit l\u00fclitati v\u00e4lja 2. novembril ja selle voog vastas edasi t\u00fchjade andmetega, mida loeti kui \u201emidagi ei p\u00f5le\u201d. N\u00fc\u00fcd kasutatakse t\u00f6\u00f6tavat satelliiti ja sel moel vaikinud signaal tabatakse.",
+        "lv": "Satel\u012bts, uz kura balst\u012bj\u0101s termisko karsto punktu sign\u0101ls, tika izsl\u0113gts 2. novembr\u012b, un t\u0101 pl\u016bsma turpin\u0101ja atgriezt tuk\u0161us datus, kas tika nolas\u012bti k\u0101 \u201enekas nedeg\u201d. Tagad tiek izmantots str\u0101d\u0101jo\u0161s satel\u012bts, un \u0161\u0101di apklusis sign\u0101ls tiek paman\u012bts.",
+        "lt": "Palydovas, kuriuo r\u0117m\u0117si \u0161ilumini\u0173 kar\u0161t\u0173j\u0173 ta\u0161k\u0173 signalas, buvo i\u0161jungtas lapkri\u010dio 2 d., o jo srautas toliau gr\u0105\u017eino tu\u0161\u010dius duomenis, kurie buvo skaitomi kaip \u201eniekas nedega\u201c. Dabar naudojamas veikiantis palydovas, o taip nutil\u0119s signalas pastebimas.",
+        "ru": "\u0421\u043f\u0443\u0442\u043d\u0438\u043a, \u043d\u0430 \u043a\u043e\u0442\u043e\u0440\u043e\u043c \u043e\u0441\u043d\u043e\u0432\u0430\u043d \u0441\u0438\u0433\u043d\u0430\u043b \u0442\u0435\u043f\u043b\u043e\u0432\u044b\u0445 \u0442\u043e\u0447\u0435\u043a, \u0431\u044b\u043b \u043e\u0442\u043a\u043b\u044e\u0447\u0451\u043d 2 \u043d\u043e\u044f\u0431\u0440\u044f, \u0430 \u0435\u0433\u043e \u043b\u0435\u043d\u0442\u0430 \u043f\u0440\u043e\u0434\u043e\u043b\u0436\u0430\u043b\u0430 \u043e\u0442\u0434\u0430\u0432\u0430\u0442\u044c \u043f\u0443\u0441\u0442\u044b\u0435 \u0434\u0430\u043d\u043d\u044b\u0435, \u043a\u043e\u0442\u043e\u0440\u044b\u0435 \u0447\u0438\u0442\u0430\u043b\u0438\u0441\u044c \u043a\u0430\u043a \u00ab\u043d\u0438\u0447\u0435\u0433\u043e \u043d\u0435 \u0433\u043e\u0440\u0438\u0442\u00bb. \u0422\u0435\u043f\u0435\u0440\u044c \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u0443\u0435\u0442\u0441\u044f \u0440\u0430\u0431\u043e\u0442\u0430\u044e\u0449\u0438\u0439 \u0441\u043f\u0443\u0442\u043d\u0438\u043a, \u0430 \u0437\u0430\u043c\u043e\u043b\u0447\u0430\u0432\u0448\u0438\u0439 \u0442\u0430\u043a \u0441\u0438\u0433\u043d\u0430\u043b \u0437\u0430\u043c\u0435\u0447\u0430\u0435\u0442\u0441\u044f."
+      }
+    },
+    {
       "ts": "2026-09-12T10:00:00+00:00",
       "title": "The hand-grading of alerts has been removed",
-      "text": "Alerts are now read in full by the engine before being sent, so grading them by hand afterwards no longer earned its keep. Mistakes still get published as corrections \u2014 that record stays."
+      "text": "Alerts are now read in full by the engine before being sent, so grading them by hand afterwards no longer earned its keep. Mistakes still get published as corrections \u2014 that record stays.",
+      "title_i18n": {
+        "et": "Hoiatuste k\u00e4sitsi hindamine on eemaldatud",
+        "lv": "Br\u012bdin\u0101jumu manu\u0101l\u0101 v\u0113rt\u0113\u0161ana ir no\u0146emta",
+        "lt": "Rankinis persp\u0117jim\u0173 vertinimas pa\u0161alintas",
+        "ru": "\u0420\u0443\u0447\u043d\u0430\u044f \u043e\u0446\u0435\u043d\u043a\u0430 \u043f\u0440\u0435\u0434\u0443\u043f\u0440\u0435\u0436\u0434\u0435\u043d\u0438\u0439 \u043e\u0442\u043c\u0435\u043d\u0435\u043d\u0430"
+      },
+      "text_i18n": {
+        "et": "S\u00fcsteem loeb hoiatused n\u00fc\u00fcd enne saatmist t\u00e4ielikult l\u00e4bi, nii et nende hilisem k\u00e4sitsi hindamine ei \u00f5igustanud end enam. Vead avaldatakse endiselt parandustena \u2014 see register j\u00e4\u00e4b alles.",
+        "lv": "Br\u012bdin\u0101jumus tagad pirms nos\u016bt\u012b\u0161anas piln\u012bb\u0101 izlasa sist\u0113ma, t\u0101p\u0113c to manu\u0101la v\u0113rt\u0113\u0161ana p\u0113c tam vairs neattaisnoj\u0101s. K\u013c\u016bdas joproj\u0101m tiek public\u0113tas k\u0101 labojumi \u2014 \u0161is re\u0123istrs paliek.",
+        "lt": "Persp\u0117jimus dabar prie\u0161 i\u0161siun\u010diant visi\u0161kai perskaito sistema, tod\u0117l j\u0173 rankinis vertinimas v\u0117liau nebeatsipirko. Klaidos vis dar skelbiamos kaip pataisymai \u2014 \u0161is registras lieka.",
+        "ru": "\u0422\u0435\u043f\u0435\u0440\u044c \u0441\u0438\u0441\u0442\u0435\u043c\u0430 \u043f\u043e\u043b\u043d\u043e\u0441\u0442\u044c\u044e \u043f\u0440\u043e\u0447\u0438\u0442\u044b\u0432\u0430\u0435\u0442 \u043f\u0440\u0435\u0434\u0443\u043f\u0440\u0435\u0436\u0434\u0435\u043d\u0438\u044f \u043f\u0435\u0440\u0435\u0434 \u043e\u0442\u043f\u0440\u0430\u0432\u043a\u043e\u0439, \u043f\u043e\u044d\u0442\u043e\u043c\u0443 \u0438\u0445 \u0440\u0443\u0447\u043d\u0430\u044f \u043e\u0446\u0435\u043d\u043a\u0430 \u043f\u043e\u0441\u043b\u0435 \u044d\u0442\u043e\u0433\u043e \u0431\u043e\u043b\u044c\u0448\u0435 \u043d\u0435 \u043e\u043f\u0440\u0430\u0432\u0434\u044b\u0432\u0430\u043b\u0430 \u0441\u0435\u0431\u044f. \u041e\u0448\u0438\u0431\u043a\u0438 \u043f\u043e-\u043f\u0440\u0435\u0436\u043d\u0435\u043c\u0443 \u043f\u0443\u0431\u043b\u0438\u043a\u0443\u044e\u0442\u0441\u044f \u043a\u0430\u043a \u0438\u0441\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u044f \u2014 \u044d\u0442\u043e\u0442 \u0436\u0443\u0440\u043d\u0430\u043b \u043e\u0441\u0442\u0430\u0451\u0442\u0441\u044f."
+      }
     },
     {
       "ts": "2026-09-09T17:30:00+00:00",
       "title": "Alerts are now read before they are sent",
-      "text": "Matching words is not the same as understanding a story. Items that pass the keyword filters are now read in full and judged on what they are actually about. It can only hold something back, never push something through, and if the reading fails the alert still goes out."
+      "text": "Matching words is not the same as understanding a story. Items that pass the keyword filters are now read in full and judged on what they are actually about. It can only hold something back, never push something through, and if the reading fails the alert still goes out.",
+      "title_i18n": {
+        "et": "Hoiatusi loetakse n\u00fc\u00fcd enne saatmist l\u00e4bi",
+        "lv": "Br\u012bdin\u0101jumi tagad tiek izlas\u012bti pirms nos\u016bt\u012b\u0161anas",
+        "lt": "Persp\u0117jimai dabar perskaitomi prie\u0161 i\u0161siun\u010diant",
+        "ru": "\u041f\u0440\u0435\u0434\u0443\u043f\u0440\u0435\u0436\u0434\u0435\u043d\u0438\u044f \u0442\u0435\u043f\u0435\u0440\u044c \u043f\u0440\u043e\u0447\u0438\u0442\u044b\u0432\u0430\u044e\u0442\u0441\u044f \u043f\u0435\u0440\u0435\u0434 \u043e\u0442\u043f\u0440\u0430\u0432\u043a\u043e\u0439"
+      },
+      "text_i18n": {
+        "et": "S\u00f5nade kattumine ei ole sama, mis loost arusaamine. M\u00e4rks\u00f5nafiltritest l\u00e4bi p\u00e4\u00e4senud \u00fcksused loetakse n\u00fc\u00fcd t\u00e4ielikult l\u00e4bi ja hinnatakse selle j\u00e4rgi, millest need tegelikult r\u00e4\u00e4givad. See saab ainult midagi kinni pidada, mitte kunagi midagi l\u00e4bi suruda, ja kui lugemine eba\u00f5nnestub, l\u00e4heb hoiatus ikkagi v\u00e4lja.",
+        "lv": "V\u0101rdu sakrit\u012bba nav tas pats, kas st\u0101sta izpratne. Vien\u012bbas, kas iziet atsl\u0113gv\u0101rdu filtrus, tagad tiek izlas\u012btas piln\u012bb\u0101 un nov\u0113rt\u0113tas p\u0113c t\u0101, par ko t\u0101s paties\u012bb\u0101 ir. Tas var tikai kaut ko aiztur\u0113t, nekad ne kaut ko izspiest cauri, un, ja las\u012b\u0161ana neizdodas, br\u012bdin\u0101jums tik un t\u0101 tiek nos\u016bt\u012bts.",
+        "lt": "\u017dod\u017ei\u0173 sutapimas n\u0117ra tas pats, kas istorijos supratimas. Elementai, pra\u0117j\u0119 raktini\u0173 \u017eod\u017ei\u0173 filtrus, dabar perskaitomi visi ir vertinami pagal tai, apie k\u0105 jie i\u0161 tikr\u0173j\u0173 yra. Tai gali tik k\u0105 nors sulaikyti, niekada nepraleisti per j\u0117g\u0105, o jei skaitymas nepavyksta, persp\u0117jimas vis tiek i\u0161siun\u010diamas.",
+        "ru": "\u0421\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0435 \u0441\u043b\u043e\u0432 \u2014 \u043d\u0435 \u0442\u043e \u0436\u0435 \u0441\u0430\u043c\u043e\u0435, \u0447\u0442\u043e \u043f\u043e\u043d\u0438\u043c\u0430\u043d\u0438\u0435 \u0438\u0441\u0442\u043e\u0440\u0438\u0438. \u041c\u0430\u0442\u0435\u0440\u0438\u0430\u043b\u044b, \u043f\u0440\u043e\u0448\u0435\u0434\u0448\u0438\u0435 \u0444\u0438\u043b\u044c\u0442\u0440\u044b \u043f\u043e \u043a\u043b\u044e\u0447\u0435\u0432\u044b\u043c \u0441\u043b\u043e\u0432\u0430\u043c, \u0442\u0435\u043f\u0435\u0440\u044c \u043f\u0440\u043e\u0447\u0438\u0442\u044b\u0432\u0430\u044e\u0442\u0441\u044f \u043f\u043e\u043b\u043d\u043e\u0441\u0442\u044c\u044e \u0438 \u043e\u0446\u0435\u043d\u0438\u0432\u0430\u044e\u0442\u0441\u044f \u043f\u043e \u0442\u043e\u043c\u0443, \u043e \u0447\u0451\u043c \u043e\u043d\u0438 \u043d\u0430 \u0441\u0430\u043c\u043e\u043c \u0434\u0435\u043b\u0435. \u042d\u0442\u043e \u043c\u043e\u0436\u0435\u0442 \u0442\u043e\u043b\u044c\u043a\u043e \u0437\u0430\u0434\u0435\u0440\u0436\u0430\u0442\u044c \u0447\u0442\u043e-\u0442\u043e, \u043d\u043e \u043d\u0438\u043a\u043e\u0433\u0434\u0430 \u043d\u0435 \u043f\u0440\u043e\u0442\u043e\u043b\u043a\u043d\u0443\u0442\u044c, \u0430 \u0435\u0441\u043b\u0438 \u043f\u0440\u043e\u0447\u0442\u0435\u043d\u0438\u0435 \u043d\u0435 \u0443\u0434\u0430\u043b\u043e\u0441\u044c, \u043f\u0440\u0435\u0434\u0443\u043f\u0440\u0435\u0436\u0434\u0435\u043d\u0438\u0435 \u0432\u0441\u0451 \u0440\u0430\u0432\u043d\u043e \u043e\u0442\u043f\u0440\u0430\u0432\u043b\u044f\u0435\u0442\u0441\u044f."
+      }
     },
     {
       "ts": "2026-09-09T16:30:00+00:00",
       "title": "One source was returning a list of feeds, not news",
-      "text": "A major Lithuanian source had been fetching a directory of other feeds instead of articles \u2014 every fetch looked healthy and returned nothing usable. Now pointed at the real feed. A second source that never dates its articles is now read by a route that does, so old stories stop arriving as new."
+      "text": "A major Lithuanian source had been fetching a directory of other feeds instead of articles \u2014 every fetch looked healthy and returned nothing usable. Now pointed at the real feed. A second source that never dates its articles is now read by a route that does, so old stories stop arriving as new.",
+      "title_i18n": {
+        "et": "\u00dcks allikas tagastas uudiste asemel voogude nimekirja",
+        "lv": "Viens avots atgrieza pl\u016bsmu sarakstu, nevis zi\u0146as",
+        "lt": "Vienas \u0161altinis gr\u0105\u017eino sraut\u0173 s\u0105ra\u0161\u0105, o ne naujienas",
+        "ru": "\u041e\u0434\u0438\u043d \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a \u0432\u043e\u0437\u0432\u0440\u0430\u0449\u0430\u043b \u0441\u043f\u0438\u0441\u043e\u043a \u043b\u0435\u043d\u0442, \u0430 \u043d\u0435 \u043d\u043e\u0432\u043e\u0441\u0442\u0438"
+      },
+      "text_i18n": {
+        "et": "\u00dcks suur Leedu allikas laadis artiklite asemel teiste voogude kataloogi \u2014 iga laadimine tundus korras, kuid ei andnud midagi kasutatavat. N\u00fc\u00fcd on see suunatud \u00f5igele voole. Teist allikat, mis oma artikleid kunagi ei dateeri, loetakse n\u00fc\u00fcd teed pidi, mis seda teeb, nii et vanad lood ei saabu enam uutena.",
+        "lv": "K\u0101ds liels Lietuvas avots iel\u0101d\u0113ja citu pl\u016bsmu katalogu, nevis rakstus \u2014 katra iel\u0101de izskat\u012bj\u0101s veiksm\u012bga, bet neatdeva neko lietojamu. Tagad tas nor\u0101da uz \u012bsto pl\u016bsmu. Otrs avots, kas nekad nedat\u0113 savus rakstus, tagad tiek las\u012bts pa ce\u013cu, kas to dara, t\u0101p\u0113c veci st\u0101sti vairs nepien\u0101k k\u0101 jauni.",
+        "lt": "Vienas didelis Lietuvos \u0161altinis vietoj straipsni\u0173 gaudavo kit\u0173 sraut\u0173 katalog\u0105 \u2014 kiekvienas gavimas atrod\u0117 s\u0117kmingas, bet nedav\u0117 nieko naudingo. Dabar jis nukreiptas \u012f tikr\u0105 sraut\u0105. Antras \u0161altinis, kuris niekada nenurodo straipsni\u0173 dat\u0173, dabar skaitomas b\u016bdu, kuris jas nurodo, tod\u0117l senos istorijos nebeateina kaip naujos.",
+        "ru": "\u041a\u0440\u0443\u043f\u043d\u044b\u0439 \u043b\u0438\u0442\u043e\u0432\u0441\u043a\u0438\u0439 \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a \u043f\u043e\u043b\u0443\u0447\u0430\u043b \u043a\u0430\u0442\u0430\u043b\u043e\u0433 \u0434\u0440\u0443\u0433\u0438\u0445 \u043b\u0435\u043d\u0442 \u0432\u043c\u0435\u0441\u0442\u043e \u0441\u0442\u0430\u0442\u0435\u0439 \u2014 \u043a\u0430\u0436\u0434\u0430\u044f \u0437\u0430\u0433\u0440\u0443\u0437\u043a\u0430 \u0432\u044b\u0433\u043b\u044f\u0434\u0435\u043b\u0430 \u0443\u0441\u043f\u0435\u0448\u043d\u043e\u0439, \u043d\u043e \u043d\u0435 \u0434\u0430\u0432\u0430\u043b\u0430 \u043d\u0438\u0447\u0435\u0433\u043e \u043f\u043e\u043b\u0435\u0437\u043d\u043e\u0433\u043e. \u0422\u0435\u043f\u0435\u0440\u044c \u043e\u043d \u0443\u043a\u0430\u0437\u044b\u0432\u0430\u0435\u0442 \u043d\u0430 \u043d\u0430\u0441\u0442\u043e\u044f\u0449\u0443\u044e \u043b\u0435\u043d\u0442\u0443. \u0412\u0442\u043e\u0440\u043e\u0439 \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a, \u043a\u043e\u0442\u043e\u0440\u044b\u0439 \u043d\u0438\u043a\u043e\u0433\u0434\u0430 \u043d\u0435 \u0434\u0430\u0442\u0438\u0440\u0443\u0435\u0442 \u0441\u0432\u043e\u0438 \u0441\u0442\u0430\u0442\u044c\u0438, \u0442\u0435\u043f\u0435\u0440\u044c \u0447\u0438\u0442\u0430\u0435\u0442\u0441\u044f \u0447\u0435\u0440\u0435\u0437 \u043a\u0430\u043d\u0430\u043b, \u0433\u0434\u0435 \u0434\u0430\u0442\u044b \u0435\u0441\u0442\u044c, \u043f\u043e\u044d\u0442\u043e\u043c\u0443 \u0441\u0442\u0430\u0440\u044b\u0435 \u0438\u0441\u0442\u043e\u0440\u0438\u0438 \u0431\u043e\u043b\u044c\u0448\u0435 \u043d\u0435 \u043f\u0440\u0438\u0445\u043e\u0434\u044f\u0442 \u043a\u0430\u043a \u043d\u043e\u0432\u044b\u0435."
+      }
     },
     {
       "ts": "2026-09-09T15:00:00+00:00",
       "title": "Two scans finishing at once no longer lose one of them",
-      "text": "When two checks finished in the same moment, one could overwrite the other's record \u2014 one alert was lost this way and has been restored. Both records are now combined instead of one replacing the other."
+      "text": "When two checks finished in the same moment, one could overwrite the other's record \u2014 one alert was lost this way and has been restored. Both records are now combined instead of one replacing the other.",
+      "title_i18n": {
+        "et": "Kaks samal ajal l\u00f5ppevat skanni ei kaota enam \u00fcht neist",
+        "lv": "Divi vienlaikus pabeigti sken\u0113jumi vairs nezaud\u0113 vienu no tiem",
+        "lt": "Du vienu metu pasibaig\u0119 nuskaitymai nebepraranda vieno i\u0161 j\u0173",
+        "ru": "\u0414\u0432\u0430 \u043e\u0434\u043d\u043e\u0432\u0440\u0435\u043c\u0435\u043d\u043d\u043e \u0437\u0430\u0432\u0435\u0440\u0448\u0438\u0432\u0448\u0438\u0445\u0441\u044f \u0441\u043a\u0430\u043d\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u044f \u0431\u043e\u043b\u044c\u0448\u0435 \u043d\u0435 \u0442\u0435\u0440\u044f\u044e\u0442 \u043e\u0434\u043d\u043e \u0438\u0437 \u043d\u0438\u0445"
+      },
+      "text_i18n": {
+        "et": "Kui kaks kontrolli l\u00f5ppesid samal hetkel, v\u00f5is \u00fcks teise kirje \u00fcle kirjutada \u2014 nii l\u00e4ks kaotsi \u00fcks hoiatus, mis on taastatud. N\u00fc\u00fcd liidetakse m\u00f5lemad kirjed, selle asemel et \u00fcks asendaks teise.",
+        "lv": "Ja divas p\u0101rbaudes beidz\u0101s vien\u0101 br\u012bd\u012b, viena var\u0113ja p\u0101rrakst\u012bt otras ierakstu \u2014 \u0161\u0101di tika zaud\u0113ts viens br\u012bdin\u0101jums, kas ir atjaunots. Tagad abi ieraksti tiek apvienoti, nevis viens aizst\u0101j otru.",
+        "lt": "Kai du patikrinimai baigdavosi t\u0105 pa\u010di\u0105 akimirk\u0105, vienas gal\u0117jo perra\u0161yti kito \u012fra\u0161\u0105 \u2014 taip buvo prarastas vienas persp\u0117jimas, kuris atkurtas. Dabar abu \u012fra\u0161ai sujungiami, o ne vienas pakei\u010dia kit\u0105.",
+        "ru": "\u041a\u043e\u0433\u0434\u0430 \u0434\u0432\u0435 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0438 \u0437\u0430\u0432\u0435\u0440\u0448\u0430\u043b\u0438\u0441\u044c \u0432 \u043e\u0434\u0438\u043d \u043c\u043e\u043c\u0435\u043d\u0442, \u043e\u0434\u043d\u0430 \u043c\u043e\u0433\u043b\u0430 \u043f\u0435\u0440\u0435\u0437\u0430\u043f\u0438\u0441\u0430\u0442\u044c \u0437\u0430\u043f\u0438\u0441\u044c \u0434\u0440\u0443\u0433\u043e\u0439 \u2014 \u0442\u0430\u043a \u0431\u044b\u043b\u043e \u043f\u043e\u0442\u0435\u0440\u044f\u043d\u043e \u043e\u0434\u043d\u043e \u043f\u0440\u0435\u0434\u0443\u043f\u0440\u0435\u0436\u0434\u0435\u043d\u0438\u0435, \u0442\u0435\u043f\u0435\u0440\u044c \u0432\u043e\u0441\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u043d\u043e\u0435. \u0422\u0435\u043f\u0435\u0440\u044c \u043e\u0431\u0435 \u0437\u0430\u043f\u0438\u0441\u0438 \u043e\u0431\u044a\u0435\u0434\u0438\u043d\u044f\u044e\u0442\u0441\u044f, \u0430 \u043d\u0435 \u043e\u0434\u043d\u0430 \u0437\u0430\u043c\u0435\u043d\u044f\u0435\u0442 \u0434\u0440\u0443\u0433\u0443\u044e."
+      }
     },
     {
       "ts": "2026-09-09T14:15:00+00:00",
       "title": "Headlines that ask a question no longer raise the level",
-      "text": "A headline shaped as a question, then a short teaser, was being read as a report. It is an opinion piece. Those are still shown, but they no longer raise the alert level on their own."
+      "text": "A headline shaped as a question, then a short teaser, was being read as a report. It is an opinion piece. Those are still shown, but they no longer raise the alert level on their own.",
+      "title_i18n": {
+        "et": "K\u00fcsimusena s\u00f5nastatud pealkirjad ei t\u00f5sta enam taset",
+        "lv": "Virsraksti ar jaut\u0101jumu vairs nepaaugstina l\u012bmeni",
+        "lt": "Antra\u0161t\u0117s su klausimu nebekelia lygio",
+        "ru": "\u0417\u0430\u0433\u043e\u043b\u043e\u0432\u043a\u0438-\u0432\u043e\u043f\u0440\u043e\u0441\u044b \u0431\u043e\u043b\u044c\u0448\u0435 \u043d\u0435 \u043f\u043e\u0432\u044b\u0448\u0430\u044e\u0442 \u0443\u0440\u043e\u0432\u0435\u043d\u044c"
+      },
+      "text_i18n": {
+        "et": "K\u00fcsimusena s\u00f5nastatud pealkirja koos l\u00fchikese sissejuhatusega loeti uudiseks. See on arvamuslugu. Neid n\u00e4idatakse endiselt, kuid iseenesest ei t\u00f5sta need enam hoiatustaset.",
+        "lv": "Virsraksts jaut\u0101juma form\u0101 ar \u012bsu ievadu tika nolas\u012bts k\u0101 zi\u0146ojums. Tas ir viedok\u013ca raksts. T\u0101di joproj\u0101m tiek r\u0101d\u012bti, bet pa\u0161i par sevi vairs nepaaugstina br\u012bdin\u0101juma l\u012bmeni.",
+        "lt": "Klausimo formos antra\u0161t\u0117 su trumpu \u012fvadu buvo laikoma prane\u0161imu. Tai nuomon\u0117s straipsnis. Tokie vis dar rodomi, bet patys savaime nebekelia persp\u0117jimo lygio.",
+        "ru": "\u0417\u0430\u0433\u043e\u043b\u043e\u0432\u043e\u043a \u0432 \u0444\u043e\u0440\u043c\u0435 \u0432\u043e\u043f\u0440\u043e\u0441\u0430 \u0441 \u043a\u043e\u0440\u043e\u0442\u043a\u0438\u043c \u0430\u043d\u043e\u043d\u0441\u043e\u043c \u0447\u0438\u0442\u0430\u043b\u0441\u044f \u043a\u0430\u043a \u0441\u043e\u043e\u0431\u0449\u0435\u043d\u0438\u0435. \u042d\u0442\u043e \u043a\u043e\u043b\u043e\u043d\u043a\u0430 \u043c\u043d\u0435\u043d\u0438\u0439. \u0422\u0430\u043a\u0438\u0435 \u043c\u0430\u0442\u0435\u0440\u0438\u0430\u043b\u044b \u043f\u043e-\u043f\u0440\u0435\u0436\u043d\u0435\u043c\u0443 \u043f\u043e\u043a\u0430\u0437\u044b\u0432\u0430\u044e\u0442\u0441\u044f, \u043d\u043e \u0441\u0430\u043c\u0438 \u043f\u043e \u0441\u0435\u0431\u0435 \u0431\u043e\u043b\u044c\u0448\u0435 \u043d\u0435 \u043f\u043e\u0432\u044b\u0448\u0430\u044e\u0442 \u0443\u0440\u043e\u0432\u0435\u043d\u044c \u043f\u0440\u0435\u0434\u0443\u043f\u0440\u0435\u0436\u0434\u0435\u043d\u0438\u044f."
+      }
     },
     {
       "ts": "2026-09-09T13:30:00+00:00",
       "title": "Now watching the official emergency channels themselves",
-      "text": "This page has always said to use your country's official channels in a real emergency. It now reads one of them directly, so it can see what they are saying. Two of the three publish nothing readable \u2014 that limit is written down on the method page."
+      "text": "This page has always said to use your country's official channels in a real emergency. It now reads one of them directly, so it can see what they are saying. Two of the three publish nothing readable \u2014 that limit is written down on the method page.",
+      "title_i18n": {
+        "et": "N\u00fc\u00fcd j\u00e4lgitakse ka ametlikke h\u00e4daolukorra kanaleid endid",
+        "lv": "Tagad tiek nov\u0113roti pa\u0161i ofici\u0101lie \u0101rk\u0101rtas kan\u0101li",
+        "lt": "Dabar stebimi ir patys oficial\u016bs ekstremali\u0173 situacij\u0173 kanalai",
+        "ru": "\u0422\u0435\u043f\u0435\u0440\u044c \u043e\u0442\u0441\u043b\u0435\u0436\u0438\u0432\u0430\u044e\u0442\u0441\u044f \u0438 \u0441\u0430\u043c\u0438 \u043e\u0444\u0438\u0446\u0438\u0430\u043b\u044c\u043d\u044b\u0435 \u043a\u0430\u043d\u0430\u043b\u044b \u044d\u043a\u0441\u0442\u0440\u0435\u043d\u043d\u044b\u0445 \u0441\u043b\u0443\u0436\u0431"
+      },
+      "text_i18n": {
+        "et": "See leht on alati \u00f6elnud, et p\u00e4ris h\u00e4daolukorras tuleb kasutada oma riigi ametlikke kanaleid. N\u00fc\u00fcd loeb see \u00fchte neist otse, et n\u00e4ha, mida need \u00fctlevad. Kaks kolmest ei avalda midagi masinloetavat \u2014 see piirang on kirjas meetodi lehel.",
+        "lv": "\u0160\u012b lapa vienm\u0113r ir teikusi, ka re\u0101l\u0101 \u0101rk\u0101rtas situ\u0101cij\u0101 j\u0101izmanto savas valsts ofici\u0101lie kan\u0101li. Tagad t\u0101 vienu no tiem lasa tie\u0161i, lai redz\u0113tu, ko tie saka. Divi no trim nepublic\u0113 neko nolas\u0101mu \u2014 \u0161is ierobe\u017eojums ir aprakst\u012bts metodes lap\u0101.",
+        "lt": "\u0160is puslapis visada sak\u0117, kad tikros ekstremalios situacijos atveju reikia naudotis savo \u0161alies oficialiais kanalais. Dabar jis vien\u0105 i\u0161 j\u0173 skaito tiesiogiai, kad matyt\u0173, k\u0105 jie sako. Du i\u0161 trij\u0173 neskelbia nieko nuskaitomo \u2014 \u0161is apribojimas apra\u0161ytas metodo puslapyje.",
+        "ru": "\u042d\u0442\u0430 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0430 \u0432\u0441\u0435\u0433\u0434\u0430 \u0441\u043e\u0432\u0435\u0442\u043e\u0432\u0430\u043b\u0430 \u0432 \u0440\u0435\u0430\u043b\u044c\u043d\u043e\u0439 \u0447\u0440\u0435\u0437\u0432\u044b\u0447\u0430\u0439\u043d\u043e\u0439 \u0441\u0438\u0442\u0443\u0430\u0446\u0438\u0438 \u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u0442\u044c\u0441\u044f \u043e\u0444\u0438\u0446\u0438\u0430\u043b\u044c\u043d\u044b\u043c\u0438 \u043a\u0430\u043d\u0430\u043b\u0430\u043c\u0438 \u0441\u0432\u043e\u0435\u0439 \u0441\u0442\u0440\u0430\u043d\u044b. \u0422\u0435\u043f\u0435\u0440\u044c \u043e\u043d\u0430 \u0447\u0438\u0442\u0430\u0435\u0442 \u043e\u0434\u0438\u043d \u0438\u0437 \u043d\u0438\u0445 \u043d\u0430\u043f\u0440\u044f\u043c\u0443\u044e, \u0447\u0442\u043e\u0431\u044b \u0432\u0438\u0434\u0435\u0442\u044c, \u0447\u0442\u043e \u043e\u043d\u0438 \u0441\u043e\u043e\u0431\u0449\u0430\u044e\u0442. \u0414\u0432\u0430 \u0438\u0437 \u0442\u0440\u0451\u0445 \u043d\u0435 \u043f\u0443\u0431\u043b\u0438\u043a\u0443\u044e\u0442 \u043d\u0438\u0447\u0435\u0433\u043e \u043c\u0430\u0448\u0438\u043d\u043e\u0447\u0438\u0442\u0430\u0435\u043c\u043e\u0433\u043e \u2014 \u044d\u0442\u043e \u043e\u0433\u0440\u0430\u043d\u0438\u0447\u0435\u043d\u0438\u0435 \u043e\u043f\u0438\u0441\u0430\u043d\u043e \u043d\u0430 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435 \u043e \u043c\u0435\u0442\u043e\u0434\u0435."
+      }
     },
     {
       "ts": "2026-09-09T12:00:00+00:00",
       "title": "Two mentions in one long article no longer count as one signal",
-      "text": "Long articles could combine unrelated passages into a false signal. Related words now have to sit near each other to count. Caught a culture piece being read as a military one."
+      "text": "Long articles could combine unrelated passages into a false signal. Related words now have to sit near each other to count. Caught a culture piece being read as a military one.",
+      "title_i18n": {
+        "et": "Kaks mainimist \u00fches pikas artiklis ei loe enam \u00fche signaalina",
+        "lv": "Divi piemin\u0113jumi vien\u0101 gar\u0101 rakst\u0101 vairs netiek skait\u012bti k\u0101 viens sign\u0101ls",
+        "lt": "Du pamin\u0117jimai viename ilgame straipsnyje nebeskai\u010diuojami kaip vienas signalas",
+        "ru": "\u0414\u0432\u0430 \u0443\u043f\u043e\u043c\u0438\u043d\u0430\u043d\u0438\u044f \u0432 \u043e\u0434\u043d\u043e\u0439 \u0434\u043b\u0438\u043d\u043d\u043e\u0439 \u0441\u0442\u0430\u0442\u044c\u0435 \u0431\u043e\u043b\u044c\u0448\u0435 \u043d\u0435 \u0441\u0447\u0438\u0442\u0430\u044e\u0442\u0441\u044f \u043e\u0434\u043d\u0438\u043c \u0441\u0438\u0433\u043d\u0430\u043b\u043e\u043c"
+      },
+      "text_i18n": {
+        "et": "Pikkades artiklites v\u00f5isid omavahel mitteseotud l\u00f5igud liituda valesignaaliks. N\u00fc\u00fcd peavad seotud s\u00f5nad asuma teineteise l\u00e4hedal, et neid arvestataks. Tabati kultuuriartikkel, mida loeti s\u00f5jaliseks.",
+        "lv": "Garos rakstos nesaist\u012bti fragmenti var\u0113ja apvienoties viltus sign\u0101l\u0101. Tagad saist\u012btajiem v\u0101rdiem j\u0101atrodas tuvu vienam otram, lai tie tiktu ieskait\u012bti. Notverts kult\u016bras raksts, kas tika nolas\u012bts k\u0101 milit\u0101rs.",
+        "lt": "Ilguose straipsniuose nesusijusios i\u0161traukos gal\u0117jo susijungti \u012f klaiding\u0105 signal\u0105. Dabar susij\u0119 \u017eod\u017eiai turi b\u016bti arti vienas kito, kad b\u016bt\u0173 \u012fskai\u010diuoti. Pagautas kult\u016bros straipsnis, kuris buvo perskaitytas kaip karinis.",
+        "ru": "\u0412 \u0434\u043b\u0438\u043d\u043d\u044b\u0445 \u0441\u0442\u0430\u0442\u044c\u044f\u0445 \u043d\u0435\u0441\u0432\u044f\u0437\u0430\u043d\u043d\u044b\u0435 \u0444\u0440\u0430\u0433\u043c\u0435\u043d\u0442\u044b \u043c\u043e\u0433\u043b\u0438 \u0441\u043a\u043b\u0430\u0434\u044b\u0432\u0430\u0442\u044c\u0441\u044f \u0432 \u043b\u043e\u0436\u043d\u044b\u0439 \u0441\u0438\u0433\u043d\u0430\u043b. \u0422\u0435\u043f\u0435\u0440\u044c \u0441\u0432\u044f\u0437\u0430\u043d\u043d\u044b\u0435 \u0441\u043b\u043e\u0432\u0430 \u0434\u043e\u043b\u0436\u043d\u044b \u0441\u0442\u043e\u044f\u0442\u044c \u0440\u044f\u0434\u043e\u043c, \u0447\u0442\u043e\u0431\u044b \u0443\u0447\u0438\u0442\u044b\u0432\u0430\u0442\u044c\u0441\u044f. \u0422\u0430\u043a \u0431\u044b\u043b\u0430 \u043f\u043e\u0439\u043c\u0430\u043d\u0430 \u0441\u0442\u0430\u0442\u044c\u044f \u043e \u043a\u0443\u043b\u044c\u0442\u0443\u0440\u0435, \u043f\u0440\u043e\u0447\u0438\u0442\u0430\u043d\u043d\u0430\u044f \u043a\u0430\u043a \u0432\u043e\u0435\u043d\u043d\u0430\u044f."
+      }
     },
     {
       "ts": "2026-09-07T08:51:00+00:00",
       "title": "Reading the defence ministries and grid operators directly",
-      "text": "More sources are now read directly from the organisations themselves rather than only through an aggregator."
+      "text": "More sources are now read directly from the organisations themselves rather than only through an aggregator.",
+      "title_i18n": {
+        "et": "Kaitseministeeriume ja v\u00f5rguettev\u00f5tjaid loetakse otse",
+        "lv": "Aizsardz\u012bbas ministrijas un t\u012bklu operatori tiek las\u012bti tie\u0161i",
+        "lt": "Gynybos ministerijos ir tinklo operatoriai skaitomi tiesiogiai",
+        "ru": "\u041c\u0438\u043d\u0438\u0441\u0442\u0435\u0440\u0441\u0442\u0432\u0430 \u043e\u0431\u043e\u0440\u043e\u043d\u044b \u0438 \u043e\u043f\u0435\u0440\u0430\u0442\u043e\u0440\u044b \u0441\u0435\u0442\u0435\u0439 \u0447\u0438\u0442\u0430\u044e\u0442\u0441\u044f \u043d\u0430\u043f\u0440\u044f\u043c\u0443\u044e"
+      },
+      "text_i18n": {
+        "et": "Rohkem allikaid loetakse n\u00fc\u00fcd otse organisatsioonidelt endilt, mitte ainult koondaja kaudu.",
+        "lv": "Vair\u0101k avotu tagad tiek las\u012bti tie\u0161i no pa\u0161\u0101m organiz\u0101cij\u0101m, nevis tikai caur apkopot\u0101ju.",
+        "lt": "Daugiau \u0161altini\u0173 dabar skaitoma tiesiai i\u0161 pa\u010di\u0173 organizacij\u0173, o ne tik per agregatori\u0173.",
+        "ru": "\u0411\u043e\u043b\u044c\u0448\u0435 \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u043e\u0432 \u0442\u0435\u043f\u0435\u0440\u044c \u0447\u0438\u0442\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u043f\u0440\u044f\u043c\u0443\u044e \u0443 \u0441\u0430\u043c\u0438\u0445 \u043e\u0440\u0433\u0430\u043d\u0438\u0437\u0430\u0446\u0438\u0439, \u0430 \u043d\u0435 \u0442\u043e\u043b\u044c\u043a\u043e \u0447\u0435\u0440\u0435\u0437 \u0430\u0433\u0440\u0435\u0433\u0430\u0442\u043e\u0440."
+      }
     },
     {
       "ts": "2026-09-06T12:03:40+00:00",
       "title": "This page will tell you if it ever stops being updated",
-      "text": "This page now tells you if it stops being updated \u2014 worked out in your own browser, because a server that has stopped cannot say so. Never treat the absence of alerts as an all-clear without checking it."
+      "text": "This page now tells you if it stops being updated \u2014 worked out in your own browser, because a server that has stopped cannot say so. Never treat the absence of alerts as an all-clear without checking it.",
+      "title_i18n": {
+        "et": "See leht annab teada, kui see kunagi lakkab uuenemast",
+        "lv": "\u0160\u012b lapa pateiks, ja t\u0101 k\u0101dreiz p\u0101rst\u0101s atjaunoties",
+        "lt": "\u0160is puslapis prane\u0161, jei kada nors nustos atsinaujinti",
+        "ru": "\u042d\u0442\u0430 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0430 \u0441\u043e\u043e\u0431\u0449\u0438\u0442, \u0435\u0441\u043b\u0438 \u043a\u043e\u0433\u0434\u0430-\u043d\u0438\u0431\u0443\u0434\u044c \u043f\u0435\u0440\u0435\u0441\u0442\u0430\u043d\u0435\u0442 \u043e\u0431\u043d\u043e\u0432\u043b\u044f\u0442\u044c\u0441\u044f"
+      },
+      "text_i18n": {
+        "et": "See leht annab n\u00fc\u00fcd teada, kui see lakkab uuenemast \u2014 see arvutatakse sinu enda brauseris, sest seiskunud server ei saa sellest teatada. \u00c4ra kunagi pea hoiatuste puudumist ohutuse kinnituseks ilma seda kontrollimata.",
+        "lv": "\u0160\u012b lapa tagad pasaka, ja t\u0101 p\u0101rst\u0101j atjaunoties \u2014 to apr\u0113\u0137ina j\u016bsu p\u0101rl\u016bk\u0101, jo apst\u0101jies serveris to pateikt nevar. Nekad neuzskatiet br\u012bdin\u0101jumu neesam\u012bbu par dro\u0161\u012bbas apliecin\u0101jumu, to nep\u0101rbaudot.",
+        "lt": "\u0160is puslapis dabar prane\u0161a, jei nustoja atsinaujinti \u2014 tai apskai\u010diuojama j\u016bs\u0173 nar\u0161ykl\u0117je, nes sustoj\u0119s serveris to pasakyti negali. Niekada nelaikykite persp\u0117jim\u0173 nebuvimo saugumo patvirtinimu to nepatikrin\u0119.",
+        "ru": "\u042d\u0442\u0430 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0430 \u0442\u0435\u043f\u0435\u0440\u044c \u0441\u043e\u043e\u0431\u0449\u0430\u0435\u0442, \u0435\u0441\u043b\u0438 \u043f\u0435\u0440\u0435\u0441\u0442\u0430\u0451\u0442 \u043e\u0431\u043d\u043e\u0432\u043b\u044f\u0442\u044c\u0441\u044f, \u2014 \u044d\u0442\u043e \u0432\u044b\u0447\u0438\u0441\u043b\u044f\u0435\u0442\u0441\u044f \u0432 \u0432\u0430\u0448\u0435\u043c \u0431\u0440\u0430\u0443\u0437\u0435\u0440\u0435, \u043f\u043e\u0442\u043e\u043c\u0443 \u0447\u0442\u043e \u043e\u0441\u0442\u0430\u043d\u043e\u0432\u0438\u0432\u0448\u0438\u0439\u0441\u044f \u0441\u0435\u0440\u0432\u0435\u0440 \u0441\u043a\u0430\u0437\u0430\u0442\u044c \u043e\u0431 \u044d\u0442\u043e\u043c \u043d\u0435 \u043c\u043e\u0436\u0435\u0442. \u041d\u0438\u043a\u043e\u0433\u0434\u0430 \u043d\u0435 \u0441\u0447\u0438\u0442\u0430\u0439\u0442\u0435 \u043e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0438\u0435 \u043f\u0440\u0435\u0434\u0443\u043f\u0440\u0435\u0436\u0434\u0435\u043d\u0438\u0439 \u043f\u0440\u0438\u0437\u043d\u0430\u043a\u043e\u043c \u0431\u0435\u0437\u043e\u043f\u0430\u0441\u043d\u043e\u0441\u0442\u0438, \u043d\u0435 \u043f\u0440\u043e\u0432\u0435\u0440\u0438\u0432 \u044d\u0442\u043e\u0433\u043e."
+      }
     },
     {
       "ts": "2026-09-06T11:24:28+00:00",
       "title": "Every alert now carries an id you can check it by",
-      "text": "Each alert now carries an id, so a published verdict can be checked against the alert it graded."
+      "text": "Each alert now carries an id, so a published verdict can be checked against the alert it graded.",
+      "title_i18n": {
+        "et": "Igal hoiatusel on n\u00fc\u00fcd tunnus, mille j\u00e4rgi seda kontrollida",
+        "lv": "Katram br\u012bdin\u0101jumam tagad ir identifikators, p\u0113c kura to p\u0101rbaud\u012bt",
+        "lt": "Kiekvienas persp\u0117jimas dabar turi identifikatori\u0173, pagal kur\u012f j\u012f galima patikrinti",
+        "ru": "\u0423 \u043a\u0430\u0436\u0434\u043e\u0433\u043e \u043f\u0440\u0435\u0434\u0443\u043f\u0440\u0435\u0436\u0434\u0435\u043d\u0438\u044f \u0442\u0435\u043f\u0435\u0440\u044c \u0435\u0441\u0442\u044c \u0438\u0434\u0435\u043d\u0442\u0438\u0444\u0438\u043a\u0430\u0442\u043e\u0440 \u0434\u043b\u044f \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0438"
+      },
+      "text_i18n": {
+        "et": "Igal hoiatusel on n\u00fc\u00fcd tunnus, nii et avaldatud hinnangut saab v\u00f5rrelda hoiatusega, mida see hindas.",
+        "lv": "Katram br\u012bdin\u0101jumam tagad ir identifikators, lai public\u0113tu v\u0113rt\u0113jumu var\u0113tu sal\u012bdzin\u0101t ar br\u012bdin\u0101jumu, ko tas v\u0113rt\u0113ja.",
+        "lt": "Kiekvienas persp\u0117jimas dabar turi identifikatori\u0173, tod\u0117l paskelbt\u0105 vertinim\u0105 galima palyginti su persp\u0117jimu, kur\u012f jis vertino.",
+        "ru": "\u0423 \u043a\u0430\u0436\u0434\u043e\u0433\u043e \u043f\u0440\u0435\u0434\u0443\u043f\u0440\u0435\u0436\u0434\u0435\u043d\u0438\u044f \u0442\u0435\u043f\u0435\u0440\u044c \u0435\u0441\u0442\u044c \u0438\u0434\u0435\u043d\u0442\u0438\u0444\u0438\u043a\u0430\u0442\u043e\u0440, \u0442\u0430\u043a \u0447\u0442\u043e \u043e\u043f\u0443\u0431\u043b\u0438\u043a\u043e\u0432\u0430\u043d\u043d\u0443\u044e \u043e\u0446\u0435\u043d\u043a\u0443 \u043c\u043e\u0436\u043d\u043e \u0441\u0432\u0435\u0440\u0438\u0442\u044c \u0441 \u043f\u0440\u0435\u0434\u0443\u043f\u0440\u0435\u0436\u0434\u0435\u043d\u0438\u0435\u043c, \u043a\u043e\u0442\u043e\u0440\u043e\u0435 \u043e\u043d\u0430 \u043e\u0446\u0435\u043d\u0438\u0432\u0430\u043b\u0430."
+      }
     },
     {
       "ts": "2026-09-06T11:13:45+00:00",
       "title": "New: publishing whether the alerts were actually right",
-      "text": "New: publishing whether the alerts were actually right, judged one at a time. No percentage is shown until enough have been judged."
+      "text": "New: publishing whether the alerts were actually right, judged one at a time. No percentage is shown until enough have been judged.",
+      "title_i18n": {
+        "et": "Uus: avaldame, kas hoiatused olid tegelikult \u00f5iged",
+        "lv": "Jaunums: public\u0113jam, vai br\u012bdin\u0101jumi patie\u0161\u0101m bija pareizi",
+        "lt": "Nauja: skelbiame, ar persp\u0117jimai i\u0161 tikr\u0173j\u0173 buvo teisingi",
+        "ru": "\u041d\u043e\u0432\u043e\u0435: \u043f\u0443\u0431\u043b\u0438\u043a\u0443\u0435\u043c, \u0431\u044b\u043b\u0438 \u043b\u0438 \u043f\u0440\u0435\u0434\u0443\u043f\u0440\u0435\u0436\u0434\u0435\u043d\u0438\u044f \u043d\u0430 \u0441\u0430\u043c\u043e\u043c \u0434\u0435\u043b\u0435 \u0432\u0435\u0440\u043d\u044b\u043c\u0438"
+      },
+      "text_i18n": {
+        "et": "Uus: avaldame, kas hoiatused olid tegelikult \u00f5iged, hinnates neid \u00fckshaaval. Protsenti ei n\u00e4idata enne, kui piisavalt palju on hinnatud.",
+        "lv": "Jaunums: public\u0113jam, vai br\u012bdin\u0101jumi patie\u0161\u0101m bija pareizi, v\u0113rt\u0113jot katru atsevi\u0161\u0137i. Procenti netiek r\u0101d\u012bti, kam\u0113r nav nov\u0113rt\u0113ts pietiekami daudz.",
+        "lt": "Nauja: skelbiame, ar persp\u0117jimai i\u0161 tikr\u0173j\u0173 buvo teisingi, vertindami kiekvien\u0105 atskirai. Procentai nerodomi, kol ne\u012fvertinta pakankamai.",
+        "ru": "\u041d\u043e\u0432\u043e\u0435: \u043f\u0443\u0431\u043b\u0438\u043a\u0443\u0435\u043c, \u0431\u044b\u043b\u0438 \u043b\u0438 \u043f\u0440\u0435\u0434\u0443\u043f\u0440\u0435\u0436\u0434\u0435\u043d\u0438\u044f \u043d\u0430 \u0441\u0430\u043c\u043e\u043c \u0434\u0435\u043b\u0435 \u0432\u0435\u0440\u043d\u044b\u043c\u0438, \u043e\u0446\u0435\u043d\u0438\u0432\u0430\u044f \u043a\u0430\u0436\u0434\u043e\u0435 \u043f\u043e \u043e\u0442\u0434\u0435\u043b\u044c\u043d\u043e\u0441\u0442\u0438. \u041f\u0440\u043e\u0446\u0435\u043d\u0442 \u043d\u0435 \u043f\u043e\u043a\u0430\u0437\u044b\u0432\u0430\u0435\u0442\u0441\u044f, \u043f\u043e\u043a\u0430 \u043d\u0435 \u043e\u0446\u0435\u043d\u0435\u043d\u043e \u0434\u043e\u0441\u0442\u0430\u0442\u043e\u0447\u043d\u043e."
+      }
     },
     {
       "ts": "2026-09-05T11:48:17+00:00",
       "title": "Fixed: alert maps were arriving stamped \u201cAPI KEY REQUIRED\u201d",
-      "text": "Fixed: alert maps could arrive defaced by the map provider. Each map is now checked before sending. Thanks to the subscriber who reported it."
+      "text": "Fixed: alert maps could arrive defaced by the map provider. Each map is now checked before sending. Thanks to the subscriber who reported it.",
+      "title_i18n": {
+        "et": "Parandatud: hoiatuskaardid saabusid kirjaga \u201eAPI KEY REQUIRED\u201d",
+        "lv": "Labots: br\u012bdin\u0101jumu kartes pien\u0101ca ar uzrakstu \u201eAPI KEY REQUIRED\u201d",
+        "lt": "I\u0161taisyta: persp\u0117jim\u0173 \u017eem\u0117lapiai ateidavo su u\u017era\u0161u \u201eAPI KEY REQUIRED\u201c",
+        "ru": "\u0418\u0441\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u043e: \u043a\u0430\u0440\u0442\u044b \u0432 \u043f\u0440\u0435\u0434\u0443\u043f\u0440\u0435\u0436\u0434\u0435\u043d\u0438\u044f\u0445 \u043f\u0440\u0438\u0445\u043e\u0434\u0438\u043b\u0438 \u0441 \u043d\u0430\u0434\u043f\u0438\u0441\u044c\u044e \u00abAPI KEY REQUIRED\u00bb"
+      },
+      "text_i18n": {
+        "et": "Parandatud: hoiatuskaardid v\u00f5isid saabuda kaardipakkuja poolt rikutuna. N\u00fc\u00fcd kontrollitakse iga kaarti enne saatmist. T\u00e4name tellijat, kes sellest teatas.",
+        "lv": "Labots: br\u012bdin\u0101jumu kartes var\u0113ja pien\u0101kt kartes nodro\u0161in\u0101t\u0101ja saboj\u0101tas. Tagad katra karte tiek p\u0101rbaud\u012bta pirms nos\u016bt\u012b\u0161anas. Paldies abonentam, kur\u0161 par to zi\u0146oja.",
+        "lt": "I\u0161taisyta: persp\u0117jim\u0173 \u017eem\u0117lapiai gal\u0117jo ateiti sugadinti \u017eem\u0117lapi\u0173 teik\u0117jo. Dabar kiekvienas \u017eem\u0117lapis patikrinamas prie\u0161 i\u0161siun\u010diant. A\u010di\u016b prenumeratoriui, kuris apie tai prane\u0161\u0117.",
+        "ru": "\u0418\u0441\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u043e: \u043a\u0430\u0440\u0442\u044b \u0432 \u043f\u0440\u0435\u0434\u0443\u043f\u0440\u0435\u0436\u0434\u0435\u043d\u0438\u044f\u0445 \u043c\u043e\u0433\u043b\u0438 \u043f\u0440\u0438\u0445\u043e\u0434\u0438\u0442\u044c \u0438\u0441\u043f\u043e\u0440\u0447\u0435\u043d\u043d\u044b\u043c\u0438 \u043f\u043e\u0441\u0442\u0430\u0432\u0449\u0438\u043a\u043e\u043c \u043a\u0430\u0440\u0442. \u0422\u0435\u043f\u0435\u0440\u044c \u043a\u0430\u0436\u0434\u0430\u044f \u043a\u0430\u0440\u0442\u0430 \u043f\u0440\u043e\u0432\u0435\u0440\u044f\u0435\u0442\u0441\u044f \u043f\u0435\u0440\u0435\u0434 \u043e\u0442\u043f\u0440\u0430\u0432\u043a\u043e\u0439. \u0421\u043f\u0430\u0441\u0438\u0431\u043e \u043f\u043e\u0434\u043f\u0438\u0441\u0447\u0438\u043a\u0443, \u043a\u043e\u0442\u043e\u0440\u044b\u0439 \u0441\u043e\u043e\u0431\u0449\u0438\u043b \u043e\u0431 \u044d\u0442\u043e\u043c."
+      }
     },
     {
       "ts": "2026-09-05T11:22:19+00:00",
       "title": "Browser alerts are retried, and failed delivery no longer goes unnoticed",
-      "text": "Browser alerts are retried, and failed delivery is no longer missed."
+      "text": "Browser alerts are retried, and failed delivery is no longer missed.",
+      "title_i18n": {
+        "et": "Brauseri hoiatusi proovitakse uuesti ja eba\u00f5nnestunud kohaletoimetamine ei j\u00e4\u00e4 enam m\u00e4rkamata",
+        "lv": "P\u0101rl\u016bka br\u012bdin\u0101jumi tiek s\u016bt\u012bti atk\u0101rtoti, un neveiksm\u012bga pieg\u0101de vairs nepaliek nepaman\u012bta",
+        "lt": "Nar\u0161ykl\u0117s persp\u0117jimai siun\u010diami pakartotinai, o nepavyk\u0119s pristatymas nebelieka nepasteb\u0117tas",
+        "ru": "\u0423\u0432\u0435\u0434\u043e\u043c\u043b\u0435\u043d\u0438\u044f \u0432 \u0431\u0440\u0430\u0443\u0437\u0435\u0440\u0435 \u043e\u0442\u043f\u0440\u0430\u0432\u043b\u044f\u044e\u0442\u0441\u044f \u043f\u043e\u0432\u0442\u043e\u0440\u043d\u043e, \u0430 \u0441\u0431\u043e\u0439 \u0434\u043e\u0441\u0442\u0430\u0432\u043a\u0438 \u0431\u043e\u043b\u044c\u0448\u0435 \u043d\u0435 \u043e\u0441\u0442\u0430\u0451\u0442\u0441\u044f \u043d\u0435\u0437\u0430\u043c\u0435\u0447\u0435\u043d\u043d\u044b\u043c"
+      },
+      "text_i18n": {
+        "et": "Brauseri hoiatusi proovitakse uuesti saata ja eba\u00f5nnestunud kohaletoimetamine ei j\u00e4\u00e4 enam m\u00e4rkamata.",
+        "lv": "P\u0101rl\u016bka br\u012bdin\u0101jumi tiek s\u016bt\u012bti atk\u0101rtoti, un neveiksm\u012bga pieg\u0101de vairs netiek palaista gar\u0101m.",
+        "lt": "Nar\u0161ykl\u0117s persp\u0117jimai siun\u010diami pakartotinai, o nepavyk\u0119s pristatymas nebelieka nepasteb\u0117tas.",
+        "ru": "\u0423\u0432\u0435\u0434\u043e\u043c\u043b\u0435\u043d\u0438\u044f \u0432 \u0431\u0440\u0430\u0443\u0437\u0435\u0440\u0435 \u043e\u0442\u043f\u0440\u0430\u0432\u043b\u044f\u044e\u0442\u0441\u044f \u043f\u043e\u0432\u0442\u043e\u0440\u043d\u043e, \u0430 \u0441\u0431\u043e\u0439 \u0434\u043e\u0441\u0442\u0430\u0432\u043a\u0438 \u0431\u043e\u043b\u044c\u0448\u0435 \u043d\u0435 \u043e\u0441\u0442\u0430\u0451\u0442\u0441\u044f \u043d\u0435\u0437\u0430\u043c\u0435\u0447\u0435\u043d\u043d\u044b\u043c."
+      }
     },
     {
       "ts": "2026-09-05T11:19:01+00:00",
       "title": "WARN now reflects independent confirmation more accurately",
-      "text": "WARN now reflects independent confirmation more accurately."
+      "text": "WARN now reflects independent confirmation more accurately.",
+      "title_i18n": {
+        "et": "WARN kajastab n\u00fc\u00fcd s\u00f5ltumatut kinnitust t\u00e4psemalt",
+        "lv": "WARN tagad prec\u012bz\u0101k atspogu\u013co neatkar\u012bgu apstiprin\u0101jumu",
+        "lt": "WARN dabar tiksliau atspindi nepriklausom\u0105 patvirtinim\u0105",
+        "ru": "WARN \u0442\u0435\u043f\u0435\u0440\u044c \u0442\u043e\u0447\u043d\u0435\u0435 \u043e\u0442\u0440\u0430\u0436\u0430\u0435\u0442 \u043d\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043c\u043e\u0435 \u043f\u043e\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043d\u0438\u0435"
+      },
+      "text_i18n": {
+        "et": "WARN kajastab n\u00fc\u00fcd s\u00f5ltumatut kinnitust t\u00e4psemalt.",
+        "lv": "WARN tagad prec\u012bz\u0101k atspogu\u013co neatkar\u012bgu apstiprin\u0101jumu.",
+        "lt": "WARN dabar tiksliau atspindi nepriklausom\u0105 patvirtinim\u0105.",
+        "ru": "WARN \u0442\u0435\u043f\u0435\u0440\u044c \u0442\u043e\u0447\u043d\u0435\u0435 \u043e\u0442\u0440\u0430\u0436\u0430\u0435\u0442 \u043d\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043c\u043e\u0435 \u043f\u043e\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043d\u0438\u0435."
+      }
     },
     {
       "ts": "2026-09-05T11:09:09+00:00",
       "title": "Fixed: the \u201cfeeds read directly\u201d number on this page was hardcoded, not live",
-      "text": "Fixed: a figure on this page was hardcoded and could go stale."
+      "text": "Fixed: a figure on this page was hardcoded and could go stale.",
+      "title_i18n": {
+        "et": "Parandatud: arv \u201eotse loetavad vood\u201d sellel lehel oli k\u00f5vakodeeritud, mitte reaalajas",
+        "lv": "Labots: skaitlis \u201etie\u0161i las\u012bt\u0101s pl\u016bsmas\u201d \u0161aj\u0101 lap\u0101 bija iekod\u0113ts, nevis aktu\u0101ls",
+        "lt": "I\u0161taisyta: skai\u010dius \u201etiesiogiai skaitomi srautai\u201c \u0161iame puslapyje buvo \u012fra\u0161ytas \u012f kod\u0105, o ne tikras",
+        "ru": "\u0418\u0441\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u043e: \u0447\u0438\u0441\u043b\u043e \u00ab\u043b\u0435\u043d\u0442, \u0447\u0438\u0442\u0430\u0435\u043c\u044b\u0445 \u043d\u0430\u043f\u0440\u044f\u043c\u0443\u044e\u00bb \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435 \u0431\u044b\u043b\u043e \u0437\u0430\u0448\u0438\u0442\u043e \u0432 \u043a\u043e\u0434, \u0430 \u043d\u0435 \u0430\u043a\u0442\u0443\u0430\u043b\u044c\u043d\u043e"
+      },
+      "text_i18n": {
+        "et": "Parandatud: \u00fcks arv sellel lehel oli k\u00f5vakodeeritud ja v\u00f5is aeguda.",
+        "lv": "Labots: skaitlis \u0161aj\u0101 lap\u0101 bija iekod\u0113ts un var\u0113ja novecot.",
+        "lt": "I\u0161taisyta: skai\u010dius \u0161iame puslapyje buvo \u012fra\u0161ytas \u012f kod\u0105 ir gal\u0117jo pasenti.",
+        "ru": "\u0418\u0441\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u043e: \u0447\u0438\u0441\u043b\u043e \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435 \u0431\u044b\u043b\u043e \u0437\u0430\u0448\u0438\u0442\u043e \u0432 \u043a\u043e\u0434 \u0438 \u043c\u043e\u0433\u043b\u043e \u0443\u0441\u0442\u0430\u0440\u0435\u0442\u044c."
+      }
     },
     {
       "ts": "2026-09-05T11:07:02+00:00",
       "title": "Fewer false alarms from routine official statements",
-      "text": "Fewer false alarms from routine official statements."
+      "text": "Fewer false alarms from routine official statements.",
+      "title_i18n": {
+        "et": "V\u00e4hem valeh\u00e4ireid rutiinsetest ametlikest avaldustest",
+        "lv": "Maz\u0101k viltus trauksmju no ikdienas ofici\u0101lajiem pazi\u0146ojumiem",
+        "lt": "Ma\u017eiau klaiding\u0173 pavojaus signal\u0173 d\u0117l \u012fprast\u0173 oficiali\u0173 parei\u0161kim\u0173",
+        "ru": "\u041c\u0435\u043d\u044c\u0448\u0435 \u043b\u043e\u0436\u043d\u044b\u0445 \u0442\u0440\u0435\u0432\u043e\u0433 \u0438\u0437-\u0437\u0430 \u0440\u0443\u0442\u0438\u043d\u043d\u044b\u0445 \u043e\u0444\u0438\u0446\u0438\u0430\u043b\u044c\u043d\u044b\u0445 \u0437\u0430\u044f\u0432\u043b\u0435\u043d\u0438\u0439"
+      },
+      "text_i18n": {
+        "et": "V\u00e4hem valeh\u00e4ireid rutiinsetest ametlikest avaldustest.",
+        "lv": "Maz\u0101k viltus trauksmju no ikdienas ofici\u0101lajiem pazi\u0146ojumiem.",
+        "lt": "Ma\u017eiau klaiding\u0173 pavojaus signal\u0173 d\u0117l \u012fprast\u0173 oficiali\u0173 parei\u0161kim\u0173.",
+        "ru": "\u041c\u0435\u043d\u044c\u0448\u0435 \u043b\u043e\u0436\u043d\u044b\u0445 \u0442\u0440\u0435\u0432\u043e\u0433 \u0438\u0437-\u0437\u0430 \u0440\u0443\u0442\u0438\u043d\u043d\u044b\u0445 \u043e\u0444\u0438\u0446\u0438\u0430\u043b\u044c\u043d\u044b\u0445 \u0437\u0430\u044f\u0432\u043b\u0435\u043d\u0438\u0439."
+      }
     },
     {
       "ts": "2026-09-05T11:03:15+00:00",
       "title": "Fixed: a completed scan could be thrown away and leave this page stale",
-      "text": "Fixed: a completed scan could fail to publish and leave this page stale."
+      "text": "Fixed: a completed scan could fail to publish and leave this page stale.",
+      "title_i18n": {
+        "et": "Parandatud: l\u00f5petatud skann v\u00f5is kaotsi minna ja j\u00e4tta selle lehe aegunuks",
+        "lv": "Labots: pabeigts sken\u0113jums var\u0113ja tikt izmests, atst\u0101jot \u0161o lapu novecoju\u0161u",
+        "lt": "I\u0161taisyta: baigtas nuskaitymas gal\u0117jo b\u016bti i\u0161mestas ir palikti \u0161\u012f puslap\u012f pasenus\u012f",
+        "ru": "\u0418\u0441\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u043e: \u0437\u0430\u0432\u0435\u0440\u0448\u0451\u043d\u043d\u043e\u0435 \u0441\u043a\u0430\u043d\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u0435 \u043c\u043e\u0433\u043b\u043e \u0431\u044b\u0442\u044c \u043f\u043e\u0442\u0435\u0440\u044f\u043d\u043e, \u0438 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0430 \u0443\u0441\u0442\u0430\u0440\u0435\u0432\u0430\u043b\u0430"
+      },
+      "text_i18n": {
+        "et": "Parandatud: l\u00f5petatud skann v\u00f5is j\u00e4\u00e4da avaldamata ja j\u00e4tta selle lehe aegunuks.",
+        "lv": "Labots: pabeigts sken\u0113jums var\u0113ja netikt public\u0113ts, atst\u0101jot \u0161o lapu novecoju\u0161u.",
+        "lt": "I\u0161taisyta: baigtas nuskaitymas gal\u0117jo b\u016bti nepaskelbtas ir palikti \u0161\u012f puslap\u012f pasenus\u012f.",
+        "ru": "\u0418\u0441\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u043e: \u0437\u0430\u0432\u0435\u0440\u0448\u0451\u043d\u043d\u043e\u0435 \u0441\u043a\u0430\u043d\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u0435 \u043c\u043e\u0433\u043b\u043e \u043d\u0435 \u043e\u043f\u0443\u0431\u043b\u0438\u043a\u043e\u0432\u0430\u0442\u044c\u0441\u044f, \u0438 \u044d\u0442\u0430 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0430 \u0443\u0441\u0442\u0430\u0440\u0435\u0432\u0430\u043b\u0430."
+      }
     },
     {
       "ts": "2026-09-05T09:23:14+00:00",
       "title": "More newsrooms read directly from source",
-      "text": "More newsrooms read directly from source."
+      "text": "More newsrooms read directly from source.",
+      "title_i18n": {
+        "et": "Rohkem toimetusi loetakse otse allikast",
+        "lv": "Vair\u0101k redakciju tiek las\u012btas tie\u0161i no avota",
+        "lt": "Daugiau redakcij\u0173 skaitoma tiesiai i\u0161 \u0161altinio",
+        "ru": "\u0411\u043e\u043b\u044c\u0448\u0435 \u0440\u0435\u0434\u0430\u043a\u0446\u0438\u0439 \u0447\u0438\u0442\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u043f\u0440\u044f\u043c\u0443\u044e \u0438\u0437 \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u0430"
+      },
+      "text_i18n": {
+        "et": "Rohkem toimetusi loetakse otse allikast.",
+        "lv": "Vair\u0101k redakciju tiek las\u012btas tie\u0161i no avota.",
+        "lt": "Daugiau redakcij\u0173 skaitoma tiesiai i\u0161 \u0161altinio.",
+        "ru": "\u0411\u043e\u043b\u044c\u0448\u0435 \u0440\u0435\u0434\u0430\u043a\u0446\u0438\u0439 \u0447\u0438\u0442\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u043f\u0440\u044f\u043c\u0443\u044e \u0438\u0437 \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u0430."
+      }
     },
     {
       "ts": "2026-09-05T09:19:37+00:00",
       "title": "The Estonian, Latvian, Lithuanian and Russian press is now readable to the monitor",
-      "text": "Estonian, Latvian, Lithuanian and Russian-language press now read directly."
+      "text": "Estonian, Latvian, Lithuanian and Russian-language press now read directly.",
+      "title_i18n": {
+        "et": "Eesti, l\u00e4ti, leedu ja vene ajakirjandus on n\u00fc\u00fcd monitorile loetav",
+        "lv": "Monitors tagad var las\u012bt igau\u0146u, latvie\u0161u, lietuvie\u0161u un krievu presi",
+        "lt": "Est\u0173, latvi\u0173, lietuvi\u0173 ir rus\u0173 spauda dabar prieinama steb\u0117senai",
+        "ru": "\u042d\u0441\u0442\u043e\u043d\u0441\u043a\u0430\u044f, \u043b\u0430\u0442\u044b\u0448\u0441\u043a\u0430\u044f, \u043b\u0438\u0442\u043e\u0432\u0441\u043a\u0430\u044f \u0438 \u0440\u0443\u0441\u0441\u043a\u043e\u044f\u0437\u044b\u0447\u043d\u0430\u044f \u043f\u0440\u0435\u0441\u0441\u0430 \u0442\u0435\u043f\u0435\u0440\u044c \u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430 \u043c\u043e\u043d\u0438\u0442\u043e\u0440\u0443"
+      },
+      "text_i18n": {
+        "et": "Eesti-, l\u00e4ti-, leedu- ja venekeelset ajakirjandust loetakse n\u00fc\u00fcd otse.",
+        "lv": "Igau\u0146u, latvie\u0161u, lietuvie\u0161u un krievu valodas prese tagad tiek las\u012bta tie\u0161i.",
+        "lt": "Est\u0173, latvi\u0173, lietuvi\u0173 ir rus\u0173 kalb\u0173 spauda dabar skaitoma tiesiogiai.",
+        "ru": "\u041f\u0440\u0435\u0441\u0441\u0430 \u043d\u0430 \u044d\u0441\u0442\u043e\u043d\u0441\u043a\u043e\u043c, \u043b\u0430\u0442\u044b\u0448\u0441\u043a\u043e\u043c, \u043b\u0438\u0442\u043e\u0432\u0441\u043a\u043e\u043c \u0438 \u0440\u0443\u0441\u0441\u043a\u043e\u043c \u044f\u0437\u044b\u043a\u0430\u0445 \u0442\u0435\u043f\u0435\u0440\u044c \u0447\u0438\u0442\u0430\u0435\u0442\u0441\u044f \u043d\u0430\u043f\u0440\u044f\u043c\u0443\u044e."
+      }
     },
     {
       "ts": "2026-09-05T09:14:21+00:00",
       "title": "Closed a number of detection gaps found in an internal review",
-      "text": "Closed a number of detection gaps found in an internal review."
+      "text": "Closed a number of detection gaps found in an internal review.",
+      "title_i18n": {
+        "et": "Suleti mitu sisekontrollis leitud tuvastusl\u00fcnka",
+        "lv": "Nov\u0113rsti vair\u0101ki noteik\u0161anas robi, kas atrasti iek\u0161\u0113j\u0101 p\u0101rskat\u0101",
+        "lt": "Pa\u0161alintos kelios vidin\u0117s per\u017ei\u016bros metu rastos aptikimo spragos",
+        "ru": "\u0417\u0430\u043a\u0440\u044b\u0442 \u0440\u044f\u0434 \u043f\u0440\u043e\u0431\u0435\u043b\u043e\u0432 \u0432 \u043e\u0431\u043d\u0430\u0440\u0443\u0436\u0435\u043d\u0438\u0438, \u043d\u0430\u0439\u0434\u0435\u043d\u043d\u044b\u0445 \u043f\u0440\u0438 \u0432\u043d\u0443\u0442\u0440\u0435\u043d\u043d\u0435\u0439 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0435"
+      },
+      "text_i18n": {
+        "et": "Suleti mitu sisekontrollis leitud tuvastusl\u00fcnka.",
+        "lv": "Nov\u0113rsti vair\u0101ki noteik\u0161anas robi, kas atrasti iek\u0161\u0113j\u0101 p\u0101rskat\u0101.",
+        "lt": "Pa\u0161alintos kelios vidin\u0117s per\u017ei\u016bros metu rastos aptikimo spragos.",
+        "ru": "\u0417\u0430\u043a\u0440\u044b\u0442 \u0440\u044f\u0434 \u043f\u0440\u043e\u0431\u0435\u043b\u043e\u0432 \u0432 \u043e\u0431\u043d\u0430\u0440\u0443\u0436\u0435\u043d\u0438\u0438, \u043d\u0430\u0439\u0434\u0435\u043d\u043d\u044b\u0445 \u043f\u0440\u0438 \u0432\u043d\u0443\u0442\u0440\u0435\u043d\u043d\u0435\u0439 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0435."
+      }
     },
     {
       "ts": "2026-09-05T09:06:41+00:00",
       "title": "Better diagnosis when something is flagged by mistake",
-      "text": "Improved internal diagnosis when something is flagged by mistake."
-    },
-    {
-      "ts": "2026-09-05T08:37:24+00:00",
-      "title": "The site now shows what the filters held back",
-      "text": "This page now shows how much was reviewed and held back."
-    },
-    {
-      "ts": "2026-09-05T08:29:45+00:00",
-      "title": "Fewer false alarms from routine announcements and duplicate coverage",
-      "text": "Fewer false alarms from routine announcements and duplicate coverage."
-    },
-    {
-      "ts": "2026-09-01T19:06:18.290547+00:00",
-      "title": "New: faster early warning between full scans",
-      "text": "New: faster checks between full scans."
-    },
-    {
-      "ts": "2026-09-01T18:59:36.432424+00:00",
-      "title": "Fewer, better alerts",
-      "text": "Fewer, better alerts: repeated coverage of one story no longer re-alerts."
-    },
-    {
-      "ts": "2026-09-01T18:59:36.432420+00:00",
-      "title": "New: direct publisher feeds for resilience",
-      "text": "Added publisher feeds read directly from source, for resilience."
-    },
-    {
-      "ts": "2026-09-01T18:59:36.432391+00:00",
-      "title": "Fixed: one source could trigger a WARN on its own",
-      "text": "Fixed: a corroboration error that could over-rate a single report."
-    },
-    {
-      "ts": "2026-08-30T20:31:19.899514+00:00",
-      "title": "Fixed: NATO training near Kaliningrad going uncaught",
-      "text": "Fixed: some regional military exercises were going uncaught."
-    },
-    {
-      "ts": "2026-08-24T08:05:24.483648+00:00",
-      "title": "New: power grid outages charted on the public site",
-      "text": "Power grid outages are now charted on this page."
-    },
-    {
-      "ts": "2026-08-23T10:36:00.918265+00:00",
-      "title": "New: weekly public summary on Mastodon/Bluesky/Discord",
-      "text": "New: weekly public summary on Mastodon, Bluesky and Discord."
+      "text": "Improved internal diagnosis when something is flagged by mistake.",
+      "title_i18n": {
+        "et": "Parem diagnoosimine, kui midagi m\u00e4rgitakse ekslikult",
+        "lv": "Lab\u0101ka diagnostika, ja kaut kas atz\u012bm\u0113ts k\u013c\u016bdaini",
+        "lt": "Geresn\u0117 diagnostika, kai kas nors pa\u017eymima per klaid\u0105",
+        "ru": "\u041b\u0443\u0447\u0448\u0430\u044f \u0434\u0438\u0430\u0433\u043d\u043e\u0441\u0442\u0438\u043a\u0430, \u043a\u043e\u0433\u0434\u0430 \u0447\u0442\u043e-\u0442\u043e \u043e\u0442\u043c\u0435\u0447\u0435\u043d\u043e \u043f\u043e \u043e\u0448\u0438\u0431\u043a\u0435"
+      },
+      "text_i18n": {
+        "et": "T\u00e4iustatud sisemine diagnoosimine, kui midagi m\u00e4rgitakse ekslikult.",
+        "lv": "Uzlabota iek\u0161\u0113j\u0101 diagnostika, ja kaut kas atz\u012bm\u0113ts k\u013c\u016bdaini.",
+        "lt": "Patobulinta vidin\u0117 diagnostika, kai kas nors pa\u017eymima per klaid\u0105.",
+        "ru": "\u0423\u043b\u0443\u0447\u0448\u0435\u043d\u0430 \u0432\u043d\u0443\u0442\u0440\u0435\u043d\u043d\u044f\u044f \u0434\u0438\u0430\u0433\u043d\u043e\u0441\u0442\u0438\u043a\u0430, \u043a\u043e\u0433\u0434\u0430 \u0447\u0442\u043e-\u0442\u043e \u043e\u0442\u043c\u0435\u0447\u0435\u043d\u043e \u043f\u043e \u043e\u0448\u0438\u0431\u043a\u0435."
+      }
     }
   ],
   "entsoe_outage_count": 0,
   "entsoe_active_outages": [],
   "direct_feed_sources": 59,
-  "last_fastscan_utc": "2026-12-11T04:47:18.218302+00:00",
+  "last_fastscan_utc": "2026-12-11T10:38:11.933969+00:00",
   "fastscan_feeds_ok": 59,
   "longterm": {
     "as_of": "2026-12-10",
@@ -932,8 +1292,8 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 179,
-    "alerting_scans": 138,
+    "scans": 178,
+    "alerting_scans": 137,
     "held_back_total": 112,
     "held_back_by_reason": [
       {
