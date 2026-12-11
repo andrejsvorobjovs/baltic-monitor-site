@@ -1,20 +1,65 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-11T04:47:18.206562+00:00",
+  "last_run_utc": "2026-12-11T06:42:29.361102+00:00",
   "last_level": "WATCH",
-  "freshness_msg": "Last scan: 1.0h ago",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 923,
+  "total_scans": 924,
   "quiet_count": 402,
-  "watch_count": 473,
+  "watch_count": 474,
   "warn_count": 48,
   "correction_count": 4,
-  "generated_at": "2026-12-11 05:49 UTC",
+  "generated_at": "2026-12-11 06:42 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-11T06:42:29.381713+00:00",
+      "level": "WATCH",
+      "count": 2,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": false,
+      "new_items_count": 161,
+      "stale_count": 1,
+      "alert_id": "1211-0640",
+      "items": [
+        {
+          "title": "K\u0119stutis Budrys: Rusija ruo\u0161iasi provokacijoms, bet Baltijos \u0161alims tiesiogin\u0117s gr\u0117sm\u0117s n\u0117ra (nuotraukos) | Naujiena - BNS.lt",
+          "source": "Lithuanian-language general (via GNews)",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbXhTNVp1d1UzeVExLTFUTHpEYVZSS3RaS1RtTUFfYU1XMUhpRnRsMUc1YlIyVXZZWEVFYjB5U01nYzc1VWExN28tRlU0TUo2aGd1YjFQNnpKMkIyYUpzTHhzMzFLcnhkRU4xdVloWjBZSm5ON2ZtLVlkVVc4a25JY1BGbkRuc3B3RFNRSENuVHJPeWNpN3ZDZlVvYlYtSElNbHZUOFFjQTlrUS05Sld4OHRSYmpMOFdNN01QNzVWci1oNG81cGxuU3RJZXZPOEE?oc=5",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "google"
+        },
+        {
+          "title": "Civilpliktiga utbildas f\u00f6r att kunna reparera i krig",
+          "source": "Sveriges Radio Ekot",
+          "link": "https://www.sverigesradio.se/artikel/9359357",
+          "categories": [
+            "baltic_specific",
+            "economic_military"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-11T04:47:18.166364+00:00",
       "level": "WATCH",
@@ -423,23 +468,41 @@
       "stale_count": 4,
       "alert_id": null,
       "items": []
-    },
-    {
-      "ts": "2026-12-08T01:16:04.995839+00:00",
-      "level": "QUIET",
-      "count": 0,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": true,
-      "new_items_count": 280,
-      "stale_count": 3,
-      "alert_id": null,
-      "items": []
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-11T06:42:29.416491+00:00",
+      "level": "WATCH",
+      "title": "Civilpliktiga utbildas f\u00f6r att kunna reparera i krig",
+      "source": "Sveriges Radio Ekot",
+      "link": "https://www.sverigesradio.se/artikel/9359357",
+      "categories": [
+        "baltic_specific",
+        "economic_military"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
+    {
+      "ts": "2026-12-11T06:42:29.416491+00:00",
+      "level": "WATCH",
+      "title": "K\u0119stutis Budrys: Rusija ruo\u0161iasi provokacijoms, bet Baltijos \u0161alims tiesiogin\u0117s gr\u0117sm\u0117s n\u0117ra (nuotraukos) | Naujiena - BNS.lt",
+      "source": "Lithuanian-language general (via GNews)",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbXhTNVp1d1UzeVExLTFUTHpEYVZSS3RaS1RtTUFfYU1XMUhpRnRsMUc1YlIyVXZZWEVFYjB5U01nYzc1VWExN28tRlU0TUo2aGd1YjFQNnpKMkIyYUpzTHhzMzFLcnhkRU4xdVloWjBZSm5ON2ZtLVlkVVc4a25JY1BGbkRuc3B3RFNRSENuVHJPeWNpN3ZDZlVvYlYtSElNbHZUOFFjQTlrUS05Sld4OHRSYmpMOFdNN01QNzVWci1oNG81cGxuU3RJZXZPOEE?oc=5",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
     {
       "ts": "2026-12-11T00:10:01.631575+00:00",
       "level": "WATCH",
@@ -637,37 +700,6 @@
       "title": "Lithuania suspends troop reinforcement on Kaliningrad border - TVP World",
       "source": "Baltic MoDs (via GNews)",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0lMdkxPNzl1d1hsWjZqVWtGbXRLeFNPeGFGUFBULUVDbktKMjA0TDNVMFBFbkhmaFpkaHd2Tk5RWWR2cVJURkxqcHE3Tk0xM2JnN2xOeE5lNVFvemcwRkY3Q0lwWWxXTjB4R0psY3g3aGpWbWEzSDFBQjlEMWtQaVh4MmtQOUdGNUpnN09fbldiZ241Mm9HT0pFQ2pmME0tTmxZVHFkOA?oc=5",
-      "categories": [
-        "troop_movement",
-        "baltic_specific"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-05T01:50:21.174433+00:00",
-      "level": "WATCH",
-      "title": "NATO shouldn\u2019t wait for consensus to counter Russian attacks - Atlantic Council",
-      "source": "Baltic MoDs (via GNews)",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeGcwbHBXNDZnRUpLUGI4dVBmZXFLcGxQNkdodHQzd2JYcWVFWlhKXzIwTEZNTzRSaEdVZHNBY1puMDluM1YyU2QxanVJRmwtRUZTLUliQnZBemltR0dsUXBVZU9lRF9NU2FtQlpTTldUNXZHaTZILVJ0R2c1VmpDZEp2Y3V3QjJqQ2dKZ1FqbjlNal9yd1hjaTIwNGtFY3Z3amplX05R?oc=5",
-      "categories": [
-        "nato_conflict_risk"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-04T21:36:45.758106+00:00",
-      "level": "WATCH",
-      "title": "Slaidi\u0146\u0161: Krievijas zaud\u0113jumi front\u0113 pieaug, un Kremlim var n\u0101kties apsv\u0113rt jaunu mobiliz\u0101cijas vilni",
-      "source": "LA.LV (Latvijas Avize)",
-      "link": "https://www.la.lv/slaidins-krievijas-zaudejumi-fronte-pieaug-un-kremlim-var-nakties-apsvert-jaunu-mobilizacijas-vilni",
       "categories": [
         "troop_movement",
         "baltic_specific"
@@ -900,9 +932,9 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 178,
-    "alerting_scans": 138,
-    "held_back_total": 110,
+    "scans": 179,
+    "alerting_scans": 139,
+    "held_back_total": 111,
     "held_back_by_reason": [
       {
         "reason": "already alerted",
@@ -912,7 +944,7 @@
       {
         "reason": "read and judged off-topic",
         "label": "read and judged off-topic",
-        "count": 39
+        "count": 40
       },
       {
         "reason": "speculation",
