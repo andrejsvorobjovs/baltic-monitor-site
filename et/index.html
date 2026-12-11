@@ -651,7 +651,7 @@
     <nav class="top">
       <a href="#how">Meetod</a>
       <a href="#status">Olek</a>
-      <a href="/map/" hreflang="en">Kaart (EN)</a>
+      <a href="/et/map/">Kaart</a>
       <a href="/et/ladder/">Redel (test)</a>
       <a href="#faq">KKK</a>
       <span class="lang-switch">
@@ -1237,6 +1237,14 @@ var SRC_L10N = {
        gen: 'общая пресса на {a} языке', inl: 'на {a} языке', state: 'российские государственные СМИ',
        cov: 'публикации', genp: 'общая пресса', rumor: 'Отслеживание слухов'}
 };
+// "What's new" entries come from the engine in English, with
+// title_i18n / text_i18n for each language whose translation is still
+// current (the engine drops a translation once its English is edited).
+// Missing language -> the English, never an empty row.
+function i18nOf(o, field) {
+  var m = o[field + '_i18n'], l = document.documentElement.lang;
+  return (m && typeof m[l] === 'string' && m[l]) || o[field] || '';
+}
 function srcLabel(s) {
   var T = SRC_L10N[document.documentElement.lang];
   if (!T || typeof s !== 'string') return s;
@@ -1772,11 +1780,11 @@ function setLevelDisplay(level) {
 
           var title = document.createElement('div');
           title.className = 'title';
-          title.textContent = u.title || '';
+          title.textContent = i18nOf(u, 'title');
 
           var body = document.createElement('div');
           body.className = 'body';
-          body.textContent = u.text || '';
+          body.textContent = i18nOf(u, 'text');
 
           head.appendChild(meta);
           head.appendChild(title);

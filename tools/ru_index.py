@@ -387,6 +387,7 @@ def main():
     t = t.replace('href="/lv/privacy/"', 'href="/ru/privacy/"')
     t = t.replace('href="/lv/funding/"', 'href="/ru/funding/"')
     t = t.replace('href="/lv/ladder/"', 'href="/ru/ladder/"')
+    t = t.replace('href="/lv/map/"', 'href="/ru/map/"')
 
     io.open(DST, "w", encoding="utf-8").write(t)
     print("wrote %s (%d bytes)" % (DST, len(t)))

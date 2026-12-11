@@ -7,6 +7,12 @@
 <title>Live Map — Baltic Signal Monitor</title>
 <meta name="description" content="A live map of recent Baltic Sea activity: AIS ship positions, military ADS-B aircraft, GPS-jamming cells, and NASA FIRMS thermal hotspots, plus a reference layer of undersea cables and pipelines. Snapshot data, not continuous tracking — never an alert on its own.">
 <link rel="canonical" href="https://balticsignalmonitor.com/map/">
+<link rel="alternate" hreflang="en" href="https://balticsignalmonitor.com/map/">
+<link rel="alternate" hreflang="et" href="https://balticsignalmonitor.com/et/map/">
+<link rel="alternate" hreflang="lv" href="https://balticsignalmonitor.com/lv/map/">
+<link rel="alternate" hreflang="lt" href="https://balticsignalmonitor.com/lt/map/">
+<link rel="alternate" hreflang="ru" href="https://balticsignalmonitor.com/ru/map/">
+<link rel="alternate" hreflang="x-default" href="https://balticsignalmonitor.com/map/">
 <link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=3">
@@ -127,6 +133,8 @@
      were under the 24px minimum on a phone (WCAG 2.5.8). */
   nav.top > a { padding: 4px 0; }
   .lang-switch a { padding: 6px 4px; }
+  .lang-switch { font-size: var(--fs-sm); color: var(--ink-dim); }
+  .lang-switch a.active { color: var(--ink-text); font-weight: 700; }
   nav.top a:hover { color: var(--ink-text); }
   nav.top a.active { color: var(--ink-text); font-weight: 700; }
 
@@ -232,6 +240,7 @@
       <a href="/map/" class="active">Map</a>
       <a href="/ladder/">Ladder (test)</a>
       <a href="/#faq">FAQ</a>
+      <span class="lang-switch"><a href="/map/" class="active">EN</a> · <a href="/et/map/">ET</a> · <a href="/lv/map/">LV</a> · <a href="/lt/map/">LT</a> · <a href="/ru/map/">RU</a></span>
     </nav>
   </div>
 </header>
@@ -368,6 +377,41 @@
 
 <script>
 (function () {
+  // Every string the script writes, in one block. tools/map_pages.py
+  // swaps this block (between the BEGIN/END markers) for the et/lv/lt/ru
+  // version when it builds those pages, so a string added anywhere else in
+  // the script would stay English on four pages. Plurals go through
+  // Intl.PluralRules, because Latvian, Lithuanian and Russian have more
+  // than two forms ("1 kuģis / 2 kuģi / 5 kuģu" style).
+  // BEGIN MAP STRINGS
+  var T = {
+    shipType: { 35: 'Military operations', 55: 'Law enforcement', 59: 'Noncombatant ship (RR Res. 18)' },
+    navStatus: { 2: 'not under command', 3: 'restricted manoeuvrability', 6: 'aground' },
+    layerAis: '🚢 AIS ships', layerMil: '✈️ Military aircraft', layerJam: '🛰️ GPS-jamming cells',
+    layerFirms: '🔥 Thermal hotspots', layerCables: 'Undersea cables (reference)', layersLabel: 'Map layers',
+    vessel: 'AIS vessel', selfType: 'Self-declared type: ', navStatusLabel: 'Nav status: ',
+    noCallsign: '(no callsign)', jamCell: 'GPS-jamming cell', badGps: '% of aircraft reporting bad GPS',
+    date: 'Date: ', hotspot: 'Thermal hotspot', confidence: 'Confidence: ',
+    months: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+    dayMonth: function (d, m) { return d + ' ' + m; },
+    through: function (when, i, n) { return 'Showing activity through ' + when + ' — scan ' + i + ' of ' + n + '.'; },
+    counts: function (ships, aircraft, cells, spots) {
+      return ships + ', ' + aircraft + ' (latest scan) — ' + cells + ', ' + spots + ' (this window).';
+    },
+    ships: { one: 'ship', other: 'ships' },
+    aircraft: { one: 'aircraft', other: 'aircraft' },
+    cells: { one: 'jamming cell', other: 'jamming cells' },
+    spots: { one: 'hotspot', other: 'hotspots' },
+    nothing: 'No positions plotted this window.',
+    generated: function (when, h) { return 'Positions generated ' + when + ', covering the last ' + h + 'h.'; },
+    unavailable: 'Recent position data unavailable.',
+    cable: 'Cable', landing: 'Landing point', subCable: 'Submarine cable',
+    zoomIn: 'Zoom in', zoomOut: 'Zoom out', closePopup: 'Close popup', osmContrib: 'contributors'
+  };
+  // END MAP STRINGS
+  var PLURAL = new Intl.PluralRules(document.documentElement.lang || 'en');
+  function plural(n, forms) { return n + ' ' + (forms[PLURAL.select(n)] || forms.other); }
+
   var BALTIC_CENTER = [58.2, 20.5];
   var BALTIC_ZOOM = 5;
 
@@ -377,11 +421,20 @@
     minZoom: 3,
     maxZoom: 12,
     scrollWheelZoom: true,
+    zoomControl: false,
+  });
+  // Leaflet's own controls carry English labels ("Zoom in", "Close
+  // popup"); added here with ours so the translated maps are translated
+  // all the way down, screen-reader labels included.
+  L.control.zoom({ zoomInTitle: T.zoomIn, zoomOutTitle: T.zoomOut }).addTo(map);
+  map.on('popupopen', function (e) {
+    var b = e.popup.getElement() && e.popup.getElement().querySelector('.leaflet-popup-close-button');
+    if (b) { b.setAttribute('aria-label', T.closePopup); b.setAttribute('title', T.closePopup); }
   });
 
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 19,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors',
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> ' + T.osmContrib,
   }).addTo(map);
 
   function makeIcon(emoji, color) {
@@ -402,11 +455,10 @@
 
   // Same ITU-R M.1371 code tables main.py's own /ais formatter uses --
   // see AIS_NOTABLE_SHIP_TYPES / AIS_NOTABLE_NAV_STATUS in main.py.
-  var AIS_SHIP_TYPE_LABELS = { 35: 'Military operations', 55: 'Law enforcement', 59: 'Noncombatant ship (RR Res. 18)' };
-  var AIS_NAV_STATUS_LABELS = { 2: 'not under command', 3: 'restricted maneuverability', 6: 'aground' };
+  var AIS_SHIP_TYPE_LABELS = T.shipType;
+  var AIS_NAV_STATUS_LABELS = T.navStatus;
 
   // "1 ship", "3 ships" -- instead of "ship(s)".
-  function plural(n, one, many) { return n + ' ' + (n === 1 ? one : many); }
 
   function escapeHtml(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -463,13 +515,13 @@
 
   [aisLayer, milLayer, gpsjamLayer, firmsLayer, cableLayer].forEach(function (l) { l.addTo(map); });
 
-  var layersControl = L.control.layers(null, {
-    '🚢 AIS ships': aisLayer,
-    '✈️ Military aircraft': milLayer,
-    '🛰️ GPS-jamming cells': gpsjamLayer,
-    '🔥 Thermal hotspots': firmsLayer,
-    'Undersea cables (reference)': cableLayer,
-  }, { collapsed: false }).addTo(map);
+  var overlays = {};
+  overlays[T.layerAis] = aisLayer;
+  overlays[T.layerMil] = milLayer;
+  overlays[T.layerJam] = gpsjamLayer;
+  overlays[T.layerFirms] = firmsLayer;
+  overlays[T.layerCables] = cableLayer;
+  var layersControl = L.control.layers(null, overlays, { collapsed: false }).addTo(map);
 
   // Leaflet renders its layers toggle as <a href="#"> with a title but no
   // accessible name, so a screen reader announces an empty link. title is
@@ -478,7 +530,7 @@
   (function labelLayersToggle() {
     var toggle = document.querySelector('.leaflet-control-layers-toggle');
     if (toggle && !toggle.getAttribute('aria-label')) {
-      toggle.setAttribute('aria-label', toggle.getAttribute('title') || 'Map layers');
+      toggle.setAttribute('aria-label', T.layersLabel);
     }
   })();
 
@@ -508,31 +560,31 @@
       var aisRecords = buildRecords(d.ais, function (v) {
         var typeLabel = AIS_SHIP_TYPE_LABELS[v.ship_type] || null;
         var navLabel = AIS_NAV_STATUS_LABELS[v.nav_status] || null;
-        var html = '<b>' + escapeHtml(v.name || 'AIS vessel') + '</b><br>' +
-          (typeLabel ? 'Self-declared type: ' + escapeHtml(typeLabel) + '<br>' : '') +
-          (navLabel ? 'Nav status: ' + escapeHtml(navLabel) + '<br>' : '') +
+        var html = '<b>' + escapeHtml(v.name || T.vessel) + '</b><br>' +
+          (typeLabel ? T.selfType + escapeHtml(typeLabel) + '<br>' : '') +
+          (navLabel ? T.navStatusLabel + escapeHtml(navLabel) + '<br>' : '') +
           escapeHtml(v.ts);
         return L.marker([v.lat, v.lon], { icon: AIS_ICON }).bindPopup(html);
       });
 
       var milRecords = buildRecords(d.military_aircraft, function (a) {
-        var html = '<b>' + escapeHtml(a.flight || '(no callsign)') + '</b> (' + escapeHtml(a.type || '?') + ')<br>' +
+        var html = '<b>' + escapeHtml(a.flight || T.noCallsign) + '</b> (' + escapeHtml(a.type || '?') + ')<br>' +
           (typeof a.alt_baro === 'number' ? a.alt_baro + 'ft<br>' : '') +
           escapeHtml(a.ts);
         return L.marker([a.lat, a.lon], { icon: MIL_ICON }).bindPopup(html);
       });
 
       var gpsjamRecords = buildRecords(d.gpsjam_cells, function (c) {
-        var html = '<b>GPS-jamming cell</b><br>' +
-          (typeof c.severity === 'number' ? c.severity + '% of aircraft reporting bad GPS<br>' : '') +
-          'Date: ' + escapeHtml(c.date || c.ts);
+        var html = '<b>' + T.jamCell + '</b><br>' +
+          (typeof c.severity === 'number' ? c.severity + T.badGps + '<br>' : '') +
+          T.date + escapeHtml(c.date || c.ts);
         return L.marker([c.lat, c.lon], { icon: GPSJAM_ICON }).bindPopup(html);
       });
 
       var firmsRecords = buildRecords(d.firms, function (h) {
-        var html = '<b>Thermal hotspot</b><br>' +
+        var html = '<b>' + T.hotspot + '</b><br>' +
           (typeof h.frp === 'number' ? h.frp.toFixed(1) + 'MW FRP<br>' : '') +
-          (h.confidence ? 'Confidence: ' + escapeHtml(h.confidence) + '<br>' : '') +
+          (h.confidence ? T.confidence + escapeHtml(h.confidence) + '<br>' : '') +
           escapeHtml((h.acq_date || '?') + ' ' + (h.acq_time || '?') + ' UTC');
         return L.marker([h.lat, h.lon], { icon: FIRMS_ICON }).bindPopup(html);
       });
@@ -552,12 +604,12 @@
       var uniqueTimes = Array.from(new Set(allRecords.map(function (r) { return r.ts; })))
         .sort(function (a, b) { return a - b; });
 
-      var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+      var MONTHS = T.months;
       function formatTs(ms) {
         var dt = new Date(ms);
         var hh = String(dt.getUTCHours()).padStart(2, '0');
         var mm = String(dt.getUTCMinutes()).padStart(2, '0');
-        return dt.getUTCDate() + ' ' + MONTHS[dt.getUTCMonth()] + ' ' + hh + ':' + mm + ' UTC';
+        return T.dayMonth(dt.getUTCDate(), MONTHS[dt.getUTCMonth()]) + ' ' + hh + ':' + mm + ' UTC';
       }
 
       // AIS and military aircraft are appended fresh every scan with NO
@@ -600,11 +652,10 @@
           });
 
         document.getElementById('ts-label').textContent =
-          'Showing activity through ' + formatTs(cutoff) + ' — scan ' + (idx + 1) + ' of ' + uniqueTimes.length + '.';
+          T.through(formatTs(cutoff), idx + 1, uniqueTimes.length);
         document.getElementById('map-counts').textContent =
-          plural(visibleAis.length, 'ship', 'ships') + ', ' + visibleMil.length + ' aircraft (latest scan) — ' +
-          plural(visibleGpsjam.length, 'jamming cell', 'jamming cells') + ', ' +
-          plural(visibleFirms.length, 'hotspot', 'hotspots') + ' (this window).';
+          T.counts(plural(visibleAis.length, T.ships), plural(visibleMil.length, T.aircraft),
+                   plural(visibleGpsjam.length, T.cells), plural(visibleFirms.length, T.spots));
       }
 
       if (uniqueTimes.length > 0) {
@@ -637,18 +688,17 @@
         document.getElementById('time-scrubber').style.display = 'block';
         renderUpTo(lastIdx);
       } else {
-        document.getElementById('map-counts').textContent = 'No positions plotted this window.';
+        document.getElementById('map-counts').textContent = T.nothing;
       }
 
       document.getElementById('map-generated').textContent =
         // generated_at is a raw ISO string with microseconds
         // ("2026-12-11T06:42:29.543336+00:00"); show it like the slider does.
-        'Positions generated ' + (d.generated_at ? formatTs(new Date(d.generated_at)) : '?') + ', covering the last ' +
-        (d.window_hours || 72) + 'h.';
+        T.generated(d.generated_at ? formatTs(new Date(d.generated_at)) : '?', d.window_hours || 72);
     })
     .catch(function () {
       document.getElementById('map-note').style.display = 'block';
-      document.getElementById('map-generated').textContent = 'Recent position data unavailable.';
+      document.getElementById('map-generated').textContent = T.unavailable;
     });
 
   // ---- Static reference layer: undersea cables & landing points ----
@@ -669,8 +719,8 @@
           });
         },
         onEachFeature: function (feature, layer) {
-          var name = (feature.properties && feature.properties.name) || 'Cable';
-          var kind = feature.geometry && feature.geometry.type === 'Point' ? 'Landing point' : 'Submarine cable';
+          var name = (feature.properties && feature.properties.name) || T.cable;
+          var kind = feature.geometry && feature.geometry.type === 'Point' ? T.landing : T.subCable;
           layer.bindPopup('<b>' + escapeHtml(name) + '</b><br>' + kind);
         },
       }).addTo(cableLayer);
