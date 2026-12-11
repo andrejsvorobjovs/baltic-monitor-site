@@ -46,6 +46,9 @@
   a.wordmark .serif { font-style: italic; }
   nav.top { display: flex; gap: 20px; align-items: baseline; flex-wrap: wrap; }
   nav.top a { color: var(--ink-dim); text-decoration: none; font-size: var(--fs-md); }
+  /* Tap targets: under the 24px minimum on a phone (WCAG 2.5.8). */
+  nav.top > a { padding: 4px 0; }
+  .lang-switch a { padding: 6px 4px; }
   .lang-switch { font-size: var(--fs-sm); color: var(--ink-dim); }
   .lang-switch a.active { color: var(--ink-text); font-weight: 700; }
   main { padding: 40px 0 40px; }
@@ -226,7 +229,7 @@
 <footer>
   <div class="wrap">
     <p>Baltic Signal Monitor on sõltumatu, isiklikult loodud seiretööriist — mitte valitsuse, NATO ega luure ametlik allikas ega nendega seotud.</p>
-    <p>Leidsid turvaprobleemi? <a href="mailto:security@balticsignalmonitor.com">security@balticsignalmonitor.com</a> · <a href="/et/funding/">Rahastus</a></p>
+    <p>Leidsid turvaprobleemi? <a href="mailto:security@balticsignalmonitor.com">security@balticsignalmonitor.com</a> · <a href="/et/privacy/">Privaatsus</a> · <a href="/et/funding/">Rahastus</a></p>
   </div>
 </footer>
 <script>
@@ -249,7 +252,9 @@
       var a = el('a', null, ev.title || ev.url);
       a.href = ev.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
       li.appendChild(a);
-      if (ev.source) li.appendChild(document.createTextNode(' (' + ev.source + ')'));
+      // " · source", not " (source)": several source names carry their own
+      // parentheses, which printed as "(Russian MFA (state source; ...))".
+      if (ev.source) li.appendChild(document.createTextNode(' · ' + ev.source));
       ul.appendChild(li);
     });
     return ul;
@@ -383,7 +388,11 @@
       var box = el('div', 'assess');
       box.appendChild(el('div', 'name', a.agency + ' · ' + a.date));
       box.appendChild(el('p', 'note', a.summary));
-      box.appendChild(evidenceList([{date: a.date, title: a.url, url: a.url}]));
+      // The link text was the raw URL, cut mid-word on a phone; the agency
+      // is already the heading, so name the site the report is on.
+      var host = '';
+      try { host = new URL(a.url).hostname.replace(/^www[.]/, ''); } catch (e) {}
+      box.appendChild(evidenceList([{date: a.date, title: host || a.url, url: a.url}]));
       assess.appendChild(box);
     });
     ['gates-sec', 'stages-sec', 'assess-sec'].forEach(function (id) {

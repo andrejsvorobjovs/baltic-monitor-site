@@ -9,6 +9,8 @@ its own. They are applied longest-first — ' vienība(s)' is a suffix of
 first would corrupt the long one.
 """
 SCRIPT_PAIRS = [
+    ('"pirms mazāk nekā stundas"', '"меньше часа назад"'),
+    ("'Izlasīts pilnībā, nav Baltijas drošības notikums'", "'Прочитано полностью, не событие безопасности Балтии'"),
     # --- liveness banner ---
     ("Neviens to nav darbinājis vairāk nekā 10 dienas",
      "Никто не запускал это более 10 дней"),

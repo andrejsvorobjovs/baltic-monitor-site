@@ -129,6 +129,12 @@
   a.wordmark:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 3px; }
   nav.top { display: flex; gap: 24px; align-items: baseline; flex-wrap: wrap; }
   nav.top a { color: var(--ink-dim); text-decoration: none; font-size: var(--fs-md); letter-spacing: 0.02em; }
+  /* Tap targets: the menu links measured 22px tall and the language
+     links 14-19px wide on a phone, under the 24px minimum (WCAG 2.5.8).
+     Padding enlarges the hit area; the language links are inline, so
+     their padding does not move the layout. */
+  nav.top > a { padding: 4px 0; }
+  .lang-switch a { padding: 6px 4px; }
   nav.top a:hover { color: var(--ink-text); }
   .lang-switch { font-size: var(--fs-sm); color: var(--ink-dim); white-space: nowrap; }
   .lang-switch a { color: var(--ink-dim); }
@@ -386,7 +392,13 @@
   @media (max-width: 560px) { .stat-strip { grid-template-columns: repeat(2, 1fr); } }
   .stat-cell { padding: 20px; text-align: center; }
   .stat-cell + .stat-cell { border-left: 1px solid var(--border); }
-  @media (max-width: 560px) { .stat-cell:nth-child(3) { border-left: none; } }
+  @media (max-width: 560px) {
+    .stat-cell:nth-child(odd) { border-left: none; }
+    .stat-cell:nth-child(n+3) { border-top: 1px solid var(--border); }
+    /* five tiles in two columns: the last one spans the row instead of
+       sitting alone in half of it (owner screenshot audit, 2026-12-11) */
+    .stat-cell:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
   .stat-cell .n { font-size: var(--fs-3xl); font-weight: 700; }
   .stat-cell .l { font-size: var(--fs-xs); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-dim); margin-top: 4px; }
   .stat-strip.n2 { grid-template-columns: repeat(2, 1fr); }
@@ -1053,6 +1065,7 @@ var LIVENESS = {
   // and the wording says so plainly rather than hiding behind "may be out
   // of date".
   staleHours: 240,
+  underHour: "меньше часа назад",
   // Russian needs three plural forms, not two: 1 час / 2-4 часа /
   // 5+ часов, with the teens (11-14) taking the many-form regardless of
   // their last digit. Getting this wrong is the first thing a native
@@ -1090,6 +1103,7 @@ function livenessAgeHours(iso) {
 }
 
 function livenessAgeText(h) {
+  if (h < 1) return LIVENESS.underHour;
   if (h < 48) return LIVENESS.hoursAgo(Math.round(h));
   return LIVENESS.daysAgo(Math.round(h / 24));
 }
@@ -1443,7 +1457,8 @@ function setLevelDisplay(level) {
             'scheduled exercise': 'Объявленные учения союзников',
             'reassurance': 'Опровержение / рамка «угрозы нет»',
             'speculation': 'Аналитическая или сценарная статья',
-            'already alerted': 'Об этой истории уже предупреждали'
+            'already alerted': 'Об этой истории уже предупреждали',
+            'read and judged off-topic': 'Прочитано полностью, не событие безопасности Балтии'
           };
           label.textContent = FR_LABELS[row.reason] || row.label || row.reason;
           var count = document.createElement('span');
