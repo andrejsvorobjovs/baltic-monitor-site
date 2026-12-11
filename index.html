@@ -391,6 +391,12 @@
                  font-size: var(--fs-md); line-height: 1.5; color: var(--ink-text); max-width: 60ch; }
   .safety-line a { color: inherit; font-weight: 600; }
   .safety-line .em { font-weight: 600; color: var(--warn); }
+  /* On one-column layouts (phones) this line sits 56px above the full
+     notice it repeats, and neither is on the first screen (measured at
+     390px: line at 1499px, notice at 1616px). There it is a duplicate,
+     not a first-screen warning, so it is hidden. On two-column layouts
+     it stays: that is what it was added for (#19, 2026-12-05). */
+  @media (max-width: 760px) { .safety-line { display: none; } }
   .not-alert { margin-top: 20px; border: 1px solid var(--border); border-radius: 4px; padding: 18px 20px; background: var(--panel, transparent); }
   .not-alert h3 { font-size: var(--fs-base); margin: 0 0 10px; letter-spacing: 0.01em; }
   .not-alert ul { margin: 0; padding-left: 20px; }
@@ -449,7 +455,7 @@
     border: 1px solid var(--border); border-radius: 4px; background: var(--mono);
     padding: 12px 8px; overflow-x: auto;
   }
-  .chart-svg-wrap svg { display: block; min-width: 100%; }
+  .chart-svg-wrap svg { display: block; min-width: 100%; overflow: visible; }
   .chart-empty { padding: 20px; text-align: center; color: var(--ink-dim); font-size: var(--fs-md); }
 
   .log-details { margin-top: 20px; border-top: 1px solid var(--border); }
@@ -1844,6 +1850,34 @@ function setLevelDisplay(level) {
   // inside a 1-year window correctly occupies ~1/12 of the width, with
   // the rest left honestly blank rather than misleadingly stretched.
   var W = 800, H = 220, PAD_L = 34, PAD_R = 12, PAD_T = 16, PAD_B = 26;
+
+  // Chart labels are drawn in viewBox units (W = 800). The SVG is scaled to
+  // fit its box, so a font-size of 10 rendered at about 4px on a 390px
+  // phone and 9px on desktop (measured 2026-12-11) — unreadable on the
+  // device most people open this on. This rescales every label so it
+  // renders at TARGET_PX whatever the chart's width, and never shrinks one
+  // below its drawn size. It runs again on resize/rotation. The SVG root
+  // is overflow:visible so a taller top label sits in the wrapper's 12px
+  // padding instead of being clipped.
+  var CHART_LABEL_PX = 12;
+  function fitChartText(svg) {
+    var w = svg.getBoundingClientRect().width;
+    if (!w) return;
+    var scale = W / w;
+    Array.prototype.forEach.call(svg.querySelectorAll('text'), function (t) {
+      var base = parseFloat(t.getAttribute('data-fs') || t.getAttribute('font-size')) || 10;
+      t.setAttribute('data-fs', base);
+      t.setAttribute('font-size', Math.max(base, CHART_LABEL_PX * scale).toFixed(1));
+    });
+  }
+  var fitTimer = null;
+  window.addEventListener('resize', function () {
+    clearTimeout(fitTimer);
+    fitTimer = setTimeout(function () {
+      Array.prototype.forEach.call(document.querySelectorAll('.chart-svg-wrap svg'), fitChartText);
+    }, 150);
+  });
+
   function xForTs(ts, rangeStart, rangeEnd) {
     var t = Date.parse(ts);
     if (isNaN(t)) return null;
@@ -1912,6 +1946,7 @@ function setLevelDisplay(level) {
       .textContent = shortDate(new Date(rangeEnd).toISOString());
 
     container.appendChild(svg);
+    fitChartText(svg);
   }
 
   // Generalized bar chart for any "one count per point" series — rumor/
@@ -1994,6 +2029,7 @@ function setLevelDisplay(level) {
       .textContent = shortDate(new Date(rangeEnd).toISOString());
 
     container.appendChild(svg);
+    fitChartText(svg);
   }
 
   // Zero-centered line chart for the Signal Deviation Index -- a
@@ -2049,6 +2085,7 @@ function setLevelDisplay(level) {
       .textContent = shortDate(new Date(rangeEnd).toISOString());
 
     container.appendChild(svg);
+    fitChartText(svg);
   }
 
   // Current-reading stat strip at the top of the page -- the LATEST point

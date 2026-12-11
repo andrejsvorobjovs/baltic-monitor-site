@@ -133,7 +133,7 @@
     <nav class="top">
       <a href="/lv/#how">Metode</a>
       <a href="/lv/#status">Statuss</a>
-      <a href="/map/">Karte</a>
+      <a href="/map/" hreflang="en">Karte (EN)</a>
       <a href="/lv/ladder/" class="active">Kāpnes (tests)</a>
       <a href="/lv/#faq">BUJ</a>
       <span class="lang-switch"><a href="/ladder/">EN</a> · <a href="/et/ladder/">ET</a> · <a href="/lv/ladder/" class="active">LV</a> · <a href="/lt/ladder/">LT</a> · <a href="/ru/ladder/">RU</a></span>
@@ -243,6 +243,16 @@
   }
   // Every value from ladder.json goes in through textContent, never
   // innerHTML, and only https links are rendered.
+  // The engine sends a translation next to each English text
+  // (note_i18n, summary_i18n, agency_i18n, source_i18n) only while that
+  // translation still matches the live English; otherwise this falls back
+  // to the English. See _translations() in the engine's ladder.py.
+  var PAGE_LANG = document.documentElement.lang || 'en';
+  function tr(o, field) {
+    var m = o && o[field + '_i18n'];
+    if (m && typeof m[PAGE_LANG] === 'string' && m[PAGE_LANG]) return m[PAGE_LANG];
+    return (o && o[field]) || '';
+  }
   function evidenceList(list) {
     var ul = el('ul', 'ev');
     (list || []).forEach(function (ev) {
@@ -254,7 +264,7 @@
       li.appendChild(a);
       // " · source", not " (source)": several source names carry their own
       // parentheses, which printed as "(Russian MFA (state source; ...))".
-      if (ev.source) li.appendChild(document.createTextNode(' · ' + ev.source));
+      if (ev.source) li.appendChild(document.createTextNode(' · ' + tr(ev, 'source')));
       ul.appendChild(li);
     });
     return ul;
@@ -352,7 +362,7 @@
     (d.gates || []).forEach(function (g) {
       var box = el('div', 'gate');
       box.appendChild(el('div', 'name', g.id + ' · ' + (L.gates[g.id] || g.id)));
-      box.appendChild(el('p', 'note', g.summary || ''));
+      box.appendChild(el('p', 'note', tr(g, 'summary')));
       box.appendChild(evidenceList(g.evidence));
       gates.appendChild(box);
     });
@@ -376,7 +386,7 @@
         top.appendChild(el('span', 'chip ' + sp.status, label));
         box.appendChild(top);
         if (sp.separates) box.appendChild(el('p', 'sepline', '◆ ' + L.sep));
-        if (sp.note) box.appendChild(el('p', 'note', sp.note));
+        if (sp.note) box.appendChild(el('p', 'note', tr(sp, 'note')));
         if (sp.evidence && sp.evidence.length) box.appendChild(evidenceList(sp.evidence));
         else if (sp.status !== 'not_reported') box.appendChild(el('p', 'note', L.no_source));
         sec.appendChild(box);
@@ -386,8 +396,8 @@
     var assess = document.getElementById('assess');
     (d.assessments || []).forEach(function (a) {
       var box = el('div', 'assess');
-      box.appendChild(el('div', 'name', a.agency + ' · ' + a.date));
-      box.appendChild(el('p', 'note', a.summary));
+      box.appendChild(el('div', 'name', tr(a, 'agency') + ' · ' + a.date));
+      box.appendChild(el('p', 'note', tr(a, 'summary')));
       // The link text was the raw URL, cut mid-word on a phone; the agency
       // is already the heading, so name the site the report is on.
       var host = '';

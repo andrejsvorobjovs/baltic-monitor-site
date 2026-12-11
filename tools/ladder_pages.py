@@ -168,7 +168,7 @@ T = {
   "safety": "Šis nav ārkārtas dienests. <strong>Ārkārtas gadījumā zvani 112.</strong> Oficiālie brīdinājumi: Igaunija <a href=\"https://www.kriis.ee/en\" target=\"_blank\" rel=\"noopener\">kriis.ee</a>, Latvija <a href=\"https://www.vugd.gov.lv\" target=\"_blank\" rel=\"noopener\">vugd.gov.lv</a>, Lietuva <a href=\"https://lt72.lt\" target=\"_blank\" rel=\"noopener\">lt72.lt</a>.",
   "details_h": "Sīkāk",
   "desc": "Kuri no soļiem, kas notika pirms Krievijas pēdējiem trim kariem, ir sperti pret Baltijas valstīm. Testēšanā un izstrādē. Nav prognoze.",
-  "nav_method": "Metode", "nav_map": "Karte", "nav_ladder": "Kāpnes (tests)", "nav_status": "Statuss", "nav_faq": "BUJ",
+  "nav_method": "Metode", "nav_map": "Karte (EN)", "nav_ladder": "Kāpnes (tests)", "nav_status": "Statuss", "nav_faq": "BUJ",
   "eyebrow": "Eskalācijas kāpnes · testēšanā un izstrādē",
   "h1": "Ceļš uz karu: kuri soļi ir sperti",
   "lede": "Kari nesākas no zila gaisa. Pirms Krievijas pēdējiem trim kariem — Gruzija 2008, Krima 2014, Ukraina 2022 — vispirms notika atpazīstama soļu virkne. Šī lapa vienreiz, noteiktā secībā uzskaita šos soļus un parāda, kuri no tiem ir sperti pret Igauniju, Latviju un Lietuvu, ar avotu katram.",
@@ -258,7 +258,7 @@ T = {
   "safety": "Tai nėra skubios pagalbos tarnyba. <strong>Nelaimės atveju skambinkite 112.</strong> Oficialūs įspėjimai: Estija <a href=\"https://www.kriis.ee/en\" target=\"_blank\" rel=\"noopener\">kriis.ee</a>, Latvija <a href=\"https://www.vugd.gov.lv\" target=\"_blank\" rel=\"noopener\">vugd.gov.lv</a>, Lietuva <a href=\"https://lt72.lt\" target=\"_blank\" rel=\"noopener\">lt72.lt</a>.",
   "details_h": "Išsamiau",
   "desc": "Kurie žingsniai, buvę prieš tris paskutinius Rusijos karus, jau žengti prieš Baltijos šalis. Bandoma ir kuriama. Ne prognozė.",
-  "nav_method": "Metodas", "nav_map": "Žemėlapis", "nav_ladder": "Laiptai (bandymas)", "nav_status": "Būsena", "nav_faq": "DUK",
+  "nav_method": "Metodas", "nav_map": "Žemėlapis (EN)", "nav_ladder": "Laiptai (bandymas)", "nav_status": "Būsena", "nav_faq": "DUK",
   "eyebrow": "Eskalacijos laiptai · bandoma ir kuriama",
   "h1": "Kelias į karą: kurie žingsniai jau žengti",
   "lede": "Karai neprasideda iš niekur. Prieš tris paskutinius Rusijos karus — Gruzija 2008, Krymas 2014, Ukraina 2022 — pirmiausia įvyko atpažįstama žingsnių seka. Šiame puslapyje tie žingsniai išvardyti vieną kartą, nustatyta tvarka, ir parodyta, kurie iš jų jau žengti prieš Estiją, Latviją ir Lietuvą, prie kiekvieno nurodant šaltinį.",
@@ -348,7 +348,7 @@ T = {
   "safety": "See ei ole hädaabiteenus. <strong>Hädaolukorras helista 112.</strong> Ametlikud hoiatused: Eesti <a href=\"https://www.kriis.ee\" target=\"_blank\" rel=\"noopener\">kriis.ee</a>, Läti <a href=\"https://www.vugd.gov.lv\" target=\"_blank\" rel=\"noopener\">vugd.gov.lv</a>, Leedu <a href=\"https://lt72.lt\" target=\"_blank\" rel=\"noopener\">lt72.lt</a>.",
   "details_h": "Üksikasjad",
   "desc": "Milliseid samme, mis eelnesid Venemaa kolmele viimasele sõjale, on Balti riikide vastu juba astutud. Testimisel ja arendamisel. Ei ole prognoos.",
-  "nav_method": "Meetod", "nav_map": "Kaart", "nav_ladder": "Redel (test)", "nav_status": "Olek", "nav_faq": "KKK",
+  "nav_method": "Meetod", "nav_map": "Kaart (EN)", "nav_ladder": "Redel (test)", "nav_status": "Olek", "nav_faq": "KKK",
   "eyebrow": "Eskalatsiooniredel · testimisel ja arendamisel",
   "h1": "Tee sõjani: milliseid samme on astutud",
   "lede": "Sõjad ei alga tühjalt kohalt. Venemaa kolmele viimasele sõjale — Gruusia 2008, Krimm 2014, Ukraina 2022 — eelnes äratuntav sammude jada. See leht loetleb need sammud üks kord, kindlas järjekorras, ja näitab, milliseid neist on astutud Eesti, Läti ja Leedu vastu, iga sammu juures allikaga.",
@@ -438,7 +438,7 @@ T = {
   "safety": "Это не экстренная служба. <strong>В экстренной ситуации звоните 112.</strong> Официальные предупреждения: Эстония <a href=\"https://www.kriis.ee/en\" target=\"_blank\" rel=\"noopener\">kriis.ee</a>, Латвия <a href=\"https://www.vugd.gov.lv\" target=\"_blank\" rel=\"noopener\">vugd.gov.lv</a>, Литва <a href=\"https://lt72.lt\" target=\"_blank\" rel=\"noopener\">lt72.lt</a>.",
   "details_h": "Подробнее",
   "desc": "Какие из шагов, предшествовавших трём последним войнам России, уже сделаны против стран Балтии. В тестировании и разработке. Не прогноз.",
-  "nav_method": "Метод", "nav_map": "Карта", "nav_ladder": "Лестница (тест)", "nav_status": "Статус", "nav_faq": "Вопросы",
+  "nav_method": "Метод", "nav_map": "Карта (EN)", "nav_ladder": "Лестница (тест)", "nav_status": "Статус", "nav_faq": "Вопросы",
   "eyebrow": "Лестница эскалации · в тестировании и разработке",
   "h1": "Путь к войне: какие шаги уже сделаны",
   "lede": "Войны не начинаются на пустом месте. Трём последним войнам России — Грузия 2008, Крым 2014, Украина 2022 — предшествовала узнаваемая последовательность шагов. Эта страница один раз, в неизменном порядке перечисляет эти шаги и показывает, какие из них сделаны против Эстонии, Латвии и Литвы, с источником для каждого.",
@@ -633,7 +633,7 @@ PAGE = """<!DOCTYPE html>
     <nav class="top">
       <a href="{home}#how">{nav_method}</a>
       <a href="{home}#status">{nav_status}</a>
-      <a href="/map/">{nav_map}</a>
+      <a href="/map/"{map_hreflang}>{nav_map}</a>
       <a href="{home}ladder/" class="active">{nav_ladder}</a>
       <a href="{home}#faq">{nav_faq}</a>
       <span class="lang-switch">{langs}</span>
@@ -743,6 +743,16 @@ PAGE = """<!DOCTYPE html>
   }}
   // Every value from ladder.json goes in through textContent, never
   // innerHTML, and only https links are rendered.
+  // The engine sends a translation next to each English text
+  // (note_i18n, summary_i18n, agency_i18n, source_i18n) only while that
+  // translation still matches the live English; otherwise this falls back
+  // to the English. See _translations() in the engine's ladder.py.
+  var PAGE_LANG = document.documentElement.lang || 'en';
+  function tr(o, field) {{
+    var m = o && o[field + '_i18n'];
+    if (m && typeof m[PAGE_LANG] === 'string' && m[PAGE_LANG]) return m[PAGE_LANG];
+    return (o && o[field]) || '';
+  }}
   function evidenceList(list) {{
     var ul = el('ul', 'ev');
     (list || []).forEach(function (ev) {{
@@ -754,7 +764,7 @@ PAGE = """<!DOCTYPE html>
       li.appendChild(a);
       // " · source", not " (source)": several source names carry their own
       // parentheses, which printed as "(Russian MFA (state source; ...))".
-      if (ev.source) li.appendChild(document.createTextNode(' · ' + ev.source));
+      if (ev.source) li.appendChild(document.createTextNode(' · ' + tr(ev, 'source')));
       ul.appendChild(li);
     }});
     return ul;
@@ -852,7 +862,7 @@ PAGE = """<!DOCTYPE html>
     (d.gates || []).forEach(function (g) {{
       var box = el('div', 'gate');
       box.appendChild(el('div', 'name', g.id + ' · ' + (L.gates[g.id] || g.id)));
-      box.appendChild(el('p', 'note', g.summary || ''));
+      box.appendChild(el('p', 'note', tr(g, 'summary')));
       box.appendChild(evidenceList(g.evidence));
       gates.appendChild(box);
     }});
@@ -876,7 +886,7 @@ PAGE = """<!DOCTYPE html>
         top.appendChild(el('span', 'chip ' + sp.status, label));
         box.appendChild(top);
         if (sp.separates) box.appendChild(el('p', 'sepline', '◆ ' + L.sep));
-        if (sp.note) box.appendChild(el('p', 'note', sp.note));
+        if (sp.note) box.appendChild(el('p', 'note', tr(sp, 'note')));
         if (sp.evidence && sp.evidence.length) box.appendChild(evidenceList(sp.evidence));
         else if (sp.status !== 'not_reported') box.appendChild(el('p', 'note', L.no_source));
         sec.appendChild(box);
@@ -886,8 +896,8 @@ PAGE = """<!DOCTYPE html>
     var assess = document.getElementById('assess');
     (d.assessments || []).forEach(function (a) {{
       var box = el('div', 'assess');
-      box.appendChild(el('div', 'name', a.agency + ' · ' + a.date));
-      box.appendChild(el('p', 'note', a.summary));
+      box.appendChild(el('div', 'name', tr(a, 'agency') + ' · ' + a.date));
+      box.appendChild(el('p', 'note', tr(a, 'summary')));
       // The link text was the raw URL, cut mid-word on a phone; the agency
       // is already the heading, so name the site the report is on.
       var host = '';
@@ -933,7 +943,7 @@ def build(lang):
     # "<" anyway so no future label can close the script block.
     js_text = json.dumps(js, ensure_ascii=False).replace("<", "\\u003c")
     fields = dict(t)
-    fields.update(csp_tag=CSP_TAG, lang=lang, prefix=PREFIX[lang], home=HOME[lang],
+    fields.update(csp_tag=CSP_TAG, map_hreflang=("" if lang == "en" else " hreflang=\"en\""), lang=lang, prefix=PREFIX[lang], home=HOME[lang],
                   langs=lang_links(lang), js=js_text)
     for k in ("status", "trend", "stages", "horizons", "gates", "steps"):
         fields.pop(k)
