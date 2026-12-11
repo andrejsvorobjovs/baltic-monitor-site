@@ -241,7 +241,7 @@ def build(slug, pairs, title_ru):
         t = t.replace(lt_alt, lt_alt + "\n" + ru_alt)
     # Nav, wordmark and footer links stay inside this language.
     for href in ('href="/lv/"', 'href="/lv/#how"', 'href="/lv/#status"',
-                 'href="/lv/#faq"', 'href="/lv/ladder/"', 'href="/lv/privacy/"', 'href="/lv/funding/"'):
+                 'href="/lv/#faq"', 'href="/lv/ladder/"', 'href="/lv/privacy/"', 'href="/lv/funding/"', 'href="/lv/map/"'):
         t = t.replace(href, href.replace("/lv/", "/ru/"))
     # Language switcher: RU active, and RU added to the row.
     t = re.sub(

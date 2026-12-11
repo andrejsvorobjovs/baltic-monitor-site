@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://unpkg.com; style-src 'self' 'unsafe-inline' https://unpkg.com; img-src 'self' data: https://*.tile.openstreetmap.org; font-src 'self'; connect-src 'self' https://baltic-monitor-push.vercel.app; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tiešsaistes karte — Baltic Signal Monitor</title>
+<meta name="description" content="Tiešsaistes karte ar neseno aktivitāti Baltijas jūrā: AIS kuģu pozīcijas, militārie ADS-B gaisa kuģi, GPS traucējumu šūnas un NASA FIRMS termiskie karstie punkti, kā arī zemūdens kabeļu un cauruļvadu atsauces slānis. Momentuzņēmumu dati, nevis nepārtraukta izsekošana — pati par sevi nekad nav brīdinājums.">
+<link rel="canonical" href="https://balticsignalmonitor.com/lv/map/">
+<link rel="alternate" hreflang="en" href="https://balticsignalmonitor.com/map/">
+<link rel="alternate" hreflang="et" href="https://balticsignalmonitor.com/et/map/">
+<link rel="alternate" hreflang="lv" href="https://balticsignalmonitor.com/lv/map/">
+<link rel="alternate" hreflang="lt" href="https://balticsignalmonitor.com/lt/map/">
+<link rel="alternate" hreflang="ru" href="https://balticsignalmonitor.com/ru/map/">
+<link rel="alternate" hreflang="x-default" href="https://balticsignalmonitor.com/map/">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=3">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
+
+<!-- Open Graph / social share preview -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Baltic Signal Monitor">
+<meta property="og:url" content="https://balticsignalmonitor.com/lv/map/">
+<meta property="og:title" content="Tiešsaistes karte — Baltic Signal Monitor">
+<meta property="og:description" content="Tiešsaistes karte ar neseno aktivitāti Baltijas jūrā: AIS kuģu pozīcijas, militārie ADS-B gaisa kuģi, GPS traucējumu šūnas un NASA FIRMS termiskie karstie punkti, kā arī zemūdens kabeļu un cauruļvadu atsauces slānis. Momentuzņēmumu dati, nevis nepārtraukta izsekošana.">
+<meta property="og:image" content="https://balticsignalmonitor.com/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tiešsaistes karte — Baltic Signal Monitor">
+<meta name="twitter:description" content="AIS kuģi, militārie gaisa kuģi, GPS traucējumi un termiskie karstie punkti — nesenās pozīcijas Baltijas jūrā vienā kartē, kā arī zemūdens kabeļi un cauruļvadi atsaucei.">
+<meta name="twitter:image" content="https://balticsignalmonitor.com/og-image.png?v=2">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Tiešsaistes karte — Baltic Signal Monitor",
+  "url": "https://balticsignalmonitor.com/lv/map/",
+  "isPartOf": { "@type": "WebSite", "name": "Baltic Signal Monitor", "url": "https://balticsignalmonitor.com/" },
+  "description": "Tiešsaistes karte ar neseno aktivitāti Baltijas jūrā: AIS kuģu pozīcijas, militārie ADS-B gaisa kuģi, GPS traucējumu šūnas un NASA FIRMS termiskie karstie punkti, kā arī zemūdens kabeļu un cauruļvadu atsauces slānis."
+}
+</script>
+
+<!-- Leaflet 1.9.4 via unpkg — confirmed live, no API key required -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+<!-- Leaflet.markercluster 1.5.3 -- GPS-jamming alone can be 100+ points in
+     a small area (H3 cells tile densely), which without clustering
+     renders as a solid mass of overlapping circles, drowning out every
+     other layer underneath. Groups nearby points into a count badge that
+     expands on click/zoom instead. -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"
+      integrity="sha256-YU3qCpj/P06tdPBJGPax0bm6Q1wltfwjsho5TR4+TYc=" crossorigin="">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css"
+      integrity="sha256-YSWCMtmNZNwqex4CEw1nQhvFub2lmU7vcCKP+XVwwXA=" crossorigin="">
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"
+        integrity="sha256-Hk4dIpcqOSb0hZjgyvFOP+cEmDXUKKNE/tT542ZbNQg=" crossorigin=""></script>
+
+<meta name="theme-color" content="#0B0F14">
+<link rel="preload" href="/fonts/IBMPlexSans-normal-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/SourceSerif4-normal-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts.css">
+
+<style>
+  /* Single dark theme for everyone. The page used to follow each
+     visitor's OS light/dark setting, so the same alert page looked
+     different on different phones and screenshots of it did not
+     match. One look, no options.
+     color-scheme tells the browser to render its own furniture --
+     scrollbars, form controls, the address bar on mobile -- dark
+     too, otherwise those stay light and the page looks half-done. */
+  :root {
+    color-scheme: dark;
+
+    /* Type scale — see index.html for why this exists. */
+    --fs-2xs: 11px; --fs-xs: 11.5px; --fs-sm: 12.5px; --fs-md: 13.5px;
+    --fs-base: 15px; --fs-lg: 17px; --fs-xl: 20px; --fs-2xl: 24px; --fs-3xl: 26px;
+    --ink: #0B0F14;
+    --ink-text: #E7EDF3;
+    --ink-dim: #93A1AF;
+    --border: #1E2831;
+    --card: #111820;
+    --accent: #4E9DAE;
+    --accent-text: #08121A;
+    --ok: #57B37A;
+    --watch: #d9a548;
+    --warn: #E2685C;
+    --mono: #0A1017;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--ink);
+    color: var(--ink-text);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .serif { font-family: "Source Serif 4", "Iowan Old Style", Georgia, serif; }
+  .mono { font-family: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  a { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+  header.site { border-bottom: 1px solid var(--border); padding: 18px 0; }
+  header.site .wrap { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+  .wordmark { font-size: var(--fs-lg); font-weight: 600; letter-spacing: -0.01em; }
+  .wordmark .serif { font-style: italic; }
+  /* The wordmark is the way back to the top of the homepage — the shortcut
+     every site has and this one did not. Keeps the header's own colour
+     rather than the global link accent, so it still reads as a wordmark
+     and not as a link in a sentence. */
+  /* The mark beside the name (2026-12-05): the header was text-only, so
+     the logo never appeared on the site itself. The favicon cut, because
+     it is drawn for 16-32px and the header shows it at 26. */
+  a.wordmark { color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
+  .wm-logo { display: block; flex: none; }
+  a.wordmark:hover { color: var(--accent); }
+  a.wordmark:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 3px; }
+  nav.top { display: flex; gap: 24px; align-items: baseline; flex-wrap: wrap; }
+  nav.top a { color: var(--ink-dim); text-decoration: none; font-size: var(--fs-md); letter-spacing: 0.02em; }
+  /* Tap targets: 22px-tall menu links and 14-19px-wide language links
+     were under the 24px minimum on a phone (WCAG 2.5.8). */
+  nav.top > a { padding: 4px 0; }
+  .lang-switch a { padding: 6px 4px; }
+  .lang-switch { font-size: var(--fs-sm); color: var(--ink-dim); }
+  .lang-switch a.active { color: var(--ink-text); font-weight: 700; }
+  nav.top a:hover { color: var(--ink-text); }
+  nav.top a.active { color: var(--ink-text); font-weight: 700; }
+
+  main { padding: 40px 0 40px; }
+  .eyebrow {
+    font-size: var(--fs-sm); letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--accent); font-weight: 600; margin: 0 0 12px;
+  }
+  h1 { font-size: clamp(26px, 4vw, 36px); margin: 0 0 14px; letter-spacing: -0.01em; }
+  h2 { font-size: var(--fs-xl); margin: 40px 0 10px; }
+  p { color: var(--ink-dim); font-size: var(--fs-base); margin: 0 0 14px; max-width: 68ch; }
+  p.lede { color: var(--ink-text); font-size: var(--fs-lg); max-width: 66ch; }
+
+  /* ---- Prominent honest caveat, same voice as every /ais /military
+     /gpsjam /firms Telegram caveat this project already sends ---- */
+  .caveat-card {
+    background: var(--mono); border: 1px solid var(--border); border-left: 3px solid var(--watch);
+    border-radius: 4px; padding: 18px 22px; margin: 0 0 28px;
+  }
+  .caveat-card p { margin: 0 0 8px; color: var(--ink-text); font-size: var(--fs-base); max-width: none; }
+  .caveat-card p:last-child { margin-bottom: 0; }
+  .caveat-card strong { color: var(--warn); }
+
+  /* ---- Map ---- */
+  .map-card {
+    border: 1px solid var(--border); border-radius: 4px; overflow: hidden;
+    background: var(--mono);
+  }
+  #map { height: min(70vh, 640px); min-height: 380px; width: 100%; background: var(--mono); }
+  #map-note {
+    display: none; padding: 14px 18px; font-size: var(--fs-md); color: var(--ink-dim);
+    border-top: 1px solid var(--border);
+  }
+  .map-meta {
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding: 10px 4px 0; font-size: var(--fs-sm); color: var(--ink-dim);
+  }
+
+  /* ---- Time scrubber ---- */
+  .time-scrubber { padding: 12px 18px 14px; border-top: 1px solid var(--border); }
+  .ts-row { display: flex; align-items: center; gap: 10px; }
+  .ts-row input[type="range"] { flex: 1; accent-color: var(--accent); min-width: 0; }
+  .ts-row button {
+    flex: none; border: 1px solid var(--border); background: var(--card); color: var(--ink-text);
+    border-radius: 4px; padding: 5px 10px; font-size: var(--fs-md); line-height: 1.2; cursor: pointer;
+  }
+  .ts-row button:hover:not(:disabled) { background: var(--mono); }
+  .ts-row button:disabled { opacity: 0.4; cursor: default; }
+  .ts-label { margin-top: 8px; font-size: var(--fs-sm); color: var(--ink-dim); text-align: center; }
+
+  /* Leaflet control theming — the default light-only chrome would clash
+     with dark mode otherwise. */
+  .leaflet-container { background: var(--mono); font-family: inherit; }
+  .leaflet-control-layers, .leaflet-bar, .leaflet-popup-content-wrapper, .leaflet-popup-tip {
+    background: var(--card) !important; color: var(--ink-text) !important;
+    border: 1px solid var(--border) !important; box-shadow: none !important;
+  }
+  /* Always inverted now — the page is always dark. */
+  .leaflet-control-layers-toggle { filter: invert(0.85); }
+  .leaflet-bar a { background: var(--card) !important; color: var(--ink-text) !important; border-bottom: 1px solid var(--border) !important; }
+  .leaflet-bar a:hover { background: var(--mono) !important; }
+  .leaflet-popup-content { color: var(--ink-text); font-size: var(--fs-md); margin: 10px 14px; }
+  .leaflet-popup-content b { color: var(--ink-text); }
+  .leaflet-control-attribution { background: color-mix(in srgb, var(--card) 85%, transparent) !important; color: var(--ink-dim) !important; }
+  .leaflet-control-attribution a { color: var(--ink-dim) !important; }
+
+  /* ---- Legend (custom, sits alongside the map, not just a Leaflet
+     control — legible without opening any control, and readable even if
+     JS somehow fails to add the Leaflet layer control) ---- */
+  .legend { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin: 18px 0 0; }
+  .legend-item {
+    display: flex; align-items: center; gap: 10px; font-size: var(--fs-md);
+    border: 1px solid var(--border); border-radius: 4px; padding: 8px 12px; background: var(--mono);
+  }
+  .legend-swatch {
+    width: 20px; height: 20px; border-radius: 50%; flex: none;
+    display: flex; align-items: center; justify-content: center; font-size: var(--fs-2xs);
+  }
+  .legend-swatch.line { border-radius: 0; width: 22px; height: 0; border-top: 2px dashed var(--legend-cable, #9a8fb0); }
+
+  /* ---- Source-caveat panels, matching the site's existing .panel look ---- */
+  .panels { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px; }
+  @media (max-width: 700px) { .panels { grid-template-columns: 1fr; } }
+  .panel { border-left: 2px solid var(--accent); padding: 4px 0 4px 20px; }
+  .panel h3 { margin: 0 0 8px; font-size: var(--fs-base); letter-spacing: 0.02em; }
+  .panel p { margin: 0; color: var(--ink-dim); font-size: var(--fs-base); max-width: none; }
+
+  .back { display: inline-block; margin-top: 8px; font-size: var(--fs-base); }
+
+  footer { padding: 32px 0 64px; border-top: 1px solid var(--border); margin-top: 40px; }
+  footer p { color: var(--ink-dim); font-size: var(--fs-md); max-width: 60ch; }
+  footer .fine { margin-top: 12px; font-size: var(--fs-sm); }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="wordmark" href="/lv/" aria-label="Baltic Signal Monitor — sākumlapa"><img class="wm-logo" src="/brand/logo-small.svg" width="26" height="26" alt=""><span class="serif">Baltic</span> Signal Monitor</a>
+    <nav class="top">
+      <a href="/lv/#how">Metode</a>
+      <a href="/lv/#status">Statuss</a>
+      <a href="/lv/map/" class="active">Karte</a>
+      <a href="/lv/ladder/">Kāpnes (tests)</a>
+      <a href="/lv/#faq">BUJ</a>
+      <span class="lang-switch"><a href="/map/">EN</a> · <a href="/et/map/">ET</a> · <a href="/lv/map/" class="active">LV</a> · <a href="/lt/map/">LT</a> · <a href="/ru/map/">RU</a></span>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="eyebrow">Tiešsaistes karte · Beta</p>
+  <h1>Nesenā aktivitāte Baltijā kartē</h1>
+  <p class="lede">
+    Tie paši AIS kuģu, militāro ADS-B gaisa kuģu, GPS traucējumu un NASA FIRMS termisko karsto punktu dati, ko šis projekts jau iegūst katrā skenējumā un caur Telegram nosūta tā īpašniekam, — šeit attēloti visiem redzami, ar reģiona īsto zemūdens kabeļu un cauruļvadu statisku atsauces slāni apakšā.
+  </p>
+
+  <div class="caveat-card">
+    <p><strong>Šī nav tiešsaistes izsekošana, un nekas šajā kartē pats par sevi nav brīdinājums.</strong> Tas ir slīdošs neseno skenējumu momentuzņēmumu logs (pilnais projekta skenējums ir ieplānots 4 reizes dienā), nevis nepārtraukta plūsma.</p>
+    <p>AIS (kuģu) un ADS-B (gaisa kuģu) pozīcijas ir <strong>katra kuģa vai gaisa kuģa paša transpondera paziņotas</strong> — reāli identifikatori, taču nepārbaudīti un viltojami, tāpat kā jebkuri AIS/ADS-B dati, ko ikviens jau tagad bez maksas var redzēt flightradar24 vai marinetraffic. GPS traucējumu šūnas (GPSJam) un termiskie karstie punkti (NASA FIRMS) ir neapstrādāti, neapstiprināti, informatīvi dati — traucējumu šūna neapstiprina reālu traucētāju, un termisko noteikšanu tikpat viegli izraisa meža ugunsgrēks vai lauksaimniecības dedzināšana kā jebkas cits. Nekas no tā pats par sevi neietekmē šī projekta WATCH/WARN vērtējumu; lasiet to kopā ar reālu kontekstu, nekad atrauti.</p>
+  </div>
+
+  <div class="map-card">
+    <div id="map" role="application" aria-label="Karte ar nesenajām AIS, militāro gaisa kuģu, GPS traucējumu un termisko karsto punktu pozīcijām Baltijas jūrā"></div>
+    <div class="time-scrubber" id="time-scrubber" style="display:none;">
+      <div class="ts-row">
+        <button type="button" id="ts-prev" aria-label="Iepriekšējais skenējums">◀</button>
+        <input type="range" id="ts-slider" min="0" max="0" value="0" step="1" aria-label="Skenējuma laiks">
+        <button type="button" id="ts-next" aria-label="Nākamais skenējums">▶</button>
+        <button type="button" id="ts-live">Jaunākais</button>
+      </div>
+      <div class="ts-label mono" id="ts-label"></div>
+    </div>
+    <p id="map-note">Tiešsaistes pozīciju dati īslaicīgi nav pieejami — kartes fons un kabeļu atsauces slānis darbojas, bet nesenās AIS, militārās, GPS traucējumu un FIRMS pozīcijas šoreiz neizdevās ielādēt. Mēģiniet pārlādēt lapu vai skatiet Telegram kanālu.</p>
+  </div>
+  <div class="map-meta mono">
+    <span id="map-generated">Ielādē nesenās pozīcijas…</span>
+    <span id="map-counts"></span>
+  </div>
+
+  <div class="legend" aria-hidden="true">
+    <div class="legend-item"><span class="legend-swatch" style="background:#2f7d9c;">🚢</span> AIS kuģi</div>
+    <div class="legend-item"><span class="legend-swatch" style="background:#b23a48;">✈️</span> Militārie gaisa kuģi</div>
+    <div class="legend-item"><span class="legend-swatch" style="background:#8e44ad;">🛰️</span> GPS traucējumu šūnas</div>
+    <div class="legend-item"><span class="legend-swatch" style="background:#e2793d;">🔥</span> Termiskie karstie punkti</div>
+    <div class="legend-item"><span class="legend-swatch line"></span> Zemūdens kabeļi (atsaucei)</div>
+  </div>
+
+  <h2>Kā lasīt šo karti</h2>
+  <div class="panels">
+    <div class="panel">
+      <h3>🚢 AIS kuģi</h3>
+      <p>Pozīcijas no īsa tiešsaistes klausīšanās loga aisstream.io katrā skenējumā — tie kuģi, kas tieši tajā logā raidīja, nevis pilns pārklājums. Kuģis, kas parādīts kā militārs, tiesībaizsardzības vai nekaujas kuģis, nolasa sava transpondera paša paziņoto tipa kodu, nevis pārbaudītu identitāti. Laika slīdnis zem kartes jebkurā brīdī rāda tikai viena, jaunākā skenējuma kuģus — tā paša kuģa vecākie novērojumi neuzkrājas, tam pārvietojoties.</p>
+    </div>
+    <div class="panel">
+      <h3>✈️ Militārie gaisa kuģi</h3>
+      <p>ADS-B pozīcijas no adsb.lol bezmaksas plūsmas ar militāri atzīmētiem gaisa kuģiem. Rāda tikai tos, kas aktīvi raida — daudzi militārie lidojumi notiek ar izslēgtu, viltotu vai nepieejamu signālu, tāpēc šī ir daļēja aina, nekad ne pilns pārklājums. Tāpat kā AIS kuģiem, laika slīdnis jebkurā brīdī rāda tikai jaunākā skenējuma gaisa kuģus, nevis visu iepriekšējo novērojumu uzkrājumu.</p>
+    </div>
+    <div class="panel">
+      <h3>🛰️ GPS traucējumu šūnas</h3>
+      <p>GPSJam „augstu traucējumu” H3 šūnas (kopīgi vākti dati no gaisa kuģu ziņotās GPS precizitātes), attēlotas katras šūnas centrā. Korelē ar reāliem traucējumiem, bet tos neapstiprina — un šajā reģionā ir hronisks fona traucējumu līmenis pat parastā dienā. Atšķirībā no kuģiem un gaisa kuģiem katra šūna tiek reģistrēta tikai reizi dienā, tāpēc laika slīdnis tās uzkrāj visā logā, nevis rāda tikai jaunāko skenējumu.</p>
+    </div>
+    <div class="panel">
+      <h3>🔥 Termiskie karstie punkti</h3>
+      <p>NASA FIRMS (VIIRS) satelītu siltuma signālu noteikšanas. Neapstrādāti termiskie dati, nevis apstiprināta militāra vai drošības aktivitāte — meža ugunsgrēki, lauksaimniecības dedzināšana un rūpnieciskās lāpas izraisa noteikšanu tikpat viegli kā jebkas cits. Katra noteikšana tiek reģistrēta vienreiz, tāpēc, tāpat kā GPS traucējumu šūnas, tās laika slīdnī uzkrājas, nevis rāda tikai jaunāko skenējumu.</p>
+    </div>
+    <div class="panel">
+      <h3>Zemūdens kabeļi un cauruļvadi</h3>
+      <p>Statisks atsauces slānis, nevis skenējumu dati — reāli zemūdens telekomunikāciju kabeļu maršruti un krasta pieslēguma punkti Baltijas reģionā no <a href="https://www.submarinecablemap.com/" target="_blank" rel="noopener">TeleGeography
+      Submarine Cable Map</a> (© TeleGeography, CC BY-NC-SA 3.0), apgriezti līdz šim reģionam un iekļauti vietnē, nevis ielādēti tiešsaistē. Parādīti kontekstam — tā ir infrastruktūra, kas šajā reģionā laiku pa laikam ir bojāta, — nevis tāpēc, ka kaut kas virs tās attēlotais būtu ar to saistīts.</p>
+    </div>
+    <div class="panel dim">
+      <h3>Nav oficiāla brīdināšanas sistēma</h3>
+      <p>Ja uztraucaties par reālu ārkārtas situāciju, vienmēr vispirms pārbaudiet savas valsts oficiālos kanālus: Igaunija — kriis.ee · Latvija — vugd.gov.lv · Lietuva — lt72.lt.</p>
+    </div>
+  </div>
+
+  <a class="back" href="/lv/">← Atpakaļ uz galveno lapu</a>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>
+      Baltic Signal Monitor ir neatkarīgs, personīgi veidots pārraudzības rīks — nevis oficiāls valdības, NATO vai izlūkošanas avots, un nav saistīts ar nevienu no tiem.
+    </p>
+    <p class="fine mono">Atklāji drošības problēmu? <a href="mailto:security@balticsignalmonitor.com">security@balticsignalmonitor.com</a> · <a href="/lv/privacy/">Privātums</a></p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  // Every string the script writes, in one block. tools/map_pages.py
+  // swaps this block (between the BEGIN/END markers) for the et/lv/lt/ru
+  // version when it builds those pages, so a string added anywhere else in
+  // the script would stay English on four pages. Plurals go through
+  // Intl.PluralRules, because Latvian, Lithuanian and Russian have more
+  // than two forms ("1 kuģis / 2 kuģi / 5 kuģu" style).
+  // BEGIN MAP STRINGS
+  // Generated by tools/map_pages.py -- edit the STRINGS table there.
+  var T = {
+    shipType: {"35": "Militāras operācijas", "55": "Tiesībaizsardzība", "59": "Nekaujas kuģis (RR Res. 18)"},
+    navStatus: {"2": "nevadāms", "3": "ierobežota manevrētspēja", "6": "uzsēdies uz sēkļa"},
+    layerAis: "🚢 AIS kuģi",
+    layerMil: "✈️ Militārie gaisa kuģi",
+    layerJam: "🛰️ GPS traucējumu šūnas",
+    layerFirms: "🔥 Termiskie karstie punkti",
+    layerCables: "Zemūdens kabeļi (atsaucei)",
+    layersLabel: "Kartes slāņi",
+    vessel: "AIS kuģis",
+    selfType: "Paša paziņotais tips: ",
+    navStatusLabel: "Navigācijas statuss: ",
+    noCallsign: "(bez izsaukuma signāla)",
+    jamCell: "GPS traucējumu šūna",
+    badGps: "% gaisa kuģu ziņo par sliktu GPS",
+    date: "Datums: ",
+    hotspot: "Termiskais karstais punkts",
+    confidence: "Ticamība: ",
+    months: ["janv.", "febr.", "marts", "apr.", "maijs", "jūn.", "jūl.", "aug.", "sept.", "okt.", "nov.", "dec."],
+    dayMonth: function (d, m) { return d + '. ' + m; },
+    through: function (when, i, n) { return 'Aktivitāte līdz ' + when + ' — skenējums ' + i + ' no ' + n + '.'; },
+    counts: function (ships, aircraft, cells, spots) { return ships + ', ' + aircraft + ' (jaunākais skenējums) — ' + cells + ', ' + spots + ' (šajā logā).'; },
+    ships: {"zero": "kuģu", "one": "kuģis", "other": "kuģi"},
+    aircraft: {"zero": "gaisa kuģu", "one": "gaisa kuģis", "other": "gaisa kuģi"},
+    cells: {"zero": "traucējumu šūnu", "one": "traucējumu šūna", "other": "traucējumu šūnas"},
+    spots: {"zero": "karsto punktu", "one": "karstais punkts", "other": "karstie punkti"},
+    nothing: "Šajā logā nav attēlotu pozīciju.",
+    generated: function (when, h) { return 'Pozīcijas ģenerētas ' + when + ', aptver pēdējās ' + h + ' h.'; },
+    unavailable: "Neseno pozīciju dati nav pieejami.",
+    cable: "Kabelis",
+    landing: "Krasta pieslēguma punkts",
+    subCable: "Zemūdens kabelis",
+    zoomIn: "Tuvināt",
+    zoomOut: "Tālināt",
+    closePopup: "Aizvērt",
+    osmContrib: "līdzautori"
+  };
+  // END MAP STRINGS
+  var PLURAL = new Intl.PluralRules(document.documentElement.lang || 'en');
+  function plural(n, forms) { return n + ' ' + (forms[PLURAL.select(n)] || forms.other); }
+
+  var BALTIC_CENTER = [58.2, 20.5];
+  var BALTIC_ZOOM = 5;
+
+  var map = L.map('map', {
+    center: BALTIC_CENTER,
+    zoom: BALTIC_ZOOM,
+    minZoom: 3,
+    maxZoom: 12,
+    scrollWheelZoom: true,
+    zoomControl: false,
+  });
+  // Leaflet's own controls carry English labels ("Zoom in", "Close
+  // popup"); added here with ours so the translated maps are translated
+  // all the way down, screen-reader labels included.
+  L.control.zoom({ zoomInTitle: T.zoomIn, zoomOutTitle: T.zoomOut }).addTo(map);
+  map.on('popupopen', function (e) {
+    var b = e.popup.getElement() && e.popup.getElement().querySelector('.leaflet-popup-close-button');
+    if (b) { b.setAttribute('aria-label', T.closePopup); b.setAttribute('title', T.closePopup); }
+  });
+
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> ' + T.osmContrib,
+  }).addTo(map);
+
+  function makeIcon(emoji, color) {
+    return L.divIcon({
+      html: '<div style="background:' + color + ';width:22px;height:22px;border-radius:50%;' +
+            'display:flex;align-items:center;justify-content:center;font-size:12px;' +
+            'box-shadow:0 0 0 2px rgba(0,0,0,0.25);">' + emoji + '</div>',
+      className: '',
+      iconSize: [22, 22],
+      iconAnchor: [11, 11],
+    });
+  }
+
+  var AIS_ICON = makeIcon('🚢', '#2f7d9c');
+  var MIL_ICON = makeIcon('✈️', '#b23a48');
+  var GPSJAM_ICON = makeIcon('🛰️', '#8e44ad');
+  var FIRMS_ICON = makeIcon('🔥', '#e2793d');
+
+  // Same ITU-R M.1371 code tables main.py's own /ais formatter uses --
+  // see AIS_NOTABLE_SHIP_TYPES / AIS_NOTABLE_NAV_STATUS in main.py.
+  var AIS_SHIP_TYPE_LABELS = T.shipType;
+  var AIS_NAV_STATUS_LABELS = T.navStatus;
+
+  // "1 ship", "3 ships" -- instead of "ship(s)".
+
+  function escapeHtml(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  // Clustered point layers: without this, GPS-jamming alone (100+ H3
+  // cells in a compact area) renders as an unreadable mass of overlapping
+  // circles that drowns out every other layer underneath it. Each
+  // layer's cluster bubble is colored to match that layer's own marker
+  // color (same legend colors), so a clustered view still reads as "this
+  // is mostly jamming cells" at a glance rather than a generic blob.
+  // Count text colour is chosen per layer for WCAG contrast rather than
+  // always white: white on the thermal-hotspot orange (#e2793d) measured
+  // 2.98:1 (2026-12-11), below the 4.5:1 floor for small text. The other
+  // three layers pass with white (4.6-5.9:1) and keep it.
+  function relLum(hex) {
+    return [1, 3, 5].map(function (i) {
+      var c = parseInt(hex.substr(i, 2), 16) / 255;
+      return c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4);
+    }).reduce(function (s, c, k) { return s + c * [0.2126, 0.7152, 0.0722][k]; }, 0);
+  }
+  function countInk(color) {
+    var l = relLum(color);
+    return (1.05 / (l + 0.05)) >= (l + 0.05) / (relLum('#111111') + 0.05) ? '#fff' : '#111';
+  }
+  function makeClusterGroup(color) {
+    var ink = countInk(color);
+    return L.markerClusterGroup({
+      maxClusterRadius: 50,
+      spiderfyOnMaxZoom: true,
+      showCoverageOnHover: false,
+      iconCreateFunction: function (cluster) {
+        var count = cluster.getChildCount();
+        var size = count < 10 ? 30 : (count < 50 ? 36 : 44);
+        return L.divIcon({
+          html: '<div style="background:' + color + ';width:' + size + 'px;height:' + size + 'px;' +
+                'border-radius:50%;display:flex;align-items:center;justify-content:center;' +
+                'color:' + ink + ';font-weight:700;font-size:' + (size < 36 ? 11 : 13) + 'px;' +
+                'box-shadow:0 0 0 2px rgba(0,0,0,0.25);">' + count + '</div>',
+          className: '',
+          iconSize: [size, size],
+        });
+      },
+    });
+  }
+
+  var aisLayer = makeClusterGroup('#2f7d9c');
+  var milLayer = makeClusterGroup('#b23a48');
+  var gpsjamLayer = makeClusterGroup('#8e44ad');
+  var firmsLayer = makeClusterGroup('#e2793d');
+  var cableLayer = L.layerGroup();
+
+  [aisLayer, milLayer, gpsjamLayer, firmsLayer, cableLayer].forEach(function (l) { l.addTo(map); });
+
+  var overlays = {};
+  overlays[T.layerAis] = aisLayer;
+  overlays[T.layerMil] = milLayer;
+  overlays[T.layerJam] = gpsjamLayer;
+  overlays[T.layerFirms] = firmsLayer;
+  overlays[T.layerCables] = cableLayer;
+  var layersControl = L.control.layers(null, overlays, { collapsed: false }).addTo(map);
+
+  // Leaflet renders its layers toggle as <a href="#"> with a title but no
+  // accessible name, so a screen reader announces an empty link. title is
+  // inconsistently exposed; aria-label is not. One line, and the only
+  // unlabelled control on the site.
+  (function labelLayersToggle() {
+    var toggle = document.querySelector('.leaflet-control-layers-toggle');
+    if (toggle && !toggle.getAttribute('aria-label')) {
+      toggle.setAttribute('aria-label', T.layersLabel);
+    }
+  })();
+
+  // ---- Recent scan positions: AIS / military / GPSJam / FIRMS ----
+  // Same fetch/error-handling shape as the homepage's status.json/
+  // chart_data.json fetches -- see index.html.
+  fetch('/map_data.json', { cache: 'no-store' })
+    .then(function (r) { if (!r.ok) throw new Error('bad response'); return r.json(); })
+    .then(function (d) {
+      function parseTs(ts) {
+        var ms = Date.parse(ts);
+        return isNaN(ms) ? null : ms;
+      }
+
+      // Markers are built up front but NOT added to their layer yet --
+      // see the time scrubber below, which decides what's actually
+      // visible. Anything with an unparseable/missing ts is dropped
+      // rather than shown at every scrubber position by default.
+      function buildRecords(list, makeMarker) {
+        return (list || []).reduce(function (out, item) {
+          var ts = parseTs(item.ts);
+          if (ts !== null) out.push({ ts: ts, marker: makeMarker(item) });
+          return out;
+        }, []);
+      }
+
+      var aisRecords = buildRecords(d.ais, function (v) {
+        var typeLabel = AIS_SHIP_TYPE_LABELS[v.ship_type] || null;
+        var navLabel = AIS_NAV_STATUS_LABELS[v.nav_status] || null;
+        var html = '<b>' + escapeHtml(v.name || T.vessel) + '</b><br>' +
+          (typeLabel ? T.selfType + escapeHtml(typeLabel) + '<br>' : '') +
+          (navLabel ? T.navStatusLabel + escapeHtml(navLabel) + '<br>' : '') +
+          escapeHtml(v.ts);
+        return L.marker([v.lat, v.lon], { icon: AIS_ICON }).bindPopup(html);
+      });
+
+      var milRecords = buildRecords(d.military_aircraft, function (a) {
+        var html = '<b>' + escapeHtml(a.flight || T.noCallsign) + '</b> (' + escapeHtml(a.type || '?') + ')<br>' +
+          (typeof a.alt_baro === 'number' ? a.alt_baro + 'ft<br>' : '') +
+          escapeHtml(a.ts);
+        return L.marker([a.lat, a.lon], { icon: MIL_ICON }).bindPopup(html);
+      });
+
+      var gpsjamRecords = buildRecords(d.gpsjam_cells, function (c) {
+        var html = '<b>' + T.jamCell + '</b><br>' +
+          (typeof c.severity === 'number' ? c.severity + T.badGps + '<br>' : '') +
+          T.date + escapeHtml(c.date || c.ts);
+        return L.marker([c.lat, c.lon], { icon: GPSJAM_ICON }).bindPopup(html);
+      });
+
+      var firmsRecords = buildRecords(d.firms, function (h) {
+        var html = '<b>' + T.hotspot + '</b><br>' +
+          (typeof h.frp === 'number' ? h.frp.toFixed(1) + 'MW FRP<br>' : '') +
+          (h.confidence ? T.confidence + escapeHtml(h.confidence) + '<br>' : '') +
+          escapeHtml((h.acq_date || '?') + ' ' + (h.acq_time || '?') + ' UTC');
+        return L.marker([h.lat, h.lon], { icon: FIRMS_ICON }).bindPopup(html);
+      });
+
+      // ---- Time scrubber: step through actual scan snapshots instead of
+      // dumping the whole rolling window on the map at once ----
+      // Every point already carries the real timestamp it was recorded
+      // at (map_positions.json in main.py) -- this was previously just
+      // discarded client-side, so the map always looked like every
+      // position from the last 72h (MAP_POSITIONS_MAX_AGE_HOURS)
+      // overlaid with no way to tell recent from stale. Each slider tick
+      // is a real distinct scan timestamp (the union across all four
+      // sources, not an arbitrary time slice); moving it shows only
+      // positions recorded at or before that tick. The rightmost/default
+      // position reproduces the old "show everything" behavior exactly.
+      var allRecords = [].concat(aisRecords, milRecords, gpsjamRecords, firmsRecords);
+      var uniqueTimes = Array.from(new Set(allRecords.map(function (r) { return r.ts; })))
+        .sort(function (a, b) { return a - b; });
+
+      var MONTHS = T.months;
+      function formatTs(ms) {
+        var dt = new Date(ms);
+        var hh = String(dt.getUTCHours()).padStart(2, '0');
+        var mm = String(dt.getUTCMinutes()).padStart(2, '0');
+        return T.dayMonth(dt.getUTCDate(), MONTHS[dt.getUTCMonth()]) + ' ' + hh + ':' + mm + ' UTC';
+      }
+
+      // AIS and military aircraft are appended fresh every scan with NO
+      // dedup (record_map_positions() in main.py just appends whatever
+      // was seen that scan) -- a ship sitting in port for the whole 72h
+      // retention window would otherwise leave up to ~18 stale, near-
+      // identical pins on top of each other by the time the slider
+      // reaches "now". currentScanOnly() shows just the single most
+      // recent scan at or before the cutoff, so the "ship/aircraft"
+      // picture never grows no matter how many days the window covers.
+      // GPS-jamming cells and thermal hotspots ARE already deduplicated
+      // server-side (one entry per real cell/day or satellite pass, see
+      // the same function) -- letting those accumulate across the
+      // window is real, bounded history worth keeping visible, the same
+      // cumulative picture /gpsjam and /firms already report.
+      function currentScanOnly(records, cutoff) {
+        var latestTs = null;
+        records.forEach(function (r) {
+          if (r.ts <= cutoff && (latestTs === null || r.ts > latestTs)) latestTs = r.ts;
+        });
+        return latestTs === null ? [] : records.filter(function (r) { return r.ts === latestTs; });
+      }
+
+      function cumulative(records, cutoff) {
+        return records.filter(function (r) { return r.ts <= cutoff; });
+      }
+
+      function renderUpTo(idx) {
+        var cutoff = uniqueTimes[idx];
+        var visibleAis = currentScanOnly(aisRecords, cutoff);
+        var visibleMil = currentScanOnly(milRecords, cutoff);
+        var visibleGpsjam = cumulative(gpsjamRecords, cutoff);
+        var visibleFirms = cumulative(firmsRecords, cutoff);
+
+        [[aisLayer, visibleAis], [milLayer, visibleMil], [gpsjamLayer, visibleGpsjam], [firmsLayer, visibleFirms]]
+          .forEach(function (pair) {
+            var layer = pair[0], visible = pair[1];
+            layer.clearLayers();
+            visible.forEach(function (r) { layer.addLayer(r.marker); });
+          });
+
+        document.getElementById('ts-label').textContent =
+          T.through(formatTs(cutoff), idx + 1, uniqueTimes.length);
+        document.getElementById('map-counts').textContent =
+          T.counts(plural(visibleAis.length, T.ships), plural(visibleMil.length, T.aircraft),
+                   plural(visibleGpsjam.length, T.cells), plural(visibleFirms.length, T.spots));
+      }
+
+      if (uniqueTimes.length > 0) {
+        var slider = document.getElementById('ts-slider');
+        var prevBtn = document.getElementById('ts-prev');
+        var nextBtn = document.getElementById('ts-next');
+        var liveBtn = document.getElementById('ts-live');
+        var lastIdx = uniqueTimes.length - 1;
+
+        slider.min = 0;
+        slider.max = lastIdx;
+        slider.value = lastIdx;
+        slider.disabled = lastIdx === 0;
+        prevBtn.disabled = nextBtn.disabled = liveBtn.disabled = lastIdx === 0;
+
+        slider.addEventListener('input', function () { renderUpTo(parseInt(slider.value, 10)); });
+        prevBtn.addEventListener('click', function () {
+          slider.value = Math.max(0, parseInt(slider.value, 10) - 1);
+          renderUpTo(parseInt(slider.value, 10));
+        });
+        nextBtn.addEventListener('click', function () {
+          slider.value = Math.min(lastIdx, parseInt(slider.value, 10) + 1);
+          renderUpTo(parseInt(slider.value, 10));
+        });
+        liveBtn.addEventListener('click', function () {
+          slider.value = lastIdx;
+          renderUpTo(lastIdx);
+        });
+
+        document.getElementById('time-scrubber').style.display = 'block';
+        renderUpTo(lastIdx);
+      } else {
+        document.getElementById('map-counts').textContent = T.nothing;
+      }
+
+      document.getElementById('map-generated').textContent =
+        // generated_at is a raw ISO string with microseconds
+        // ("2026-12-11T06:42:29.543336+00:00"); show it like the slider does.
+        T.generated(d.generated_at ? formatTs(new Date(d.generated_at)) : '?', d.window_hours || 72);
+    })
+    .catch(function () {
+      document.getElementById('map-note').style.display = 'block';
+      document.getElementById('map-generated').textContent = T.unavailable;
+    });
+
+  // ---- Static reference layer: undersea cables & landing points ----
+  // Trimmed-to-Baltic-region GeoJSON, bundled with this repo rather than
+  // fetched live from a third party on every page load -- see
+  // /data/baltic-cables.geojson's own "properties" block for source/
+  // license/attribution detail.
+  fetch('/data/baltic-cables.geojson', { cache: 'no-store' })
+    .then(function (r) { if (!r.ok) throw new Error('bad response'); return r.json(); })
+    .then(function (d) {
+      L.geoJSON(d, {
+        style: function (feature) {
+          return { color: '#9a8fb0', weight: 1.6, dashArray: '4,4', opacity: 0.85 };
+        },
+        pointToLayer: function (feature, latlng) {
+          return L.circleMarker(latlng, {
+            radius: 3.5, color: '#9a8fb0', weight: 1.5, fillColor: '#9a8fb0', fillOpacity: 0.9,
+          });
+        },
+        onEachFeature: function (feature, layer) {
+          var name = (feature.properties && feature.properties.name) || T.cable;
+          var kind = feature.geometry && feature.geometry.type === 'Point' ? T.landing : T.subCable;
+          layer.bindPopup('<b>' + escapeHtml(name) + '</b><br>' + kind);
+        },
+      }).addTo(cableLayer);
+    })
+    .catch(function () {
+      // Non-critical reference layer -- the scan-data layers above still
+      // work fine without it, so this fails silently besides a console
+      // note for anyone actually debugging.
+      console.warn('Baltic cable reference layer failed to load.');
+    });
+})();
+</script>
+
+<script src="/lockdown.js" defer></script>
+</body>
+</html>
