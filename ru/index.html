@@ -361,6 +361,12 @@
                  font-size: var(--fs-md); line-height: 1.5; color: var(--ink-text); max-width: 60ch; }
   .safety-line a { color: inherit; font-weight: 600; }
   .safety-line .em { font-weight: 600; color: var(--warn); }
+  /* On one-column layouts (phones) this line sits 56px above the full
+     notice it repeats, and neither is on the first screen (measured at
+     390px: line at 1499px, notice at 1616px). There it is a duplicate,
+     not a first-screen warning, so it is hidden. On two-column layouts
+     it stays: that is what it was added for (#19, 2026-12-05). */
+  @media (max-width: 760px) { .safety-line { display: none; } }
   .not-alert { margin-top: 20px; border: 1px solid var(--border); border-radius: 4px; padding: 18px 20px; background: var(--panel, transparent); }
   .not-alert h3 { font-size: var(--fs-base); margin: 0 0 10px; letter-spacing: 0.01em; }
   .not-alert ul { margin: 0; padding-left: 20px; }
@@ -419,7 +425,7 @@
     border: 1px solid var(--border); border-radius: 4px; background: var(--mono);
     padding: 12px 8px; overflow-x: auto;
   }
-  .chart-svg-wrap svg { display: block; min-width: 100%; }
+  .chart-svg-wrap svg { display: block; min-width: 100%; overflow: visible; }
   .chart-empty { padding: 20px; text-align: center; color: var(--ink-dim); font-size: var(--fs-md); }
 
   .log-details { margin-top: 20px; border-top: 1px solid var(--border); }
@@ -645,7 +651,7 @@
     <nav class="top">
       <a href="#how">Метод</a>
       <a href="#status">Статус</a>
-      <a href="/map/">Карта</a>
+      <a href="/map/" hreflang="en">Карта (EN)</a>
       <a href="/ru/ladder/">Лестница (тест)</a>
       <a href="#faq">Вопросы</a>
       <span class="lang-switch">
@@ -1209,6 +1215,36 @@ function nowFmt(ts) {
   catch (e) { return d.toISOString().slice(0, 16).replace('T', ' '); }
 }
 
+// Source labels are English proper names plus a few descriptive words
+// ("Lithuanian-language general", "Russian state media", "coverage").
+// The names stay as they are; the descriptive words are translated here so
+// a Latvian reader does not get an English phrase after every headline
+// (2026-12-11 text audit). Unknown labels pass through unchanged.
+var SRC_L10N = {
+  lv: {lang: {Estonian: 'igauņu', Latvian: 'latviešu', Lithuanian: 'lietuviešu', Finnish: 'somu', Swedish: 'zviedru', Russian: 'krievu'},
+       gen: 'vispārējā prese {a} valodā', inl: '{a} valodā', state: 'Krievijas valsts mediji',
+       cov: 'publikācijas', genp: 'vispārējā prese', rumor: 'Baumu uzraudzība'},
+  lt: {lang: {Estonian: 'estų', Latvian: 'latvių', Lithuanian: 'lietuvių', Finnish: 'suomių', Swedish: 'švedų', Russian: 'rusų'},
+       gen: 'bendroji spauda {a} kalba', inl: '{a} kalba', state: 'Rusijos valstybinė žiniasklaida',
+       cov: 'publikacijos', genp: 'bendroji spauda', rumor: 'Gandų stebėjimas'},
+  et: {lang: {Estonian: 'eesti', Latvian: 'läti', Lithuanian: 'leedu', Finnish: 'soome', Swedish: 'rootsi', Russian: 'vene'},
+       gen: 'üldmeedia {a} keeles', inl: '{a} keeles', state: 'Venemaa riigimeedia',
+       cov: 'kajastus', genp: 'üldmeedia', rumor: 'Kuulujuttude jälgimine'},
+  ru: {lang: {Estonian: 'эстонском', Latvian: 'латышском', Lithuanian: 'литовском', Finnish: 'финском', Swedish: 'шведском', Russian: 'русском'},
+       gen: 'общая пресса на {a} языке', inl: 'на {a} языке', state: 'российские государственные СМИ',
+       cov: 'публикации', genp: 'общая пресса', rumor: 'Отслеживание слухов'}
+};
+function srcLabel(s) {
+  var T = SRC_L10N[document.documentElement.lang];
+  if (!T || typeof s !== 'string') return s;
+  var LANGS = /\b(Estonian|Latvian|Lithuanian|Finnish|Swedish|Russian)-language general\b/g;
+  s = s.replace(LANGS, function (m, a) { return T.gen.replace('{a}', T.lang[a]); });
+  s = s.replace(/\b(Estonian|Latvian|Lithuanian|Finnish|Swedish|Russian)-language\b/g,
+                function (m, a) { return T.inl.replace('{a}', T.lang[a]); });
+  return s.replace('Russian state media', T.state).replace(/\bcoverage\b/, T.cov)
+          .replace('general press', T.genp).replace('Rumor-tracking', T.rumor);
+}
+
 function nowItem(it) {
   var li = document.createElement('li');
   var href = (typeof it.link === 'string' && /^https?:\/\//i.test(it.link)) ? it.link : null;
@@ -1219,7 +1255,7 @@ function nowItem(it) {
   if (it.source) {
     var s = document.createElement('span');
     s.className = 'src';
-    s.textContent = ' — ' + it.source;
+    s.textContent = ' — ' + srcLabel(it.source);
     li.appendChild(s);
   }
   return li;
@@ -1614,7 +1650,7 @@ function setLevelDisplay(level) {
             itemRow.appendChild(itemLink);
 
             var metaParts = [];
-            if (it.source) metaParts.push(it.source);
+            if (it.source) metaParts.push(srcLabel(it.source));
             if (it.categories && it.categories.length) {
               metaParts.push(it.categories.map(function (c) {
                 return String(c).replace(/_/g, ' ');
@@ -1664,7 +1700,7 @@ function setLevelDisplay(level) {
           meta.appendChild(lvlSpan);
           var tierPrefix = it.tier ? ' [' + String(it.tier).toUpperCase() + ']' : '';
           meta.appendChild(document.createTextNode(
-            tierPrefix + ' · ' + (it.source || '') + ' · ' + (it.ts || '').slice(0, 10)));
+            tierPrefix + ' · ' + srcLabel(it.source || '') + ' · ' + (it.ts || '').slice(0, 10)));
           if (it.categories && it.categories.length) {
             meta.appendChild(document.createTextNode(
               ' · ' + it.categories.map(function (c) {
@@ -1798,6 +1834,34 @@ function setLevelDisplay(level) {
   // inside a 1-year window correctly occupies ~1/12 of the width, with
   // the rest left honestly blank rather than misleadingly stretched.
   var W = 800, H = 220, PAD_L = 34, PAD_R = 12, PAD_T = 16, PAD_B = 26;
+
+  // Chart labels are drawn in viewBox units (W = 800). The SVG is scaled to
+  // fit its box, so a font-size of 10 rendered at about 4px on a 390px
+  // phone and 9px on desktop (measured 2026-12-11) — unreadable on the
+  // device most people open this on. This rescales every label so it
+  // renders at TARGET_PX whatever the chart's width, and never shrinks one
+  // below its drawn size. It runs again on resize/rotation. The SVG root
+  // is overflow:visible so a taller top label sits in the wrapper's 12px
+  // padding instead of being clipped.
+  var CHART_LABEL_PX = 12;
+  function fitChartText(svg) {
+    var w = svg.getBoundingClientRect().width;
+    if (!w) return;
+    var scale = W / w;
+    Array.prototype.forEach.call(svg.querySelectorAll('text'), function (t) {
+      var base = parseFloat(t.getAttribute('data-fs') || t.getAttribute('font-size')) || 10;
+      t.setAttribute('data-fs', base);
+      t.setAttribute('font-size', Math.max(base, CHART_LABEL_PX * scale).toFixed(1));
+    });
+  }
+  var fitTimer = null;
+  window.addEventListener('resize', function () {
+    clearTimeout(fitTimer);
+    fitTimer = setTimeout(function () {
+      Array.prototype.forEach.call(document.querySelectorAll('.chart-svg-wrap svg'), fitChartText);
+    }, 150);
+  });
+
   function xForTs(ts, rangeStart, rangeEnd) {
     var t = Date.parse(ts);
     if (isNaN(t)) return null;
@@ -1858,6 +1922,7 @@ function setLevelDisplay(level) {
       .textContent = shortDate(new Date(rangeEnd).toISOString());
 
     container.appendChild(svg);
+    fitChartText(svg);
   }
 
   function renderCountChart(container, points, rangeStart, rangeEnd, rangeDays, opts) {
@@ -1913,6 +1978,7 @@ function setLevelDisplay(level) {
       .textContent = shortDate(new Date(rangeEnd).toISOString());
 
     container.appendChild(svg);
+    fitChartText(svg);
   }
 
   function renderEidxChart(container, points, rangeStart, rangeEnd) {
@@ -1960,6 +2026,7 @@ function setLevelDisplay(level) {
       .textContent = shortDate(new Date(rangeEnd).toISOString());
 
     container.appendChild(svg);
+    fitChartText(svg);
   }
 
 

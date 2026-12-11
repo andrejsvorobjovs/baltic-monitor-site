@@ -319,3 +319,46 @@ Not changed — owner decisions, listed in the reply: ladder step text and
 source categories are English on the translated pages; the map page has no
 translations; duplicate emergency notices on the homepage; funding page
 "Last checked 2026-09-09"; chart labels at 10px; map cluster contrast.
+
+### 2026-12-11 — The six owner decisions from the audit, done
+
+* **Ladder step text translated.** `tools/ladder_pages.py` renders
+  `note`, `summary`, `agency` and the evidence source through
+  `tr(o, field)`, which reads `field_i18n[page lang]` and falls back to
+  English. The engine publishes a translation only while it matches the
+  current English (engine README), so a stale one shows English, never an
+  older claim. Text appears after engine #101 merges and the next scan
+  republishes `ladder.json`. Until then, English. Machine-drafted: owner item L2b.
+* **Map link marked "(EN)"** on et/lv/lt/ru menus (homepage, privacy,
+  funding, ladder), with `hreflang="en"`. The map page itself stays
+  English for now.
+* **Duplicate emergency notice.** The `.safety-line` strip is hidden at
+  ≤760px. Measured at 390px: the strip sat at 1499px and the
+  emergency box at 1616px, 56px apart, neither on the first screen, so
+  the strip was a repeat. It stays on wide layouts, where #19 added it
+  for the first desktop screen.
+* **Source categories translated.** `srcLabel()` on et/lv/lt (ru via the
+  generator) translates the descriptive words ("Lithuanian-language
+  general", "Russian state media", "coverage", "general press",
+  "Rumor-tracking") and leaves outlet names and "via GNews" alone.
+  Unknown labels pass through.
+* **Chart labels.** The charts are 800 viewBox units wide, so
+  `font-size: 10` rendered at **5px boxes (~4px glyphs) on a 390px phone
+  and 9px on desktop**. Raising the number alone could not fix the phone
+  case. `fitChartText()` rescales each label to render at 12px for the
+  chart's actual width, never smaller than drawn, and reruns on
+  resize. The SVG root is `overflow: visible` so the top label uses the
+  wrapper padding. Measured after: 15px boxes at both 390 and 1280, in
+  en/lv/ru.
+* **Map cluster contrast.** White on the thermal orange `#e2793d` was
+  **2.98:1**. Counts now take whichever of white or #111 contrasts more:
+  orange gets dark text (6.33:1); the other three layers keep white
+  (4.63–5.87:1). Correction to the audit: its "2.5–3.9:1" figures were
+  measured on the 🔥/🚢 emoji markers, which have no text colour. The
+  orange cluster failure was real but measured separately.
+* **Funding "Last checked 2026-09-09"**: not changed. Only the owner can
+  verify the money. HANDOVER FU1 in the engine repo.
+
+Measured after: 21 pages × 2 widths, 0 page errors, 0 failed requests, 0
+horizontal scroll; CSP 21/0; readout and sw checks pass; ru generators
+232/232, 50/50, 63/63.
