@@ -1,20 +1,50 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-11T07:53:59.600779+00:00",
-  "last_level": "QUIET",
-  "freshness_msg": "Last scan: 2.7h ago",
+  "last_run_utc": "2026-12-11T13:48:47.816165+00:00",
+  "last_level": "WATCH",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 925,
+  "total_scans": 926,
   "quiet_count": 403,
-  "watch_count": 474,
+  "watch_count": 475,
   "warn_count": 48,
   "correction_count": 4,
-  "generated_at": "2026-12-11 10:38 UTC",
+  "generated_at": "2026-12-11 13:48 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-11T13:48:47.835672+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 642,
+      "stale_count": 6,
+      "alert_id": "1211-1345",
+      "items": [
+        {
+          "title": "Baltic ultimatum: Why Kremlin is threatening Europe with war over Kaliningrad - RBC-Ukraine",
+          "source": "General wire coverage",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMXNVZGctRU4tZ29SOEZnQ0s1TDZwYU5aeHV2eFR5bkF2dVBLTUp0TGw0dENnZDVkdURmWkVyMUZ6NTk3QzcwUzF2WFNocU9LN0FPRHZLTENCVnA0QlZaUmNMS3E2Rm5iQlFoVVd1QXVTMGNibkJZUGE3SlZtZEpGU3QzN3pwRWNmcWQydkxweVVhWU5RblgxX2FhLWE?oc=5",
+          "categories": [
+            "baltic_specific",
+            "diplomatic"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "google"
+        }
+      ]
+    },
     {
       "ts": "2026-12-11T07:53:59.621798+00:00",
       "level": "QUIET",
@@ -454,23 +484,25 @@
           "route": "google"
         }
       ]
-    },
-    {
-      "ts": "2026-12-08T07:54:07.649719+00:00",
-      "level": "QUIET",
-      "count": 0,
-      "failed_count": 2,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 209,
-      "stale_count": 3,
-      "alert_id": null,
-      "items": []
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-11T13:48:47.872270+00:00",
+      "level": "WATCH",
+      "title": "Baltic ultimatum: Why Kremlin is threatening Europe with war over Kaliningrad - RBC-Ukraine",
+      "source": "General wire coverage",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMXNVZGctRU4tZ29SOEZnQ0s1TDZwYU5aeHV2eFR5bkF2dVBLTUp0TGw0dENnZDVkdURmWkVyMUZ6NTk3QzcwUzF2WFNocU9LN0FPRHZLTENCVnA0QlZaUmNMS3E2Rm5iQlFoVVd1QXVTMGNibkJZUGE3SlZtZEpGU3QzN3pwRWNmcWQydkxweVVhWU5RblgxX2FhLWE?oc=5",
+      "categories": [
+        "baltic_specific",
+        "diplomatic"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
     {
       "ts": "2026-12-11T06:42:29.416491+00:00",
       "level": "WATCH",
@@ -687,22 +719,6 @@
       "categories": [
         "baltic_specific",
         "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-05T09:06:39.122433+00:00",
-      "level": "WATCH",
-      "title": "Lithuania suspends troop reinforcement on Kaliningrad border - TVP World",
-      "source": "Baltic MoDs (via GNews)",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0lMdkxPNzl1d1hsWjZqVWtGbXRLeFNPeGFGUFBULUVDbktKMjA0TDNVMFBFbkhmaFpkaHd2Tk5RWWR2cVJURkxqcHE3Tk0xM2JnN2xOeE5lNVFvemcwRkY3Q0lwWWxXTjB4R0psY3g3aGpWbWEzSDFBQjlEMWtQaVh4MmtQOUdGNUpnN09fbldiZ241Mm9HT0pFQ2pmME0tTmxZVHFkOA?oc=5",
-      "categories": [
-        "troop_movement",
-        "baltic_specific"
       ],
       "tier": "tier2",
       "gdelt_category": "",
@@ -1292,19 +1308,19 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 178,
-    "alerting_scans": 137,
-    "held_back_total": 112,
+    "scans": 179,
+    "alerting_scans": 138,
+    "held_back_total": 117,
     "held_back_by_reason": [
+      {
+        "reason": "read and judged off-topic",
+        "label": "Read in full, not a Baltic security event",
+        "count": 46
+      },
       {
         "reason": "already alerted",
         "label": "Same story already alerted",
         "count": 42
-      },
-      {
-        "reason": "read and judged off-topic",
-        "label": "Read in full, not a Baltic security event",
-        "count": 41
       },
       {
         "reason": "speculation",
