@@ -1,20 +1,50 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-10T20:00:38.239332+00:00",
+  "last_run_utc": "2026-12-11T00:10:01.575754+00:00",
   "last_level": "WATCH",
-  "freshness_msg": "Last scan: 2.8h ago",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 920,
+  "total_scans": 921,
   "quiet_count": 401,
-  "watch_count": 471,
+  "watch_count": 472,
   "warn_count": 48,
   "correction_count": 4,
-  "generated_at": "2026-12-10 22:46 UTC",
+  "generated_at": "2026-12-11 00:10 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-11T00:10:01.595239+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 1,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 307,
+      "stale_count": 7,
+      "alert_id": "1211-0008",
+      "items": [
+        {
+          "title": "zelenskyy says russia plans to deploy troops in kaliningrad",
+          "source": "GDELT (news.az)",
+          "link": "https://news.az/news/zelenskyy-says-russia-plans-to-deploy-40-000-troops-in-kaliningrad",
+          "categories": [
+            "troop_movement",
+            "baltic_specific"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "a force posture",
+          "gdelt_subcategory": "Taganrog, Rostovskaya Oblast', Russia",
+          "gdelt_event_code": "154",
+          "goldstein": -7.2,
+          "route": "gdelt"
+        }
+      ]
+    },
     {
       "ts": "2026-12-10T20:00:38.261644+00:00",
       "level": "WATCH",
@@ -391,23 +421,25 @@
       "stale_count": 1,
       "alert_id": null,
       "items": []
-    },
-    {
-      "ts": "2026-12-07T07:54:13.839152+00:00",
-      "level": "QUIET",
-      "count": 0,
-      "failed_count": 1,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 346,
-      "stale_count": 0,
-      "alert_id": null,
-      "items": []
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-11T00:10:01.631575+00:00",
+      "level": "WATCH",
+      "title": "zelenskyy says russia plans to deploy troops in kaliningrad",
+      "source": "GDELT (news.az)",
+      "link": "https://news.az/news/zelenskyy-says-russia-plans-to-deploy-40-000-troops-in-kaliningrad",
+      "categories": [
+        "troop_movement",
+        "baltic_specific"
+      ],
+      "tier": "gdelt",
+      "gdelt_category": "a force posture",
+      "gdelt_subcategory": "Taganrog, Rostovskaya Oblast', Russia",
+      "gdelt_event_code": "154",
+      "goldstein": -7.2
+    },
     {
       "ts": "2026-12-10T20:00:38.299362+00:00",
       "level": "WATCH",
@@ -629,21 +661,6 @@
       "gdelt_subcategory": "",
       "gdelt_event_code": "",
       "goldstein": null
-    },
-    {
-      "ts": "2026-12-04T21:36:45.758106+00:00",
-      "level": "WATCH",
-      "title": "FT: Putinas \u012ftikino save, kad Europa rengiasi \u012fsiver\u017eti \u012f Rusij\u0105",
-      "source": "Delfi Lithuania",
-      "link": "https://www.delfi.lt/naujienos/uzsienyje/ft-putinas-itikino-save-kad-europa-rengiasi-isiverzti-i-rusija-120343839",
-      "categories": [
-        "nato_conflict_risk"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
     }
   ],
   "recent_corrections": [
@@ -820,34 +837,26 @@
       "text": "New: weekly public summary on Mastodon, Bluesky and Discord."
     }
   ],
-  "entsoe_outage_count": 1,
-  "entsoe_active_outages": [
-    {
-      "zone": "Estonia",
-      "asset": "Auvere kondensatsioonielektrijaam",
-      "start": "2026-11-30T18:52Z",
-      "end": "2026-12-10T13:00Z",
-      "reason": "Leakage in the boiler Auvere primary superheater"
-    }
-  ],
+  "entsoe_outage_count": 0,
+  "entsoe_active_outages": [],
   "direct_feed_sources": 59,
   "last_fastscan_utc": "2026-12-10T22:46:02.114450+00:00",
   "fastscan_feeds_ok": 59,
   "longterm": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "window_days": 30,
     "trend_days": 7,
     "news": {
       "level": "ELEVATED",
       "trend": "down",
       "since": "2026-11-11",
-      "value": 144,
+      "value": 134,
       "thresholds": [
-        64.6,
-        123.2
+        65.0,
+        128.0
       ],
       "baseline_from": "2026-09-14",
-      "baseline_days": 58
+      "baseline_days": 59
     },
     "sensors": {
       "level": "LOW",
@@ -859,7 +868,7 @@
         1.22
       ],
       "baseline_from": "2026-08-14",
-      "baseline_days": 89,
+      "baseline_days": 90,
       "seasonal_adjusted": false
     },
     "breaks": [
@@ -877,7 +886,7 @@
     "window_days": 30,
     "scans": 176,
     "alerting_scans": 137,
-    "held_back_total": 108,
+    "held_back_total": 109,
     "held_back_by_reason": [
       {
         "reason": "already alerted",
@@ -887,7 +896,7 @@
       {
         "reason": "read and judged off-topic",
         "label": "read and judged off-topic",
-        "count": 37
+        "count": 38
       },
       {
         "reason": "speculation",
