@@ -123,6 +123,10 @@
   a.wordmark:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 3px; }
   nav.top { display: flex; gap: 24px; align-items: baseline; flex-wrap: wrap; }
   nav.top a { color: var(--ink-dim); text-decoration: none; font-size: var(--fs-md); letter-spacing: 0.02em; }
+  /* Tap targets: 22px-tall menu links and 14-19px-wide language links
+     were under the 24px minimum on a phone (WCAG 2.5.8). */
+  nav.top > a { padding: 4px 0; }
+  .lang-switch a { padding: 6px 4px; }
   nav.top a:hover { color: var(--ink-text); }
   nav.top a.active { color: var(--ink-text); font-weight: 700; }
 
@@ -401,6 +405,9 @@
   var AIS_SHIP_TYPE_LABELS = { 35: 'Military operations', 55: 'Law enforcement', 59: 'Noncombatant ship (RR Res. 18)' };
   var AIS_NAV_STATUS_LABELS = { 2: 'not under command', 3: 'restricted maneuverability', 6: 'aground' };
 
+  // "1 ship", "3 ships" -- instead of "ship(s)".
+  function plural(n, one, many) { return n + ' ' + (n === 1 ? one : many); }
+
   function escapeHtml(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
@@ -580,8 +587,9 @@
         document.getElementById('ts-label').textContent =
           'Showing activity through ' + formatTs(cutoff) + ' — scan ' + (idx + 1) + ' of ' + uniqueTimes.length + '.';
         document.getElementById('map-counts').textContent =
-          visibleAis.length + ' ship(s), ' + visibleMil.length + ' aircraft (latest scan) — ' +
-          visibleGpsjam.length + ' jamming cell(s), ' + visibleFirms.length + ' hotspot(s) (this window).';
+          plural(visibleAis.length, 'ship', 'ships') + ', ' + visibleMil.length + ' aircraft (latest scan) — ' +
+          plural(visibleGpsjam.length, 'jamming cell', 'jamming cells') + ', ' +
+          plural(visibleFirms.length, 'hotspot', 'hotspots') + ' (this window).';
       }
 
       if (uniqueTimes.length > 0) {
@@ -614,11 +622,13 @@
         document.getElementById('time-scrubber').style.display = 'block';
         renderUpTo(lastIdx);
       } else {
-        document.getElementById('map-counts').textContent = '0 position(s) plotted this window.';
+        document.getElementById('map-counts').textContent = 'No positions plotted this window.';
       }
 
       document.getElementById('map-generated').textContent =
-        'Positions generated ' + (d.generated_at || '?') + ', covering the last ' +
+        // generated_at is a raw ISO string with microseconds
+        // ("2026-12-11T06:42:29.543336+00:00"); show it like the slider does.
+        'Positions generated ' + (d.generated_at ? formatTs(new Date(d.generated_at)) : '?') + ', covering the last ' +
         (d.window_hours || 72) + 'h.';
     })
     .catch(function () {

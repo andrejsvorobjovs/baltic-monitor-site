@@ -107,7 +107,7 @@ T = {
   "no_source": "No public source yet.",
   "back": "← Back to the main page",
   "foot": "Baltic Signal Monitor is an independent, personally-built monitoring tool — not an official government, NATO, or intelligence source, and not affiliated with any of them.",
-  "foot_sec": "Found a security issue?", "foot_fund": "Funding",
+  "foot_sec": "Found a security issue?", "foot_fund": "Funding", "foot_priv": "Privacy",
   "noscript": "This page needs JavaScript to show the ladder.",
   "stages": {"A": "Background", "B": "Pressure", "C": "Coercive diplomacy", "D": "Military preparation", "E": "Imminent"},
   "horizons": {"A": "years", "B": "months to years", "C": "months", "D": "weeks to months", "E": "days to weeks"},
@@ -197,7 +197,7 @@ T = {
   "no_source": "Publiska avota vēl nav.",
   "back": "← Atpakaļ uz galveno lapu",
   "foot": "Baltic Signal Monitor ir neatkarīgs, personīgi izveidots monitoringa rīks — nav oficiāls valdības, NATO vai izlūkošanas avots un nav ar tiem saistīts.",
-  "foot_sec": "Atradi drošības problēmu?", "foot_fund": "Finansējums",
+  "foot_sec": "Atradi drošības problēmu?", "foot_fund": "Finansējums", "foot_priv": "Privātums",
   "noscript": "Lai parādītu kāpnes, šai lapai nepieciešams JavaScript.",
   "stages": {"A": "Fons", "B": "Spiediens", "C": "Piespiedu diplomātija", "D": "Militārā gatavošanās", "E": "Tūlītējs"},
   "horizons": {"A": "gadi", "B": "mēneši līdz gadi", "C": "mēneši", "D": "nedēļas līdz mēneši", "E": "dienas līdz nedēļas"},
@@ -287,7 +287,7 @@ T = {
   "no_source": "Viešo šaltinio dar nėra.",
   "back": "← Atgal į pagrindinį puslapį",
   "foot": "Baltic Signal Monitor yra nepriklausomas, asmeniškai sukurtas stebėsenos įrankis — ne oficialus vyriausybės, NATO ar žvalgybos šaltinis ir su jais nesusijęs.",
-  "foot_sec": "Radote saugumo problemą?", "foot_fund": "Finansavimas",
+  "foot_sec": "Radote saugumo problemą?", "foot_fund": "Finansavimas", "foot_priv": "Privatumas",
   "noscript": "Kad būtų parodyti laiptai, šiam puslapiui reikia JavaScript.",
   "stages": {"A": "Fonas", "B": "Spaudimas", "C": "Prievartinė diplomatija", "D": "Karinis pasirengimas", "E": "Neišvengiama"},
   "horizons": {"A": "metai", "B": "mėnesiai–metai", "C": "mėnesiai", "D": "savaitės–mėnesiai", "E": "dienos–savaitės"},
@@ -377,7 +377,7 @@ T = {
   "no_source": "Avalikku allikat veel pole.",
   "back": "← Tagasi avalehele",
   "foot": "Baltic Signal Monitor on sõltumatu, isiklikult loodud seiretööriist — mitte valitsuse, NATO ega luure ametlik allikas ega nendega seotud.",
-  "foot_sec": "Leidsid turvaprobleemi?", "foot_fund": "Rahastus",
+  "foot_sec": "Leidsid turvaprobleemi?", "foot_fund": "Rahastus", "foot_priv": "Privaatsus",
   "noscript": "Redeli näitamiseks vajab see leht JavaScripti.",
   "stages": {"A": "Taust", "B": "Surve", "C": "Sunnidiplomaatia", "D": "Sõjaline ettevalmistus", "E": "Vahetu"},
   "horizons": {"A": "aastad", "B": "kuud kuni aastad", "C": "kuud", "D": "nädalad kuni kuud", "E": "päevad kuni nädalad"},
@@ -467,7 +467,7 @@ T = {
   "no_source": "Публичного источника пока нет.",
   "back": "← Назад на главную",
   "foot": "Baltic Signal Monitor — независимый, созданный частным лицом инструмент мониторинга, не официальный источник правительства, НАТО или разведки и не связан с ними.",
-  "foot_sec": "Нашёл проблему безопасности?", "foot_fund": "Финансирование",
+  "foot_sec": "Нашёл проблему безопасности?", "foot_fund": "Финансирование", "foot_priv": "Приватность",
   "noscript": "Чтобы показать лестницу, этой странице нужен JavaScript.",
   "stages": {"A": "Фон", "B": "Давление", "C": "Принудительная дипломатия", "D": "Военная подготовка", "E": "Непосредственно"},
   "horizons": {"A": "годы", "B": "месяцы–годы", "C": "месяцы", "D": "недели–месяцы", "E": "дни–недели"},
@@ -546,6 +546,9 @@ PAGE = """<!DOCTYPE html>
   a.wordmark .serif {{ font-style: italic; }}
   nav.top {{ display: flex; gap: 20px; align-items: baseline; flex-wrap: wrap; }}
   nav.top a {{ color: var(--ink-dim); text-decoration: none; font-size: var(--fs-md); }}
+  /* Tap targets: under the 24px minimum on a phone (WCAG 2.5.8). */
+  nav.top > a {{ padding: 4px 0; }}
+  .lang-switch a {{ padding: 6px 4px; }}
   .lang-switch {{ font-size: var(--fs-sm); color: var(--ink-dim); }}
   .lang-switch a.active {{ color: var(--ink-text); font-weight: 700; }}
   main {{ padding: 40px 0 40px; }}
@@ -726,7 +729,7 @@ PAGE = """<!DOCTYPE html>
 <footer>
   <div class="wrap">
     <p>{foot}</p>
-    <p>{foot_sec} <a href="mailto:security@balticsignalmonitor.com">security@balticsignalmonitor.com</a> · <a href="{prefix}/funding/">{foot_fund}</a></p>
+    <p>{foot_sec} <a href="mailto:security@balticsignalmonitor.com">security@balticsignalmonitor.com</a> · <a href="{prefix}/privacy/">{foot_priv}</a> · <a href="{prefix}/funding/">{foot_fund}</a></p>
   </div>
 </footer>
 <script>
@@ -749,7 +752,9 @@ PAGE = """<!DOCTYPE html>
       var a = el('a', null, ev.title || ev.url);
       a.href = ev.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
       li.appendChild(a);
-      if (ev.source) li.appendChild(document.createTextNode(' (' + ev.source + ')'));
+      // " · source", not " (source)": several source names carry their own
+      // parentheses, which printed as "(Russian MFA (state source; ...))".
+      if (ev.source) li.appendChild(document.createTextNode(' · ' + ev.source));
       ul.appendChild(li);
     }});
     return ul;
@@ -883,7 +888,11 @@ PAGE = """<!DOCTYPE html>
       var box = el('div', 'assess');
       box.appendChild(el('div', 'name', a.agency + ' · ' + a.date));
       box.appendChild(el('p', 'note', a.summary));
-      box.appendChild(evidenceList([{{date: a.date, title: a.url, url: a.url}}]));
+      // The link text was the raw URL, cut mid-word on a phone; the agency
+      // is already the heading, so name the site the report is on.
+      var host = '';
+      try {{ host = new URL(a.url).hostname.replace(/^www[.]/, ''); }} catch (e) {{}}
+      box.appendChild(evidenceList([{{date: a.date, title: host || a.url, url: a.url}}]));
       assess.appendChild(box);
     }});
     ['gates-sec', 'stages-sec', 'assess-sec'].forEach(function (id) {{

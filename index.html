@@ -159,6 +159,12 @@
   a.wordmark:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 3px; }
   nav.top { display: flex; gap: 24px; align-items: baseline; flex-wrap: wrap; }
   nav.top a { color: var(--ink-dim); text-decoration: none; font-size: var(--fs-md); letter-spacing: 0.02em; }
+  /* Tap targets: the menu links measured 22px tall and the language
+     links 14-19px wide on a phone, under the 24px minimum (WCAG 2.5.8).
+     Padding enlarges the hit area; the language links are inline, so
+     their padding does not move the layout. */
+  nav.top > a { padding: 4px 0; }
+  .lang-switch a { padding: 6px 4px; }
   nav.top a:hover { color: var(--ink-text); }
   .lang-switch { font-size: var(--fs-sm); color: var(--ink-dim); white-space: nowrap; }
   .lang-switch a { color: var(--ink-dim); }
@@ -416,7 +422,13 @@
   @media (max-width: 560px) { .stat-strip { grid-template-columns: repeat(2, 1fr); } }
   .stat-cell { padding: 20px; text-align: center; }
   .stat-cell + .stat-cell { border-left: 1px solid var(--border); }
-  @media (max-width: 560px) { .stat-cell:nth-child(3) { border-left: none; } }
+  @media (max-width: 560px) {
+    .stat-cell:nth-child(odd) { border-left: none; }
+    .stat-cell:nth-child(n+3) { border-top: 1px solid var(--border); }
+    /* five tiles in two columns: the last one spans the row instead of
+       sitting alone in half of it (owner screenshot audit, 2026-12-11) */
+    .stat-cell:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
   .stat-cell .n { font-size: var(--fs-3xl); font-weight: 700; }
   .stat-cell .l { font-size: var(--fs-xs); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-dim); margin-top: 4px; }
   .stat-strip.n2 { grid-template-columns: repeat(2, 1fr); }
@@ -989,7 +1001,7 @@
       <p class="a">GDELT is a public database that automatically codes political and conflict-related news worldwide into structured categories, with a standard severity rating called the Goldstein scale (-10 to +10 — more negative means more hostile/conflictual). When a flagged item comes from GDELT, its category and Goldstein score are shown alongside it as extra context. This is just added detail on an item that already qualified: any GDELT-sourced item shown here has already passed the exact same relevance and corroboration checks as every other flagged item on this page — it is not raw or unfiltered data. (When a WATCH or WARN is posted, the Telegram channel automatically attaches a map — but it only plots the specific events that triggered that alert, not a general snapshot of regional activity.)</p>
     </details>
     <details class="qa" id="faq-unreachable">
-      <summary class="q">What does "N source(s) unreachable" mean?</summary>
+      <summary class="q">What does "N sources unreachable" mean?</summary>
       <p class="a">A source's feed didn't respond during that scan — usually a normal, isolated hiccup. Occasionally a large batch fails all at once instead: this project runs on free, shared hosting (GitHub Actions), and that shared pool sometimes gets a server whose IP address Google has already rate-limited for unrelated reasons, which blocks every Google-News-routed source in one scan together. When that's detected, the scan now recognizes it within about a minute and automatically retries on a different server, rather than waiting for the next scheduled run. Either way, it means that result may be less complete than usual — not that something was hidden. We'd rather show this than let a broken scan look identical to a real all-clear.</p>
     </details>
     <details class="qa">
@@ -1025,7 +1037,7 @@
       <p>Prefer your own reader over Telegram or browser push? <a href="/feed.xml">Subscribe to the RSS feed</a> — same flagged items, no account needed.</p>
     </div>
     <div class="panel">
-      <p>Doing your own analysis? Download this project's own history as CSV: <a href="/history_export.csv">scan-level history</a> (level, source counts per scan) and <a href="/escalation_export.csv">Composite Escalation Index</a> (deviation score per scan). Same data behind the charts above, free to reuse.</p>
+      <p>Doing your own analysis? Download this project's own history as CSV: <a href="/history_export.csv">scan-level history</a> (level, source counts per scan) and <a href="/escalation_export.csv">Signal Deviation Index</a> (deviation score per scan). Same data behind the charts above, free to reuse.</p>
     </div>
   </div>
 </section>
@@ -1099,6 +1111,7 @@ var LIVENESS = {
   // and the wording says so plainly rather than hiding behind "may be out
   // of date".
   staleHours: 240,
+  underHour: "under an hour ago",
   hoursAgo: function (n) { return n + 'h ago'; },
   daysAgo: function (n) { return n + (n === 1 ? ' day ago' : ' days ago'); },
   staleTitle: "Nobody has run this in over 10 days",
@@ -1119,7 +1132,11 @@ function livenessAgeHours(iso) {
   return Math.max(0, (Date.now() - t) / 3600000);
 }
 
+// "1 source", "3 sources" -- instead of "source(s)".
+function plural(n, one, many) { return n + ' ' + (n === 1 ? one : many); }
+
 function livenessAgeText(h) {
+  if (h < 1) return LIVENESS.underHour;
   if (h < 48) return LIVENESS.hoursAgo(Math.round(h));
   return LIVENESS.daysAgo(Math.round(h / 24));
 }
@@ -1218,6 +1235,9 @@ function nowFmt(ts) {
   var d = new Date(ts);
   if (isNaN(d.getTime())) return '';
   var lang = document.documentElement.lang || 'en';
+  // 'en' formats as 12-hour "06:42 AM" in most browsers; every other
+  // page and the footer use 24-hour time, and so does the region.
+  if (lang === 'en') lang = 'en-GB';
   var today = d.toDateString() === new Date().toDateString();
   var opts = today ? { hour: '2-digit', minute: '2-digit' }
                    : { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' };
@@ -1462,10 +1482,13 @@ function setLevelDisplay(level) {
           li.appendChild(count);
           list.appendChild(li);
         });
-        var note = fr.held_back_total + ' relevant item(s) held back across ' +
-          fr.scans + ' scan(s), of which ' + fr.alerting_scans + ' raised the level.';
+        // Was "111 relevant item(s) held back across 179 scan(s), of which
+        // 139 raised the level" -- "of which" read as 139 of the 111 items.
+        var note = 'Across ' + plural(fr.scans, 'scan', 'scans') + ' (' +
+          fr.alerting_scans + ' of them raised the level), ' +
+          plural(fr.held_back_total, 'relevant item was', 'relevant items were') + ' held back.';
         if (fr.scans_before_tracking > 0) {
-          note += ' ' + fr.scans_before_tracking + ' older scan(s) in this window ran ' +
+          note += ' ' + plural(fr.scans_before_tracking, 'older scan', 'older scans') + ' in this window ran ' +
             'before hold-backs were recorded and contribute nothing to these counts.';
         }
         document.getElementById('fr-note').textContent = note;
@@ -1538,7 +1561,7 @@ function setLevelDisplay(level) {
             unreachable.className = 'unreachable';
             unreachable.href = '#faq-unreachable';
             unreachable.title = 'Why sources sometimes fail together — see the FAQ below';
-            unreachable.textContent = '— ' + h.failed_count + ' source(s) unreachable';
+            unreachable.textContent = '— ' + plural(h.failed_count, 'source', 'sources') + ' unreachable';
             lvl.appendChild(unreachable);
           }
 
@@ -1564,13 +1587,13 @@ function setLevelDisplay(level) {
             // roster's 150+. Labelling it identically to a full scan
             // would read as "most sources failed" — the opposite of what
             // happened. See run_fast_scan() in main.py.
-            scannedText = h.sources_scanned + ' direct publisher feed(s) — fast early-warning check between full scans';
+            scannedText = plural(h.sources_scanned, 'direct publisher feed', 'direct publisher feeds') + ' — fast early-warning check between full scans';
           } else if (h.gdelt_ran) {
-            scannedText = h.sources_scanned + ' source(s) scanned (Tier 1/2/3 + GDELT)';
+            scannedText = plural(h.sources_scanned, 'source', 'sources') + ' scanned (Tier 1/2/3 + GDELT)';
           } else {
-            scannedText = h.sources_scanned + ' source(s) scanned (Tier 1/2/3)';
+            scannedText = plural(h.sources_scanned, 'source', 'sources') + ' scanned (Tier 1/2/3)';
           }
-          var detailParts = [scannedText, (h.tier3_count || 0) + ' rumor/disinfo item(s) tracked'];
+          var detailParts = [scannedText, plural(h.tier3_count || 0, 'rumor/disinfo item', 'rumor/disinfo items') + ' tracked'];
           // Mirrors Telegram's own digest headline ("X relevant item(s)
           // found, Y new since last scan" / "Z excluded as stale") — real
           // feedback that the site showed less evidence of work done per
@@ -1579,10 +1602,10 @@ function setLevelDisplay(level) {
           // existed; stale_count only shows when non-zero, same as
           // Telegram's own conditional.
           if (typeof h.new_items_count === 'number') {
-            detailParts.push(h.new_items_count + ' new item(s) reviewed');
+            detailParts.push(plural(h.new_items_count, 'new item', 'new items') + ' reviewed');
           }
           if (h.stale_count) {
-            detailParts.push(h.stale_count + ' stale item(s) excluded');
+            detailParts.push(plural(h.stale_count, 'stale item', 'stale items') + ' excluded');
           }
           // The id this alert is filed under. Shown so a correction can
           // name the alert it corrects, and a reader can match the two up.
@@ -1932,7 +1955,7 @@ function setLevelDisplay(level) {
       });
       bar.appendChild(svgEl('title', {})).textContent = opts.tooltipField
         ? shortDate(p.ts) + ' — ' + opts.tooltipField(p)
-        : shortDate(p.ts) + ' — ' + count + ' ' + opts.tooltipSuffix;
+        : shortDate(p.ts) + ' — ' + count + ' ' + (count === 1 && opts.tooltipOne ? opts.tooltipOne : opts.tooltipSuffix);
       svg.appendChild(bar);
       // A zero-count bar collapses to a sub-pixel sliver sitting exactly on
       // the baseline gridline -- honest (it really is zero), but on a
@@ -2146,20 +2169,20 @@ function eidxBand(point) {
     renderCountChart(document.getElementById('chart-watchwarn'), filtered, rangeStart, rangeEnd, opt.days, {
       countField: function (p) { return (p.level === 'WATCH' || p.level === 'WARN') ? Math.max(1, p.count || 0) : 0; },
       colorField: function (p) { return p.level === 'WARN' ? 'var(--warn)' : 'var(--watch)'; },
-      tooltipField: function (p) { return (p.level || 'unknown') + ' — ' + (p.count || 0) + ' item(s)'; },
+      tooltipField: function (p) { return (p.level || 'unknown') + ' — ' + plural(p.count || 0, 'item', 'items'); },
       ariaLabel: 'WATCH and WARN alerts over time',
-      tooltipSuffix: 'item(s)',
+      tooltipSuffix: 'items', tooltipOne: 'item',
     });
     renderCountChart(document.getElementById('chart-rumors'), filtered, rangeStart, rangeEnd, opt.days, {
       countField: function (p) { return p.tier3_count || 0; },
       ariaLabel: 'Rumor and disinformation tracking over time',
-      tooltipSuffix: 'rumor/disinfo item(s)',
+      tooltipSuffix: 'rumor/disinfo items', tooltipOne: 'rumor/disinfo item',
     });
     renderCountChart(document.getElementById('chart-gpsjam'),
       filterPointsByRange(allGpsjamPoints, opt.days), rangeStart, rangeEnd, opt.days, {
         countField: function (p) { return p.count || 0; },
         ariaLabel: 'GPS-jamming intensity over time',
-        tooltipSuffix: 'high-interference cell(s)',
+        tooltipSuffix: 'high-interference cells', tooltipOne: 'high-interference cell',
         maxSuffix: '/day',
         slotsPerDay: 1, // GPSJam publishes once/day, not per scan — see chart_data.json
       });
@@ -2167,7 +2190,7 @@ function eidxBand(point) {
       filterPointsByRange(allAisPoints, opt.days), rangeStart, rangeEnd, opt.days, {
         countField: function (p) { return p.count || 0; },
         ariaLabel: 'AIS vessel count over time',
-        tooltipSuffix: 'vessel(s) observed',
+        tooltipSuffix: 'vessels observed', tooltipOne: 'vessel observed',
       });
     renderCountChart(document.getElementById('chart-military'),
       filterPointsByRange(allMilitaryPoints, opt.days), rangeStart, rangeEnd, opt.days, {
@@ -2179,13 +2202,13 @@ function eidxBand(point) {
       filterPointsByRange(allFirmsPoints, opt.days), rangeStart, rangeEnd, opt.days, {
         countField: function (p) { return p.count || 0; },
         ariaLabel: 'Thermal hotspots over time',
-        tooltipSuffix: 'thermal hotspot(s)',
+        tooltipSuffix: 'thermal hotspots', tooltipOne: 'thermal hotspot',
       });
     renderCountChart(document.getElementById('chart-entsoe'),
       filterPointsByRange(allEntsoePoints, opt.days), rangeStart, rangeEnd, opt.days, {
         countField: function (p) { return p.count || 0; },
         ariaLabel: 'Power grid outages over time',
-        tooltipSuffix: 'forced outage(s)',
+        tooltipSuffix: 'forced outages', tooltipOne: 'forced outage',
       });
     renderEidxChart(document.getElementById('chart-escalation-index'),
       filterPointsByRange(allEidxPoints, opt.days), rangeStart, rangeEnd);

@@ -277,3 +277,45 @@ link; the map page had no Ladder link.
   `white-space: nowrap` on the language switch).
 * Measured: 21 pages × 320/360/390px — 0 horizontal scroll, 0 links off
   screen, 5 menu links on each, 0 page errors; CSP check 21/0 bad.
+
+### 2026-12-11 — Text, formatting and UI audit
+
+Owner asked for an audit of "texts, formatting, visuals, UI, logic".
+Method: Playwright over all 21 pages at 390px and 1280px (overflow, page
+errors, failed requests, duplicate ids, heading order, text under 12px,
+tap targets under 24px, WCAG contrast), full-page phone screenshots read
+by eye, and a cross-language diff for strings left in English.
+
+Fixed here:
+* **"0h ago"** in the Last scan row (all 5 languages: "pirms 0 stundām",
+  "0 часов назад"…) → "under an hour ago" and equivalents.
+* **12-hour clock** on the English page only ("Why · 06:42 AM") while the
+  footer and every other page use 24-hour → `en-GB` formatting.
+* **"(s)" plurals** in English ("1 source(s) unreachable", "131 ship(s)")
+  → real singular/plural on the homepage and the map.
+* **Ambiguous filter note**: "111 relevant item(s) held back across 179
+  scan(s), of which 139 raised the level" read as 139 of the 111 items →
+  "Across 179 scans (139 of them raised the level), 111 relevant items
+  were held back."
+* **Missing filter label**: "read and judged off-topic" showed raw (and in
+  English on lv/lt/et/ru) → translated on all four; the English label comes
+  from the engine (fixed there in the same change).
+* **Naming**: the RSS section called the index "Composite Escalation
+  Index"; everywhere else it is "Signal Deviation Index".
+* **Map**: raw "2026-12-11T06:42:29.543336+00:00" → "11 Dec 06:42 UTC".
+* **Ladder**: nested parentheses "(Russian MFA (state source; …))" →
+  "· source"; intelligence-service links showed the raw URL cut mid-word →
+  site name (euronews.com, lrt.lt); footer lacked the Privacy link.
+* **Estonian**: privacy page menu said "Staatus", every other page "Olek".
+* **Tap targets**: menu links 22px tall, language links 14–19px wide →
+  padded to 30px tall and ≥20px wide with spacing (WCAG 2.5.8).
+* **Stats grid**: five tiles in two columns left "Correction rate" alone in
+  half a row with a stray border → spans the row.
+
+Measured after: 21 pages × 2 widths, 0 page errors, 0 horizontal scroll,
+CSP 21/0, readout and sw checks pass.
+
+Not changed — owner decisions, listed in the reply: ladder step text and
+source categories are English on the translated pages; the map page has no
+translations; duplicate emergency notices on the homepage; funding page
+"Last checked 2026-09-09"; chart labels at 10px; map cluster contrast.
