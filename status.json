@@ -1,20 +1,50 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-12T01:16:34.778809+00:00",
+  "last_run_utc": "2026-12-12T06:39:56.972324+00:00",
   "last_level": "WATCH",
-  "freshness_msg": "Last scan: 4.6h ago",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 929,
+  "total_scans": 930,
   "quiet_count": 404,
-  "watch_count": 477,
+  "watch_count": 478,
   "warn_count": 48,
   "correction_count": 4,
-  "generated_at": "2026-12-12 05:50 UTC",
+  "generated_at": "2026-12-12 06:39 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-12T06:39:56.993739+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": false,
+      "new_items_count": 164,
+      "stale_count": 0,
+      "alert_id": "1212-0638",
+      "items": [
+        {
+          "title": "Ka\u017eoci\u0146\u0161 br\u012bdina: Krievija Baltij\u0101 nekaros k\u0101 Ukrain\u0101 - sabot\u0101\u017eas gad\u012bjum\u0101 5. pants var ar\u012b neaizsarg\u0101t - Jauns.lv",
+          "source": "Latvian-language general (via GNews)",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdFpaQkxzZlJfVVllQ2VfTGZRbVBtQWRQSmQ1LTRhQXNqeWJUOXJzU0x4SE5odVdvdzVNTllJQnhWMnlwR1QyTk9vb2tKTXctSHdoVDNnUktqRVhFNXBpTEFnWjJnUExOVG4yTVhOdDdSbWJibnU1MzhhZnN1UzJwQUM4QW14RWhVN2pUS1ZaX09MQzVMYlZseWNEVm9mQkJoY2VGRzY1N0MySEJrYk1WRFVNUGdOMEZ2Ym52cThtYjdQOUhyMExrTFA2R1NpM09HOVE?oc=5",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "google"
+        }
+      ]
+    },
     {
       "ts": "2026-12-12T01:16:34.799114+00:00",
       "level": "WATCH",
@@ -471,38 +501,25 @@
       "stale_count": 1,
       "alert_id": null,
       "items": []
-    },
-    {
-      "ts": "2026-12-08T19:57:32.254414+00:00",
-      "level": "WATCH",
-      "count": 1,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 61,
-      "stale_count": 1,
-      "alert_id": "1208-1955",
-      "items": [
-        {
-          "title": "Russia Threatens NATO Nation at UN as Its Attacks Spill Into Europe - CBN.com",
-          "source": "Baltic MoDs (via GNews)",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTkNGcDUwc1R4Y296bTNCRk5tU2JZZm1DQ3M1cG5wSHpfckVNTXVEUkloV0pYcGRIVHlIZ05rZ3JwN0MzYjZDT0plWmNZSGRhTlYtWDc1cUxGeE1TdUF2QVVwNUlBT2xXblc0czdUNk1kV2doWVpuR3J2aUtpYnAtSGVFNWhtRkd0RHJN?oc=5",
-          "categories": [
-            "nato_conflict_risk"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        }
-      ]
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-12T06:39:57.031287+00:00",
+      "level": "WATCH",
+      "title": "Ka\u017eoci\u0146\u0161 br\u012bdina: Krievija Baltij\u0101 nekaros k\u0101 Ukrain\u0101 - sabot\u0101\u017eas gad\u012bjum\u0101 5. pants var ar\u012b neaizsarg\u0101t - Jauns.lv",
+      "source": "Latvian-language general (via GNews)",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdFpaQkxzZlJfVVllQ2VfTGZRbVBtQWRQSmQ1LTRhQXNqeWJUOXJzU0x4SE5odVdvdzVNTllJQnhWMnlwR1QyTk9vb2tKTXctSHdoVDNnUktqRVhFNXBpTEFnWjJnUExOVG4yTVhOdDdSbWJibnU1MzhhZnN1UzJwQUM4QW14RWhVN2pUS1ZaX09MQzVMYlZseWNEVm9mQkJoY2VGRzY1N0MySEJrYk1WRFVNUGdOMEZ2Ym52cThtYjdQOUhyMExrTFA2R1NpM09HOVE?oc=5",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
     {
       "ts": "2026-12-12T01:16:34.834180+00:00",
       "level": "WATCH",
@@ -716,22 +733,6 @@
       "title": "K\u0119stutis Budrys: Rusija ruo\u0161iasi provokacijoms, bet Baltijos \u0161alims tiesiogin\u0117s gr\u0117sm\u0117s n\u0117ra (nuotraukos) | News - BNS.lt",
       "source": "Lithuanian-language general (via GNews)",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMTJ1ZVNtemR6cWY5c1Y0UzNuUzQ1VS04MU5fS0hKSXVtYXVKU0JFdktlUktOME5iN3ktREhVcHlkc25vdGJWT3Z5YnpITzZaOFpadEN6Zl9SZWtIRTVHWkkzMXJqUzdhSmdZNkFIX3pENlBvc2hMUUdua0tqdXplUTlldjMwQVJDMGw3UjRESjc4OW9FUnNzYlh3eFYwYzhuSHR1RGtZTEljOGIzUU44NkdOOEJCOGZPQWlGaUZSbGdadnNJNHVaV1RoN29xSTZVdXZF?oc=5",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-05T16:28:29.578451+00:00",
-      "level": "WATCH",
-      "title": "Baltic states and France agree to boost cooperation against hybrid threats",
-      "source": "ERR News (Estonia)",
-      "link": "https://news.err.ee/1610216539/baltic-states-and-france-agree-to-boost-cooperation-against-hybrid-threats",
       "categories": [
         "baltic_specific",
         "hybrid_incident"
@@ -1324,14 +1325,14 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 177,
-    "alerting_scans": 136,
-    "held_back_total": 116,
+    "scans": 178,
+    "alerting_scans": 137,
+    "held_back_total": 117,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 47
+        "count": 48
       },
       {
         "reason": "already alerted",
