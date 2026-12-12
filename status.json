@@ -1,20 +1,34 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-11T19:57:31.272586+00:00",
-  "last_level": "WATCH",
-  "freshness_msg": "Last scan: 2.8h ago",
+  "last_run_utc": "2026-12-12T00:34:29.813796+00:00",
+  "last_level": "QUIET",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 927,
-  "quiet_count": 403,
+  "total_scans": 928,
+  "quiet_count": 404,
   "watch_count": 476,
   "warn_count": 48,
   "correction_count": 4,
-  "generated_at": "2026-12-11 22:46 UTC",
+  "generated_at": "2026-12-12 00:34 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-12T00:34:29.834179+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "failed_count": 3,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 480,
+      "stale_count": 6,
+      "alert_id": null,
+      "items": []
+    },
     {
       "ts": "2026-12-11T19:57:31.293389+00:00",
       "level": "WATCH",
@@ -467,20 +481,6 @@
       "scan_type": "full",
       "gdelt_ran": false,
       "new_items_count": 506,
-      "stale_count": 2,
-      "alert_id": null,
-      "items": []
-    },
-    {
-      "ts": "2026-12-08T13:48:04.408451+00:00",
-      "level": "QUIET",
-      "count": 0,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 282,
       "stale_count": 2,
       "alert_id": null,
       "items": []
@@ -1267,20 +1267,20 @@
   "last_fastscan_utc": "2026-12-11T22:46:37.706931+00:00",
   "fastscan_feeds_ok": 56,
   "longterm": {
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-11",
     "window_days": 30,
     "trend_days": 7,
     "news": {
       "level": "ELEVATED",
       "trend": "down",
       "since": "2026-11-11",
-      "value": 134,
+      "value": 115,
       "thresholds": [
-        65.0,
-        128.0
+        65.2,
+        126.8
       ],
       "baseline_from": "2026-09-14",
-      "baseline_days": 59
+      "baseline_days": 60
     },
     "sensors": {
       "level": "LOW",
@@ -1292,7 +1292,7 @@
         1.22
       ],
       "baseline_from": "2026-08-14",
-      "baseline_days": 90,
+      "baseline_days": 91,
       "seasonal_adjusted": false
     },
     "breaks": [
@@ -1308,7 +1308,7 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 177,
+    "scans": 178,
     "alerting_scans": 136,
     "held_back_total": 116,
     "held_back_by_reason": [
