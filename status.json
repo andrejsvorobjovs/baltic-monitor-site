@@ -2,14 +2,14 @@
   "status_text": "Operating normally",
   "last_run_utc": "2026-12-12T13:47:06.798078+00:00",
   "last_level": "QUIET",
-  "freshness_msg": "Last scan: 0.0h ago",
+  "freshness_msg": "Last scan: 2.5h ago",
   "since": "2026-07-19",
   "total_scans": 932,
   "quiet_count": 405,
   "watch_count": 479,
   "warn_count": 48,
   "correction_count": 4,
-  "generated_at": "2026-12-12 13:47 UTC",
+  "generated_at": "2026-12-12 16:18 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
@@ -783,6 +783,23 @@
   ],
   "recent_updates": [
     {
+      "ts": "2026-12-12T14:50:00+00:00",
+      "title": "A much wider net for escalation",
+      "text": "Tested against 91 realistic warning headlines, the first filter recognised only 15. It did not know the words for missiles, nuclear drills, drones being shot down, shots at the border, spy arrests, bomb threats, cyberattacks, Kremlin claims on Baltic independence or emergency declarations. It now recognises 80. Everything it lets through is still read before any alert, so commentary and routine threats are filtered out. US and NATO troop changes are tracked on the ladder page, not as alerts.",
+      "title_i18n": {
+        "et": "Palju laiem v\u00f5rk eskalatsiooni m\u00e4rkamiseks",
+        "lv": "Daudz pla\u0161\u0101ks t\u012bkls eskal\u0101cijas paman\u012b\u0161anai",
+        "lt": "Daug platesnis tinklas eskalacijai pasteb\u0117ti",
+        "ru": "\u0413\u043e\u0440\u0430\u0437\u0434\u043e \u0431\u043e\u043b\u0435\u0435 \u0448\u0438\u0440\u043e\u043a\u0430\u044f \u0441\u0435\u0442\u044c \u0434\u043b\u044f \u043e\u0431\u043d\u0430\u0440\u0443\u0436\u0435\u043d\u0438\u044f \u044d\u0441\u043a\u0430\u043b\u0430\u0446\u0438\u0438"
+      },
+      "text_i18n": {
+        "et": "91 realistliku hoiatava pealkirja testis tundis esimene filter \u00e4ra vaid 15. Ta ei tundnud s\u00f5nu rakettide, tuuma\u00f5ppuste, allatulistatud droonide, piiril tulistamise, spioonide vahistamise, pommi\u00e4hvarduste, k\u00fcberr\u00fcnnakute, Kremli v\u00e4idete Balti riikide iseseisvuse kohta ega eriolukorra v\u00e4ljakuulutamise kohta. N\u00fc\u00fcd tunneb ta \u00e4ra 80. K\u00f5ik, mis l\u00e4bi p\u00e4\u00e4seb, loetakse enne hoiatust ikka l\u00e4bi, nii et kommentaarid ja tavap\u00e4rased \u00e4hvardused s\u00f5elutakse v\u00e4lja. USA ja NATO v\u00e4gede muutusi j\u00e4lgitakse redeli lehel, mitte hoiatustena.",
+        "lv": "P\u0101rbaudot ar 91 re\u0101listisku br\u012bdin\u0101juma virsrakstu, pirmais filtrs atpazina tikai 15. Tas nepazina v\u0101rdus par ra\u0137et\u0113m, kodolm\u0101c\u012bb\u0101m, notriektiem droniem, \u0161\u0101vieniem uz robe\u017eas, spiegu aiztur\u0113\u0161anu, spridzin\u0101\u0161anas draudiem, kiberuzbrukumiem, Krem\u013ca apgalvojumiem par Baltijas valstu neatkar\u012bbu vai \u0101rk\u0101rtas st\u0101vok\u013ca izsludin\u0101\u0161anu. Tagad tas atpaz\u012bst 80. Viss, ko tas izlai\u017e, pirms br\u012bdin\u0101juma joproj\u0101m tiek izlas\u012bts, t\u0101p\u0113c koment\u0101ri un ierasti draudi tiek atsij\u0101ti. ASV un NATO karasp\u0113ka izmai\u0146as tiek sekotas k\u0101p\u0146u lap\u0101, nevis k\u0101 br\u012bdin\u0101jumi.",
+        "lt": "Patikrintas su 91 realisti\u0161ka \u012fsp\u0117jam\u0105ja antra\u0161te, pirmasis filtras atpa\u017eino tik 15. Jis ne\u017einojo \u017eod\u017ei\u0173 apie raketas, branduolines pratybas, numu\u0161tus dronus, \u0161\u016bvius pasienyje, \u0161nip\u0173 sulaikymus, grasinimus susprogdinti, kibernetines atakas, Kremliaus teiginius apie Baltijos \u0161ali\u0173 nepriklausomyb\u0119 ar nepaprastosios pad\u0117ties skelbim\u0105. Dabar jis atpa\u017e\u012fsta 80. Viskas, k\u0105 jis praleid\u017eia, prie\u0161 \u012fsp\u0117jim\u0105 vis tiek perskaitoma, tod\u0117l komentarai ir \u012fprasti grasinimai atsijojami. JAV ir NATO paj\u0117g\u0173 poky\u010diai stebimi laipt\u0173 puslapyje, o ne kaip \u012fsp\u0117jimai.",
+        "ru": "\u041f\u0440\u0438 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0435 \u043d\u0430 91 \u0440\u0435\u0430\u043b\u0438\u0441\u0442\u0438\u0447\u043d\u043e\u043c \u0442\u0440\u0435\u0432\u043e\u0436\u043d\u043e\u043c \u0437\u0430\u0433\u043e\u043b\u043e\u0432\u043a\u0435 \u043f\u0435\u0440\u0432\u044b\u0439 \u0444\u0438\u043b\u044c\u0442\u0440 \u0440\u0430\u0441\u043f\u043e\u0437\u043d\u0430\u043b \u0442\u043e\u043b\u044c\u043a\u043e 15. \u041e\u043d \u043d\u0435 \u0437\u043d\u0430\u043b \u0441\u043b\u043e\u0432 \u043e \u0440\u0430\u043a\u0435\u0442\u0430\u0445, \u044f\u0434\u0435\u0440\u043d\u044b\u0445 \u0443\u0447\u0435\u043d\u0438\u044f\u0445, \u0441\u0431\u0438\u0442\u044b\u0445 \u0434\u0440\u043e\u043d\u0430\u0445, \u0441\u0442\u0440\u0435\u043b\u044c\u0431\u0435 \u043d\u0430 \u0433\u0440\u0430\u043d\u0438\u0446\u0435, \u0430\u0440\u0435\u0441\u0442\u0430\u0445 \u0448\u043f\u0438\u043e\u043d\u043e\u0432, \u0443\u0433\u0440\u043e\u0437\u0430\u0445 \u0432\u0437\u0440\u044b\u0432\u043e\u0432, \u043a\u0438\u0431\u0435\u0440\u0430\u0442\u0430\u043a\u0430\u0445, \u0437\u0430\u044f\u0432\u043b\u0435\u043d\u0438\u044f\u0445 \u041a\u0440\u0435\u043c\u043b\u044f \u043e \u043d\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043c\u043e\u0441\u0442\u0438 \u0441\u0442\u0440\u0430\u043d \u0411\u0430\u043b\u0442\u0438\u0438 \u0438 \u043e\u0431\u044a\u044f\u0432\u043b\u0435\u043d\u0438\u0438 \u0447\u0440\u0435\u0437\u0432\u044b\u0447\u0430\u0439\u043d\u043e\u0433\u043e \u043f\u043e\u043b\u043e\u0436\u0435\u043d\u0438\u044f. \u0422\u0435\u043f\u0435\u0440\u044c \u043e\u043d \u0440\u0430\u0441\u043f\u043e\u0437\u043d\u0430\u0451\u0442 80. \u0412\u0441\u0451, \u0447\u0442\u043e \u043e\u043d \u043f\u0440\u043e\u043f\u0443\u0441\u043a\u0430\u0435\u0442, \u043f\u043e-\u043f\u0440\u0435\u0436\u043d\u0435\u043c\u0443 \u043f\u0440\u043e\u0447\u0438\u0442\u044b\u0432\u0430\u0435\u0442\u0441\u044f \u0434\u043e \u043b\u044e\u0431\u043e\u0433\u043e \u043f\u0440\u0435\u0434\u0443\u043f\u0440\u0435\u0436\u0434\u0435\u043d\u0438\u044f, \u043f\u043e\u044d\u0442\u043e\u043c\u0443 \u043a\u043e\u043c\u043c\u0435\u043d\u0442\u0430\u0440\u0438\u0438 \u0438 \u043e\u0431\u044b\u0447\u043d\u044b\u0435 \u0443\u0433\u0440\u043e\u0437\u044b \u043e\u0442\u0441\u0435\u0438\u0432\u0430\u044e\u0442\u0441\u044f. \u0418\u0437\u043c\u0435\u043d\u0435\u043d\u0438\u044f \u0432\u043e\u0439\u0441\u043a \u0421\u0428\u0410 \u0438 \u041d\u0410\u0422\u041e \u043e\u0442\u0441\u043b\u0435\u0436\u0438\u0432\u0430\u044e\u0442\u0441\u044f \u043d\u0430 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435 \u043b\u0435\u0441\u0442\u043d\u0438\u0446\u044b, \u0430 \u043d\u0435 \u043a\u0430\u043a \u043f\u0440\u0435\u0434\u0443\u043f\u0440\u0435\u0436\u0434\u0435\u043d\u0438\u044f."
+      }
+    },
+    {
       "ts": "2026-12-11T11:00:00+00:00",
       "title": "Headlines rebuilt from web addresses are readable again",
       "text": "Some items have no headline of their own, so one is rebuilt from the article's web address. Those showed in lower case and lost their numbers (\"deploy troops\" where the source said 40,000 troops). They now keep numbers and capital letters. Only the display changed, so no alert was re-sent.",
@@ -1274,30 +1291,13 @@
         "lt": "Pa\u0161alintos kelios vidin\u0117s per\u017ei\u016bros metu rastos aptikimo spragos.",
         "ru": "\u0417\u0430\u043a\u0440\u044b\u0442 \u0440\u044f\u0434 \u043f\u0440\u043e\u0431\u0435\u043b\u043e\u0432 \u0432 \u043e\u0431\u043d\u0430\u0440\u0443\u0436\u0435\u043d\u0438\u0438, \u043d\u0430\u0439\u0434\u0435\u043d\u043d\u044b\u0445 \u043f\u0440\u0438 \u0432\u043d\u0443\u0442\u0440\u0435\u043d\u043d\u0435\u0439 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0435."
       }
-    },
-    {
-      "ts": "2026-09-05T09:06:41+00:00",
-      "title": "Better diagnosis when something is flagged by mistake",
-      "text": "Improved internal diagnosis when something is flagged by mistake.",
-      "title_i18n": {
-        "et": "Parem diagnoosimine, kui midagi m\u00e4rgitakse ekslikult",
-        "lv": "Lab\u0101ka diagnostika, ja kaut kas atz\u012bm\u0113ts k\u013c\u016bdaini",
-        "lt": "Geresn\u0117 diagnostika, kai kas nors pa\u017eymima per klaid\u0105",
-        "ru": "\u041b\u0443\u0447\u0448\u0430\u044f \u0434\u0438\u0430\u0433\u043d\u043e\u0441\u0442\u0438\u043a\u0430, \u043a\u043e\u0433\u0434\u0430 \u0447\u0442\u043e-\u0442\u043e \u043e\u0442\u043c\u0435\u0447\u0435\u043d\u043e \u043f\u043e \u043e\u0448\u0438\u0431\u043a\u0435"
-      },
-      "text_i18n": {
-        "et": "T\u00e4iustatud sisemine diagnoosimine, kui midagi m\u00e4rgitakse ekslikult.",
-        "lv": "Uzlabota iek\u0161\u0113j\u0101 diagnostika, ja kaut kas atz\u012bm\u0113ts k\u013c\u016bdaini.",
-        "lt": "Patobulinta vidin\u0117 diagnostika, kai kas nors pa\u017eymima per klaid\u0105.",
-        "ru": "\u0423\u043b\u0443\u0447\u0448\u0435\u043d\u0430 \u0432\u043d\u0443\u0442\u0440\u0435\u043d\u043d\u044f\u044f \u0434\u0438\u0430\u0433\u043d\u043e\u0441\u0442\u0438\u043a\u0430, \u043a\u043e\u0433\u0434\u0430 \u0447\u0442\u043e-\u0442\u043e \u043e\u0442\u043c\u0435\u0447\u0435\u043d\u043e \u043f\u043e \u043e\u0448\u0438\u0431\u043a\u0435."
-      }
     }
   ],
   "entsoe_outage_count": 0,
   "entsoe_active_outages": [],
   "direct_feed_sources": 59,
-  "last_fastscan_utc": "2026-12-12T10:38:57.070579+00:00",
-  "fastscan_feeds_ok": 58,
+  "last_fastscan_utc": "2026-12-12T16:18:59.753451+00:00",
+  "fastscan_feeds_ok": 59,
   "longterm": {
     "as_of": "2026-12-11",
     "window_days": 30,
@@ -1340,9 +1340,9 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 178,
-    "alerting_scans": 136,
-    "held_back_total": 117,
+    "scans": 177,
+    "alerting_scans": 135,
+    "held_back_total": 115,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
@@ -1357,12 +1357,12 @@
       {
         "reason": "speculation",
         "label": "Analysis or scenario piece",
-        "count": 19
+        "count": 18
       },
       {
         "reason": "reassurance",
         "label": "Denial / no-threat framing",
-        "count": 4
+        "count": 3
       },
       {
         "reason": "scheduled exercise",
