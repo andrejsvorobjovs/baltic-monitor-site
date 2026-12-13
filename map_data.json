@@ -1,1277 +1,7 @@
 {
-  "generated_at": "2026-12-12T19:56:52.271022+00:00",
+  "generated_at": "2026-12-13T01:15:27.338634+00:00",
   "window_hours": 72,
   "ais": [
-    {
-      "lat": 54.35908,
-      "lon": 18.67177,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 261059000,
-      "sog": 0,
-      "name": "HENRYK",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.50917,
-      "lon": 10.33131,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 304220000,
-      "sog": 10.1,
-      "name": "KLEER",
-      "ship_type": 70,
-      "nav_status": 0
-    },
-    {
-      "lat": 56.0014,
-      "lon": 14.7306,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 265601260,
-      "sog": 0,
-      "name": "RESCUE SPARBANKEN",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 56.51544,
-      "lon": 20.99999,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 275442000,
-      "sog": 0,
-      "name": "LIVA",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 55.72074,
-      "lon": 11.7086,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 219002602,
-      "sog": 0,
-      "name": "M/F COLUMBUS",
-      "ship_type": null,
-      "nav_status": 10
-    },
-    {
-      "lat": 53.54208,
-      "lon": 9.98008,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 211162610,
-      "sog": 0,
-      "name": "PRINCESS",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.54307,
-      "lon": 9.9207,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 211710650,
-      "sog": 0,
-      "name": "FAIRPLAY-94",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 59.32871,
-      "lon": 18.07597,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 265547840,
-      "sog": 0,
-      "name": "DALARO",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.48364,
-      "lon": 11.73552,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 304146000,
-      "sog": 11.1,
-      "name": "KARIN LEHMANN",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 58.35588,
-      "lon": 11.27028,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 266180000,
-      "sog": 0,
-      "name": "KLINGERO",
-      "ship_type": null,
-      "nav_status": 7
-    },
-    {
-      "lat": 57.70654,
-      "lon": 11.65689,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 266148000,
-      "sog": 0,
-      "name": "CEYLON",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.54285,
-      "lon": 9.97696,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 211540760,
-      "sog": 0,
-      "name": "HANSEN SIEN 2",
-      "ship_type": null,
-      "nav_status": 12
-    },
-    {
-      "lat": 57.70066,
-      "lon": 11.91663,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 265511830,
-      "sog": 0,
-      "name": "MALMO",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 57.98908,
-      "lon": 10.83818,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 257574600,
-      "sog": 7.3,
-      "name": "SPJERINGEN",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 57.89165,
-      "lon": 16.71799,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 265628500,
-      "sog": 0,
-      "name": "RESCUE TJUSTBANKEN",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 56.10201,
-      "lon": 15.47704,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 265610860,
-      "sog": 0,
-      "name": "RESCUE MICHANO",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 60.31315,
-      "lon": 25.55949,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 230286000,
-      "sog": 0.8,
-      "name": "ESKO",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 59.8305,
-      "lon": 28.39382,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 630001207,
-      "sog": 0.1,
-      "name": "VALIDE",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 59.89311,
-      "lon": 10.71984,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 257059600,
-      "sog": 0,
-      "name": "(unnamed)",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.63737,
-      "lon": 11.37418,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 235090339,
-      "sog": 0,
-      "name": "MENA C OF RHU",
-      "ship_type": null,
-      "nav_status": 3
-    },
-    {
-      "lat": 54.38474,
-      "lon": 18.67438,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 261183700,
-      "sog": 0,
-      "name": "INKA",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 55.80802,
-      "lon": 10.64552,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 219033808,
-      "sog": 0,
-      "name": "TYRFING",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 56.51512,
-      "lon": 21.00153,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 277421000,
-      "sog": 0,
-      "name": "TAK-6",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 57.59376,
-      "lon": 9.95945,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 235006758,
-      "sog": 0.1,
-      "name": "ALBATROS",
-      "ship_type": null,
-      "nav_status": 11
-    },
-    {
-      "lat": 54.39583,
-      "lon": 18.75683,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 211555700,
-      "sog": 0,
-      "name": "SIMONE",
-      "ship_type": null,
-      "nav_status": 11
-    },
-    {
-      "lat": 53.5356,
-      "lon": 9.90217,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 211871870,
-      "sog": 2.1,
-      "name": "GEBR. WRIEDE I",
-      "ship_type": null,
-      "nav_status": 1
-    },
-    {
-      "lat": 57.68213,
-      "lon": 11.64859,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 266426000,
-      "sog": 0,
-      "name": "CLINTON",
-      "ship_type": null,
-      "nav_status": 7
-    },
-    {
-      "lat": 57.05892,
-      "lon": 12.27306,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 266160000,
-      "sog": 0,
-      "name": "VG29 CHRISTINA",
-      "ship_type": null,
-      "nav_status": 7
-    },
-    {
-      "lat": 56.16598,
-      "lon": 10.2204,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 219025783,
-      "sog": 0,
-      "name": "MARLEN",
-      "ship_type": null,
-      "nav_status": 15
-    },
-    {
-      "lat": 57.64461,
-      "lon": 11.8584,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 219168000,
-      "sog": 0,
-      "name": "CADIZ",
-      "ship_type": null,
-      "nav_status": 7
-    },
-    {
-      "lat": 60.31323,
-      "lon": 25.55806,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 230946000,
-      "sog": 0.5,
-      "name": "UKKO",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.53379,
-      "lon": 9.97394,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 211537680,
-      "sog": 0,
-      "name": "HANSEN SIEN",
-      "ship_type": null,
-      "nav_status": 8
-    },
-    {
-      "lat": 54.75083,
-      "lon": 10.67083,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 219023945,
-      "sog": 0,
-      "name": "PILOT II",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 59.92231,
-      "lon": 22.41314,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 230046140,
-      "sog": 0,
-      "name": "VIGGEN",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 55.59401,
-      "lon": 12.6769,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 219003452,
-      "sog": 0,
-      "name": "GERDA IV",
-      "ship_type": 70,
-      "nav_status": 0
-    },
-    {
-      "lat": 56.5155,
-      "lon": 21.00337,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 275075160,
-      "sog": 0.1,
-      "name": "BARTA",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 55.62457,
-      "lon": 13.03382,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 265607640,
-      "sog": 0,
-      "name": "SJOGRIP",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.40813,
-      "lon": 18.71807,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 261521000,
-      "sog": 0,
-      "name": "AKUL",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.89528,
-      "lon": 9.15339,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 211772600,
-      "sog": 0,
-      "name": "DIETER",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.89281,
-      "lon": 9.14391,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 230696000,
-      "sog": 0,
-      "name": "BORE WAY",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.17253,
-      "lon": 12.10818,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 211517420,
-      "sog": 0,
-      "name": "KURT",
-      "ship_type": null,
-      "nav_status": 15
-    },
-    {
-      "lat": 57.67749,
-      "lon": 9.72123,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 257308000,
-      "sog": 11.8,
-      "name": "SILVER CRYSTAL",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 62.6418,
-      "lon": 17.9509,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 265618270,
-      "sog": 0,
-      "name": "SVK652LUNGOE",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.39878,
-      "lon": 18.69434,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 261186081,
-      "sog": 0,
-      "name": "NOSOROZEC B-01",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.5238,
-      "lon": 18.55022,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 261054050,
-      "sog": 0.3,
-      "name": "HUMBAK GDY343",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 56.6584,
-      "lon": 12.85288,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 231809000,
-      "sog": 0,
-      "name": "SVITZER TYR",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 59.70116,
-      "lon": 28.37866,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 273429690,
-      "sog": 102.3,
-      "name": "GESPER",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 59.8396,
-      "lon": 28.43931,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 241406000,
-      "sog": 10.7,
-      "name": "SYROS WARRIOR",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 57.75265,
-      "lon": 10.93599,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 538012533,
-      "sog": 14.3,
-      "name": "ARCTIC TERN",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 57.22868,
-      "lon": 11.38699,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 220323000,
-      "sog": 3,
-      "name": "SLESVIG",
-      "ship_type": null,
-      "nav_status": 7
-    },
-    {
-      "lat": 54.53203,
-      "lon": 11.39902,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 211869710,
-      "sog": 6.5,
-      "name": "NEUSTADT",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.54202,
-      "lon": 9.91189,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 211135190,
-      "sog": 3.3,
-      "name": "VB SATURNUS",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.59949,
-      "lon": 9.58928,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 211196020,
-      "sog": 10.8,
-      "name": "ULME",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 55.70465,
-      "lon": 9.55533,
-      "ts": "2026-12-12T13:46:37.207215+00:00",
-      "mmsi": 219018526,
-      "sog": 0,
-      "name": "JEPPE JENSEN II",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 53.54643,
-      "lon": 9.86266,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 211472760,
-      "sog": 0,
-      "name": "HARBURG",
-      "ship_type": null,
-      "nav_status": 15
-    },
-    {
-      "lat": 54.4086,
-      "lon": 18.66453,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 261355001,
-      "sog": 0,
-      "name": "SG-301 COAST GUARD",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 54.36519,
-      "lon": 10.14384,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 304146000,
-      "sog": 0,
-      "name": "KARIN LEHMANN",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.47338,
-      "lon": 9.04401,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 211595000,
-      "sog": 0,
-      "name": "(unnamed)",
-      "ship_type": null,
-      "nav_status": 13
-    },
-    {
-      "lat": 57.80354,
-      "lon": 10.72193,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 314167000,
-      "sog": 10.7,
-      "name": "SOLARA",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 56.15539,
-      "lon": 15.58524,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 265693500,
-      "sog": 0,
-      "name": "SOUND ACTIVE",
-      "ship_type": null,
-      "nav_status": 15
-    },
-    {
-      "lat": 54.17817,
-      "lon": 12.08817,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 211239110,
-      "sog": 0,
-      "name": "SANTA MARIA",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 56.1992,
-      "lon": 12.54602,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 265527470,
-      "sog": 0,
-      "name": "RESCUE LARS LINDFELT",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.59431,
-      "lon": 9.60105,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 246262000,
-      "sog": 1,
-      "name": "MERSEY",
-      "ship_type": null,
-      "nav_status": 3
-    },
-    {
-      "lat": 55.36372,
-      "lon": 14.50145,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 305733000,
-      "sog": 7.6,
-      "name": "NIKLAS G.",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 65.46413,
-      "lon": 22.49834,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 255805887,
-      "sog": 0.4,
-      "name": "JSP LOEJT",
-      "ship_type": null,
-      "nav_status": 1
-    },
-    {
-      "lat": 57.05893,
-      "lon": 12.27305,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 266160000,
-      "sog": 0,
-      "name": "VG29 CHRISTINA",
-      "ship_type": null,
-      "nav_status": 7
-    },
-    {
-      "lat": 54.40812,
-      "lon": 18.71808,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 261521000,
-      "sog": 0,
-      "name": "AKUL",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.51825,
-      "lon": 9.96646,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 211536850,
-      "sog": 0,
-      "name": "FELIX",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 55.80803,
-      "lon": 10.64553,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 219033808,
-      "sog": 0,
-      "name": "TYRFING",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.53316,
-      "lon": 9.88313,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 211359860,
-      "sog": 0,
-      "name": "JOHANNA",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 60.43413,
-      "lon": 22.2313,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 230716000,
-      "sog": 0,
-      "name": "KRAFT",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 59.91164,
-      "lon": 30.22787,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 273218630,
-      "sog": 0,
-      "name": "GOGLAND REEFER",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.37011,
-      "lon": 10.15584,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 211222720,
-      "sog": 0,
-      "name": "FALCKENSTEIN",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 57.68004,
-      "lon": 11.86372,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 265606040,
-      "sog": 0,
-      "name": "SWEDISH WARSHIP 653",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 56.52717,
-      "lon": 20.99291,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 219034711,
-      "sog": 0.5,
-      "name": "STENA HORIZON",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 55.29811,
-      "lon": 10.81281,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 219001362,
-      "sog": 0,
-      "name": "JETTE SAJ",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 55.15752,
-      "lon": 13.84297,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 636025356,
-      "sog": 11.3,
-      "name": "HARRIER S",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.33658,
-      "lon": 10.17203,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 211278920,
-      "sog": 0,
-      "name": "NOORCAT",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 59.34642,
-      "lon": 18.13358,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 265828560,
-      "sog": 8.6,
-      "name": "SOFIA",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.52579,
-      "lon": 10.00215,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 211498060,
-      "sog": 0,
-      "name": "WALTER",
-      "ship_type": null,
-      "nav_status": 15
-    },
-    {
-      "lat": 56.12706,
-      "lon": 12.3101,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 219005921,
-      "sog": 0.1,
-      "name": "H218 METTE",
-      "ship_type": null,
-      "nav_status": 7
-    },
-    {
-      "lat": 53.52142,
-      "lon": 9.95481,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 211790680,
-      "sog": 0,
-      "name": "TK8",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 59.73356,
-      "lon": 10.22203,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 257663600,
-      "sog": 0,
-      "name": "CELSUS",
-      "ship_type": null,
-      "nav_status": 12
-    },
-    {
-      "lat": 55.9906,
-      "lon": 15.81538,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 266288000,
-      "sog": 3.8,
-      "name": "SWE COASTGUARD 003",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.54436,
-      "lon": 9.99194,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 211511950,
-      "sog": 0,
-      "name": "ANGELIKA",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.54473,
-      "lon": 9.97233,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 211760010,
-      "sog": 0,
-      "name": "TIL ABICHT",
-      "ship_type": null,
-      "nav_status": 2
-    },
-    {
-      "lat": 57.70734,
-      "lon": 11.66057,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 232005600,
-      "sog": 0,
-      "name": "NORTHERN GALE",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 54.88982,
-      "lon": 10.13884,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 219309000,
-      "sog": 9.5,
-      "name": "GIJON KNUTSEN",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.63617,
-      "lon": 11.38435,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 244663000,
-      "sog": 0.3,
-      "name": "LIBERTAS",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 57.32136,
-      "lon": 11.12684,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 219036078,
-      "sog": 0,
-      "name": "TORNADO",
-      "ship_type": null,
-      "nav_status": 7
-    },
-    {
-      "lat": 57.12157,
-      "lon": 11.9234,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 249810000,
-      "sog": 13.8,
-      "name": "CGAS MARGRETHE",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.24738,
-      "lon": 11.6744,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 244130689,
-      "sog": 17.1,
-      "name": "BORE SEA",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 59.94888,
-      "lon": 19.50566,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 636092313,
-      "sog": 12.4,
-      "name": "OCEAN7 REVOLUTION",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 59.70914,
-      "lon": 23.69379,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 228505900,
-      "sog": 6.7,
-      "name": "RIAS BAIXAS KNUTSEN",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.52657,
-      "lon": 10.00268,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 211669950,
-      "sog": 0,
-      "name": "MODI",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 58.91992,
-      "lon": 17.99275,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 219029947,
-      "sog": 12.9,
-      "name": "STENA BALTICA",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 60.15575,
-      "lon": 24.88858,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 230987940,
-      "sog": 0,
-      "name": "JOANNA SATURNA",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 56.04166,
-      "lon": 12.61324,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 219001214,
-      "sog": 0,
-      "name": "OPHELIA",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 59.78677,
-      "lon": 21.36788,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 230980000,
-      "sog": 0,
-      "name": "UTO",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 53.52408,
-      "lon": 9.88939,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 211515990,
-      "sog": 0,
-      "name": "MARLIES",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 53.53928,
-      "lon": 9.88122,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 211123490,
-      "sog": 0,
-      "name": "HAMBURG PILOT 3",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 59.83651,
-      "lon": 10.4705,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 258170360,
-      "sog": 0,
-      "name": "SOUTHERN PROMISE",
-      "ship_type": null,
-      "nav_status": 15
-    },
-    {
-      "lat": 59.33099,
-      "lon": 18.07763,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 265630020,
-      "sog": 0,
-      "name": "PRINS CARL PHILIP",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 57.72075,
-      "lon": 11.98003,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 265068090,
-      "sog": 0,
-      "name": "TAMBUR",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 56.51546,
-      "lon": 21.00002,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 275442000,
-      "sog": 0,
-      "name": "LIVA",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.40662,
-      "lon": 18.66468,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 261028820,
-      "sog": 0.2,
-      "name": "VEGA",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.54284,
-      "lon": 9.97695,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 211540760,
-      "sog": 0,
-      "name": "HANSEN SIEN 2",
-      "ship_type": null,
-      "nav_status": 12
-    },
-    {
-      "lat": 57.28218,
-      "lon": 11.81955,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 244267000,
-      "sog": 13.1,
-      "name": "STELLA VIRGO",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 57.71171,
-      "lon": 11.96588,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 265633760,
-      "sog": 0,
-      "name": "DJURGARDEN 7",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.36893,
-      "lon": 10.13634,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 211197960,
-      "sog": 0,
-      "name": "SG1353",
-      "ship_type": null,
-      "nav_status": 15
-    },
-    {
-      "lat": 57.60596,
-      "lon": 11.38419,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 538007403,
-      "sog": 14.1,
-      "name": "ECO ICE",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 59.25107,
-      "lon": 10.43216,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 257979790,
-      "sog": 0,
-      "name": "POLARULV",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 56.0441,
-      "lon": 12.6906,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 219000368,
-      "sog": 0,
-      "name": "MERCANDIA IV",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 57.61767,
-      "lon": 11.76118,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 265609960,
-      "sog": 0,
-      "name": "R/V SENSOR",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.63685,
-      "lon": 11.38807,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 209535000,
-      "sog": 0,
-      "name": "NORDEN",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 54.52579,
-      "lon": 18.54864,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 261184890,
-      "sog": 0,
-      "name": "MANAT",
-      "ship_type": null,
-      "nav_status": 3
-    },
-    {
-      "lat": 54.25129,
-      "lon": 11.94712,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 538007272,
-      "sog": 5.9,
-      "name": "PANSOLAR",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 56.52002,
-      "lon": 20.99674,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 677034500,
-      "sog": 0,
-      "name": "ISLAND TRADER",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 53.53054,
-      "lon": 9.95398,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 211545950,
-      "sog": 6.2,
-      "name": "HANSA",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.52512,
-      "lon": 9.88957,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 211622450,
-      "sog": 0,
-      "name": "MARION DEYMANN",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 54.8577,
-      "lon": 10.52216,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 219026197,
-      "sog": 4.4,
-      "name": "AEROEXPRESSEN",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.53398,
-      "lon": 9.88132,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 211560830,
-      "sog": 0,
-      "name": "DAT OLE LAND 2",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.36032,
-      "lon": 10.14711,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 211212680,
-      "sog": 0,
-      "name": "TODENDORF",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 61.13285,
-      "lon": 21.44199,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 230708000,
-      "sog": 0,
-      "name": "VICTORIA",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.4726,
-      "lon": 9.8672,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 211212130,
-      "sog": 0,
-      "name": "NORDSTRAND",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 59.34453,
-      "lon": 18.11808,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 265067180,
-      "sog": 0,
-      "name": "NOVA",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.5182,
-      "lon": 9.94651,
-      "ts": "2026-12-12T19:56:24.269827+00:00",
-      "mmsi": 244772000,
-      "sog": 0.1,
-      "name": "LEONIE",
-      "ship_type": null,
-      "nav_status": 5
-    },
     {
       "lat": 56.38792,
       "lon": 16.30943,
@@ -1501,6 +231,1276 @@
       "name": "LUNA",
       "ship_type": null,
       "nav_status": 5
+    },
+    {
+      "lat": 59.67468,
+      "lon": 10.60443,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 257089480,
+      "sog": 0,
+      "name": "IVAR FORMO",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.30888,
+      "lon": 18.09896,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265802740,
+      "sog": 0,
+      "name": "EMELIE II",
+      "ship_type": 69,
+      "nav_status": 15
+    },
+    {
+      "lat": 57.59364,
+      "lon": 9.95695,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 219006443,
+      "sog": 0,
+      "name": "SKOVSMOSE HG5",
+      "ship_type": null,
+      "nav_status": 15
+    },
+    {
+      "lat": 55.60138,
+      "lon": 12.48244,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 219850000,
+      "sog": 0,
+      "name": "JOULIUS",
+      "ship_type": 52,
+      "nav_status": 0
+    },
+    {
+      "lat": 55.7106,
+      "lon": 12.5995,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 220476000,
+      "sog": 0,
+      "name": "FRIGGA",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 56.16449,
+      "lon": 15.59571,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265604580,
+      "sog": 0,
+      "name": "ASPO 2",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.60331,
+      "lon": 18.80057,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 261007950,
+      "sog": 0,
+      "name": "JAS-76",
+      "ship_type": null,
+      "nav_status": 7
+    },
+    {
+      "lat": 65.39247,
+      "lon": 22.64572,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 230935000,
+      "sog": 6.7,
+      "name": "EIRA",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 57.56553,
+      "lon": 11.40175,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 257182000,
+      "sog": 19.9,
+      "name": "COLOR FANTASY",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.31529,
+      "lon": 10.13526,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 211865680,
+      "sog": 0,
+      "name": "WIK",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 60.43236,
+      "lon": 22.21695,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 230987410,
+      "sog": 0,
+      "name": "MERGUS",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 54.63562,
+      "lon": 11.35536,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 205210000,
+      "sog": 0,
+      "name": "WISMAR",
+      "ship_type": null,
+      "nav_status": 3
+    },
+    {
+      "lat": 56.1626,
+      "lon": 15.56854,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265535170,
+      "sog": 0,
+      "name": "BJORKSUNDET",
+      "ship_type": 99,
+      "nav_status": 0
+    },
+    {
+      "lat": 58.69204,
+      "lon": 13.20069,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 266666000,
+      "sog": 0,
+      "name": "U/F ASTERIX",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 56.15214,
+      "lon": 10.25456,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 219022903,
+      "sog": 0,
+      "name": "EXPRESS 3",
+      "ship_type": 45,
+      "nav_status": 9
+    },
+    {
+      "lat": 57.67422,
+      "lon": 11.66487,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 266142000,
+      "sog": 0,
+      "name": "FALKEN",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.83654,
+      "lon": 10.47046,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 258170360,
+      "sog": 0,
+      "name": "SOUTHERN PROMISE",
+      "ship_type": null,
+      "nav_status": 15
+    },
+    {
+      "lat": 58.61691,
+      "lon": 16.1824,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265500680,
+      "sog": 0.1,
+      "name": "ANDERS BURE",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 53.54466,
+      "lon": 9.95621,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 211437330,
+      "sog": 0,
+      "name": "WOLFGANG BORCHERT",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.53294,
+      "lon": 9.96289,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 211774670,
+      "sog": 0,
+      "name": "QUANTUM",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.17568,
+      "lon": 12.11991,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 211316340,
+      "sog": 0,
+      "name": "SEEADLER",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 57.72069,
+      "lon": 11.98011,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265068090,
+      "sog": 0,
+      "name": "TAMBUR",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.50983,
+      "lon": 9.94917,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 211147880,
+      "sog": 7.3,
+      "name": "WS31",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 57.05925,
+      "lon": 12.27283,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 266452000,
+      "sog": 0,
+      "name": "F/V KUNGSVIK",
+      "ship_type": null,
+      "nav_status": 7
+    },
+    {
+      "lat": 53.894,
+      "lon": 9.14503,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 255809000,
+      "sog": 0,
+      "name": "JSP SAMSOE",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 58.66154,
+      "lon": 17.12517,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265507660,
+      "sog": 0,
+      "name": "PILOT 111 SE",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.89797,
+      "lon": 9.15393,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 305922000,
+      "sog": 3.4,
+      "name": "KAILEEN",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.5796,
+      "lon": 11.37685,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 244890000,
+      "sog": 0,
+      "name": "EN AVANT 25",
+      "ship_type": null,
+      "nav_status": 1
+    },
+    {
+      "lat": 55.77662,
+      "lon": 12.81575,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 249225000,
+      "sog": 12.7,
+      "name": "CGAS LEOPARD",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.3663,
+      "lon": 18.64737,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 255917427,
+      "sog": 0,
+      "name": "ALBIS",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 59.33487,
+      "lon": 24.07819,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 276752000,
+      "sog": 0,
+      "name": "AHTO 27",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.53243,
+      "lon": 18.55258,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 255806048,
+      "sog": 0,
+      "name": "NORDORINOCO",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 53.52287,
+      "lon": 9.93249,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 211587730,
+      "sog": 0,
+      "name": "DEEPENSCHRIEWER 1",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.34301,
+      "lon": 18.13195,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265073740,
+      "sog": 0,
+      "name": "DECKSTER",
+      "ship_type": null,
+      "nav_status": 15
+    },
+    {
+      "lat": 63.68313,
+      "lon": 20.33486,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265814500,
+      "sog": 0,
+      "name": "KERMIT",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.36998,
+      "lon": 10.15503,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 211514540,
+      "sog": 0,
+      "name": "PILOT LABOE",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 56.16597,
+      "lon": 10.22042,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 219025783,
+      "sog": 0,
+      "name": "MARLEN",
+      "ship_type": null,
+      "nav_status": 15
+    },
+    {
+      "lat": 59.73407,
+      "lon": 10.22017,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 257062600,
+      "sog": 0,
+      "name": "THOR III",
+      "ship_type": null,
+      "nav_status": 8
+    },
+    {
+      "lat": 57.32178,
+      "lon": 11.1274,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 220341000,
+      "sog": 0,
+      "name": "FN341 LINE H",
+      "ship_type": null,
+      "nav_status": 15
+    },
+    {
+      "lat": 57.59959,
+      "lon": 11.79384,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265650950,
+      "sog": 0.1,
+      "name": "RIVO",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.53792,
+      "lon": 9.86957,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 211513110,
+      "sog": 0,
+      "name": "BUNKER SERVICE 12",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 58.90146,
+      "lon": 17.95375,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265650790,
+      "sog": 0,
+      "name": "RESCUE VAVA",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 57.5964,
+      "lon": 11.78732,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 211325510,
+      "sog": 0,
+      "name": "KRISTIN",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 57.41568,
+      "lon": 11.4477,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 219945000,
+      "sog": 15.9,
+      "name": "NORDIC PEARL",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.5261,
+      "lon": 10.00241,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 211587750,
+      "sog": 0,
+      "name": "DEEPENSCHRIEWER 3",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 59.32729,
+      "lon": 18.07458,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265615050,
+      "sog": 0,
+      "name": "SUNNAN",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.74409,
+      "lon": 10.25702,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 218805000,
+      "sog": 0,
+      "name": "MILLERNTOR",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 57.05889,
+      "lon": 12.27382,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 266163000,
+      "sog": 0,
+      "name": "VG350 ALTHEA",
+      "ship_type": null,
+      "nav_status": 15
+    },
+    {
+      "lat": 53.52422,
+      "lon": 9.96682,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 244650969,
+      "sog": 0,
+      "name": "IBIS VIII",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.52571,
+      "lon": 10.00329,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 211701890,
+      "sog": 0,
+      "name": "JOHANNES DALMANN",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.92232,
+      "lon": 22.41315,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 230046140,
+      "sog": 0,
+      "name": "VIGGEN",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.89178,
+      "lon": 10.41264,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 219000836,
+      "sog": 0,
+      "name": "AEROESKOEBING",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.51726,
+      "lon": 9.96636,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 211519730,
+      "sog": 0,
+      "name": "SCHLEPPKO 16",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.73568,
+      "lon": 10.21563,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 257768500,
+      "sog": 0,
+      "name": "MOROEY 2",
+      "ship_type": null,
+      "nav_status": 8
+    },
+    {
+      "lat": 57.67457,
+      "lon": 11.66475,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 266150000,
+      "sog": 0,
+      "name": "SANDEFJORD",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 57.80368,
+      "lon": 9.98958,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 356961000,
+      "sog": 10.1,
+      "name": "GU PRIDE",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.53128,
+      "lon": 17.00767,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265051080,
+      "sog": 0,
+      "name": "HJULSTABRON",
+      "ship_type": null,
+      "nav_status": 15
+    },
+    {
+      "lat": 53.89171,
+      "lon": 9.14263,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 244700456,
+      "sog": 0,
+      "name": "PRINS 2",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 54.37243,
+      "lon": 10.15729,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 211533730,
+      "sog": 0,
+      "name": "PILOT HOLTENAU",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.65957,
+      "lon": 24.06216,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 630001368,
+      "sog": 4,
+      "name": "ULTRA 4",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.89026,
+      "lon": 9.14589,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 218050910,
+      "sog": 0,
+      "name": "KEHDINGEN",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 57.77208,
+      "lon": 11.61932,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265001160,
+      "sog": 0,
+      "name": "RESCUE B MELLGREN",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 57.64632,
+      "lon": 11.25372,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 249712000,
+      "sog": 16.3,
+      "name": "MEIN SCHIFF FLOW",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.83117,
+      "lon": 11.12374,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 305370000,
+      "sog": 0,
+      "name": "CAROLIN G.",
+      "ship_type": 70,
+      "nav_status": 5
+    },
+    {
+      "lat": 55.86092,
+      "lon": 12.85116,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265701610,
+      "sog": 0,
+      "name": "FLYER",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 53.90229,
+      "lon": 11.46283,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 304011026,
+      "sog": 0,
+      "name": "THEBE",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 53.52507,
+      "lon": 10.00479,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 211701600,
+      "sog": 0,
+      "name": "JOHANN REINKE",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.05849,
+      "lon": 10.40888,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 257860500,
+      "sog": 0,
+      "name": "LINNEA",
+      "ship_type": null,
+      "nav_status": 7
+    },
+    {
+      "lat": 53.54453,
+      "lon": 9.98567,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 211807290,
+      "sog": 0,
+      "name": "KONSUL",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 58.19638,
+      "lon": 11.24084,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 538006310,
+      "sog": 0.1,
+      "name": "SEAGAS LOYALTY",
+      "ship_type": null,
+      "nav_status": 1
+    },
+    {
+      "lat": 59.35565,
+      "lon": 18.41174,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265604470,
+      "sog": 0,
+      "name": "LINEA",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.33539,
+      "lon": 10.1554,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 211553850,
+      "sog": 0,
+      "name": "HABICHT",
+      "ship_type": null,
+      "nav_status": 15
+    },
+    {
+      "lat": 59.30376,
+      "lon": 18.08362,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265519440,
+      "sog": 0,
+      "name": "JEHANDER 1",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.32666,
+      "lon": 18.07568,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265085200,
+      "sog": 0,
+      "name": "KING",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 55.10697,
+      "lon": 14.11939,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 314910000,
+      "sog": 11.8,
+      "name": "GREY WHALE",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 57.05885,
+      "lon": 12.27407,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265031100,
+      "sog": 0,
+      "name": "VG 11 RANSKAR",
+      "ship_type": null,
+      "nav_status": 7
+    },
+    {
+      "lat": 59.35163,
+      "lon": 18.26531,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265522520,
+      "sog": 0,
+      "name": "VINDOGA",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.5425,
+      "lon": 9.97786,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 211459920,
+      "sog": 0,
+      "name": "BUNTHAUS",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.46007,
+      "lon": 18.81292,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 563307400,
+      "sog": 0.3,
+      "name": "PALM ISLAND",
+      "ship_type": null,
+      "nav_status": 1
+    },
+    {
+      "lat": 57.70021,
+      "lon": 11.91821,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265025230,
+      "sog": 0,
+      "name": "SOTEN",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 57.59415,
+      "lon": 9.96231,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 220043000,
+      "sog": 0,
+      "name": "HM120 MONICA VEST",
+      "ship_type": null,
+      "nav_status": 7
+    },
+    {
+      "lat": 63.43827,
+      "lon": 10.41064,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 258030250,
+      "sog": 0,
+      "name": "SAR RITA IRENE",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.56556,
+      "lon": 11.19706,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 248022000,
+      "sog": 13.1,
+      "name": "STAVANGER TS",
+      "ship_type": null,
+      "nav_status": 4
+    },
+    {
+      "lat": 57.70885,
+      "lon": 11.70204,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265573150,
+      "sog": 0.3,
+      "name": "GULLMAJ",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 57.70754,
+      "lon": 11.66276,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265547240,
+      "sog": 0,
+      "name": "VIPAN",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.84023,
+      "lon": 25.77178,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 667002323,
+      "sog": 0.6,
+      "name": "LISTIGA",
+      "ship_type": null,
+      "nav_status": 1
+    },
+    {
+      "lat": 54.59146,
+      "lon": 11.33652,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 205597000,
+      "sog": 8.7,
+      "name": "MEUSE RIVER",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 60.16965,
+      "lon": 24.97255,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 230289000,
+      "sog": 0,
+      "name": "SISU",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 53.54487,
+      "lon": 9.97151,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 211184660,
+      "sog": 0,
+      "name": "RAINER ABICHT",
+      "ship_type": null,
+      "nav_status": 15
+    },
+    {
+      "lat": 58.70806,
+      "lon": 10.3593,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 244780569,
+      "sog": 5.9,
+      "name": "AMADEUS SILVER",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.54208,
+      "lon": 9.98012,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 211162610,
+      "sog": 0,
+      "name": "PRINCESS",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.52507,
+      "lon": 18.54938,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 261182015,
+      "sog": 0,
+      "name": "CZSZ-04",
+      "ship_type": null,
+      "nav_status": 2
+    },
+    {
+      "lat": 59.25985,
+      "lon": 10.42317,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 257058500,
+      "sog": 0,
+      "name": "INGEBORG PLATOU",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.40604,
+      "lon": 18.65206,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 261027110,
+      "sog": 0,
+      "name": "KONTROLER 20",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 55.6774,
+      "lon": 11.08263,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 219023833,
+      "sog": 0,
+      "name": "DANPILOT DELTA",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 57.59428,
+      "lon": 9.95913,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 219002774,
+      "sog": 0,
+      "name": "MARGRETHE GAARDBO",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.51593,
+      "lon": 11.25912,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 246702000,
+      "sog": 0,
+      "name": "SEA VANQUISH",
+      "ship_type": null,
+      "nav_status": 1
+    },
+    {
+      "lat": 56.15162,
+      "lon": 10.2308,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 219012076,
+      "sog": 0,
+      "name": "MIRA A",
+      "ship_type": 31,
+      "nav_status": 5
+    },
+    {
+      "lat": 57.86523,
+      "lon": 19.05917,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265604510,
+      "sog": 1.2,
+      "name": "BODILLA",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 56.0441,
+      "lon": 12.69059,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 219000368,
+      "sog": 0,
+      "name": "MERCANDIA IV",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 55.85944,
+      "lon": 12.82735,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 266262000,
+      "sog": 0,
+      "name": "FINNPARTNER",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.54489,
+      "lon": 9.95771,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 211462080,
+      "sog": 0,
+      "name": "OORTKATEN",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.14662,
+      "lon": 12.11149,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 211269660,
+      "sog": 0.1,
+      "name": "WINDCAT 28",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 54.5317,
+      "lon": 18.52289,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 261269000,
+      "sog": 0,
+      "name": "FAIRPLAY-73",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 57.68807,
+      "lon": 11.88741,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 266203000,
+      "sog": 8.4,
+      "name": "FOX SUNRISE",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.54545,
+      "lon": 9.96674,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 211518130,
+      "sog": 0,
+      "name": "CHRISTA GLITSCHER",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.11119,
+      "lon": 12.08841,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 211638130,
+      "sog": 0,
+      "name": "KREBS HELIOS",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 56.09455,
+      "lon": 12.45792,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 219024177,
+      "sog": 0,
+      "name": "DANPILOT HOTEL",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 63.87017,
+      "lon": 9.61544,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 257167500,
+      "sog": 0,
+      "name": "LINA",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.88768,
+      "lon": 10.74849,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 259904000,
+      "sog": 0,
+      "name": "TUG FRIER",
+      "ship_type": null,
+      "nav_status": 8
+    },
+    {
+      "lat": 59.32199,
+      "lon": 18.10418,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265629200,
+      "sog": 0,
+      "name": "RIDDARFJARDEN",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 58.8009,
+      "lon": 17.8358,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265566420,
+      "sog": 0,
+      "name": "BAMSE",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 57.61591,
+      "lon": 11.79434,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265547230,
+      "sog": 0,
+      "name": "YLVA",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 57.64465,
+      "lon": 11.85816,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265026000,
+      "sog": 0,
+      "name": "ALVSBORG GG150",
+      "ship_type": null,
+      "nav_status": 7
+    },
+    {
+      "lat": 53.53397,
+      "lon": 9.88133,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 211560830,
+      "sog": 0,
+      "name": "DAT OLE LAND 2",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 57.64501,
+      "lon": 11.85848,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 219026170,
+      "sog": 0,
+      "name": "AHLMA WEST",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.52569,
+      "lon": 10.00204,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 211768470,
+      "sog": 0,
+      "name": "EDE",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.54053,
+      "lon": 9.91101,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 211436040,
+      "sog": 8.5,
+      "name": "PETER",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.40253,
+      "lon": 18.35583,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265649350,
+      "sog": 0,
+      "name": "GALLNO",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.35544,
+      "lon": 18.67575,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 261000320,
+      "sog": 0,
+      "name": "RUBIN",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.54265,
+      "lon": 9.97856,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 211896540,
+      "sog": 0,
+      "name": "KLEIN HEINI",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 56.15496,
+      "lon": 15.58281,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265586870,
+      "sog": 0,
+      "name": "RODNABBA",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 56.03689,
+      "lon": 14.55458,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265636750,
+      "sog": 0,
+      "name": "RESCUE ADAM JOHAN",
+      "ship_type": null,
+      "nav_status": 15
+    },
+    {
+      "lat": 53.54059,
+      "lon": 9.92835,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 211217890,
+      "sog": 12.6,
+      "name": "FAIRPLAY-99",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 57.24056,
+      "lon": 12.11201,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 266169000,
+      "sog": 0,
+      "name": "TAERNAN VG104",
+      "ship_type": null,
+      "nav_status": 7
+    },
+    {
+      "lat": 57.70713,
+      "lon": 11.65967,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 265082670,
+      "sog": 0,
+      "name": "VINGA",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 56.03263,
+      "lon": 12.61739,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "mmsi": 219230000,
+      "sog": 0,
+      "name": "TYCHO BRAHE",
+      "ship_type": null,
+      "nav_status": 0
     }
   ],
   "military_aircraft": [
@@ -1675,1204 +1675,1204 @@
   ],
   "gpsjam_cells": [
     {
-      "lat": 59.762,
-      "lon": 26.044,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
+      "lat": 56.451,
+      "lon": 27.286,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
       "severity": 50.0,
-      "hex": "8411359ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 54.789,
-      "lon": 25.87,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 50.0,
-      "hex": "841f41dffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 53.56,
-      "lon": 23.801,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 50.0,
-      "hex": "841f427ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 54.052,
-      "lon": 23.065,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 50.0,
-      "hex": "841f42dffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 55.142,
-      "lon": 25.78,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 50.0,
-      "hex": "841f457ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 54.579,
-      "lon": 29.501,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 50.0,
-      "hex": "841f4ddffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 56.739,
-      "lon": 25.976,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 50.0,
-      "hex": "841f617ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 56.104,
-      "lon": 27.369,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 50.0,
-      "hex": "841f6e3ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 56.597,
-      "lon": 26.633,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 50.0,
-      "hex": "841f6e9ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 55.239,
-      "lon": 22.096,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 50.0,
-      "hex": "841f717ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 55.933,
-      "lon": 21.871,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 50.0,
-      "hex": "841f719ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 55.811,
-      "lon": 22.529,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 50.0,
-      "hex": "841f71bffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 55.478,
-      "lon": 20.788,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 44.4,
-      "hex": "841f703ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 58.463,
-      "lon": 25.439,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 43.8,
-      "hex": "841134dffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 53.951,
-      "lon": 21.895,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 42.9,
-      "hex": "841f551ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 60.822,
-      "lon": 30.603,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 41.7,
-      "hex": "8411009ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 62.694,
-      "lon": 24.62,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 40.0,
-      "hex": "8408d65ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 55.702,
-      "lon": 19.47,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 40.0,
-      "hex": "841f70dffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 55.131,
-      "lon": 20.906,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 40.0,
-      "hex": "841f739ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 54.632,
-      "lon": 23.498,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 38.9,
-      "hex": "841f463ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 62.98,
-      "lon": 25.129,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 38.1,
-      "hex": "8408d67ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 55.824,
-      "lon": 20.668,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 38.1,
-      "hex": "841f70bffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 53.694,
-      "lon": 23.168,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 37.8,
-      "hex": "841f425ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 62.901,
-      "lon": 25.835,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 37.5,
-      "hex": "8408d2dffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 65.684,
-      "lon": 28.721,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 37.5,
-      "hex": "8408d8dffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 62.617,
-      "lon": 25.317,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 37.5,
-      "hex": "841125bffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 54.763,
-      "lon": 22.854,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 37.5,
-      "hex": "841f461ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 54.409,
-      "lon": 22.96,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 37.5,
-      "hex": "841f467ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 56.166,
-      "lon": 20.546,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 36.7,
-      "hex": "841f755ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 61.604,
-      "lon": 25.181,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 35.7,
-      "hex": "8411243ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 61.887,
-      "lon": 25.681,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 35.7,
-      "hex": "8411255ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 56.031,
-      "lon": 23.079,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 35.7,
-      "hex": "841f627ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 54.277,
-      "lon": 23.6,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 34.6,
-      "hex": "841f429ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 59.483,
-      "lon": 25.57,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 33.3,
-      "hex": "84089b7ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 65.768,
-      "lon": 27.935,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 33.3,
-      "hex": "8408dc7ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 59.404,
-      "lon": 30.432,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 33.3,
-      "hex": "8411065ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 59.52,
-      "lon": 29.781,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 33.3,
-      "hex": "841106dffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 61.969,
-      "lon": 24.998,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 33.3,
-      "hex": "841125dffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 59.631,
-      "lon": 29.131,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 33.3,
-      "hex": "8411317ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 59.844,
-      "lon": 27.829,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 33.3,
-      "hex": "8411319ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 59.017,
-      "lon": 26.366,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 33.3,
-      "hex": "8411343ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 59.112,
-      "lon": 25.735,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 33.3,
-      "hex": "841134bffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 60.04,
-      "lon": 26.528,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 33.3,
-      "hex": "841135bffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 57.786,
-      "lon": 27.439,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 33.3,
-      "hex": "8411367ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 54.996,
-      "lon": 30.573,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 33.3,
-      "hex": "8411a4dffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 53.919,
-      "lon": 23.701,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 33.3,
-      "hex": "841f421ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 54.142,
-      "lon": 24.238,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 33.3,
-      "hex": "841f42bffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 55.685,
-      "lon": 23.185,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 33.3,
-      "hex": "841f44dffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 54.536,
-      "lon": 22.317,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 33.3,
-      "hex": "841f465ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 55.114,
-      "lon": 22.747,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 33.3,
-      "hex": "841f469ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 54.023,
-      "lon": 29.017,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 33.3,
-      "hex": "841f489ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 54.383,
-      "lon": 28.947,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 33.3,
-      "hex": "841f4c3ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 54.183,
-      "lon": 28.395,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 33.3,
-      "hex": "841f4c7ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 53.825,
-      "lon": 22.533,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 33.3,
-      "hex": "841f553ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 54.182,
-      "lon": 22.425,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 33.3,
-      "hex": "841f55bffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 56.375,
-      "lon": 22.971,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 33.3,
-      "hex": "841f621ffffffff",
-      "date": "2026-12-11"
+      "hex": "841f6ebffffffff",
+      "date": "2026-12-12"
     },
     {
       "lat": 55.592,
       "lon": 20.13,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 33.3,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 50.0,
       "hex": "841f701ffffffff",
-      "date": "2026-12-11"
+      "date": "2026-12-12"
     },
     {
-      "lat": 55.464,
-      "lon": 22.639,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 33.3,
-      "hex": "841f713ffffffff",
-      "date": "2026-12-11"
+      "lat": 55.358,
+      "lon": 19.597,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 50.0,
+      "hex": "841f705ffffffff",
+      "date": "2026-12-12"
     },
     {
-      "lat": 55.361,
-      "lon": 21.443,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 33.3,
-      "hex": "841f715ffffffff",
-      "date": "2026-12-11"
+      "lat": 55.246,
+      "lon": 20.252,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 50.0,
+      "hex": "841f707ffffffff",
+      "date": "2026-12-12"
     },
     {
-      "lat": 55.707,
-      "lon": 21.327,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 33.3,
-      "hex": "841f71dffffffff",
-      "date": "2026-12-11"
+      "lat": 55.702,
+      "lon": 19.47,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 50.0,
+      "hex": "841f70dffffffff",
+      "date": "2026-12-12"
     },
     {
-      "lat": 55.569,
-      "lon": 18.28,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 33.3,
-      "hex": "841f761ffffffff",
-      "date": "2026-12-11"
+      "lat": 55.131,
+      "lon": 20.906,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 50.0,
+      "hex": "841f739ffffffff",
+      "date": "2026-12-12"
     },
     {
-      "lat": 57.678,
-      "lon": 28.052,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 31.6,
-      "hex": "841132dffffffff",
-      "date": "2026-12-11"
+      "lat": 55.587,
+      "lon": 21.984,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 44.4,
+      "hex": "841f711ffffffff",
+      "date": "2026-12-12"
     },
     {
-      "lat": 55.336,
-      "lon": 23.291,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 31.2,
-      "hex": "841f445ffffffff",
-      "date": "2026-12-11"
+      "lat": 65.684,
+      "lon": 28.721,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 42.9,
+      "hex": "8408d8dffffffff",
+      "date": "2026-12-12"
     },
     {
-      "lat": 55.936,
-      "lon": 20.006,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 31.2,
-      "hex": "841f709ffffffff",
-      "date": "2026-12-11"
+      "lat": 59.404,
+      "lon": 30.432,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 42.9,
+      "hex": "8411065ffffffff",
+      "date": "2026-12-12"
     },
     {
-      "lat": 59.788,
-      "lon": 30.309,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 31.0,
-      "hex": "8411061ffffffff",
-      "date": "2026-12-11"
+      "lat": 55.478,
+      "lon": 20.788,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 41.7,
+      "hex": "841f703ffffffff",
+      "date": "2026-12-12"
     },
     {
       "lat": 54.422,
       "lon": 19.321,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 30.0,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 41.2,
       "hex": "841f727ffffffff",
-      "date": "2026-12-11"
+      "date": "2026-12-12"
     },
     {
-      "lat": 56.052,
-      "lon": 21.21,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 30.0,
-      "hex": "841f757ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 55.205,
-      "lon": 23.94,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 29.6,
-      "hex": "841f447ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 61.52,
-      "lon": 25.858,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 28.6,
-      "hex": "8411209ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 62.082,
-      "lon": 26.884,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 28.6,
-      "hex": "841121dffffffff",
-      "date": "2026-12-11"
+      "lat": 58.599,
+      "lon": 28.891,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 40.0,
+      "hex": "841133dffffffff",
+      "date": "2026-12-12"
     },
     {
       "lat": 53.957,
       "lon": 20.088,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 28.6,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 40.0,
       "hex": "841f541ffffffff",
-      "date": "2026-12-11"
+      "date": "2026-12-12"
     },
     {
-      "lat": 56.19,
-      "lon": 25.504,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 28.6,
-      "hex": "841f633ffffffff",
-      "date": "2026-12-11"
+      "lat": 58.091,
+      "lon": 25.6,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 40.0,
+      "hex": "841f65bffffffff",
+      "date": "2026-12-12"
     },
     {
-      "lat": 60.589,
-      "lon": 25.054,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 28.5,
-      "hex": "8411269ffffffff",
-      "date": "2026-12-11"
+      "lat": 56.052,
+      "lon": 21.21,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 40.0,
+      "hex": "841f757ffffffff",
+      "date": "2026-12-12"
     },
     {
-      "lat": 60.955,
-      "lon": 24.875,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 28.0,
-      "hex": "8411245ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 60.871,
-      "lon": 25.537,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 27.3,
-      "hex": "841126bffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 62.407,
-      "lon": 24.122,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 26.7,
-      "hex": "84088b3ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 54.361,
-      "lon": 24.778,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 25.6,
-      "hex": "841f407ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 59.853,
-      "lon": 25.401,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 25.0,
-      "hex": "84089b3ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 58.058,
-      "lon": 27.913,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 25.0,
-      "hex": "8411329ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 58.98,
-      "lon": 28.757,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 25.0,
-      "hex": "8411339ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 57.993,
-      "lon": 26.213,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 25.0,
-      "hex": "8411369ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 54.985,
-      "lon": 23.395,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 25.0,
-      "hex": "841f46bffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 53.839,
-      "lon": 20.729,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 25.0,
-      "hex": "841f543ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 54.194,
-      "lon": 20.612,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 25.0,
-      "hex": "841f54bffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 57.296,
-      "lon": 28.188,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 25.0,
-      "hex": "841f6cbffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 54.662,
-      "lon": 19.845,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 25.0,
-      "hex": "841f723ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 55.808,
-      "lon": 18.809,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 25.0,
-      "hex": "841f76bffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 54.853,
-      "lon": 24.041,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 24.1,
-      "hex": "841f40dffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 62.332,
-      "lon": 24.811,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 23.1,
-      "hex": "8411259ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 65.961,
-      "lon": 29.347,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 22.2,
-      "hex": "8408d81ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 65.922,
-      "lon": 26.364,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 22.2,
-      "hex": "8408dc9ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 62.536,
-      "lon": 26.016,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 22.2,
-      "hex": "8411253ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 58.924,
-      "lon": 24.651,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 21.6,
-      "hex": "84089a3ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 62.253,
-      "lon": 25.501,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 21.4,
-      "hex": "8411251ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 61.734,
-      "lon": 20.713,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 20.0,
-      "hex": "84088c7ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 60.439,
-      "lon": 30.727,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 20.0,
-      "hex": "841100dffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 61.238,
-      "lon": 25.361,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 20.0,
-      "hex": "8411247ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 59.088,
-      "lon": 28.119,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 20.0,
-      "hex": "8411303ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 58.268,
-      "lon": 26.675,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 20.0,
-      "hex": "841136bffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 55.421,
-      "lon": 24.489,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 20.0,
-      "hex": "841f443ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 53.6,
-      "lon": 20.208,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 20.0,
-      "hex": "841f547ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 55.225,
-      "lon": 18.412,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 20.0,
-      "hex": "841f767ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 56.247,
-      "lon": 23.632,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 19.1,
-      "hex": "841f623ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 55.555,
-      "lon": 23.839,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 18.8,
-      "hex": "841f441ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 57.555,
-      "lon": 25.121,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 18.8,
-      "hex": "841f657ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 54.635,
-      "lon": 18.023,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 18.6,
-      "hex": "841f0d3ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 60.672,
-      "lon": 24.4,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 18.5,
-      "hex": "8408993ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 63.265,
-      "lon": 25.651,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 18.5,
-      "hex": "8408d29ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 54.286,
-      "lon": 18.155,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 18.5,
-      "hex": "841f099ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 54.07,
-      "lon": 19.446,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 18.2,
-      "hex": "841f54dffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 53.593,
-      "lon": 22.005,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 18.2,
-      "hex": "841f557ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 56.507,
-      "lon": 20.423,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 17.5,
-      "hex": "841f75dffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 62.818,
-      "lon": 26.542,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 16.7,
-      "hex": "8408d25ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 65.564,
-      "lon": 26.558,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 16.7,
-      "hex": "8408dcdffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 61.802,
-      "lon": 26.365,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 16.7,
-      "hex": "841120bffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 55.77,
-      "lon": 24.39,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 16.7,
-      "hex": "841f44bffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 55.843,
-      "lon": 25.597,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 16.7,
-      "hex": "841f459ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 58.224,
-      "lon": 24.923,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 16.7,
-      "hex": "841f659ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 54.879,
-      "lon": 18.543,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 16.7,
-      "hex": "841f72dffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 54.898,
-      "lon": 20.374,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 16.7,
-      "hex": "841f73dffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 55.465,
-      "lon": 18.939,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 16.7,
-      "hex": "841f763ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 59.658,
-      "lon": 24.3,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 16.4,
-      "hex": "84089b9ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 54.498,
-      "lon": 24.14,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 16.0,
-      "hex": "841f405ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 59.94,
-      "lon": 24.76,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 15.2,
-      "hex": "84089bbffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 55.669,
-      "lon": 17.619,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 15.0,
-      "hex": "841f76dffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 56.716,
-      "lon": 22.861,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 14.7,
-      "hex": "841f629ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 59.67,
-      "lon": 30.966,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 14.3,
-      "hex": "8411067ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 61.036,
-      "lon": 24.215,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 14.3,
-      "hex": "841124dffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 55.283,
-      "lon": 25.136,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 14.3,
-      "hex": "841f455ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 56.59,
-      "lon": 23.527,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 14.0,
-      "hex": "841f62bffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 54.931,
-      "lon": 25.23,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 13.9,
-      "hex": "841f40bffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 60.222,
-      "lon": 25.229,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 13.2,
-      "hex": "841126dffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 62.046,
-      "lon": 24.316,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 12.5,
-      "hex": "84088b7ffffffff",
-      "date": "2026-12-11"
-    },
-    {
-      "lat": 60.466,
-      "lon": 23.289,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 12.5,
-      "hex": "8408999ffffffff",
-      "date": "2026-12-11"
+      "lat": 58.463,
+      "lon": 25.439,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 38.1,
+      "hex": "841134dffffffff",
+      "date": "2026-12-12"
     },
     {
       "lat": 64.919,
       "lon": 26.175,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 12.5,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 37.5,
       "hex": "8408d11ffffffff",
-      "date": "2026-12-11"
+      "date": "2026-12-12"
     },
     {
-      "lat": 56.384,
-      "lon": 19.213,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 12.5,
-      "hex": "841f741ffffffff",
-      "date": "2026-12-11"
+      "lat": 65.564,
+      "lon": 26.558,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 37.5,
+      "hex": "8408dcdffffffff",
+      "date": "2026-12-12"
     },
     {
-      "lat": 60.388,
-      "lon": 23.935,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 12.3,
-      "hex": "8408991ffffffff",
-      "date": "2026-12-11"
+      "lat": 57.993,
+      "lon": 26.213,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 37.5,
+      "hex": "8411369ffffffff",
+      "date": "2026-12-12"
     },
     {
-      "lat": 54.982,
-      "lon": 17.89,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 12.2,
-      "hex": "841f0dbffffffff",
-      "date": "2026-12-11"
+      "lat": 53.919,
+      "lon": 23.701,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 37.5,
+      "hex": "841f421ffffffff",
+      "date": "2026-12-12"
     },
     {
-      "lat": 56.25,
-      "lon": 18.01,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 11.9,
-      "hex": "841f293ffffffff",
-      "date": "2026-12-11"
+      "lat": 54.542,
+      "lon": 28.321,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 37.5,
+      "hex": "841f4c1ffffffff",
+      "date": "2026-12-12"
     },
     {
-      "lat": 56.149,
-      "lon": 18.677,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 11.8,
-      "hex": "841f745ffffffff",
-      "date": "2026-12-11"
+      "lat": 54.052,
+      "lon": 23.065,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 37.1,
+      "hex": "841f42dffffffff",
+      "date": "2026-12-12"
     },
     {
-      "lat": 58.354,
-      "lon": 24.241,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 11.1,
-      "hex": "84089a5ffffffff",
-      "date": "2026-12-11"
+      "lat": 54.277,
+      "lon": 23.6,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 36.7,
+      "hex": "841f429ffffffff",
+      "date": "2026-12-12"
     },
     {
-      "lat": 65.279,
-      "lon": 25.982,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 11.1,
-      "hex": "8408d1bffffffff",
-      "date": "2026-12-11"
+      "lat": 55.205,
+      "lon": 23.94,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 36.4,
+      "hex": "841f447ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 59.631,
+      "lon": 29.131,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 36.2,
+      "hex": "8411317ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 54.763,
+      "lon": 22.854,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 35.7,
+      "hex": "841f461ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 55.824,
+      "lon": 20.668,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 35.7,
+      "hex": "841f70bffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 55.225,
+      "lon": 18.412,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 35.7,
+      "hex": "841f767ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 59.483,
+      "lon": 25.57,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 33.3,
+      "hex": "84089b7ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 59.018,
+      "lon": 30.553,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 33.3,
+      "hex": "8411159ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 61.433,
+      "lon": 26.535,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 33.3,
+      "hex": "8411201ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 62.536,
+      "lon": 26.016,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 33.3,
+      "hex": "8411253ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 60.783,
+      "lon": 26.2,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 33.3,
+      "hex": "8411263ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 59.193,
+      "lon": 27.481,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 33.3,
+      "hex": "841130bffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 59.74,
+      "lon": 28.48,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 33.3,
+      "hex": "8411311ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 59.466,
+      "lon": 27.975,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 33.3,
+      "hex": "841131dffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 58.058,
+      "lon": 27.913,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 33.3,
+      "hex": "8411329ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 58.868,
+      "lon": 29.395,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 33.3,
+      "hex": "8411331ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 58.484,
+      "lon": 29.523,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 33.3,
+      "hex": "8411335ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 57.892,
+      "lon": 26.825,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 33.3,
+      "hex": "8411361ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 53.694,
+      "lon": 23.168,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 33.3,
+      "hex": "841f425ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 54.632,
+      "lon": 23.498,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 33.3,
+      "hex": "841f463ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 54.409,
+      "lon": 22.96,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 33.3,
+      "hex": "841f467ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 54.22,
+      "lon": 29.569,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 33.3,
+      "hex": "841f4d5ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 54.31,
+      "lon": 19.967,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 33.3,
+      "hex": "841f549ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 54.194,
+      "lon": 20.612,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 33.3,
+      "hex": "841f54bffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 53.951,
+      "lon": 21.895,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 33.3,
+      "hex": "841f551ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 57.419,
+      "lon": 25.79,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 33.3,
+      "hex": "841f619ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 55.127,
+      "lon": 29.993,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 33.3,
+      "hex": "841f6b3ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 57.329,
+      "lon": 29.893,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 33.3,
+      "hex": "841f6dbffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 56.597,
+      "lon": 26.633,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 33.3,
+      "hex": "841f6e9ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 55.464,
+      "lon": 22.639,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 33.3,
+      "hex": "841f713ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 55.361,
+      "lon": 21.443,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 33.3,
+      "hex": "841f715ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 55.707,
+      "lon": 21.327,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 33.3,
+      "hex": "841f71dffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 54.361,
+      "lon": 24.778,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 32.6,
+      "hex": "841f407ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 59.853,
+      "lon": 25.401,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 31.2,
+      "hex": "84089b3ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 54.182,
+      "lon": 22.425,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 30.0,
+      "hex": "841f55bffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 56.166,
+      "lon": 20.546,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 30.0,
+      "hex": "841f755ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 65.922,
+      "lon": 26.364,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 28.6,
+      "hex": "8408dc9ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 61.887,
+      "lon": 25.681,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 28.6,
+      "hex": "8411255ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 58.918,
+      "lon": 26.996,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 28.6,
+      "hex": "8411309ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 58.98,
+      "lon": 28.757,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 28.6,
+      "hex": "8411339ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 58.367,
+      "lon": 26.056,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 28.6,
+      "hex": "8411345ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 58.643,
+      "lon": 26.522,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 28.6,
+      "hex": "8411347ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 57.756,
+      "lon": 25.696,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 27.3,
+      "hex": "841f653ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 61.684,
+      "lon": 24.506,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 26.3,
+      "hex": "841124bffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 55.114,
+      "lon": 22.747,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 26.3,
+      "hex": "841f469ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 59.788,
+      "lon": 30.309,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 26.1,
+      "hex": "8411061ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 54.183,
+      "lon": 28.395,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 26.1,
+      "hex": "841f4c7ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 56.031,
+      "lon": 23.079,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 25.8,
+      "hex": "841f627ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 62.98,
+      "lon": 25.129,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 25.0,
+      "hex": "8408d67ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 62.082,
+      "lon": 26.884,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 25.0,
+      "hex": "841121dffffffff",
+      "date": "2026-12-12"
     },
     {
       "lat": 62.17,
       "lon": 26.192,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 11.1,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 25.0,
       "hex": "8411257ffffffff",
-      "date": "2026-12-11"
+      "date": "2026-12-12"
     },
     {
-      "lat": 56.535,
-      "lon": 25.41,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 11.1,
-      "hex": "841f63bffffffff",
-      "date": "2026-12-11"
+      "lat": 60.133,
+      "lon": 25.878,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 25.0,
+      "hex": "8411265ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 57.678,
+      "lon": 28.052,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 25.0,
+      "hex": "841132dffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 58.268,
+      "lon": 26.675,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 25.0,
+      "hex": "841136bffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 54.853,
+      "lon": 24.041,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 25.0,
+      "hex": "841f40dffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 54.023,
+      "lon": 29.017,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 25.0,
+      "hex": "841f489ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 54.898,
+      "lon": 28.246,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 25.0,
+      "hex": "841f4c9ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 57.08,
+      "lon": 25.884,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 25.0,
+      "hex": "841f611ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 62.253,
+      "lon": 25.501,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 23.1,
+      "hex": "8411251ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 53.825,
+      "lon": 22.533,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 23.1,
+      "hex": "841f553ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 54.985,
+      "lon": 23.395,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 22.6,
+      "hex": "841f46bffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 58.224,
+      "lon": 24.923,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 21.7,
+      "hex": "841f659ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 55.936,
+      "lon": 20.006,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 21.4,
+      "hex": "841f709ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 61.604,
+      "lon": 25.181,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 20.7,
+      "hex": "8411243ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 56.716,
+      "lon": 22.861,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 20.6,
+      "hex": "841f629ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 65.279,
+      "lon": 25.982,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 20.0,
+      "hex": "8408d1bffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 62.362,
+      "lon": 27.415,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 20.0,
+      "hex": "8411211ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 54.142,
+      "lon": 24.238,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 20.0,
+      "hex": "841f42bffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 55.421,
+      "lon": 24.489,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 20.0,
+      "hex": "841f443ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 53.6,
+      "lon": 20.208,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 20.0,
+      "hex": "841f547ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 54.075,
+      "lon": 21.254,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 20.0,
+      "hex": "841f55dffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 56.395,
+      "lon": 26.067,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 20.0,
+      "hex": "841f6edffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 60.955,
+      "lon": 24.875,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 19.4,
+      "hex": "8411245ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 60.589,
+      "lon": 25.054,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 19.0,
+      "hex": "8411269ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 61.32,
+      "lon": 24.693,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 18.5,
+      "hex": "8411241ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 55.336,
+      "lon": 23.291,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 18.4,
+      "hex": "841f445ffffffff",
+      "date": "2026-12-12"
     },
     {
       "lat": 65.349,
       "lon": 25.217,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 10.7,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 18.2,
       "hex": "8408c25ffffffff",
-      "date": "2026-12-11"
+      "date": "2026-12-12"
     },
     {
-      "lat": 61.113,
-      "lon": 23.555,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 10.5,
-      "hex": "84088a7ffffffff",
-      "date": "2026-12-11"
+      "lat": 56.535,
+      "lon": 25.41,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 18.2,
+      "hex": "841f63bffffffff",
+      "date": "2026-12-12"
     },
     {
-      "lat": 56.733,
-      "lon": 20.971,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 10.3,
-      "hex": "841f759ffffffff",
-      "date": "2026-12-11"
+      "lat": 56.247,
+      "lon": 23.632,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 17.6,
+      "hex": "841f623ffffffff",
+      "date": "2026-12-12"
     },
     {
-      "lat": 61.186,
-      "lon": 22.897,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 10.0,
-      "hex": "84088a1ffffffff",
-      "date": "2026-12-11"
+      "lat": 63.265,
+      "lon": 25.651,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 17.4,
+      "hex": "8408d29ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 55.669,
+      "lon": 17.619,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 17.1,
+      "hex": "841f76dffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 60.751,
+      "lon": 23.747,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 16.7,
+      "hex": "840899bffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 62.901,
+      "lon": 25.835,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 16.7,
+      "hex": "8408d2dffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 65.961,
+      "lon": 29.347,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 16.7,
+      "hex": "8408d81ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 62.332,
+      "lon": 24.811,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 16.7,
+      "hex": "8411259ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 58.542,
+      "lon": 27.147,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 16.7,
+      "hex": "841130dffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 54.383,
+      "lon": 28.947,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 16.7,
+      "hex": "841f4c3ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 55.685,
+      "lon": 23.185,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 16.1,
+      "hex": "841f44dffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 62.617,
+      "lon": 25.317,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 16.0,
+      "hex": "841125bffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 61.036,
+      "lon": 24.215,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 15.8,
+      "hex": "841124dffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 54.07,
+      "lon": 19.446,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 15.8,
+      "hex": "841f54dffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 58.924,
+      "lon": 24.651,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 15.4,
+      "hex": "84089a3ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 56.498,
+      "lon": 22.307,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 15.4,
+      "hex": "841f62dffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 59.457,
+      "lon": 23.223,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 15.2,
+      "hex": "8408981ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 56.384,
+      "lon": 19.213,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 15.0,
+      "hex": "841f741ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 59.376,
+      "lon": 23.85,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 14.7,
+      "hex": "8408987ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 60.222,
+      "lon": 25.229,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 14.7,
+      "hex": "841126dffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 62.451,
+      "lon": 26.715,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 14.3,
+      "hex": "8411219ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 60.503,
+      "lon": 25.709,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 14.3,
+      "hex": "8411261ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 58.834,
+      "lon": 25.274,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 14.3,
+      "hex": "8411349ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 55.465,
+      "lon": 18.939,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 14.3,
+      "hex": "841f763ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 55.808,
+      "lon": 18.809,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 14.3,
+      "hex": "841f76bffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 54.635,
+      "lon": 18.023,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 14.0,
+      "hex": "841f0d3ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 59.741,
+      "lon": 23.666,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 13.4,
+      "hex": "8408983ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 58.555,
+      "lon": 24.822,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 13.3,
+      "hex": "84089a7ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 60.871,
+      "lon": 25.537,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 13.3,
+      "hex": "841126bffffffff",
+      "date": "2026-12-12"
     },
     {
       "lat": 59.573,
       "lon": 24.934,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
-      "severity": 10.0,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 13.2,
       "hex": "84089b1ffffffff",
-      "date": "2026-12-11"
+      "date": "2026-12-12"
     },
     {
-      "lat": 56.044,
-      "lon": 19.342,
-      "ts": "2026-12-12T01:16:04.017198+00:00",
+      "lat": 59.94,
+      "lon": 24.76,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 13.2,
+      "hex": "84089bbffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 59.658,
+      "lon": 24.3,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 12.9,
+      "hex": "84089b9ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 56.487,
+      "lon": 18.544,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 12.7,
+      "hex": "841f74dffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 62.407,
+      "lon": 24.122,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 12.5,
+      "hex": "84088b3ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 60.466,
+      "lon": 23.289,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 12.5,
+      "hex": "8408999ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 61.52,
+      "lon": 25.858,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 12.5,
+      "hex": "8411209ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 61.238,
+      "lon": 25.361,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 12.5,
+      "hex": "8411247ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 54.982,
+      "lon": 17.89,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 11.9,
+      "hex": "841f0dbffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 56.59,
+      "lon": 23.527,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 11.9,
+      "hex": "841f62bffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 53.716,
+      "lon": 19.569,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 11.8,
+      "hex": "841f545ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 61.901,
+      "lon": 22.489,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 11.1,
+      "hex": "8408887ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 61.186,
+      "lon": 22.897,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 11.1,
+      "hex": "84088a1ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 65.705,
+      "lon": 25.01,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 11.1,
+      "hex": "8408c21ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 62.767,
+      "lon": 23.924,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 11.1,
+      "hex": "8408d6dffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 55.555,
+      "lon": 23.839,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 11.1,
+      "hex": "841f441ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 56.149,
+      "lon": 18.677,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 10.7,
+      "hex": "841f745ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 58.479,
+      "lon": 23.557,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 10.5,
+      "hex": "84089adffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 54.286,
+      "lon": 18.155,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 10.3,
+      "hex": "841f099ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 54.716,
+      "lon": 24.683,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 10.3,
+      "hex": "841f401ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 60.672,
+      "lon": 24.4,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
       "severity": 10.0,
-      "hex": "841f747ffffffff",
-      "date": "2026-12-11"
+      "hex": "8408993ffffffff",
+      "date": "2026-12-12"
+    },
+    {
+      "lat": 57.217,
+      "lon": 25.219,
+      "ts": "2026-12-13T01:14:58.601042+00:00",
+      "severity": 10.0,
+      "hex": "841f61dffffffff",
+      "date": "2026-12-12"
     }
   ],
   "firms": [

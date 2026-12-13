@@ -1,20 +1,34 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-12T19:56:52.086724+00:00",
+  "last_run_utc": "2026-12-13T01:15:27.162242+00:00",
   "last_level": "QUIET",
-  "freshness_msg": "Last scan: 2.8h ago",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 933,
-  "quiet_count": 406,
+  "total_scans": 934,
+  "quiet_count": 407,
   "watch_count": 479,
   "warn_count": 48,
   "correction_count": 4,
-  "generated_at": "2026-12-12 22:45 UTC",
+  "generated_at": "2026-12-13 01:15 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-13T01:15:27.181714+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "failed_count": 0,
+      "tier3_count": 1,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 159,
+      "stale_count": 11,
+      "alert_id": null,
+      "items": []
+    },
     {
       "ts": "2026-12-12T19:56:52.107826+00:00",
       "level": "QUIET",
@@ -486,36 +500,6 @@
       "stale_count": 6,
       "alert_id": null,
       "items": []
-    },
-    {
-      "ts": "2026-12-09T12:48:47.713976+00:00",
-      "level": "WATCH",
-      "count": 1,
-      "failed_count": 2,
-      "tier3_count": 2,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": true,
-      "new_items_count": 535,
-      "stale_count": 0,
-      "alert_id": "1209-1245",
-      "items": [
-        {
-          "title": "Pranc\u016bzija ir Baltijos \u0161alys pasira\u0161\u0117 susitarim\u0105 d\u0117l kovos su Rusijos hibridiniais karo veiksmais - Bernardinai.lt",
-          "source": "Lithuanian-language general (via GNews)",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVFlJajJMV05CbFBnc3kxOVc1TkdFQW5EeFNQZ0JPYjFPd3Z5YWp3VEI1QmlYc3hRZkFCNWRKWXAzakJrUXU2X0F4WHg1VUstMnNyV1Q4eFl6b2l5c0RLaDB6WWEwQmFWZU92QnBaMFl6NHVTX2lxNWNGSk9HVExJX1dDRWdFVGxWc29uTVBMaUtnRWlyMi14RE1fMGlkSzBIVThkSjUzMWVkRWpPZVJOSmJwLUM5TDRYSVhTdnM1bnpRM2s?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        }
-      ]
     }
   ],
   "recent_items": [
@@ -1299,32 +1283,32 @@
   "last_fastscan_utc": "2026-12-12T22:45:59.519707+00:00",
   "fastscan_feeds_ok": 57,
   "longterm": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-12",
     "window_days": 30,
     "trend_days": 7,
     "news": {
       "level": "ELEVATED",
       "trend": "down",
       "since": "2026-11-11",
-      "value": 115,
+      "value": 110,
       "thresholds": [
-        65.2,
-        126.8
+        65.4,
+        125.6
       ],
       "baseline_from": "2026-09-14",
-      "baseline_days": 60
+      "baseline_days": 61
     },
     "sensors": {
       "level": "LOW",
       "trend": "flat",
       "since": "2026-10-09",
-      "value": 0.94,
+      "value": 0.93,
       "thresholds": [
         0.85,
         1.22
       ],
       "baseline_from": "2026-08-14",
-      "baseline_days": 91,
+      "baseline_days": 92,
       "seasonal_adjusted": false
     },
     "breaks": [
@@ -1342,7 +1326,7 @@
     "window_days": 30,
     "scans": 176,
     "alerting_scans": 133,
-    "held_back_total": 114,
+    "held_back_total": 113,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
@@ -1352,7 +1336,7 @@
       {
         "reason": "already alerted",
         "label": "Same story already alerted",
-        "count": 42
+        "count": 41
       },
       {
         "reason": "speculation",
