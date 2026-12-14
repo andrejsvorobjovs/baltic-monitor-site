@@ -6565,6 +6565,13 @@
       "count": 1,
       "tier3_count": 0,
       "tone": null
+    },
+    {
+      "ts": "2026-12-14T01:15:38.247623+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "tier3_count": 0,
+      "tone": -5.291666666666667
     }
   ],
   "gpsjam_points": [
@@ -7063,6 +7070,10 @@
     {
       "ts": "2026-12-12T00:00:00+00:00",
       "count": 161
+    },
+    {
+      "ts": "2026-12-13T00:00:00+00:00",
+      "count": 169
     }
   ],
   "ais_points": [
@@ -9141,6 +9152,10 @@
     {
       "ts": "2026-12-13T19:56:03.034066+00:00",
       "count": 173
+    },
+    {
+      "ts": "2026-12-14T01:14:49.130934+00:00",
+      "count": 157
     }
   ],
   "military_points": [
@@ -11391,6 +11406,10 @@
     {
       "ts": "2026-12-13T19:56:03.435542+00:00",
       "count": 1
+    },
+    {
+      "ts": "2026-12-14T01:14:49.719550+00:00",
+      "count": 0
     }
   ],
   "firms_points": [
@@ -13321,6 +13340,10 @@
     {
       "ts": "2026-12-13T19:56:05.974893+00:00",
       "count": 9
+    },
+    {
+      "ts": "2026-12-14T01:14:55.261619+00:00",
+      "count": 8
     }
   ],
   "entsoe_points": [
@@ -15230,6 +15253,10 @@
     },
     {
       "ts": "2026-12-13T19:56:33.280722+00:00",
+      "count": 0
+    },
+    {
+      "ts": "2026-12-14T01:15:07.738554+00:00",
       "count": 0
     }
   ],
@@ -25906,6 +25933,23 @@
     {
       "ts": "2026-12-13T19:56:33.285645+00:00",
       "deviation_pct": -5.481005232373715,
+      "sources_included": 3,
+      "narrative": "GPS jamming, AIS vessel activity, thermal hotspots steady; military aircraft not reporting.",
+      "band": "within normal range",
+      "narrative_parts": {
+        "moved": [],
+        "steady": [
+          "gpsjam",
+          "ais",
+          "firms"
+        ]
+      },
+      "band_key": "normal",
+      "band_record_scans": null
+    },
+    {
+      "ts": "2026-12-14T01:15:07.742210+00:00",
+      "deviation_pct": -9.854348441880866,
       "sources_included": 3,
       "narrative": "GPS jamming, AIS vessel activity, thermal hotspots steady; military aircraft not reporting.",
       "band": "within normal range",
