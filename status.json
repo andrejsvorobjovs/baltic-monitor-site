@@ -2,14 +2,14 @@
   "status_text": "Operating normally",
   "last_run_utc": "2026-12-14T13:49:09.300550+00:00",
   "last_level": "WATCH",
-  "freshness_msg": "Last scan: 0.0h ago",
+  "freshness_msg": "Last scan: 2.5h ago",
   "since": "2026-07-19",
   "total_scans": 941,
   "quiet_count": 412,
   "watch_count": 481,
   "warn_count": 48,
   "correction_count": 4,
-  "generated_at": "2026-12-14 13:49 UTC",
+  "generated_at": "2026-12-14 16:19 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
@@ -1249,8 +1249,8 @@
   "entsoe_outage_count": 0,
   "entsoe_active_outages": [],
   "direct_feed_sources": 59,
-  "last_fastscan_utc": "2026-12-14T10:38:13.235238+00:00",
-  "fastscan_feeds_ok": 57,
+  "last_fastscan_utc": "2026-12-14T16:19:07.741274+00:00",
+  "fastscan_feeds_ok": 59,
   "longterm": {
     "as_of": "2026-12-13",
     "window_days": 30,
@@ -1293,9 +1293,9 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 175,
-    "alerting_scans": 128,
-    "held_back_total": 124,
+    "scans": 173,
+    "alerting_scans": 126,
+    "held_back_total": 123,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
@@ -1313,14 +1313,14 @@
         "count": 18
       },
       {
-        "reason": "reassurance",
-        "label": "Denial / no-threat framing",
-        "count": 3
-      },
-      {
         "reason": "scheduled exercise",
         "label": "Announced allied exercise",
         "count": 3
+      },
+      {
+        "reason": "reassurance",
+        "label": "Denial / no-threat framing",
+        "count": 2
       }
     ],
     "scans_before_tracking": 0
