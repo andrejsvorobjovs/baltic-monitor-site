@@ -1,20 +1,50 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-16T19:57:10.904410+00:00",
-  "last_level": "QUIET",
-  "freshness_msg": "Last scan: 1.1h ago",
+  "last_run_utc": "2026-12-16T22:47:00.405505+00:00",
+  "last_level": "WATCH",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 955,
+  "total_scans": 956,
   "quiet_count": 420,
-  "watch_count": 486,
+  "watch_count": 487,
   "warn_count": 49,
   "correction_count": 4,
-  "generated_at": "2026-12-16 21:00 UTC",
+  "generated_at": "2026-12-16 22:47 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-16T22:47:00.373690+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 2,
+      "tier3_count": 0,
+      "sources_scanned": 57,
+      "scan_type": "fast",
+      "gdelt_ran": false,
+      "new_items_count": 108,
+      "stale_count": 0,
+      "alert_id": "1216-2246",
+      "items": [
+        {
+          "title": "\u012esp\u0117jimas d\u0117l Rusijos provokacij\u0173 i\u0161 Kaliningrado",
+          "source": "Delfi Lithuania",
+          "link": "https://www.delfi.lt/zinios-visiems/naujienos/ispejimas-del-rusijos-provokaciju-is-kaliningrado-120349417",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-16T19:57:10.929925+00:00",
       "level": "QUIET",
@@ -447,20 +477,6 @@
       "scan_type": "full",
       "gdelt_ran": true,
       "new_items_count": 353,
-      "stale_count": 1,
-      "alert_id": null,
-      "items": []
-    },
-    {
-      "ts": "2026-12-13T07:53:50.749500+00:00",
-      "level": "QUIET",
-      "count": 0,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 150,
       "stale_count": 1,
       "alert_id": null,
       "items": []
@@ -1243,8 +1259,8 @@
   "entsoe_outage_count": 0,
   "entsoe_active_outages": [],
   "direct_feed_sources": 59,
-  "last_fastscan_utc": "2026-12-16T16:19:00.636709+00:00",
-  "fastscan_feeds_ok": 58,
+  "last_fastscan_utc": "2026-12-16T22:47:00.433935+00:00",
+  "fastscan_feeds_ok": 57,
   "longterm": {
     "as_of": "2026-12-15",
     "window_days": 30,
@@ -1287,8 +1303,8 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 175,
-    "alerting_scans": 121,
+    "scans": 176,
+    "alerting_scans": 122,
     "held_back_total": 146,
     "held_back_by_reason": [
       {
