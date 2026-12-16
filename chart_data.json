@@ -6656,6 +6656,13 @@
       "count": 0,
       "tier3_count": 0,
       "tone": -5.3428571428571425
+    },
+    {
+      "ts": "2026-12-16T13:47:40.885436+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "tier3_count": 0,
+      "tone": null
     }
   ],
   "gpsjam_points": [
@@ -9296,6 +9303,10 @@
     {
       "ts": "2026-12-16T12:24:02.379817+00:00",
       "count": 178
+    },
+    {
+      "ts": "2026-12-16T13:46:17.076939+00:00",
+      "count": 153
     }
   ],
   "military_points": [
@@ -11598,6 +11609,10 @@
     {
       "ts": "2026-12-16T12:24:02.827008+00:00",
       "count": 11
+    },
+    {
+      "ts": "2026-12-16T13:46:17.643017+00:00",
+      "count": 10
     }
   ],
   "firms_points": [
@@ -13580,6 +13595,10 @@
     {
       "ts": "2026-12-16T12:24:05.225017+00:00",
       "count": 3
+    },
+    {
+      "ts": "2026-12-16T13:46:22.101549+00:00",
+      "count": 3
     }
   ],
   "entsoe_points": [
@@ -15537,6 +15556,10 @@
     },
     {
       "ts": "2026-12-16T12:24:44.335072+00:00",
+      "count": 0
+    },
+    {
+      "ts": "2026-12-16T13:47:12.360040+00:00",
       "count": 0
     }
   ],
@@ -26525,6 +26548,33 @@
           {
             "signal": "firms",
             "pct": 69,
+            "direction": "below"
+          }
+        ],
+        "steady": [
+          "gpsjam",
+          "ais"
+        ]
+      },
+      "band_key": "normal",
+      "band_record_scans": null
+    },
+    {
+      "ts": "2026-12-16T13:47:12.365111+00:00",
+      "deviation_pct": -2.593612891840302,
+      "sources_included": 4,
+      "narrative": "military aircraft 79% above baseline; thermal hotspots 68% below baseline; GPS jamming, AIS vessel activity steady.",
+      "band": "within normal range",
+      "narrative_parts": {
+        "moved": [
+          {
+            "signal": "military",
+            "pct": 79,
+            "direction": "above"
+          },
+          {
+            "signal": "firms",
+            "pct": 68,
             "direction": "below"
           }
         ],

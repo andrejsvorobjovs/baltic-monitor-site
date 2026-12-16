@@ -1,20 +1,34 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-16T12:25:12.909295+00:00",
+  "last_run_utc": "2026-12-16T13:47:40.843254+00:00",
   "last_level": "QUIET",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 951,
-  "quiet_count": 418,
+  "total_scans": 952,
+  "quiet_count": 419,
   "watch_count": 484,
   "warn_count": 49,
   "correction_count": 4,
-  "generated_at": "2026-12-16 12:25 UTC",
+  "generated_at": "2026-12-16 13:47 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-16T13:47:40.885436+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": false,
+      "new_items_count": 258,
+      "stale_count": 5,
+      "alert_id": null,
+      "items": []
+    },
     {
       "ts": "2026-12-16T12:25:12.926143+00:00",
       "level": "QUIET",
@@ -417,20 +431,6 @@
       "gdelt_ran": false,
       "new_items_count": 481,
       "stale_count": 12,
-      "alert_id": null,
-      "items": []
-    },
-    {
-      "ts": "2026-12-12T13:47:06.811533+00:00",
-      "level": "QUIET",
-      "count": 0,
-      "failed_count": 1,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": true,
-      "new_items_count": 364,
-      "stale_count": 1,
       "alert_id": null,
       "items": []
     }
@@ -1257,14 +1257,14 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 173,
+    "scans": 174,
     "alerting_scans": 121,
-    "held_back_total": 136,
+    "held_back_total": 139,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 74
+        "count": 77
       },
       {
         "reason": "already alerted",
