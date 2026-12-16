@@ -6621,6 +6621,13 @@
       "count": 0,
       "tier3_count": 0,
       "tone": null
+    },
+    {
+      "ts": "2026-12-16T01:17:22.600641+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "tier3_count": 0,
+      "tone": -4.693421052631579
     }
   ],
   "gpsjam_points": [
@@ -7127,6 +7134,10 @@
     {
       "ts": "2026-12-14T00:00:00+00:00",
       "count": 179
+    },
+    {
+      "ts": "2026-12-15T00:00:00+00:00",
+      "count": 139
     }
   ],
   "ais_points": [
@@ -9237,6 +9248,10 @@
     {
       "ts": "2026-12-15T19:56:06.885352+00:00",
       "count": 121
+    },
+    {
+      "ts": "2026-12-16T01:14:58.468711+00:00",
+      "count": 159
     }
   ],
   "military_points": [
@@ -11519,6 +11534,10 @@
     {
       "ts": "2026-12-15T19:56:07.559812+00:00",
       "count": 0
+    },
+    {
+      "ts": "2026-12-16T01:14:59.266600+00:00",
+      "count": 0
     }
   ],
   "firms_points": [
@@ -13481,6 +13500,10 @@
     {
       "ts": "2026-12-15T19:56:13.612165+00:00",
       "count": 1
+    },
+    {
+      "ts": "2026-12-16T01:15:04.315288+00:00",
+      "count": 0
     }
   ],
   "entsoe_points": [
@@ -15418,6 +15441,10 @@
     },
     {
       "ts": "2026-12-15T19:57:09.041216+00:00",
+      "count": 0
+    },
+    {
+      "ts": "2026-12-16T01:15:43.044423+00:00",
       "count": 0
     }
   ],
@@ -26280,6 +26307,28 @@
           {
             "signal": "firms",
             "pct": 90,
+            "direction": "below"
+          }
+        ],
+        "steady": [
+          "gpsjam",
+          "ais"
+        ]
+      },
+      "band_key": "moderate_below",
+      "band_record_scans": null
+    },
+    {
+      "ts": "2026-12-16T01:15:43.048058+00:00",
+      "deviation_pct": -39.38521443827251,
+      "sources_included": 3,
+      "narrative": "thermal hotspots 100% below baseline; GPS jamming, AIS vessel activity steady; military aircraft not reporting.",
+      "band": "moderately below normal",
+      "narrative_parts": {
+        "moved": [
+          {
+            "signal": "firms",
+            "pct": 100,
             "direction": "below"
           }
         ],
