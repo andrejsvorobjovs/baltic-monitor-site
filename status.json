@@ -1,20 +1,49 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-16T15:38:03.490013+00:00",
+  "last_run_utc": "2026-12-16T18:05:47.119223+00:00",
   "last_level": "WATCH",
-  "freshness_msg": "Last scan: 0.7h ago",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 953,
+  "total_scans": 954,
   "quiet_count": 419,
-  "watch_count": 485,
+  "watch_count": 486,
   "warn_count": 49,
   "correction_count": 4,
-  "generated_at": "2026-12-16 16:19 UTC",
+  "generated_at": "2026-12-16 18:05 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-16T18:05:47.140151+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": false,
+      "new_items_count": 243,
+      "stale_count": 2,
+      "alert_id": "1216-1803",
+      "items": [
+        {
+          "title": "Krievijas uzbrukums NATO var b\u016bt ar\u012b ned\u0113\u013cu vai dienu jaut\u0101jums, saka p\u0113tnieks Roberts Kagans - Jauns.lv",
+          "source": "Latvian-language general (via GNews)",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZHExOC1LVkNFTll5SVNzX1NvVmVSMmJ0dEV1NTJvUWZDUG5vYkVYMEx1WWNjckRoWm5lTDVVSEFUcjdaQ2NkQWx4TWxrQUstdTJMNHA3Y3RUMVVPdERFX0h1VkZhNnN1VDZYSUJpWGlGVVRQVnF2anMzYTl0YVl5U3pycGRSbUhRaWZzcG1rUWtlMDZkbVVrenZjcUJ2TG1XdnN5YkNUQ1QtbGdZWUJlY3ZObVBUNkJ2M1dvUGk2akdaa1B1ZUk0b0lFTQ?oc=5",
+          "categories": [
+            "nato_conflict_risk"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "google"
+        }
+      ]
+    },
     {
       "ts": "2026-12-16T15:38:03.460456+00:00",
       "level": "WATCH",
@@ -435,23 +464,24 @@
       "stale_count": 2,
       "alert_id": null,
       "items": []
-    },
-    {
-      "ts": "2026-12-13T01:15:27.181714+00:00",
-      "level": "QUIET",
-      "count": 0,
-      "failed_count": 0,
-      "tier3_count": 1,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": true,
-      "new_items_count": 159,
-      "stale_count": 11,
-      "alert_id": null,
-      "items": []
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-16T18:05:47.177715+00:00",
+      "level": "WATCH",
+      "title": "Krievijas uzbrukums NATO var b\u016bt ar\u012b ned\u0113\u013cu vai dienu jaut\u0101jums, saka p\u0113tnieks Roberts Kagans - Jauns.lv",
+      "source": "Latvian-language general (via GNews)",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZHExOC1LVkNFTll5SVNzX1NvVmVSMmJ0dEV1NTJvUWZDUG5vYkVYMEx1WWNjckRoWm5lTDVVSEFUcjdaQ2NkQWx4TWxrQUstdTJMNHA3Y3RUMVVPdERFX0h1VkZhNnN1VDZYSUJpWGlGVVRQVnF2anMzYTl0YVl5U3pycGRSbUhRaWZzcG1rUWtlMDZkbVVrenZjcUJ2TG1XdnN5YkNUQ1QtbGdZWUJlY3ZObVBUNkJ2M1dvUGk2akdaa1B1ZUk0b0lFTQ?oc=5",
+      "categories": [
+        "nato_conflict_risk"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
     {
       "ts": "2026-12-15T13:47:49.106795+00:00",
       "level": "WARN",
@@ -668,22 +698,6 @@
       "categories": [
         "baltic_specific",
         "diplomatic"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-11T06:42:29.416491+00:00",
-      "level": "WATCH",
-      "title": "Civilpliktiga utbildas f\u00f6r att kunna reparera i krig",
-      "source": "Sveriges Radio Ekot",
-      "link": "https://www.sverigesradio.se/artikel/9359357",
-      "categories": [
-        "baltic_specific",
-        "economic_military"
       ],
       "tier": "tier2",
       "gdelt_category": "",
@@ -1275,12 +1289,12 @@
     "window_days": 30,
     "scans": 175,
     "alerting_scans": 122,
-    "held_back_total": 142,
+    "held_back_total": 145,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 80
+        "count": 83
       },
       {
         "reason": "already alerted",
