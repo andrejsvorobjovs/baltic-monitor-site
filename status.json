@@ -1,20 +1,80 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-17T16:19:39.983335+00:00",
+  "last_run_utc": "2026-12-17T18:32:06.906530+00:00",
   "last_level": "WATCH",
-  "freshness_msg": "Last scan: 1.6h ago",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 962,
+  "total_scans": 963,
   "quiet_count": 423,
-  "watch_count": 489,
+  "watch_count": 490,
   "warn_count": 50,
   "correction_count": 4,
-  "generated_at": "2026-12-17 17:54 UTC",
+  "generated_at": "2026-12-17 18:32 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-17T18:32:06.928370+00:00",
+      "level": "WATCH",
+      "count": 3,
+      "failed_count": 1,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": false,
+      "new_items_count": 301,
+      "stale_count": 7,
+      "alert_id": "1217-1829",
+      "items": [
+        {
+          "title": "Foreign Minister Tsahkna on restrictions on property acquisition: we are reducing Russia\u2019s and Belarus\u2019s ability to threaten European security - Eesti V\u00e4lisministeerium",
+          "source": "Estonian Ministry of Foreign Affairs (via GNews)",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdmFNRW1IbGl1ODduTWxFY0VNb2JPMDZyM2h0amU2S3YwaEZ1cFRBTUJlMkxJMHZWYWdyU0NOWDJEWWtIMTY5S2IxOVRiMTc5bWExNHUxYVRyb1NMQXZGWjBCUDBsTHQ2Zzc2aTZGeUgybTZfTXlRRWU3RmRmb0IyWk50UWltY3ZFcWVzcjJ0ejhPcWdWZTE0Z3c4VHpQUlU2MG9vNVpDRjBzUmpu?oc=5",
+          "categories": [
+            "baltic_specific",
+            "diplomatic"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "google"
+        },
+        {
+          "title": "Poland\u2019s largest energy company hit by\u00a0major cyberattack \u2018from the east,\u2019 forcing closure of\u00a0all its gas stations in\u00a0Lithuania",
+          "source": "Meduza",
+          "link": "https://meduza.io/en/news/2026/12/17/poland-s-largest-energy-company-hit-by-major-cyberattack-from-the-east-forcing-closure-of-all-its-gas-stations-in-lithuania",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "NKSC: 11 organizacij\u0173 patyr\u0117 kibernetinius incidentus, susijusius su \u201eMicrosoft\u201c pa\u017eeid\u017eiamumu",
+          "source": "Verslo zinios (Lithuania)",
+          "link": "https://www.vz.lt/technologijos/2026/12/17/nksc-11-organizaciju-patyre-kibernetinius-incidentus-susijusius-su-microsoft-pazeidziamumu-594378",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-17T16:19:39.945247+00:00",
       "level": "WATCH",
@@ -480,54 +540,57 @@
           "route": "google"
         }
       ]
-    },
-    {
-      "ts": "2026-12-15T01:19:28.718220+00:00",
-      "level": "WATCH",
-      "count": 2,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": true,
-      "new_items_count": 315,
-      "stale_count": 7,
-      "alert_id": "1215-0114",
-      "items": [
-        {
-          "title": "Finland reports damage to undersea power cable with Estonia - Bota Sot",
-          "source": "Finnish Fingrid TSO (coverage, via GNews)",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQS0g3dmljQXZCNndTWVkteWVKcHo2VDJpb29tcFJkQWZUNk1VUk4yV2JhLTVjTk56d3QyTkJhYkRTbTRTbFFOb1VueFZjLTFzS0FNNk9uNnFRQThkclJsWUF1WUJBZG0wdU9LVW9jVklOQ00td0gwaTMtaTRxTXAwcVdsVjJlZ2Y2blpvamVDc0VjQllReUV4d0xxOHE1d25OY1VzZEdVbzdTb21oeFdmSWw0eGdGbVRpZkE?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        },
-        {
-          "title": "Live Ukraine reports strike on Russian missile production facility as Moscow steps up flights to Kaliningrad",
-          "source": "GDELT (news.az)",
-          "link": "https://news.az/news/live-ukraine-reports-strike-on-russian-missile-production-facility-as-moscow-steps-up-flights-to-kaliningrad",
-          "categories": [
-            "troop_movement",
-            "baltic_specific"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "a threat",
-          "gdelt_subcategory": "Kaliningrad, Kaliningradskaya Oblast', Russia",
-          "gdelt_event_code": "130",
-          "goldstein": -4.4,
-          "route": "gdelt"
-        }
-      ]
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-17T18:32:06.966363+00:00",
+      "level": "WATCH",
+      "title": "NKSC: 11 organizacij\u0173 patyr\u0117 kibernetinius incidentus, susijusius su \u201eMicrosoft\u201c pa\u017eeid\u017eiamumu",
+      "source": "Verslo zinios (Lithuania)",
+      "link": "https://www.vz.lt/technologijos/2026/12/17/nksc-11-organizaciju-patyre-kibernetinius-incidentus-susijusius-su-microsoft-pazeidziamumu-594378",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
+    {
+      "ts": "2026-12-17T18:32:06.966363+00:00",
+      "level": "WATCH",
+      "title": "Poland\u2019s largest energy company hit by\u00a0major cyberattack \u2018from the east,\u2019 forcing closure of\u00a0all its gas stations in\u00a0Lithuania",
+      "source": "Meduza",
+      "link": "https://meduza.io/en/news/2026/12/17/poland-s-largest-energy-company-hit-by-major-cyberattack-from-the-east-forcing-closure-of-all-its-gas-stations-in-lithuania",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
+    {
+      "ts": "2026-12-17T18:32:06.966363+00:00",
+      "level": "WATCH",
+      "title": "Foreign Minister Tsahkna on restrictions on property acquisition: we are reducing Russia\u2019s and Belarus\u2019s ability to threaten European security - Eesti V\u00e4lisministeerium",
+      "source": "Estonian Ministry of Foreign Affairs (via GNews)",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdmFNRW1IbGl1ODduTWxFY0VNb2JPMDZyM2h0amU2S3YwaEZ1cFRBTUJlMkxJMHZWYWdyU0NOWDJEWWtIMTY5S2IxOVRiMTc5bWExNHUxYVRyb1NMQXZGWjBCUDBsTHQ2Zzc2aTZGeUgybTZfTXlRRWU3RmRmb0IyWk50UWltY3ZFcWVzcjJ0ejhPcWdWZTE0Z3c4VHpQUlU2MG9vNVpDRjBzUmpu?oc=5",
+      "categories": [
+        "baltic_specific",
+        "diplomatic"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
     {
       "ts": "2026-12-17T13:48:46.909024+00:00",
       "level": "WATCH",
@@ -710,53 +773,6 @@
       "link": "https://novayagazeta.eu/articles/2026/12/14/rossiia-stroit-infrastrukturu-na-ostrove-moshchnyi-v-finskom-zalive-news",
       "categories": [
         "troop_movement",
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-13T19:57:05.082556+00:00",
-      "level": "WATCH",
-      "title": "Rusija rezga tai, kas anks\u010diau atrod\u0117 ne\u012fsivaizduojama: i\u0161bandymas NATO \u2013 jau netrukus - Lrytas",
-      "source": "Lrytas (Lithuanian-language, via GNews)",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMHQxZThVdVhFXzk1bjQ1VGZBc0hKVUt6cWN3TVlVUDJmV2RQMWhYT2JKZ3IySUQ2WjBkRnNlR0xYMEkzdUR6eXJsbHBGdW9CRWtkWXVhV2tJa2V6dFZ0RU5yVkFHY3hGbXZ3ekhEeHhSM2FhQU12MGRLOWxzcG9ZNmY0UFlkbFVrZmpFODR2a3VrNV9VV2s3bzFnSFVKZm4yVGYtU2tGdG5oSEhBRkhkbjZNTXhVUHRuRHVOSFQ1V2lIRmtDWnRJSWtlc3NJVVpKT3l6T1QxcXRYaF9DTTMzVkoyVmtzRE0?oc=5",
-      "categories": [
-        "nato_conflict_risk"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-12T07:54:28.842446+00:00",
-      "level": "WATCH",
-      "title": "Estonia Warns Russia Could Attack NATO by 2028, Says Europe Couldn\u2019t Withstand Drone Barrage for a Week - Kyiv Post",
-      "source": "Baltic MoDs (via GNews)",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9IeVZzR1lsTE43cWhOYXF3YUVCNXVaMklidUhoZ05ZV0ZobUZjeDd6V3lJNE52bWM3Z0EtVldtVXY2RDY1MkJ6ZzdCcw?oc=5",
-      "categories": [
-        "baltic_specific",
-        "nato_conflict_risk"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-12T07:54:28.842446+00:00",
-      "level": "WATCH",
-      "title": "Estonia Warns Russia's Shadow War Is No Longer Just An Eastern Flank Problem - Radio Free Europe/Radio Liberty",
-      "source": "Baltic MoDs (via GNews)",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR2F0Z0w5ZkplMUR5VG5WRGdVYTlLbGhvWmVBR094Vno0TFFvYkkzM3JlckFod2d5V25OSm1nQV9ya0FqdlRiNDRtVFNaX3dJalA4cmtBTXVHb1JBUllhaC1hU1V3a1JEUDRLblBINlQ4WUFuSktxX3FRMjl2SWlacmI4aDFKMHg0b2fSAYwBQVVfeXFMUEQ1TGNEUkxOYllpaFdrOFZUTXFrTV9KSU8tb2Z6MjlhdnNmTUppWGxJTktkYkFqN3ZmbTQ4MU1SUDU4YXVGeVBQOWVvWFBlekFWTVVjb3ZzSUkwZGFLbzZkbk9ka1JyX05QODI3S2VJNFN2NHJ5bWhzME8xU1h0VlNJN241dmhWYmhGcTM?oc=5",
-      "categories": [
         "baltic_specific",
         "hybrid_incident"
       ],
@@ -1356,14 +1372,14 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 177,
-    "alerting_scans": 122,
-    "held_back_total": 149,
+    "scans": 178,
+    "alerting_scans": 123,
+    "held_back_total": 155,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 94
+        "count": 100
       },
       {
         "reason": "already alerted",
