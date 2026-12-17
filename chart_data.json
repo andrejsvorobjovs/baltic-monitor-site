@@ -6719,6 +6719,13 @@
       "count": 0,
       "tier3_count": 0,
       "tone": null
+    },
+    {
+      "ts": "2026-12-17T13:48:46.879059+00:00",
+      "level": "WATCH",
+      "count": 2,
+      "tier3_count": 0,
+      "tone": -5.5285714285714285
     }
   ],
   "gpsjam_points": [
@@ -9391,6 +9398,10 @@
     {
       "ts": "2026-12-17T07:53:08.247947+00:00",
       "count": 176
+    },
+    {
+      "ts": "2026-12-17T13:47:20.980843+00:00",
+      "count": 153
     }
   ],
   "military_points": [
@@ -11721,6 +11732,10 @@
     {
       "ts": "2026-12-17T07:53:30.701253+00:00",
       "count": 1
+    },
+    {
+      "ts": "2026-12-17T13:47:21.604462+00:00",
+      "count": 5
     }
   ],
   "firms_points": [
@@ -13731,6 +13746,10 @@
     {
       "ts": "2026-12-17T07:53:33.327982+00:00",
       "count": 6
+    },
+    {
+      "ts": "2026-12-17T13:47:25.886066+00:00",
+      "count": 5
     }
   ],
   "entsoe_points": [
@@ -15717,6 +15736,10 @@
     {
       "ts": "2026-12-17T07:53:59.297429+00:00",
       "count": 0
+    },
+    {
+      "ts": "2026-12-17T13:48:13.921382+00:00",
+      "count": 1
     }
   ],
   "escalation_index_points": [
@@ -26874,6 +26897,24 @@
         ]
       },
       "band_key": "moderate_below",
+      "band_record_scans": null
+    },
+    {
+      "ts": "2026-12-17T13:48:13.925114+00:00",
+      "deviation_pct": -16.598034262635252,
+      "sources_included": 4,
+      "narrative": "All tracked signals within normal range.",
+      "band": "within normal range",
+      "narrative_parts": {
+        "moved": [],
+        "steady": [
+          "gpsjam",
+          "ais",
+          "military",
+          "firms"
+        ]
+      },
+      "band_key": "normal",
       "band_record_scans": null
     }
   ]
