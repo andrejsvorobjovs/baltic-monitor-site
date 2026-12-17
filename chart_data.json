@@ -6684,6 +6684,20 @@
       "count": 0,
       "tier3_count": 0,
       "tone": null
+    },
+    {
+      "ts": "2026-12-16T22:47:00.373690+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "tier3_count": 0,
+      "tone": null
+    },
+    {
+      "ts": "2026-12-17T01:01:43.378389+00:00",
+      "level": "WARN",
+      "count": 3,
+      "tier3_count": 0,
+      "tone": -4.958823529411765
     }
   ],
   "gpsjam_points": [
@@ -7194,6 +7208,10 @@
     {
       "ts": "2026-12-15T00:00:00+00:00",
       "count": 139
+    },
+    {
+      "ts": "2026-12-16T00:00:00+00:00",
+      "count": 154
     }
   ],
   "ais_points": [
@@ -9336,6 +9354,10 @@
     {
       "ts": "2026-12-16T19:55:59.938454+00:00",
       "count": 159
+    },
+    {
+      "ts": "2026-12-17T00:59:59.661282+00:00",
+      "count": 134
     }
   ],
   "military_points": [
@@ -11650,6 +11672,10 @@
     {
       "ts": "2026-12-16T19:56:00.419539+00:00",
       "count": 2
+    },
+    {
+      "ts": "2026-12-17T01:00:00.502045+00:00",
+      "count": 0
     }
   ],
   "firms_points": [
@@ -13644,6 +13670,10 @@
     {
       "ts": "2026-12-16T19:56:03.415101+00:00",
       "count": 4
+    },
+    {
+      "ts": "2026-12-17T01:00:04.315193+00:00",
+      "count": 1
     }
   ],
   "entsoe_points": [
@@ -15613,6 +15643,10 @@
     },
     {
       "ts": "2026-12-16T19:56:43.210695+00:00",
+      "count": 0
+    },
+    {
+      "ts": "2026-12-17T01:01:05.019873+00:00",
       "count": 0
     }
   ],
@@ -26672,6 +26706,28 @@
           {
             "signal": "firms",
             "pct": 57,
+            "direction": "below"
+          }
+        ],
+        "steady": [
+          "gpsjam",
+          "ais"
+        ]
+      },
+      "band_key": "moderate_below",
+      "band_record_scans": null
+    },
+    {
+      "ts": "2026-12-17T01:01:05.023182+00:00",
+      "deviation_pct": -37.01757989658474,
+      "sources_included": 3,
+      "narrative": "thermal hotspots 89% below baseline; GPS jamming, AIS vessel activity steady; military aircraft not reporting.",
+      "band": "moderately below normal",
+      "narrative_parts": {
+        "moved": [
+          {
+            "signal": "firms",
+            "pct": 89,
             "direction": "below"
           }
         ],

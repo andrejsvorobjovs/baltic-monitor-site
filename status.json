@@ -1,20 +1,80 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-16T22:47:00.405505+00:00",
-  "last_level": "WATCH",
+  "last_run_utc": "2026-12-17T01:01:43.362721+00:00",
+  "last_level": "WARN",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 956,
+  "total_scans": 957,
   "quiet_count": 420,
   "watch_count": 487,
-  "warn_count": 49,
+  "warn_count": 50,
   "correction_count": 4,
-  "generated_at": "2026-12-16 22:47 UTC",
+  "generated_at": "2026-12-17 01:01 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-17T01:01:43.378389+00:00",
+      "level": "WARN",
+      "count": 3,
+      "failed_count": 1,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 219,
+      "stale_count": 8,
+      "alert_id": "1217-0059",
+      "items": [
+        {
+          "title": "Latvian man jailed for spying on Ukraine supporters for Russia - BBC",
+          "source": "BNS (via GNews)",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xXzFWTDV1Z0huc1RUT3kyYnhscnZ4WjVxV3pJRTJzcHVVYlhFYXhBcFJRVWdua2VFeEJKWFdWMVM2VDFSeUsyeTZvNW41YmhXWHRwRWJuT0xhems?oc=5",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier1",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "google"
+        },
+        {
+          "title": "Latvian man jailed for spying on Ukraine supporters for Russia - BBC",
+          "source": "BNS (via GNews)",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOejlrRzIxYk1vMldPc0xmSlM4WnBsc3dVTGwzUHl4eVJJNG9pYWNEdHNGcmd3b0c5ZWxHZFY4UHhma043SEFkQzlWZmN2QWFZUllhNEl6LTRiZF8tbURtc2d2QXhmVXpXVTdBWE9zc3JCSDBzMVR2WTNkbm9PSFFQQ0JYUFIzdw?oc=5",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier1",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "google"
+        },
+        {
+          "title": "WATCH: Latvia\u2019s Foreign Minister Baiba Bra\u017ee addresses emergency session of UN Security Council - Latvian Public Media",
+          "source": "LSM (Latvia)",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMjRxTTB2dW1fZmhONUpxdGh4dWthWkZSal9GcHRjZ2pmbE9RZzNnSGlfNXNkQTA3c0N6MGkzbGdVWi11eVl1MVVfMm4tRzBrbVI0U0tDY21TTUFWSG5XMGNQTEhNb2pRUDlFQmUzcnZWZEtiYWU0d1oxWXhtd2l3MHBidlVCT29WQ05GeTJ1NUJoOUlibkM3UDNsU2Q2b25Rdkl2ZldUdU1UTU13VllTdFNtYXJEc09yczA2MWhwbU15M3dGQXlRVWJ6eUp1N0trQzN5emE0cjdPZDVGOW9ONXprbTBCdFMyNWdId0ZSMzI?oc=5",
+          "categories": [
+            "baltic_specific",
+            "diplomatic"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "google"
+        }
+      ]
+    },
     {
       "ts": "2026-12-16T22:47:00.373690+00:00",
       "level": "WATCH",
@@ -466,23 +526,41 @@
           "route": "google"
         }
       ]
-    },
-    {
-      "ts": "2026-12-13T13:47:08.373097+00:00",
-      "level": "QUIET",
-      "count": 0,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": true,
-      "new_items_count": 353,
-      "stale_count": 1,
-      "alert_id": null,
-      "items": []
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-17T01:01:43.406667+00:00",
+      "level": "WARN",
+      "title": "WATCH: Latvia\u2019s Foreign Minister Baiba Bra\u017ee addresses emergency session of UN Security Council - Latvian Public Media",
+      "source": "LSM (Latvia)",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMjRxTTB2dW1fZmhONUpxdGh4dWthWkZSal9GcHRjZ2pmbE9RZzNnSGlfNXNkQTA3c0N6MGkzbGdVWi11eVl1MVVfMm4tRzBrbVI0U0tDY21TTUFWSG5XMGNQTEhNb2pRUDlFQmUzcnZWZEtiYWU0d1oxWXhtd2l3MHBidlVCT29WQ05GeTJ1NUJoOUlibkM3UDNsU2Q2b25Rdkl2ZldUdU1UTU13VllTdFNtYXJEc09yczA2MWhwbU15M3dGQXlRVWJ6eUp1N0trQzN5emE0cjdPZDVGOW9ONXprbTBCdFMyNWdId0ZSMzI?oc=5",
+      "categories": [
+        "baltic_specific",
+        "diplomatic"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
+    {
+      "ts": "2026-12-17T01:01:43.406667+00:00",
+      "level": "WARN",
+      "title": "Latvian man jailed for spying on Ukraine supporters for Russia - BBC",
+      "source": "BNS (via GNews)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xXzFWTDV1Z0huc1RUT3kyYnhscnZ4WjVxV3pJRTJzcHVVYlhFYXhBcFJRVWdua2VFeEJKWFdWMVM2VDFSeUsyeTZvNW41YmhXWHRwRWJuT0xhems?oc=5",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier1",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
     {
       "ts": "2026-12-16T18:05:47.177715+00:00",
       "level": "WATCH",
@@ -684,38 +762,6 @@
         "baltic_specific"
       ],
       "tier": "tier1",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-11T19:57:31.327819+00:00",
-      "level": "WATCH",
-      "title": "Zelensky: Putin will deploy 40,000 troops to Kaliningrad - The Telegraph",
-      "source": "The Telegraph (via GNews)",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVkJIbjJOa2w1SEJ1NUZlbDRGSUhMd0hNOXREYmduMVFKU2EwUEo5RGNBZzhnNEh6emtsMTFLMVZDQzFITExfWDl4SmR0MV9Ha25QNWFqZndRRmpzdjFxUlo3UGVNNW8yd1ZIdzZUWG44Xzk3YmZxXzh5VGlRWjhYdGN2ZU5wNEI0QVpJa3JicTVSZ29rcnRKX3lZQTJTTHgwNEpkSnln?oc=5",
-      "categories": [
-        "troop_movement",
-        "baltic_specific"
-      ],
-      "tier": "tier1",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-11T13:48:47.872270+00:00",
-      "level": "WATCH",
-      "title": "Baltic ultimatum: Why Kremlin is threatening Europe with war over Kaliningrad - RBC-Ukraine",
-      "source": "General wire coverage",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMXNVZGctRU4tZ29SOEZnQ0s1TDZwYU5aeHV2eFR5bkF2dVBLTUp0TGw0dENnZDVkdURmWkVyMUZ6NTk3QzcwUzF2WFNocU9LN0FPRHZLTENCVnA0QlZaUmNMS3E2Rm5iQlFoVVd1QXVTMGNibkJZUGE3SlZtZEpGU3QzN3pwRWNmcWQydkxweVVhWU5RblgxX2FhLWE?oc=5",
-      "categories": [
-        "baltic_specific",
-        "diplomatic"
-      ],
-      "tier": "tier2",
       "gdelt_category": "",
       "gdelt_subcategory": "",
       "gdelt_event_code": "",
@@ -1262,32 +1308,32 @@
   "last_fastscan_utc": "2026-12-16T22:47:00.433935+00:00",
   "fastscan_feeds_ok": 57,
   "longterm": {
-    "as_of": "2026-12-15",
+    "as_of": "2026-12-16",
     "window_days": 30,
     "trend_days": 7,
     "news": {
       "level": "NORMAL",
       "trend": "down",
       "since": "2026-12-15",
-      "value": 95,
+      "value": 77,
       "thresholds": [
         66.0,
-        122.0
+        121.8
       ],
       "baseline_from": "2026-09-14",
-      "baseline_days": 64
+      "baseline_days": 65
     },
     "sensors": {
       "level": "LOW",
       "trend": "flat",
       "since": "2026-10-09",
-      "value": 0.95,
+      "value": 0.94,
       "thresholds": [
         0.86,
-        1.23
+        1.22
       ],
       "baseline_from": "2026-08-14",
-      "baseline_days": 95,
+      "baseline_days": 96,
       "seasonal_adjusted": false
     },
     "breaks": [
@@ -1305,17 +1351,17 @@
     "window_days": 30,
     "scans": 176,
     "alerting_scans": 122,
-    "held_back_total": 146,
+    "held_back_total": 145,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 84
+        "count": 85
       },
       {
         "reason": "already alerted",
         "label": "Same story already alerted",
-        "count": 38
+        "count": 36
       },
       {
         "reason": "speculation",
