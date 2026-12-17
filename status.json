@@ -1,20 +1,50 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-17T18:32:06.906530+00:00",
+  "last_run_utc": "2026-12-17T19:56:46.396466+00:00",
   "last_level": "WATCH",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 963,
+  "total_scans": 964,
   "quiet_count": 423,
-  "watch_count": 490,
+  "watch_count": 491,
   "warn_count": 50,
   "correction_count": 4,
-  "generated_at": "2026-12-17 18:32 UTC",
+  "generated_at": "2026-12-17 19:56 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-17T19:56:46.414393+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": false,
+      "new_items_count": 137,
+      "stale_count": 0,
+      "alert_id": "1217-1955",
+      "items": [
+        {
+          "title": "What Russia\u2019s Military Buildup in the Baltic Sea Means for NATO - Newsweek",
+          "source": "Baltic MoDs (via GNews)",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc09YZ1Bpbk1zYWFGbmNlTHJQWXB1S2hrVUgzd0ZKLXVBZ3FpR1Z0eDFBeU1LNTZ4SGNYZHpIME9nY2FlNUlwYk9YSTlDWFkxalg4RXBtakQ1cUxfQnJIVHRWeF8zd0ZzbGRwOFo2UHN1RWVqekg3bC1lZGpOd1QwQ1NmYTU3REs0a18yVUpHcnNxMVhvbDRHNmk3Q2g?oc=5",
+          "categories": [
+            "troop_movement",
+            "baltic_specific"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "google"
+        }
+      ]
+    },
     {
       "ts": "2026-12-17T18:32:06.928370+00:00",
       "level": "WATCH",
@@ -511,38 +541,25 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-12-15T07:54:21.887277+00:00",
-      "level": "WATCH",
-      "count": 1,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 396,
-      "stale_count": 3,
-      "alert_id": "1215-0752",
-      "items": [
-        {
-          "title": "\u201eDien\u0173, o ne savai\u010di\u0173 klausimas.\u201c Rusija yra pasiruo\u0161usi i\u0161bandyti NATO - Technologijos",
-          "source": "Lithuanian-language general (via GNews)",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVWgwVi1maEN2VXg5d0U5Y04xcFdCLTVINzIwZFJvTzRINGhNb2ctMEYxR1hfN0VQWUNxaXJsMHU5MFBzZmFYVlh4VWw4dTVfYVphejd0VTNKQ0p4cEJRUzllNEctODZZWFN0ZmhuZUswYm1uZkJxRHFjX091T01VM2g4WGdJaUFtZ3JfQmZYOHZtRTNQalRVUFd2UGo2UWRuelowZFdYcEEyUTA4TURvQ0RhdnV1czdxSFYyN3JQTGJrZw?oc=5",
-          "categories": [
-            "nato_conflict_risk"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        }
-      ]
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-17T19:56:46.444653+00:00",
+      "level": "WATCH",
+      "title": "What Russia\u2019s Military Buildup in the Baltic Sea Means for NATO - Newsweek",
+      "source": "Baltic MoDs (via GNews)",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc09YZ1Bpbk1zYWFGbmNlTHJQWXB1S2hrVUgzd0ZKLXVBZ3FpR1Z0eDFBeU1LNTZ4SGNYZHpIME9nY2FlNUlwYk9YSTlDWFkxalg4RXBtakQ1cUxfQnJIVHRWeF8zd0ZzbGRwOFo2UHN1RWVqekg3bC1lZGpOd1QwQ1NmYTU3REs0a18yVUpHcnNxMVhvbDRHNmk3Q2g?oc=5",
+      "categories": [
+        "troop_movement",
+        "baltic_specific"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
     {
       "ts": "2026-12-17T18:32:06.966363+00:00",
       "level": "WATCH",
@@ -758,23 +775,6 @@
       "categories": [
         "troop_movement",
         "baltic_specific"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-14T13:49:09.355397+00:00",
-      "level": "WATCH",
-      "title": "\u0420\u043e\u0441\u0441\u0438\u044f \u0441\u0442\u0440\u043e\u0438\u0442 \u0438\u043d\u0444\u0440\u0430\u0441\u0442\u0440\u0443\u043a\u0442\u0443\u0440\u0443 \u043d\u0430 \u043e\u0441\u0442\u0440\u043e\u0432\u0435 \u041c\u043e\u0449\u043d\u044b\u0439 \u0432 \u0424\u0438\u043d\u0441\u043a\u043e\u043c \u0437\u0430\u043b\u0438\u0432\u0435",
-      "source": "Novaya Gazeta Europe",
-      "link": "https://novayagazeta.eu/articles/2026/12/14/rossiia-stroit-infrastrukturu-na-ostrove-moshchnyi-v-finskom-zalive-news",
-      "categories": [
-        "troop_movement",
-        "baltic_specific",
-        "hybrid_incident"
       ],
       "tier": "tier2",
       "gdelt_category": "",
@@ -1372,14 +1372,14 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 178,
-    "alerting_scans": 123,
-    "held_back_total": 155,
+    "scans": 179,
+    "alerting_scans": 124,
+    "held_back_total": 158,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 100
+        "count": 102
       },
       {
         "reason": "already alerted",
@@ -1392,14 +1392,14 @@
         "count": 19
       },
       {
-        "reason": "scheduled exercise",
-        "label": "Announced allied exercise",
+        "reason": "reassurance",
+        "label": "Denial / no-threat framing",
         "count": 3
       },
       {
-        "reason": "reassurance",
-        "label": "Denial / no-threat framing",
-        "count": 2
+        "reason": "scheduled exercise",
+        "label": "Announced allied exercise",
+        "count": 3
       }
     ],
     "scans_before_tracking": 0
