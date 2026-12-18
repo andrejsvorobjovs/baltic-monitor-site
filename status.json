@@ -1,20 +1,51 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-17T19:56:46.396466+00:00",
+  "last_run_utc": "2026-12-18T01:17:14.431642+00:00",
   "last_level": "WATCH",
-  "freshness_msg": "Last scan: 2.8h ago",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 964,
+  "total_scans": 965,
   "quiet_count": 423,
-  "watch_count": 491,
+  "watch_count": 492,
   "warn_count": 50,
   "correction_count": 4,
-  "generated_at": "2026-12-17 22:46 UTC",
+  "generated_at": "2026-12-18 01:17 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-18T01:17:14.453722+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 241,
+      "stale_count": 5,
+      "alert_id": "1218-0115",
+      "items": [
+        {
+          "title": "Russia loads nuclear capable icbm silo Kremlin warns Kaliningrad troops deployed",
+          "source": "GDELT (foxnews.com)",
+          "link": "https://www.foxnews.com/world/russia-loads-nuclear-capable-icbm-silo-kremlin-warns-kaliningrad-troops-deployed",
+          "categories": [
+            "troop_movement",
+            "baltic_specific",
+            "diplomatic"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "a threat",
+          "gdelt_subcategory": "Moscow, Moskva, Russia",
+          "gdelt_event_code": "130",
+          "goldstein": -4.4,
+          "route": "gdelt"
+        }
+      ]
+    },
     {
       "ts": "2026-12-17T19:56:46.414393+00:00",
       "level": "WATCH",
@@ -482,68 +513,26 @@
       "stale_count": 6,
       "alert_id": null,
       "items": []
-    },
-    {
-      "ts": "2026-12-15T13:47:49.083585+00:00",
-      "level": "WARN",
-      "count": 3,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": true,
-      "new_items_count": 671,
-      "stale_count": 7,
-      "alert_id": "1215-1345",
-      "items": [
-        {
-          "title": "Britain accuses Russia of cyberattack on energy infrastructure - Baltic News Network",
-          "source": "BNS (via GNews)",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU2thZER3TzN3bzJKdEJTSlJoRF9sMXdlZl9pZ3NYMXFSSXFxc1RreTV2N3RIU3p4eERTR1hScFI1aXdldmZTbnJFYVBLc0llNXkzOWNqU1c0VTBCQ1lFSG0yZk4waW1ScTM0YTFvcEdQVjR3WmJfdVJZVVphMlpTRklBNjFIY0dYOVdjcmQybTF5dGNBaEZUdnc4QWdlZw?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier1",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        },
-        {
-          "title": "\u201eDien\u0173, o ne savai\u010di\u0173 klausimas.\u201c Rusija yra pasiruo\u0161usi i\u0161bandyti NATO - Technologijos",
-          "source": "Lithuanian-language general (via GNews)",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOFhzVklwX1RMcUZ0SXRHZ19CNjlUd0F1Q2NEOHU2SHFsMHNCZGxlMkpaRzZzbzd3V1VPNzlHLTFyNUZUQWk3TDBSUlZJd01mQ2RFVmkzOXdLM1hXYTRPWUIwMkktaDV1bkZJN0JzN0did2xxTHFXM2FsRmR0MXZnQlZFd2JNN0RJTEVxdkZCRElMd0hBejd2ZlFDWFB3NHhiaktWdzN0cHdHRk4xek5ZWGlYeGxsSnl1U0pzT2dLaS0zMWVm?oc=5",
-          "categories": [
-            "nato_conflict_risk"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        },
-        {
-          "title": "\u0420\u043e\u0441\u0441\u0438\u044f \u0440\u0435\u0437\u043a\u043e \u0443\u0432\u0435\u043b\u0438\u0447\u0438\u043b\u0430 \u0447\u0438\u0441\u043b\u043e \u0440\u0435\u0439\u0441\u043e\u0432 \u0432\u043e\u0435\u043d\u043d\u043e-\u0442\u0440\u0430\u043d\u0441\u043f\u043e\u0440\u0442\u043d\u044b\u0445 \u0441\u0430\u043c\u043e\u043b\u0435\u0442\u043e\u0432 \u0432 \u041a\u0430\u043b\u0438\u043d\u0438\u043d\u0433\u0440\u0430\u0434",
-          "source": "ERR Russian-language",
-          "link": "https://rus.err.ee/1610224658/rossija-rezko-uvelichila-chislo-rejsov-voenno-transportnyh-samoletov-v-kaliningrad",
-          "categories": [
-            "troop_movement",
-            "baltic_specific"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-18T01:17:14.491996+00:00",
+      "level": "WATCH",
+      "title": "Russia loads nuclear capable icbm silo Kremlin warns Kaliningrad troops deployed",
+      "source": "GDELT (foxnews.com)",
+      "link": "https://www.foxnews.com/world/russia-loads-nuclear-capable-icbm-silo-kremlin-warns-kaliningrad-troops-deployed",
+      "categories": [
+        "troop_movement",
+        "baltic_specific",
+        "diplomatic"
+      ],
+      "tier": "gdelt",
+      "gdelt_category": "a threat",
+      "gdelt_subcategory": "Moscow, Moskva, Russia",
+      "gdelt_event_code": "130",
+      "goldstein": -4.4
+    },
     {
       "ts": "2026-12-17T19:56:46.444653+00:00",
       "level": "WATCH",
@@ -759,22 +748,6 @@
       "categories": [
         "baltic_specific",
         "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-14T19:57:40.031216+00:00",
-      "level": "WATCH",
-      "title": "Russia reportedly begins restoring military infrastructure on\u00a0a\u00a0Gulf of\u00a0Finland island 30 kilometers from Finland\u2019s territorial waters",
-      "source": "Meduza",
-      "link": "https://meduza.io/en/news/2026/12/14/russia-reportedly-begins-restoring-military-infrastructure-on-a-gulf-of-finland-island-30-kilometers-from-finland-s-territorial-waters",
-      "categories": [
-        "troop_movement",
-        "baltic_specific"
       ],
       "tier": "tier2",
       "gdelt_category": "",
@@ -1317,46 +1290,38 @@
       }
     }
   ],
-  "entsoe_outage_count": 1,
-  "entsoe_active_outages": [
-    {
-      "zone": "Estonia",
-      "asset": "Auvere kondensatsioonielektrijaam",
-      "start": "2026-12-17T23:00Z",
-      "end": "2026-12-20T23:00Z",
-      "reason": "Required maintenance of the induced draft fan of the boiler"
-    }
-  ],
+  "entsoe_outage_count": 0,
+  "entsoe_active_outages": [],
   "direct_feed_sources": 59,
   "last_fastscan_utc": "2026-12-17T22:46:06.101057+00:00",
   "fastscan_feeds_ok": 58,
   "longterm": {
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-17",
     "window_days": 30,
     "trend_days": 7,
     "news": {
       "level": "NORMAL",
       "trend": "down",
       "since": "2026-12-15",
-      "value": 77,
+      "value": 79,
       "thresholds": [
         66.0,
-        121.8
+        121.6
       ],
       "baseline_from": "2026-09-14",
-      "baseline_days": 65
+      "baseline_days": 66
     },
     "sensors": {
       "level": "LOW",
       "trend": "flat",
       "since": "2026-10-09",
-      "value": 0.94,
+      "value": 0.93,
       "thresholds": [
         0.86,
-        1.22
+        1.23
       ],
       "baseline_from": "2026-08-14",
-      "baseline_days": 96,
+      "baseline_days": 97,
       "seasonal_adjusted": false
     },
     "breaks": [
@@ -1372,14 +1337,14 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 178,
-    "alerting_scans": 123,
-    "held_back_total": 158,
+    "scans": 179,
+    "alerting_scans": 124,
+    "held_back_total": 159,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 102
+        "count": 103
       },
       {
         "reason": "already alerted",
