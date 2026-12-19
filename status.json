@@ -1,20 +1,50 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-19T19:57:21.742220+00:00",
+  "last_run_utc": "2026-12-19T22:47:00.794953+00:00",
   "last_level": "WATCH",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 977,
+  "total_scans": 978,
   "quiet_count": 424,
-  "watch_count": 502,
+  "watch_count": 503,
   "warn_count": 51,
   "correction_count": 4,
-  "generated_at": "2026-12-19 19:57 UTC",
+  "generated_at": "2026-12-19 22:47 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-19T22:47:00.766606+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 2,
+      "tier3_count": 0,
+      "sources_scanned": 56,
+      "scan_type": "fast",
+      "gdelt_ran": false,
+      "new_items_count": 71,
+      "stale_count": 0,
+      "alert_id": "1219-2246",
+      "items": [
+        {
+          "title": "Pirmasis toks incidentas Lietuvoje \u2013 aviacijos ekspertai sunerim\u0119",
+          "source": "Delfi Lithuania",
+          "link": "https://www.delfi.lt/naujienos/lietuvoje/pirmasis-toks-incidentas-lietuvoje-aviacijos-ekspertai-sunerime-120350807",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-19T19:57:21.764985+00:00",
       "level": "WATCH",
@@ -760,20 +790,6 @@
       "gdelt_ran": false,
       "new_items_count": 340,
       "stale_count": 9,
-      "alert_id": null,
-      "items": []
-    },
-    {
-      "ts": "2026-12-17T01:15:58.977640+00:00",
-      "level": "QUIET",
-      "count": 0,
-      "failed_count": 1,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 16,
-      "stale_count": 4,
       "alert_id": null,
       "items": []
     }
@@ -1557,8 +1573,8 @@
   "entsoe_outage_count": 0,
   "entsoe_active_outages": [],
   "direct_feed_sources": 58,
-  "last_fastscan_utc": "2026-12-19T16:19:16.499405+00:00",
-  "fastscan_feeds_ok": 58,
+  "last_fastscan_utc": "2026-12-19T22:47:00.803425+00:00",
+  "fastscan_feeds_ok": 56,
   "longterm": {
     "as_of": "2026-12-18",
     "window_days": 30,
