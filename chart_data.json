@@ -6810,6 +6810,27 @@
       "count": 2,
       "tier3_count": 2,
       "tone": -4.6658536585365855
+    },
+    {
+      "ts": "2026-12-19T10:18:04.257957+00:00",
+      "level": "WATCH",
+      "count": 2,
+      "tier3_count": 0,
+      "tone": null
+    },
+    {
+      "ts": "2026-12-19T10:38:28.809941+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "tier3_count": 0,
+      "tone": null
+    },
+    {
+      "ts": "2026-12-19T13:47:57.336568+00:00",
+      "level": "WATCH",
+      "count": 4,
+      "tier3_count": 1,
+      "tone": null
     }
   ],
   "gpsjam_points": [
@@ -9534,6 +9555,10 @@
     {
       "ts": "2026-12-19T07:53:02.193419+00:00",
       "count": 126
+    },
+    {
+      "ts": "2026-12-19T13:46:48.424809+00:00",
+      "count": 164
     }
   ],
   "military_points": [
@@ -11908,6 +11933,10 @@
     {
       "ts": "2026-12-19T07:53:02.525726+00:00",
       "count": 0
+    },
+    {
+      "ts": "2026-12-19T13:46:48.750025+00:00",
+      "count": 3
     }
   ],
   "firms_points": [
@@ -13962,6 +13991,10 @@
     {
       "ts": "2026-12-19T07:53:04.815029+00:00",
       "count": 6
+    },
+    {
+      "ts": "2026-12-19T13:46:51.175064+00:00",
+      "count": 7
     }
   ],
   "entsoe_points": [
@@ -15991,6 +16024,10 @@
     },
     {
       "ts": "2026-12-19T07:53:42.439990+00:00",
+      "count": 0
+    },
+    {
+      "ts": "2026-12-19T13:47:25.777612+00:00",
       "count": 0
     }
   ],
@@ -27361,6 +27398,29 @@
         ]
       },
       "band_key": "moderate_below",
+      "band_record_scans": null
+    },
+    {
+      "ts": "2026-12-19T13:47:25.783740+00:00",
+      "deviation_pct": -16.180518410258358,
+      "sources_included": 4,
+      "narrative": "military aircraft 47% below baseline; GPS jamming, AIS vessel activity, thermal hotspots steady.",
+      "band": "within normal range",
+      "narrative_parts": {
+        "moved": [
+          {
+            "signal": "military",
+            "pct": 47,
+            "direction": "below"
+          }
+        ],
+        "steady": [
+          "gpsjam",
+          "ais",
+          "firms"
+        ]
+      },
+      "band_key": "normal",
       "band_record_scans": null
     }
   ]
