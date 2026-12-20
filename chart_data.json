@@ -6859,6 +6859,20 @@
       "count": 1,
       "tier3_count": 0,
       "tone": -5.257142857142858
+    },
+    {
+      "ts": "2026-12-20T10:24:53.604002+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "tier3_count": 0,
+      "tone": null
+    },
+    {
+      "ts": "2026-12-20T13:48:06.513539+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "tier3_count": 0,
+      "tone": null
     }
   ],
   "gpsjam_points": [
@@ -9603,6 +9617,10 @@
     {
       "ts": "2026-12-20T07:53:16.067770+00:00",
       "count": 165
+    },
+    {
+      "ts": "2026-12-20T13:46:15.997721+00:00",
+      "count": 289
     }
   ],
   "military_points": [
@@ -11993,6 +12011,10 @@
     {
       "ts": "2026-12-20T07:53:16.403664+00:00",
       "count": 0
+    },
+    {
+      "ts": "2026-12-20T13:46:16.319501+00:00",
+      "count": 2
     }
   ],
   "firms_points": [
@@ -14063,6 +14085,10 @@
     {
       "ts": "2026-12-20T07:53:18.985676+00:00",
       "count": 1
+    },
+    {
+      "ts": "2026-12-20T13:46:18.660203+00:00",
+      "count": 0
     }
   ],
   "entsoe_points": [
@@ -16108,6 +16134,10 @@
     },
     {
       "ts": "2026-12-20T07:53:55.453250+00:00",
+      "count": 0
+    },
+    {
+      "ts": "2026-12-20T13:47:35.289818+00:00",
       "count": 0
     }
   ],
@@ -27564,6 +27594,37 @@
         "steady": [
           "gpsjam",
           "ais"
+        ]
+      },
+      "band_key": "moderate_below",
+      "band_record_scans": null
+    },
+    {
+      "ts": "2026-12-20T13:47:35.294464+00:00",
+      "deviation_pct": -21.00176110399242,
+      "sources_included": 4,
+      "narrative": "AIS vessel activity 76% above baseline; military aircraft 64% below baseline; thermal hotspots 100% below baseline; GPS jamming steady.",
+      "band": "moderately below normal",
+      "narrative_parts": {
+        "moved": [
+          {
+            "signal": "ais",
+            "pct": 76,
+            "direction": "above"
+          },
+          {
+            "signal": "military",
+            "pct": 64,
+            "direction": "below"
+          },
+          {
+            "signal": "firms",
+            "pct": 100,
+            "direction": "below"
+          }
+        ],
+        "steady": [
+          "gpsjam"
         ]
       },
       "band_key": "moderate_below",
