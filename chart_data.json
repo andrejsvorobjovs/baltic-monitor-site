@@ -6838,6 +6838,20 @@
       "count": 1,
       "tier3_count": 0,
       "tone": -5.36031746031746
+    },
+    {
+      "ts": "2026-12-19T22:47:00.766606+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "tier3_count": 0,
+      "tone": null
+    },
+    {
+      "ts": "2026-12-20T01:17:00.384389+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "tier3_count": 0,
+      "tone": null
     }
   ],
   "gpsjam_points": [
@@ -7360,6 +7374,10 @@
     {
       "ts": "2026-12-18T00:00:00+00:00",
       "count": 158
+    },
+    {
+      "ts": "2026-12-19T00:00:00+00:00",
+      "count": 166
     }
   ],
   "ais_points": [
@@ -9570,6 +9588,10 @@
     {
       "ts": "2026-12-19T19:56:31.183512+00:00",
       "count": 248
+    },
+    {
+      "ts": "2026-12-20T01:14:52.274569+00:00",
+      "count": 227
     }
   ],
   "military_points": [
@@ -11952,6 +11974,10 @@
     {
       "ts": "2026-12-19T19:56:31.642857+00:00",
       "count": 1
+    },
+    {
+      "ts": "2026-12-20T01:14:52.816285+00:00",
+      "count": 0
     }
   ],
   "firms_points": [
@@ -14014,6 +14040,10 @@
     {
       "ts": "2026-12-19T19:56:35.425644+00:00",
       "count": 7
+    },
+    {
+      "ts": "2026-12-20T01:14:56.659915+00:00",
+      "count": 5
     }
   ],
   "entsoe_points": [
@@ -16051,6 +16081,10 @@
     },
     {
       "ts": "2026-12-19T19:56:50.561678+00:00",
+      "count": 0
+    },
+    {
+      "ts": "2026-12-20T01:16:31.013292+00:00",
       "count": 0
     }
   ],
@@ -27462,6 +27496,23 @@
         ],
         "steady": [
           "gpsjam",
+          "firms"
+        ]
+      },
+      "band_key": "normal",
+      "band_record_scans": null
+    },
+    {
+      "ts": "2026-12-20T01:16:31.018044+00:00",
+      "deviation_pct": 0.4246747468580104,
+      "sources_included": 3,
+      "narrative": "GPS jamming, AIS vessel activity, thermal hotspots steady; military aircraft not reporting.",
+      "band": "within normal range",
+      "narrative_parts": {
+        "moved": [],
+        "steady": [
+          "gpsjam",
+          "ais",
           "firms"
         ]
       },
