@@ -1,20 +1,50 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-20T07:54:24.019498+00:00",
+  "last_run_utc": "2026-12-20T10:24:53.644103+00:00",
   "last_level": "WATCH",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 980,
+  "total_scans": 981,
   "quiet_count": 425,
-  "watch_count": 504,
+  "watch_count": 505,
   "warn_count": 51,
   "correction_count": 4,
-  "generated_at": "2026-12-20 07:54 UTC",
+  "generated_at": "2026-12-20 10:24 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-20T10:24:53.604002+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 3,
+      "tier3_count": 0,
+      "sources_scanned": 55,
+      "scan_type": "fast",
+      "gdelt_ran": false,
+      "new_items_count": 145,
+      "stale_count": 0,
+      "alert_id": "1220-1024",
+      "items": [
+        {
+          "title": "\u0160e\u0161tadien\u012f perimti \u0161e\u0161i i\u0161 Baltarusijos balionais skraidinti t\u016bkstantiniai kontrabandos kroviniai",
+          "source": "15min (Lithuania)",
+          "link": "https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/sestadieni-perimti-sesi-is-baltarusijos-balionais-skraidinti-tukstantiniai-kontrabandos-kroviniai-59-2832864?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-20T07:54:24.041185+00:00",
       "level": "WATCH",
@@ -751,51 +781,6 @@
           "title": "Polijas ener\u0123\u0113tikas gigants \"Orlen\" cietis pla\u0161\u0101 kiberuzbrukum\u0101; sl\u0113gtas visas uz\u0146\u0113muma degvielas uzpildes stacijas Lietuv\u0101",
           "source": "Jauns.lv (Latvia)",
           "link": "https://jauns.lv/raksts/bizness/743008-polijas-energetikas-gigants-orlen-cietis-plasa-kiberuzbrukuma-slegtas-visas-uznemuma-degvielas-uzpildes-stacijas-lietuva",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-17T13:48:46.879059+00:00",
-      "level": "WATCH",
-      "count": 2,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": true,
-      "new_items_count": 594,
-      "stale_count": 1,
-      "alert_id": "1217-1346",
-      "items": [
-        {
-          "title": "DW News. . Russia is threatening to send more troops to Kaliningrad, its exclave on the Baltic Sea. But why is Kaliningrad so strategically important? #dwgeopolitics - Facebook",
-          "source": "General wire coverage",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVS1tSkhtNmI3c0pIS2VXV0ZPOTRxVWRFZU1BYlZIVW82VFU1RkhURzBBMnhwUl9QRjlySUtEVWZyWk1nQnhlN0NHdmN6c0NYdWhZaUctbU1CcTVNVVR1R044Rm95dkNna3ZnYWdZYUh3OXhqZ1c2alJkLThLY09wbjhKSXRpT3ZwaUN4SzB6SXNIdGNlZWhTYjlfc3VmeGlMU2JCM1phejFJMzN2UzY5dklUR1dzSVNIdmlSOGl6ZnlNUGozdUpBWmlEYm4yWmtoZzRNbURoN1ZIbHlNa1VnYUFB?oc=5",
-          "categories": [
-            "baltic_specific",
-            "diplomatic"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        },
-        {
-          "title": "\u201eOrlen\u201c patyr\u0117 kibernetin\u0119 atak\u0105, sustabdyta bendrov\u0117s degalini\u0173 veikla Lietuvoje",
-          "source": "Verslo zinios (Lithuania)",
-          "link": "https://www.vz.lt/energetika/2026/12/17/kibernetine-ataka-patyrusi-orlen-sustabde-prekyba-dujomis-plocko-gamykla-atjungta-nuo-it-sistemu-594359",
           "categories": [
             "baltic_specific",
             "hybrid_incident"
@@ -1589,8 +1574,8 @@
   "entsoe_outage_count": 0,
   "entsoe_active_outages": [],
   "direct_feed_sources": 58,
-  "last_fastscan_utc": "2026-12-20T04:47:10.483359+00:00",
-  "fastscan_feeds_ok": 57,
+  "last_fastscan_utc": "2026-12-20T10:24:53.655347+00:00",
+  "fastscan_feeds_ok": 55,
   "longterm": {
     "as_of": "2026-12-19",
     "window_days": 30,
@@ -1635,12 +1620,12 @@
     "window_days": 30,
     "scans": 183,
     "alerting_scans": 129,
-    "held_back_total": 199,
+    "held_back_total": 200,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 132
+        "count": 133
       },
       {
         "reason": "already alerted",
