@@ -1,20 +1,50 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-20T01:17:00.340964+00:00",
-  "last_level": "QUIET",
-  "freshness_msg": "Last scan: 3.6h ago",
+  "last_run_utc": "2026-12-20T07:54:24.019498+00:00",
+  "last_level": "WATCH",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 979,
+  "total_scans": 980,
   "quiet_count": 425,
-  "watch_count": 503,
+  "watch_count": 504,
   "warn_count": 51,
   "correction_count": 4,
-  "generated_at": "2026-12-20 04:54 UTC",
+  "generated_at": "2026-12-20 07:54 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-20T07:54:24.041185+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 1,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 255,
+      "stale_count": 2,
+      "alert_id": "1220-0752",
+      "items": [
+        {
+          "title": "Lithuania: Parked Ryanair jet hit by cigarette-smuggling balloon - DW.com",
+          "source": "Deutsche Welle (Germany)",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUp5Nm9QV2ZOVHdhdUEzX2U4UDVVTEt2SEZabjdGeVFPUE9EVEJ5d2RScUEzUWI1ZWNsa3doYVlpZV9TZUNZODFSTmkwa1lqS3NkbTgzTnBJU1VPYUtuMWFSaXBEb2UtRTVSa2RCQ1JGYXk5UUpheHJSbnFfT01GOU9OOE5EcUx2ay04ZmppdGVNWkRkQXZyT29tTnPSAZwBQVVfeXFMTWNpTTljQWNpY2JEWHZxREVJMjBDSUxoVG5abnhudUp5WFpVQ1N2TXhaRDYtTGs0dEZTUmFnelBEbjAyWjZobU1OXzZqeVpnWlFzMGFkWmJ1M0RJM2hsSzZhYVBMVVg0TTI0XzJsdUN0RFpScm5tTWZhSEF2X3IxVXNiY2tfV1J1azEteGpySmFWTDhFaU5OQUQ2aHd1?oc=5",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "google"
+        }
+      ]
+    },
     {
       "ts": "2026-12-20T01:17:00.384389+00:00",
       "level": "QUIET",
@@ -778,23 +808,25 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-12-17T07:54:24.181920+00:00",
-      "level": "QUIET",
-      "count": 0,
-      "failed_count": 1,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 162,
-      "stale_count": 10,
-      "alert_id": null,
-      "items": []
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-20T07:54:24.079762+00:00",
+      "level": "WATCH",
+      "title": "Lithuania: Parked Ryanair jet hit by cigarette-smuggling balloon - DW.com",
+      "source": "Deutsche Welle (Germany)",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUp5Nm9QV2ZOVHdhdUEzX2U4UDVVTEt2SEZabjdGeVFPUE9EVEJ5d2RScUEzUWI1ZWNsa3doYVlpZV9TZUNZODFSTmkwa1lqS3NkbTgzTnBJU1VPYUtuMWFSaXBEb2UtRTVSa2RCQ1JGYXk5UUpheHJSbnFfT01GOU9OOE5EcUx2ay04ZmppdGVNWkRkQXZyT29tTnPSAZwBQVVfeXFMTWNpTTljQWNpY2JEWHZxREVJMjBDSUxoVG5abnhudUp5WFpVQ1N2TXhaRDYtTGs0dEZTUmFnelBEbjAyWjZobU1OXzZqeVpnWlFzMGFkWmJ1M0RJM2hsSzZhYVBMVVg0TTI0XzJsdUN0RFpScm5tTWZhSEF2X3IxVXNiY2tfV1J1azEteGpySmFWTDhFaU5OQUQ2aHd1?oc=5",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
     {
       "ts": "2026-12-19T19:57:21.785192+00:00",
       "level": "WATCH",
@@ -1012,22 +1044,6 @@
       "categories": [
         "baltic_specific",
         "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-18T13:47:57.235367+00:00",
-      "level": "WATCH",
-      "title": "Lithuania rejects Kyiv\u2019s claim of planned Russian troop buildup in Kaliningrad - LRT",
-      "source": "LRT (Lithuania)",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWFVWajNETGFzdkVLc1EzS2RFdlhEMjBocnVnX0N6M3J5X3JNa3JaR09fMjc4ZGFxbUgxeS1CWWFsRjhUMnhWQk80RXJzLW4xbFNmenBXWEUzWEJ6Wkl3VThjNlR2b3RVRF9PaDVlNUlGTWpxZWtqckVmZHIwMDVXb2pXM2tDaGVlSlhPRWJRaHR1cFpISHRKcF9OQjdhdmhhR3lua0I5TUs2aXN3RlFyS0hJMDhsLXF5RThUaC1BdDVUUG9UVkE?oc=5",
-      "categories": [
-        "troop_movement",
-        "baltic_specific"
       ],
       "tier": "tier2",
       "gdelt_category": "",
@@ -1617,14 +1633,14 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 182,
-    "alerting_scans": 128,
-    "held_back_total": 196,
+    "scans": 183,
+    "alerting_scans": 129,
+    "held_back_total": 199,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 129
+        "count": 132
       },
       {
         "reason": "already alerted",
