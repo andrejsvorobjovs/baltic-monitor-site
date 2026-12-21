@@ -1,20 +1,95 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-21T07:57:27.342037+00:00",
-  "last_level": "QUIET",
+  "last_run_utc": "2026-12-21T10:39:04.058590+00:00",
+  "last_level": "WARN",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 985,
+  "total_scans": 986,
   "quiet_count": 428,
   "watch_count": 506,
-  "warn_count": 51,
+  "warn_count": 52,
   "correction_count": 4,
-  "generated_at": "2026-12-21 07:57 UTC",
+  "generated_at": "2026-12-21 10:39 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-21T10:39:04.019284+00:00",
+      "level": "WARN",
+      "count": 4,
+      "failed_count": 2,
+      "tier3_count": 0,
+      "sources_scanned": 56,
+      "scan_type": "fast",
+      "gdelt_ran": false,
+      "new_items_count": 272,
+      "stale_count": 0,
+      "alert_id": "1221-1038",
+      "items": [
+        {
+          "title": "Suspected Ukrainian aid warehouse arsonists detained in Latvia, Poland",
+          "source": "LSM (Latvia)",
+          "link": "https://eng.lsm.lv/article/society/crime/21.12.2026-suspected-ukrainian-aid-warehouse-arsonists-detained-in-latvia-poland.a677049/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "Attack on Ukraine aid organisation in Latvia \u2013 State Security Service reveals suspected Russian intelligence involvement",
+          "source": "BNN Baltic News Network",
+          "link": "https://bnn-news.com/latvia/attack-on-ukraine-aid-organisation-in-latvia-state-security-service-reveals-suspected-russian-intelligence-involvement-z885uen",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "Poland says it has foiled planned Russian arson attack on Ukrainian supply store",
+          "source": "Notes from Poland",
+          "link": "https://notesfrompoland.com/2026/12/21/poland-says-it-has-foiled-planned-russian-arson-attack-on-ukrainian-supply-store/",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "Premjeras reikalauja tarnyb\u0173 \u201eatsakomyb\u0117s ir efektyvesnio darbo\u201c, stabdant kontraband\u0105 balionais",
+          "source": "Verslo zinios (Lithuania)",
+          "link": "https://www.vz.lt/verslo-aplinka/2026/12/21/premjeras-reikalauja-tarnybu-atsakomybes-ir-efektyvesnio-darbo-stabdant-kontrabanda-balionais-594486",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-21T07:57:27.360745+00:00",
       "level": "QUIET",
@@ -675,36 +750,6 @@
           "categories": [
             "troop_movement",
             "baltic_specific"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-18T06:37:38.807165+00:00",
-      "level": "WATCH",
-      "count": 1,
-      "failed_count": 1,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 281,
-      "stale_count": 6,
-      "alert_id": "1218-0636",
-      "items": [
-        {
-          "title": "\u0418\u0437-\u0437\u0430 \u043a\u0438\u0431\u0435\u0440\u0430\u0442\u0430\u043a\u0438 \u0432 \u041b\u0438\u0442\u0432\u0435 \u0432\u0440\u0435\u043c\u0435\u043d\u043d\u043e \u0437\u0430\u043a\u0440\u044b\u0432\u0430\u044e\u0442 \u0437\u0430\u043f\u0440\u0430\u0432\u043a\u0438 Orlen",
-          "source": "LSM Russian-language",
-          "link": "https://rus.lsm.lv/statja/novosti/mir/18.12.2026-iz-za-kiberataki-v-litve-vremenno-zakryvaiut-zapravki-orlen.a676757/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
           ],
           "tier": "tier2",
           "gdelt_category": "",
@@ -1495,7 +1540,7 @@
   "entsoe_outage_count": 0,
   "entsoe_active_outages": [],
   "direct_feed_sources": 58,
-  "last_fastscan_utc": "2026-12-21T04:47:40.445761+00:00",
+  "last_fastscan_utc": "2026-12-21T10:39:04.069748+00:00",
   "fastscan_feeds_ok": 56,
   "longterm": {
     "as_of": "2026-12-20",
@@ -1541,12 +1586,12 @@
     "window_days": 30,
     "scans": 181,
     "alerting_scans": 124,
-    "held_back_total": 207,
+    "held_back_total": 210,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 139
+        "count": 143
       },
       {
         "reason": "already alerted",
@@ -1556,7 +1601,7 @@
       {
         "reason": "speculation",
         "label": "Analysis or scenario piece",
-        "count": 21
+        "count": 20
       },
       {
         "reason": "reassurance",
