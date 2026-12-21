@@ -2,14 +2,14 @@
   "status_text": "Operating normally",
   "last_run_utc": "2026-12-21T20:00:27.693079+00:00",
   "last_level": "WATCH",
-  "freshness_msg": "Last scan: 0.0h ago",
+  "freshness_msg": "Last scan: 1.0h ago",
   "since": "2026-07-19",
   "total_scans": 989,
   "quiet_count": 428,
   "watch_count": 509,
   "warn_count": 52,
   "correction_count": 4,
-  "generated_at": "2026-12-21 20:00 UTC",
+  "generated_at": "2026-12-21 21:01 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
@@ -1567,9 +1567,9 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 181,
-    "alerting_scans": 124,
-    "held_back_total": 212,
+    "scans": 180,
+    "alerting_scans": 123,
+    "held_back_total": 210,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
@@ -1584,7 +1584,7 @@
       {
         "reason": "speculation",
         "label": "Analysis or scenario piece",
-        "count": 20
+        "count": 18
       },
       {
         "reason": "reassurance",
