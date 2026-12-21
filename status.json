@@ -1,20 +1,80 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-21T13:51:05.116342+00:00",
+  "last_run_utc": "2026-12-21T16:19:30.498839+00:00",
   "last_level": "WATCH",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 987,
+  "total_scans": 988,
   "quiet_count": 428,
-  "watch_count": 507,
+  "watch_count": 508,
   "warn_count": 52,
   "correction_count": 4,
-  "generated_at": "2026-12-21 13:51 UTC",
+  "generated_at": "2026-12-21 16:19 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-21T16:19:30.471453+00:00",
+      "level": "WATCH",
+      "count": 3,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 58,
+      "scan_type": "fast",
+      "gdelt_ran": false,
+      "new_items_count": 266,
+      "stale_count": 1,
+      "alert_id": "1221-1619",
+      "items": [
+        {
+          "title": "Prokurat\u016bra prad\u0117jo ikiteismin\u012f tyrim\u0105 d\u0117l galimai nutekint\u0173 Centro poliklinikos pacient\u0173 duomen\u0173",
+          "source": "Delfi Lithuania",
+          "link": "https://www.delfi.lt/sveikata/sveikatos-naujienos/prokuratura-pradejo-ikiteismini-tyrima-del-galimai-nutekintu-centro-poliklinikos-pacientu-duomenu-120351505",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "Santaros klinikose nutr\u016bko kai kurios paslaugos: paai\u0161kino, kas nutiko",
+          "source": "15min (Lithuania)",
+          "link": "https://www.15min.lt/naujiena/aktualu/lietuva/santaros-klinikose-nutruko-kai-kurios-paslaugos-paaiskino-kas-nutiko-56-2833656?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "Biedr\u012bbas \"Tavi draugi\" dedzin\u0101\u0161anas liet\u0101 aiztur\u0113tais it\u0101lis saist\u012bts ar\u012b ar pl\u0101niem Gda\u0146sk\u0101",
+          "source": "TVNET (Latvia)",
+          "link": "https://www.tvnet.lv/8605667/biedribas-tavi-draugi-dedzinasanas-lieta-aizturetais-italis-saistits-ari-ar-planiem-gdanska",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-21T13:51:05.139038+00:00",
       "level": "WATCH",
@@ -697,51 +757,6 @@
           "gdelt_event_code": "",
           "goldstein": null,
           "route": "google"
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-18T10:39:43.850082+00:00",
-      "level": "WATCH",
-      "count": 2,
-      "failed_count": 3,
-      "tier3_count": 0,
-      "sources_scanned": 56,
-      "scan_type": "fast",
-      "gdelt_ran": false,
-      "new_items_count": 275,
-      "stale_count": 1,
-      "alert_id": "1218-1039",
-      "items": [
-        {
-          "title": "Lietuvoje u\u017efiksuota 15 kibernetini\u0173 incident\u0173: vyksta tyrimai d\u0117l paimt\u0173  duomen\u0173",
-          "source": "Delfi Lithuania",
-          "link": "https://www.delfi.lt/verslas/naujienos/lietuvoje-uzfiksuota-15-kibernetiniu-incidentu-vyksta-tyrimai-del-paimtu-duomenu-120350219",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        },
-        {
-          "title": "Putin orders expansion of military infrastructure along NATO borders",
-          "source": "BNN Baltic News Network",
-          "link": "https://bnn-news.com/social/putin-orders-expansion-of-military-infrastructure-along-nato-borders-tz7txnb",
-          "categories": [
-            "baltic_specific",
-            "diplomatic"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
         }
       ]
     }
@@ -1525,8 +1540,8 @@
   "entsoe_outage_count": 0,
   "entsoe_active_outages": [],
   "direct_feed_sources": 58,
-  "last_fastscan_utc": "2026-12-21T10:39:04.069748+00:00",
-  "fastscan_feeds_ok": 56,
+  "last_fastscan_utc": "2026-12-21T16:19:30.525738+00:00",
+  "fastscan_feeds_ok": 58,
   "longterm": {
     "as_of": "2026-12-20",
     "window_days": 30,
@@ -1576,12 +1591,12 @@
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 143
+        "count": 144
       },
       {
         "reason": "already alerted",
         "label": "Same story already alerted",
-        "count": 38
+        "count": 37
       },
       {
         "reason": "speculation",
