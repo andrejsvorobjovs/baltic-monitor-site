@@ -1,1457 +1,7 @@
 {
-  "generated_at": "2026-12-21T07:57:27.555385+00:00",
+  "generated_at": "2026-12-21T13:51:05.334469+00:00",
   "window_hours": 72,
   "ais": [
-    {
-      "lat": 56.15539,
-      "lon": 15.58523,
-      "ts": "2026-12-21T01:17:26.408271+00:00",
-      "mmsi": 265693500,
-      "sog": 0,
-      "name": "SOUND ACTIVE",
-      "ship_type": null,
-      "nav_status": 15
-    },
-    {
-      "lat": 62.03915,
-      "lon": 19.13857,
-      "ts": "2026-12-21T01:17:26.408271+00:00",
-      "mmsi": 212406000,
-      "sog": 8.5,
-      "name": "FLEXIMAR",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.53272,
-      "lon": 9.88391,
-      "ts": "2026-12-21T01:17:26.408271+00:00",
-      "mmsi": 245056000,
-      "sog": 0,
-      "name": "RAYADOR",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 53.54495,
-      "lon": 9.95622,
-      "ts": "2026-12-21T01:17:26.408271+00:00",
-      "mmsi": 211643790,
-      "sog": 0,
-      "name": "REIHERSTIEG",
-      "ship_type": null,
-      "nav_status": 15
-    },
-    {
-      "lat": 53.54554,
-      "lon": 9.96496,
-      "ts": "2026-12-21T01:17:26.408271+00:00",
-      "mmsi": 211518150,
-      "sog": 0,
-      "name": "CLAUDIA GLITSCHER",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.34493,
-      "lon": 9.98588,
-      "ts": "2026-12-21T01:17:26.408271+00:00",
-      "mmsi": 211440360,
-      "sog": 0,
-      "name": "KOLBERG",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 64.65461,
-      "lon": 24.40503,
-      "ts": "2026-12-21T01:17:26.408271+00:00",
-      "mmsi": 244106000,
-      "sog": 0,
-      "name": "WISLABORG",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 53.53298,
-      "lon": 9.96287,
-      "ts": "2026-12-21T01:17:26.408271+00:00",
-      "mmsi": 211774670,
-      "sog": 0,
-      "name": "QUANTUM",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 59.84168,
-      "lon": 25.72681,
-      "ts": "2026-12-21T01:17:26.408271+00:00",
-      "mmsi": 636025571,
-      "sog": 0.1,
-      "name": "JAXSON",
-      "ship_type": null,
-      "nav_status": 1
-    },
-    {
-      "lat": 65.96795,
-      "lon": 12.28812,
-      "ts": "2026-12-21T01:17:26.408271+00:00",
-      "mmsi": 257282400,
-      "sog": 0,
-      "name": "HJELMELAND",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 64.86294,
-      "lon": 11.24566,
-      "ts": "2026-12-21T01:17:26.408271+00:00",
-      "mmsi": 257983500,
-      "sog": 0,
-      "name": "CAT 2",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 55.09423,
-      "lon": 14.69554,
-      "ts": "2026-12-21T01:17:26.408271+00:00",
-      "mmsi": 219001468,
-      "sog": 0.1,
-      "name": "RESCUE MADS JAKOBSEN",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 64.92924,
-      "lon": 11.34674,
-      "ts": "2026-12-21T01:17:26.408271+00:00",
-      "mmsi": 257141600,
-      "sog": 0,
-      "name": "RAVNEN",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 62.86096,
-      "lon": 20.46,
-      "ts": "2026-12-21T01:17:26.408271+00:00",
-      "mmsi": 255916545,
-      "sog": 9.7,
-      "name": "BRAVOLAND",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 59.28535,
-      "lon": 10.73325,
-      "ts": "2026-12-21T01:17:26.408271+00:00",
-      "mmsi": 257574600,
-      "sog": 0,
-      "name": "SPJERINGEN",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.40904,
-      "lon": 18.66085,
-      "ts": "2026-12-21T01:17:26.408271+00:00",
-      "mmsi": 261082060,
-      "sog": 4.1,
-      "name": "ATLAS",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 59.54558,
-      "lon": 24.70817,
-      "ts": "2026-12-21T01:17:26.408271+00:00",
-      "mmsi": 230705000,
-      "sog": 19.1,
-      "name": "VIKING XPRS",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 60.52572,
-      "lon": 27.1698,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 255916550,
-      "sog": 0,
-      "name": "BALTIC GERMANY",
-      "ship_type": 70,
-      "nav_status": 0
-    },
-    {
-      "lat": 56.15742,
-      "lon": 14.87732,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 265610940,
-      "sog": 0,
-      "name": "PILOT 211 SE",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.17645,
-      "lon": 12.09712,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 211118490,
-      "sog": 0,
-      "name": "PILOT SCHNATERMANN",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 56.94323,
-      "lon": 12.21135,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 265588470,
-      "sog": 5.1,
-      "name": "KLINTSKAR FG70",
-      "ship_type": null,
-      "nav_status": 7
-    },
-    {
-      "lat": 61.80881,
-      "lon": 28.82809,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 230081740,
-      "sog": 0,
-      "name": "L-153",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 59.75217,
-      "lon": 19.08067,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 265762030,
-      "sog": 0,
-      "name": "ROMINA",
-      "ship_type": null,
-      "nav_status": 15
-    },
-    {
-      "lat": 53.52966,
-      "lon": 10.05287,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 211555980,
-      "sog": 0,
-      "name": "TMS-4",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 59.28666,
-      "lon": 18.70507,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 265591570,
-      "sog": 0,
-      "name": "LANGVIK",
-      "ship_type": null,
-      "nav_status": 15
-    },
-    {
-      "lat": 54.63801,
-      "lon": 11.37354,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 244750806,
-      "sog": 0,
-      "name": "GUARDIAN",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.52602,
-      "lon": 9.96705,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 211222890,
-      "sog": 0,
-      "name": "ENAK",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.89429,
-      "lon": 9.14679,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 215768000,
-      "sog": 0,
-      "name": "HANSEATIC NATURE",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 55.21448,
-      "lon": 14.40591,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 230982000,
-      "sog": 20.7,
-      "name": "FINNMAID",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 59.56376,
-      "lon": 25.33352,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 276841000,
-      "sog": 2.6,
-      "name": "HIIESAARE",
-      "ship_type": null,
-      "nav_status": 7
-    },
-    {
-      "lat": 53.52594,
-      "lon": 10.06093,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 211437100,
-      "sog": 1.7,
-      "name": "NECKAR",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 60.32584,
-      "lon": 28.69707,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 636024304,
-      "sog": 0,
-      "name": "APIASTOS",
-      "ship_type": null,
-      "nav_status": 1
-    },
-    {
-      "lat": 54.41783,
-      "lon": 18.65599,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 261185500,
-      "sog": 4.4,
-      "name": "BOBR",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 60.14602,
-      "lon": 24.98359,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 230044260,
-      "sog": 0,
-      "name": "KALLE",
-      "ship_type": null,
-      "nav_status": 3
-    },
-    {
-      "lat": 54.52925,
-      "lon": 18.55223,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 636025736,
-      "sog": 0,
-      "name": "MERCUR STAR",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 60.40689,
-      "lon": 26.25165,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 230185590,
-      "sog": 0,
-      "name": "NORDIC HERO",
-      "ship_type": null,
-      "nav_status": 3
-    },
-    {
-      "lat": 57.6267,
-      "lon": 11.8122,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 265547260,
-      "sog": 10.2,
-      "name": "SILVERTARNAN",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 55.43337,
-      "lon": 14.76503,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 667001949,
-      "sog": 13.5,
-      "name": "TIRAL",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 57.6458,
-      "lon": 11.85875,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 265422000,
-      "sog": 0,
-      "name": "DAGNY",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.50168,
-      "lon": 11.23017,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 211282700,
-      "sog": 0,
-      "name": "ROMY FRANK",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.36858,
-      "lon": 10.13418,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 211549030,
-      "sog": 0.4,
-      "name": "ADLER I",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.33568,
-      "lon": 10.16735,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 277466000,
-      "sog": 0,
-      "name": "REGINA SEAWAYS",
-      "ship_type": 60,
-      "nav_status": 5
-    },
-    {
-      "lat": 57.80246,
-      "lon": 10.2785,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 311001681,
-      "sog": 11.5,
-      "name": "LAKE MODRO",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.54259,
-      "lon": 9.97851,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 211896540,
-      "sog": 0,
-      "name": "KLEIN HEINI",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 55.41076,
-      "lon": 14.73467,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 215933000,
-      "sog": 9.5,
-      "name": "EUROCHAMPION",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.53729,
-      "lon": 9.86951,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 211512510,
-      "sog": 0,
-      "name": "HAMMONIA",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 53.52579,
-      "lon": 10.00213,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 211498060,
-      "sog": 0,
-      "name": "WALTER",
-      "ship_type": null,
-      "nav_status": 15
-    },
-    {
-      "lat": 53.52571,
-      "lon": 10.00327,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 211701890,
-      "sog": 0,
-      "name": "JOHANNES DALMANN",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 64.90237,
-      "lon": 11.25667,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 257902800,
-      "sog": 0,
-      "name": "NAEROYVAERINGEN",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.53312,
-      "lon": 9.88314,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 211359860,
-      "sog": 0,
-      "name": "JOHANNA",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 54.5238,
-      "lon": 18.55023,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 261054050,
-      "sog": 0.1,
-      "name": "HUMBAK GDY343",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 60.08051,
-      "lon": 19.9349,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 230110890,
-      "sog": 0,
-      "name": "L-126",
-      "ship_type": null,
-      "nav_status": 8
-    },
-    {
-      "lat": 59.89538,
-      "lon": 25.50711,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 636026561,
-      "sog": 12.5,
-      "name": "ATLAS CURRENT",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 60.20572,
-      "lon": 25.62401,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 230022010,
-      "sog": 0.1,
-      "name": "PILOT L147",
-      "ship_type": null,
-      "nav_status": 15
-    },
-    {
-      "lat": 53.53699,
-      "lon": 9.99828,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 211202770,
-      "sog": 6.5,
-      "name": "KAJA JOSEPHINE",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.96297,
-      "lon": 10.44302,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 219000742,
-      "sog": 8.4,
-      "name": "HOEJESTENE",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 58.76888,
-      "lon": 17.85856,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 265515070,
-      "sog": 0,
-      "name": "STANGSKAR",
-      "ship_type": null,
-      "nav_status": 15
-    },
-    {
-      "lat": 60.10531,
-      "lon": 24.97417,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 230125910,
-      "sog": 0.1,
-      "name": "PILOT L-139",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 57.65813,
-      "lon": 10.66138,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 266203000,
-      "sog": 0,
-      "name": "FOX SUNRISE",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.5185,
-      "lon": 9.9666,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 211475380,
-      "sog": 0,
-      "name": "HANS",
-      "ship_type": null,
-      "nav_status": 8
-    },
-    {
-      "lat": 53.51721,
-      "lon": 9.966,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 211555020,
-      "sog": 0,
-      "name": "KARL HEINZ",
-      "ship_type": null,
-      "nav_status": 10
-    },
-    {
-      "lat": 55.67723,
-      "lon": 12.63472,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 257086660,
-      "sog": 0,
-      "name": "FJORDSTRAUM",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 57.68803,
-      "lon": 11.84606,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 230138770,
-      "sog": 0.1,
-      "name": "HARALD",
-      "ship_type": null,
-      "nav_status": 15
-    },
-    {
-      "lat": 55.67065,
-      "lon": 12.66569,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 266476000,
-      "sog": 10.3,
-      "name": "NEPTUNUS",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 59.4578,
-      "lon": 24.71786,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 276008110,
-      "sog": 0,
-      "name": "KRATT",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 65.81004,
-      "lon": 12.63202,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 257000210,
-      "sog": 0,
-      "name": "FOSNA ORION",
-      "ship_type": null,
-      "nav_status": 4
-    },
-    {
-      "lat": 65.82903,
-      "lon": 12.0717,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 258031130,
-      "sog": 0,
-      "name": "ELFRID",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.40319,
-      "lon": 10.21834,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 211533370,
-      "sog": 0,
-      "name": "PILOT TRAVEMUENDE",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.53293,
-      "lon": 9.96289,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 211774670,
-      "sog": 0,
-      "name": "QUANTUM",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 59.39058,
-      "lon": 18.39875,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 265768380,
-      "sog": 0,
-      "name": "REX",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.50462,
-      "lon": 9.94932,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 211523910,
-      "sog": 0.1,
-      "name": "EBBA2",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 62.64181,
-      "lon": 17.95087,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 265618270,
-      "sog": 0,
-      "name": "SVK652LUNGOE",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.52481,
-      "lon": 10.00691,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 211559130,
-      "sog": 0,
-      "name": "HAFENKAPITAEN",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 57.11701,
-      "lon": 12.23927,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 245281000,
-      "sog": 0,
-      "name": "PALMBORG",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 59.90701,
-      "lon": 30.22855,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 273390590,
-      "sog": 9.7,
-      "name": "MALIK",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 59.3203,
-      "lon": 18.09396,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 265828560,
-      "sog": 8.9,
-      "name": "SOFIA",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 59.41116,
-      "lon": 10.48969,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 257845600,
-      "sog": 0,
-      "name": "BASTO IV",
-      "ship_type": null,
-      "nav_status": 8
-    },
-    {
-      "lat": 59.54558,
-      "lon": 10.5756,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 266473000,
-      "sog": 0,
-      "name": "LOTUS",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 57.68241,
-      "lon": 11.64868,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 266414000,
-      "sog": 0,
-      "name": "EROS AV HONO",
-      "ship_type": 30,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.66842,
-      "lon": 11.27511,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 219016665,
-      "sog": 0.5,
-      "name": "GUARD VESSEL BOOSTER",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 55.42462,
-      "lon": 13.8263,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 209911000,
-      "sog": 0,
-      "name": "SKANIA",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 59.40779,
-      "lon": 10.5945,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 257846800,
-      "sog": 11.7,
-      "name": "BASTO V",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 55.93331,
-      "lon": 12.65095,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 636016847,
-      "sog": 13,
-      "name": "SKYWALKER",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 57.18288,
-      "lon": 11.54942,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 220323000,
-      "sog": 2.5,
-      "name": "SLESVIG",
-      "ship_type": null,
-      "nav_status": 7
-    },
-    {
-      "lat": 59.08199,
-      "lon": 10.45215,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 257714700,
-      "sog": 0,
-      "name": "STRUTEN",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 57.47693,
-      "lon": 11.56423,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 265712040,
-      "sog": 2.7,
-      "name": "JUSTINA",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 60.16883,
-      "lon": 24.96956,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 230111080,
-      "sog": 0,
-      "name": "MT1304",
-      "ship_type": null,
-      "nav_status": 3
-    },
-    {
-      "lat": 54.38715,
-      "lon": 18.71844,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 256800000,
-      "sog": 0,
-      "name": "CMA CGM ERMITAGE",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 59.37083,
-      "lon": 18.3863,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 265004000,
-      "sog": 8.5,
-      "name": "SILJA SYMPHONY",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.37331,
-      "lon": 18.65689,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 210399000,
-      "sog": 0,
-      "name": "TOM SAWYER",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 53.54459,
-      "lon": 9.95592,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 211643790,
-      "sog": 0,
-      "name": "REIHERSTIEG",
-      "ship_type": null,
-      "nav_status": 15
-    },
-    {
-      "lat": 59.80886,
-      "lon": 22.91081,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 230149160,
-      "sog": 0,
-      "name": "PILOT L245",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 62.92123,
-      "lon": 19.81441,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 636019199,
-      "sog": 13.1,
-      "name": "CHEM COBALT",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.54509,
-      "lon": 9.95717,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 211437270,
-      "sog": 0,
-      "name": "HAFENCITY",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.17833,
-      "lon": 12.088,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 211239110,
-      "sog": 0,
-      "name": "SANTA MARIA",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 59.32503,
-      "lon": 18.08946,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 265548410,
-      "sog": 0,
-      "name": "DJURGARDEN 9",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 57.70591,
-      "lon": 18.81043,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 265512370,
-      "sog": 0,
-      "name": "PILOT 776 SE",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 59.81161,
-      "lon": 19.11755,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 265618110,
-      "sog": 0,
-      "name": "RIDO",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.17443,
-      "lon": 12.127,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 211215700,
-      "sog": 0,
-      "name": "HIDDENSEE",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 59.44035,
-      "lon": 10.66323,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 257200920,
-      "sog": 0,
-      "name": "SPJAEROEY",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 59.17285,
-      "lon": 10.38353,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 258999189,
-      "sog": 0,
-      "name": "SERCO TEST",
-      "ship_type": null,
-      "nav_status": 2
-    },
-    {
-      "lat": 56.54284,
-      "lon": 21.03845,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 268262901,
-      "sog": 0,
-      "name": "TEOS",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 54.51936,
-      "lon": 18.55534,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 261001250,
-      "sog": 0,
-      "name": "AGAT",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 58.89889,
-      "lon": 10.59321,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 257133720,
-      "sog": 0.9,
-      "name": "STOKKOY",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 63.76305,
-      "lon": 9.75705,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 258180000,
-      "sog": 0,
-      "name": "BOTRANS",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.53359,
-      "lon": 9.90651,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 211676590,
-      "sog": 0,
-      "name": "VB PERFECT",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 55.915,
-      "lon": 10.92667,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 461000238,
-      "sog": 12.4,
-      "name": "AMULET",
-      "ship_type": null,
-      "nav_status": 4
-    },
-    {
-      "lat": 55.71918,
-      "lon": 21.10202,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 277533000,
-      "sog": 0,
-      "name": "A.BARAUSKAS",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 57.8428,
-      "lon": 18.79891,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 246457000,
-      "sog": 0,
-      "name": "WESTBORG",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 63.94175,
-      "lon": 9.8813,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 258562210,
-      "sog": 0,
-      "name": "KRISTINE",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 65.31145,
-      "lon": 12.32875,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 259002590,
-      "sog": 0,
-      "name": "GRAVTIND",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 59.42804,
-      "lon": 20.06902,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 255805917,
-      "sog": 12,
-      "name": "OCEAN CARRIER",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 64.03589,
-      "lon": 9.99145,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 257034940,
-      "sog": 0,
-      "name": "BERGEBUEN",
-      "ship_type": null,
-      "nav_status": 1
-    },
-    {
-      "lat": 54.36568,
-      "lon": 18.64644,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 265339000,
-      "sog": 0.1,
-      "name": "ORIGO",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 54.63888,
-      "lon": 11.37338,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 244030634,
-      "sog": 0,
-      "name": "SC EMERALD",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 60.04316,
-      "lon": 21.68368,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 231800000,
-      "sog": 11.6,
-      "name": "SNOW CRYSTAL",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 60.10881,
-      "lon": 26.26299,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 256882000,
-      "sog": 9.9,
-      "name": "CMA CGM RUNDALE",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.63842,
-      "lon": 11.37347,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 246812000,
-      "sog": 0,
-      "name": "SC FALCON",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 55.3014,
-      "lon": 14.13902,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 219028133,
-      "sog": 35.5,
-      "name": "EXPRESS 5",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 57.67459,
-      "lon": 11.66467,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 266150000,
-      "sog": 0,
-      "name": "SANDEFJORD",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.43503,
-      "lon": 18.8288,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 538009299,
-      "sog": 0,
-      "name": "NORDIC OLYMPIC",
-      "ship_type": null,
-      "nav_status": 1
-    },
-    {
-      "lat": 59.09732,
-      "lon": 9.59807,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 257369000,
-      "sog": 0,
-      "name": "BAUS",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.8963,
-      "lon": 9.15495,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 211400260,
-      "sog": 0,
-      "name": "SOENKE",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 60.08518,
-      "lon": 20.75121,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 230914000,
-      "sog": 11.3,
-      "name": "VIGGEN",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.86242,
-      "lon": 10.52209,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 219026197,
-      "sog": 9.6,
-      "name": "AEROEXPRESSEN",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 63.31803,
-      "lon": 9.8465,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 257391000,
-      "sog": 0,
-      "name": "BJUGNHOLM",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 56.16251,
-      "lon": 15.63039,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 259339000,
-      "sog": 0,
-      "name": "PEAK SKARV 2",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 55.71696,
-      "lon": 21.11251,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 209657000,
-      "sog": 0,
-      "name": "RADUGA ELECTRON",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 55.94245,
-      "lon": 11.86627,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 219027804,
-      "sog": 0,
-      "name": "RESCUE THYRA",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.17874,
-      "lon": 12.08791,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 211558470,
-      "sog": 0,
-      "name": "SCHNATERMANN",
-      "ship_type": null,
-      "nav_status": 2
-    },
-    {
-      "lat": 60.16885,
-      "lon": 24.97052,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 276781000,
-      "sog": 0,
-      "name": "SEKTORI",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 58.35428,
-      "lon": 11.23004,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 265768870,
-      "sog": 0,
-      "name": "RESCUE GEORG LYSELL",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 59.46039,
-      "lon": 24.71001,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 259859000,
-      "sog": 0,
-      "name": "HALTBAKK COMABAR",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 54.65342,
-      "lon": 11.34992,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 211188000,
-      "sog": 0,
-      "name": "DEUTSCHLAND",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 57.64588,
-      "lon": 11.85762,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 265069270,
-      "sog": 0,
-      "name": "LEO",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 63.43827,
-      "lon": 10.41064,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 258030250,
-      "sog": 0,
-      "name": "SAR RITA IRENE",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 53.88151,
-      "lon": 9.08437,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 255916226,
-      "sog": 6.7,
-      "name": "BALTIC FIN",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 60.20587,
-      "lon": 25.62385,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 230125940,
-      "sog": 0.1,
-      "name": "PILOT L140",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 60.10158,
-      "lon": 19.13025,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 255915627,
-      "sog": 10.2,
-      "name": "HIIUMAA",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 54.40905,
-      "lon": 10.21098,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 211207990,
-      "sog": 9.5,
-      "name": "SCHLESWIG-HOLSTEIN",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 59.9042,
-      "lon": 10.70073,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 259173000,
-      "sog": 0,
-      "name": "SVANEN",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 57.77208,
-      "lon": 11.6193,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 265001160,
-      "sog": 0,
-      "name": "RESCUE B MELLGREN",
-      "ship_type": null,
-      "nav_status": 0
-    },
-    {
-      "lat": 59.30128,
-      "lon": 18.67941,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 265697460,
-      "sog": 0,
-      "name": "ELISE",
-      "ship_type": null,
-      "nav_status": 15
-    },
-    {
-      "lat": 56.15766,
-      "lon": 14.81661,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 247432300,
-      "sog": 0,
-      "name": "CIUDAD DE VALENCIA",
-      "ship_type": null,
-      "nav_status": 5
-    },
-    {
-      "lat": 56.66309,
-      "lon": 16.36965,
-      "ts": "2026-12-21T07:56:59.871817+00:00",
-      "mmsi": 265685660,
-      "sog": 0,
-      "name": "RESCUE KERSTI HYDEN",
-      "ship_type": null,
-      "nav_status": 15
-    },
     {
       "lat": 55.85541,
       "lon": 12.83311,
@@ -1501,33 +51,1459 @@
       "name": "OERTIND",
       "ship_type": null,
       "nav_status": 0
+    },
+    {
+      "lat": 57.28731,
+      "lon": 11.34213,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 219001553,
+      "sog": 2.1,
+      "name": "GRAESHOLM FN 168",
+      "ship_type": null,
+      "nav_status": 7
+    },
+    {
+      "lat": 54.53145,
+      "lon": 18.55012,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 261185774,
+      "sog": 0,
+      "name": "CZSZ-TROLL",
+      "ship_type": null,
+      "nav_status": 3
+    },
+    {
+      "lat": 54.30793,
+      "lon": 9.7102,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211440370,
+      "sog": 0,
+      "name": "STRALSUND",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 60.21608,
+      "lon": 21.55875,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 230987550,
+      "sog": 0,
+      "name": "AURA",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 60.25646,
+      "lon": 21.60943,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 230175040,
+      "sog": 7.1,
+      "name": "INNAMO",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 58.85832,
+      "lon": 9.39932,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 258065000,
+      "sog": 0,
+      "name": "KRAGERO",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.31705,
+      "lon": 18.22252,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 265632540,
+      "sog": 6.1,
+      "name": "GUSTAFSBERG VII",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.91065,
+      "lon": 10.73,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 258306500,
+      "sog": 0,
+      "name": "BARONEN",
+      "ship_type": 99,
+      "nav_status": 5
+    },
+    {
+      "lat": 60.32437,
+      "lon": 18.46778,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 265001110,
+      "sog": 0,
+      "name": "RESCUE EKMAN",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 55.9426,
+      "lon": 11.78028,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 219017815,
+      "sog": 9,
+      "name": "ISEFJORD",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.90893,
+      "lon": 10.72101,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 257737900,
+      "sog": 0,
+      "name": "SKJAERHALDEN",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 59.88691,
+      "lon": 10.68971,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 257852500,
+      "sog": 5,
+      "name": "VISION OF THE FJORDS",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.40578,
+      "lon": 18.66672,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 261000140,
+      "sog": 0,
+      "name": "TYTAN",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 64.63655,
+      "lon": 11.37284,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 258374500,
+      "sog": 0,
+      "name": "VATTIND",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 65.16079,
+      "lon": 11.96639,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 257132590,
+      "sog": 0.4,
+      "name": "BORGE EDNAR",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 65.03997,
+      "lon": 11.21689,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 259048900,
+      "sog": 1.4,
+      "name": "AQUA MASTER",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.53573,
+      "lon": 18.53868,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 261004420,
+      "sog": 1.6,
+      "name": "FAIRPLAY-74",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 60.45457,
+      "lon": 21.70246,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 230939370,
+      "sog": 9.1,
+      "name": "KAITA",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.59392,
+      "lon": 16.88254,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 261011547,
+      "sog": 0,
+      "name": "JULIAN",
+      "ship_type": null,
+      "nav_status": 3
+    },
+    {
+      "lat": 57.59273,
+      "lon": 9.95701,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 219035021,
+      "sog": 0,
+      "name": "HG 264 SIGNET",
+      "ship_type": null,
+      "nav_status": 7
+    },
+    {
+      "lat": 53.54361,
+      "lon": 9.91274,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211219230,
+      "sog": 0,
+      "name": "ELBE 3",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 53.53631,
+      "lon": 9.87051,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211602410,
+      "sog": 0,
+      "name": "NAKU",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.87807,
+      "lon": 23.249,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 230644000,
+      "sog": 0.1,
+      "name": "LEONARDO",
+      "ship_type": null,
+      "nav_status": 3
+    },
+    {
+      "lat": 54.65197,
+      "lon": 11.31836,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 219016665,
+      "sog": 0.6,
+      "name": "GUARD VESSEL BOOSTER",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 64.86441,
+      "lon": 11.24998,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 259043900,
+      "sog": 0,
+      "name": "TRONDERBAS",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.81174,
+      "lon": 25.23419,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 305238000,
+      "sog": 10.2,
+      "name": "KIMBERLY",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.62013,
+      "lon": 11.37261,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 245693000,
+      "sog": 0.7,
+      "name": "KILSTROOM",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.21038,
+      "lon": 10.90665,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 257123900,
+      "sog": 0,
+      "name": "RESCUE SJOMANN",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 57.70665,
+      "lon": 11.67449,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 265513810,
+      "sog": 7.3,
+      "name": "BURO",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 64.90226,
+      "lon": 11.25689,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 257820700,
+      "sog": 102.3,
+      "name": "VIKNAVAERINGEN",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.44344,
+      "lon": 10.42314,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211207990,
+      "sog": 9.5,
+      "name": "SCHLESWIG-HOLSTEIN",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 58.91652,
+      "lon": 10.55577,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 257133720,
+      "sog": 1.3,
+      "name": "STOKKOY",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 57.57311,
+      "lon": 11.66545,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 266212000,
+      "sog": 0.1,
+      "name": "NORDEN",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 58.63813,
+      "lon": 16.33408,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 231876000,
+      "sog": 6.4,
+      "name": "SVITZER MADEIRA",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.51192,
+      "lon": 10.0598,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211835550,
+      "sog": 6.8,
+      "name": "HT8",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.83588,
+      "lon": 25.60143,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 246133000,
+      "sog": 0,
+      "name": "CORAL NORDIC",
+      "ship_type": null,
+      "nav_status": 1
+    },
+    {
+      "lat": 53.52338,
+      "lon": 9.92895,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211516500,
+      "sog": 0,
+      "name": "L & R 6",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 64.58494,
+      "lon": 10.92185,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 259016601,
+      "sog": 0,
+      "name": "FUGGELOY",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 64.22486,
+      "lon": 23.70768,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 230158730,
+      "sog": 0,
+      "name": "RPP 508",
+      "ship_type": null,
+      "nav_status": 8
+    },
+    {
+      "lat": 59.53125,
+      "lon": 17.00767,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 265051080,
+      "sog": 0,
+      "name": "HJULSTABRON",
+      "ship_type": null,
+      "nav_status": 15
+    },
+    {
+      "lat": 53.54488,
+      "lon": 9.97156,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211184720,
+      "sog": 0,
+      "name": "WILLI ABICHT",
+      "ship_type": null,
+      "nav_status": 15
+    },
+    {
+      "lat": 58.58425,
+      "lon": 9.02608,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 257783900,
+      "sog": 0,
+      "name": "FLINK",
+      "ship_type": null,
+      "nav_status": 1
+    },
+    {
+      "lat": 53.54464,
+      "lon": 9.96097,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211871890,
+      "sog": 7.9,
+      "name": "NORDSEE VII",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 61.82895,
+      "lon": 28.83428,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 230081740,
+      "sog": 4.8,
+      "name": "L-153",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.60336,
+      "lon": 9.47881,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211456940,
+      "sog": 0,
+      "name": "SCHWINGEFLAIR",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 62.63059,
+      "lon": 17.94981,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 265811800,
+      "sog": 0,
+      "name": "HETA T&D",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 59.12344,
+      "lon": 10.65596,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 257714700,
+      "sog": 23,
+      "name": "STRUTEN",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.54222,
+      "lon": 9.92064,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211462080,
+      "sog": 9.6,
+      "name": "OORTKATEN",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.17832,
+      "lon": 12.08859,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211603970,
+      "sog": 0,
+      "name": "RUGARD",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 60.43753,
+      "lon": 26.91773,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 276858000,
+      "sog": 0,
+      "name": "SELENE",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.52602,
+      "lon": 9.96705,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211222890,
+      "sog": 0,
+      "name": "ENAK",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.33495,
+      "lon": 10.16765,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 218054210,
+      "sog": 0,
+      "name": "SCHARHOERN",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 56.51788,
+      "lon": 20.99025,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 275041216,
+      "sog": 0,
+      "name": "SILJE",
+      "ship_type": null,
+      "nav_status": 15
+    },
+    {
+      "lat": 57.70274,
+      "lon": 11.68503,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 265522240,
+      "sog": 8.1,
+      "name": "MARIE",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.33079,
+      "lon": 18.07816,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 265510570,
+      "sog": 0,
+      "name": "TERNAN",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 58.29633,
+      "lon": 12.29831,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 246395000,
+      "sog": 5.5,
+      "name": "VLIERBORG",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.54327,
+      "lon": 9.91815,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 218028070,
+      "sog": 0.2,
+      "name": "VB MERCURY",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.52656,
+      "lon": 9.95833,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211783360,
+      "sog": 5.3,
+      "name": "HANSESLOP1",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 58.90144,
+      "lon": 17.95396,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 265587010,
+      "sog": 0,
+      "name": "RESCUE M WALLENBERG",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.53737,
+      "lon": 9.86916,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211619970,
+      "sog": 0,
+      "name": "LA PALOMA",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 65.78162,
+      "lon": 12.59336,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 259045890,
+      "sog": 0,
+      "name": "ELDIABLO",
+      "ship_type": null,
+      "nav_status": 8
+    },
+    {
+      "lat": 53.54325,
+      "lon": 9.92115,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211436040,
+      "sog": 0.2,
+      "name": "PETER",
+      "ship_type": 52,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.53405,
+      "lon": 18.55077,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 261183700,
+      "sog": 0,
+      "name": "INKA",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 57.68828,
+      "lon": 11.84954,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 230025060,
+      "sog": 0,
+      "name": "ROCKMATE",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 54.32933,
+      "lon": 10.17526,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211288300,
+      "sog": 0.1,
+      "name": "ROBBE",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.61352,
+      "lon": 18.78922,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 261506000,
+      "sog": 0.1,
+      "name": "SZTORM",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.51798,
+      "lon": 9.94689,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211589210,
+      "sog": 0,
+      "name": "ILMENAU",
+      "ship_type": 99,
+      "nav_status": 5
+    },
+    {
+      "lat": 53.52056,
+      "lon": 9.93784,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211214670,
+      "sog": 8,
+      "name": "DETTMER TANK 179",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 64.04325,
+      "lon": 10.0468,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 257832600,
+      "sog": 0.1,
+      "name": "PERLO",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.45528,
+      "lon": 18.30853,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 265523430,
+      "sog": 0,
+      "name": "RESCUE CARNEGIE",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 65.06354,
+      "lon": 23.37377,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 244090097,
+      "sog": 13.6,
+      "name": "CORAL ENERGICE",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 55.99332,
+      "lon": 12.74445,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 265754450,
+      "sog": 0,
+      "name": "RESCUE ULLA BRITA",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 57.59412,
+      "lon": 9.96229,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 219026172,
+      "sog": 0,
+      "name": "FN338 SONJAN",
+      "ship_type": null,
+      "nav_status": 7
+    },
+    {
+      "lat": 53.52201,
+      "lon": 9.93203,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211682430,
+      "sog": 0,
+      "name": "BILLWERDER",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.37207,
+      "lon": 10.15754,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211533370,
+      "sog": 0,
+      "name": "PILOT TRAVEMUENDE",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.54057,
+      "lon": 10.02663,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211765800,
+      "sog": 0,
+      "name": "DAVID",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 59.37453,
+      "lon": 18.6832,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 265628650,
+      "sog": 0,
+      "name": "OBELIX",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 55.45389,
+      "lon": 12.70498,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 311001021,
+      "sog": 12.6,
+      "name": "BALTIC ERICA",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 58.75281,
+      "lon": 21.76944,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 255620000,
+      "sog": 10.5,
+      "name": "TORNEDALEN",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 60.43266,
+      "lon": 22.21771,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 230981050,
+      "sog": 0,
+      "name": "MERISILTA",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 59.46143,
+      "lon": 24.65293,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 246598000,
+      "sog": 0,
+      "name": "BEATRIX",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 54.47354,
+      "lon": 9.045,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211398000,
+      "sog": 0,
+      "name": "NANTIANE",
+      "ship_type": null,
+      "nav_status": 7
+    },
+    {
+      "lat": 53.54225,
+      "lon": 9.91757,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211512080,
+      "sog": 9.8,
+      "name": "EILTANK 68",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 63.68059,
+      "lon": 9.48943,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 257279000,
+      "sog": 10,
+      "name": "TORGHATTEN",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.76566,
+      "lon": 28.43418,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 314871000,
+      "sog": 0.1,
+      "name": "FLAT",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 53.50492,
+      "lon": 9.96761,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211515230,
+      "sog": 0,
+      "name": "HEINRICH 2",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.52889,
+      "lon": 10.05812,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211667570,
+      "sog": 0,
+      "name": "VIVARIUM",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 55.08766,
+      "lon": 14.69215,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 219022260,
+      "sog": 0,
+      "name": "NICOLAJ SAJ",
+      "ship_type": null,
+      "nav_status": 3
+    },
+    {
+      "lat": 57.23527,
+      "lon": 17.28089,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 210546000,
+      "sog": 10.4,
+      "name": "STELLAMAR",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.50452,
+      "lon": 11.23633,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 245319000,
+      "sog": 2.7,
+      "name": "WADDENSTROOM",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 57.59178,
+      "lon": 9.98284,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 219731000,
+      "sog": 0,
+      "name": "BEINUR",
+      "ship_type": null,
+      "nav_status": 7
+    },
+    {
+      "lat": 54.38842,
+      "lon": 18.66854,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 261182060,
+      "sog": 0,
+      "name": "CZSZ-CZERWONY SZKWAL",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 53.65137,
+      "lon": 9.51,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211466070,
+      "sog": 0,
+      "name": "VB HUNTE",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 56.15626,
+      "lon": 14.82916,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 265626130,
+      "sog": 0,
+      "name": "HARRY STONE",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.93402,
+      "lon": 10.83447,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 219008145,
+      "sog": 0,
+      "name": "MAAGEN",
+      "ship_type": null,
+      "nav_status": 8
+    },
+    {
+      "lat": 54.49242,
+      "lon": 11.48096,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 209731000,
+      "sog": 9.7,
+      "name": "DELAMAR",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 57.32121,
+      "lon": 11.12813,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 219013538,
+      "sog": 0,
+      "name": "CARPE DIEM",
+      "ship_type": null,
+      "nav_status": 7
+    },
+    {
+      "lat": 53.52845,
+      "lon": 10.04684,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 218028600,
+      "sog": 0,
+      "name": "ALLEGRA",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.87028,
+      "lon": 9.04614,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 304176000,
+      "sog": 7.1,
+      "name": "KARILIIS",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.60026,
+      "lon": 11.00591,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 210586000,
+      "sog": 9.6,
+      "name": "LOTTA",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.37242,
+      "lon": 10.1573,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211546840,
+      "sog": 0,
+      "name": "PILOT BUELK",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.90867,
+      "lon": 10.72628,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 259379000,
+      "sog": 0.1,
+      "name": "GRACE",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 64.85883,
+      "lon": 11.28555,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 259040520,
+      "sog": 0,
+      "name": "VAEROY",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 64.90264,
+      "lon": 11.25633,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 257005360,
+      "sog": 0,
+      "name": "BROENNOEYVAERINGEN",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 65.94259,
+      "lon": 12.31831,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 257282400,
+      "sog": 11.1,
+      "name": "HJELMELAND",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.40281,
+      "lon": 18.36902,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 265576690,
+      "sog": 0,
+      "name": "FENIX FIRE/SAR",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.89769,
+      "lon": 10.7342,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 259992000,
+      "sog": 0,
+      "name": "(unnamed)",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.77414,
+      "lon": 19.36995,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 230041000,
+      "sog": 20.6,
+      "name": "VIKING GLORY",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.1465,
+      "lon": 12.11392,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211266470,
+      "sog": 0,
+      "name": "FAIRPLAY XVII",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 55.34679,
+      "lon": 11.10742,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 219003121,
+      "sog": 0.1,
+      "name": "AARSLEFF BARGE 104",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 63.97543,
+      "lon": 22.65974,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 255916545,
+      "sog": 3.2,
+      "name": "BRAVOLAND",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.52585,
+      "lon": 10.03602,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211785060,
+      "sog": 0,
+      "name": "DEETZ 2",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.66315,
+      "lon": 28.29018,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 273256640,
+      "sog": 0,
+      "name": "SIRIUS",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.18674,
+      "lon": 10.95167,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 257374000,
+      "sog": 0,
+      "name": "LATANA",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 59.44074,
+      "lon": 10.66412,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 257032960,
+      "sog": 0,
+      "name": "TARVALAKS",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 54.17253,
+      "lon": 12.10816,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211517420,
+      "sog": 0,
+      "name": "KURT",
+      "ship_type": null,
+      "nav_status": 15
+    },
+    {
+      "lat": 56.04248,
+      "lon": 14.76852,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 265681420,
+      "sog": 0,
+      "name": "STAR",
+      "ship_type": null,
+      "nav_status": 7
+    },
+    {
+      "lat": 59.86852,
+      "lon": 22.2235,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 230051080,
+      "sog": 9.7,
+      "name": "JURMO",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 57.61782,
+      "lon": 11.76153,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 265074000,
+      "sog": 0,
+      "name": "BRAVIK",
+      "ship_type": null,
+      "nav_status": 7
+    },
+    {
+      "lat": 57.70688,
+      "lon": 18.81103,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 265500660,
+      "sog": 0,
+      "name": "SVK13 HOBURG",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 60.03955,
+      "lon": 20.34391,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 230610000,
+      "sog": 10.3,
+      "name": "SKARVEN",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.36523,
+      "lon": 10.16122,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 250002045,
+      "sog": 6.7,
+      "name": "ARKLOW MILL",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.07279,
+      "lon": 18.20424,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 265523550,
+      "sog": 0,
+      "name": "NORDANOE 2 79 2199",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.20531,
+      "lon": 10.95354,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 258002290,
+      "sog": 0.3,
+      "name": "GO VAKKER KAREN",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.29025,
+      "lon": 9.6672,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 244315982,
+      "sog": 0,
+      "name": "IBIS 6",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.34298,
+      "lon": 9.75267,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 305342000,
+      "sog": 7,
+      "name": "KAARI",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.43841,
+      "lon": 12.03613,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 667001242,
+      "sog": 12,
+      "name": "LEBRE",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.52002,
+      "lon": 9.94055,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211789680,
+      "sog": 0,
+      "name": "JOHN MASCOW",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.44037,
+      "lon": 10.66323,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 257200920,
+      "sog": 0,
+      "name": "SPJAEROEY",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.56141,
+      "lon": 11.33952,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 255916024,
+      "sog": 10.8,
+      "name": "OCEAN VENTURE",
+      "ship_type": null,
+      "nav_status": 4
+    },
+    {
+      "lat": 56.0375,
+      "lon": 12.61504,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 219006478,
+      "sog": 0,
+      "name": "DANPILOT POSEIDON",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 55.85774,
+      "lon": 9.85928,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 219001211,
+      "sog": 0,
+      "name": "GITTE VIG",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.53718,
+      "lon": 9.934,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 211518740,
+      "sog": 3.3,
+      "name": "SCHUB 2636",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.03687,
+      "lon": 10.94806,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 257072500,
+      "sog": 0,
+      "name": "LOS 111",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 57.67461,
+      "lon": 11.66472,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 266150000,
+      "sog": 0,
+      "name": "SANDEFJORD",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 57.68535,
+      "lon": 11.88718,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 231859000,
+      "sog": 0,
+      "name": "SVITZER EMBLA",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 59.00445,
+      "lon": 10.73399,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 257084820,
+      "sog": 1.5,
+      "name": "VICTHOR",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 57.59342,
+      "lon": 9.95659,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 219007596,
+      "sog": 0,
+      "name": "ISABELLA  KA 49",
+      "ship_type": null,
+      "nav_status": 7
+    },
+    {
+      "lat": 54.40644,
+      "lon": 18.65374,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 305821000,
+      "sog": 0,
+      "name": "HUMBER RUNNER",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 61.8437,
+      "lon": 28.9444,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 230993710,
+      "sog": 0,
+      "name": "MATARI",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 59.32703,
+      "lon": 18.07514,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 265522680,
+      "sog": 0,
+      "name": "BLIDOSUND",
+      "ship_type": null,
+      "nav_status": 15
+    },
+    {
+      "lat": 59.72895,
+      "lon": 28.39058,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 273614470,
+      "sog": 8,
+      "name": "ORLAN",
+      "ship_type": null,
+      "nav_status": 5
+    },
+    {
+      "lat": 53.54308,
+      "lon": 9.92252,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 255915799,
+      "sog": 0,
+      "name": "FAIRPLAY X",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 53.54645,
+      "lon": 9.86252,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 218049110,
+      "sog": 102.3,
+      "name": "FINKENWERDER",
+      "ship_type": null,
+      "nav_status": 0
+    },
+    {
+      "lat": 54.54371,
+      "lon": 18.59038,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "mmsi": 261003998,
+      "sog": 9.3,
+      "name": "MALOU",
+      "ship_type": null,
+      "nav_status": 5
     }
   ],
   "military_aircraft": [
-    {
-      "lat": 59.390717,
-      "lon": 10.765961,
-      "ts": "2026-12-18T13:47:25.463614+00:00",
-      "flight": "(no callsign)",
-      "type": "EH10",
-      "alt_baro": 1900
-    },
-    {
-      "lat": 54.983338,
-      "lon": 20.229481,
-      "ts": "2026-12-18T13:47:25.463614+00:00",
-      "flight": "RA82035",
-      "type": "A124",
-      "alt_baro": 6900
-    },
-    {
-      "lat": 57.444577,
-      "lon": 13.880005,
-      "ts": "2026-12-18T13:47:25.463614+00:00",
-      "flight": "SVF856",
-      "type": "C130",
-      "alt_baro": 16000
-    },
     {
       "lat": 63.570007,
       "lon": 9.85706,
@@ -1607,6 +1583,14 @@
       "flight": "RCH877",
       "type": "C17",
       "alt_baro": 10625
+    },
+    {
+      "lat": 54.651675,
+      "lon": 13.668657,
+      "ts": "2026-12-21T13:50:31.039173+00:00",
+      "flight": "PCT712",
+      "type": "D228",
+      "alt_baro": 4325
     }
   ],
   "gpsjam_cells": [

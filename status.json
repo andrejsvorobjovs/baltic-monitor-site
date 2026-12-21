@@ -1,20 +1,50 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-21T10:39:04.058590+00:00",
-  "last_level": "WARN",
+  "last_run_utc": "2026-12-21T13:51:05.116342+00:00",
+  "last_level": "WATCH",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 986,
+  "total_scans": 987,
   "quiet_count": 428,
-  "watch_count": 506,
+  "watch_count": 507,
   "warn_count": 52,
   "correction_count": 4,
-  "generated_at": "2026-12-21 10:39 UTC",
+  "generated_at": "2026-12-21 13:51 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-21T13:51:05.139038+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 1,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": false,
+      "new_items_count": 537,
+      "stale_count": 26,
+      "alert_id": "1221-1346",
+      "items": [
+        {
+          "title": "Igaunija br\u012bdina Krieviju: ja t\u0101 uzbruks NATO, m\u0113s izdar\u012bsim to, no k\u0101 Maskava baid\u0101s visvair\u0101k - LA.LV",
+          "source": "Latvian-language general (via GNews)",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa2ItTk9pWDE0TnF6czMzUmtuLXBjWWZvT0RtU2pJQnltMmtQM1BaNEdNdUtMQTVGQ1FUczJVSkFoaHVuc1plZjlqVlNockxNT09rdGV1T09HQ2FNOWhiV1B5X0RhOEJZeXU5ZmpwVUp6WHpsajg0MnB5REVZeXR5Yk5nd0puaFNKdGZ0WTlLRUw1d2xGXzEwTU1Bay1IdUJRSTIzd0hUTEFBZVVWWUlj?oc=5",
+          "categories": [
+            "baltic_specific",
+            "nato_conflict_risk"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "google"
+        }
+      ]
+    },
     {
       "ts": "2026-12-21T10:39:04.019284+00:00",
       "level": "WARN",
@@ -714,54 +744,25 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-12-18T07:55:14.568595+00:00",
-      "level": "WATCH",
-      "count": 2,
-      "failed_count": 1,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 240,
-      "stale_count": 2,
-      "alert_id": "1218-0753",
-      "items": [
-        {
-          "title": "Veikl\u0105 atk\u016br\u0117 septynios \u201eOrlen\u201c degalin\u0117s",
-          "source": "Delfi Lithuania",
-          "link": "https://www.delfi.lt/verslas/transportas/veikla-atkure-septynios-orlen-degalines-120350132",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        },
-        {
-          "title": "Putins dod r\u012bkojumu papla\u0161in\u0101t milit\u0101ro infrastrukt\u016bru pie NATO robe\u017e\u0101m \u2013 satel\u012bti atkl\u0101j b\u016bvdarbus pavisam tuvu Baltijai",
-          "source": "Jauns.lv (Latvia)",
-          "link": "https://jauns.lv/raksts/arzemes/743051-putins-dod-rikojumu-paplasinat-militaro-infrastrukturu-pie-nato-robezam-sateliti-atklaj-buvdarbus-pavisam-tuvu-baltijai",
-          "categories": [
-            "troop_movement",
-            "baltic_specific"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-21T13:51:05.179667+00:00",
+      "level": "WATCH",
+      "title": "Igaunija br\u012bdina Krieviju: ja t\u0101 uzbruks NATO, m\u0113s izdar\u012bsim to, no k\u0101 Maskava baid\u0101s visvair\u0101k - LA.LV",
+      "source": "Latvian-language general (via GNews)",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa2ItTk9pWDE0TnF6czMzUmtuLXBjWWZvT0RtU2pJQnltMmtQM1BaNEdNdUtMQTVGQ1FUczJVSkFoaHVuc1plZjlqVlNockxNT09rdGV1T09HQ2FNOWhiV1B5X0RhOEJZeXU5ZmpwVUp6WHpsajg0MnB5REVZeXR5Yk5nd0puaFNKdGZ0WTlLRUw1d2xGXzEwTU1Bay1IdUJRSTIzd0hUTEFBZVVWWUlj?oc=5",
+      "categories": [
+        "baltic_specific",
+        "nato_conflict_risk"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
     {
       "ts": "2026-12-20T20:00:31.028716+00:00",
       "level": "WATCH",
@@ -981,22 +982,6 @@
         "hybrid_incident"
       ],
       "tier": "tier1",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-18T13:47:57.235367+00:00",
-      "level": "WATCH",
-      "title": "Baltijas j\u016bras valstu ministri aicina pa\u0101trin\u0101t izl\u016bko\u0161anas datu apmai\u0146u, lai nov\u0113rstu Krievijas sabot\u0101\u017eas m\u0113\u0123in\u0101jumus - Sargs.lv",
-      "source": "Latvian-language general (via GNews)",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObzJURlZyNTNqc0treW5tTTVxQTdKXzhWb3BTeERHUjBiS0ZXeEJZUFN6RnU1NXR1blY3UDRTdVVFcDZrOTRKc3VXQzQzMXg3NW1GRkM0cURCQktnbEhOWUJpcTdiaDlIQl9mU01PYmlpM3Q1d0hJZU9yTlJjcTZxa2hHc2J2ZWpXZk1FV2Jfd1VPSHVjTkJOcmhaRXhvTFFtV0hDZ3VoZTJQcm5xdDJRcUd1UUFsWW8?oc=5",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
       "gdelt_category": "",
       "gdelt_subcategory": "",
       "gdelt_event_code": "",
