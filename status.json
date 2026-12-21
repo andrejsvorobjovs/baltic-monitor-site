@@ -1,20 +1,64 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-21T16:19:30.498839+00:00",
+  "last_run_utc": "2026-12-21T20:00:27.693079+00:00",
   "last_level": "WATCH",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 988,
+  "total_scans": 989,
   "quiet_count": 428,
-  "watch_count": 508,
+  "watch_count": 509,
   "warn_count": 52,
   "correction_count": 4,
-  "generated_at": "2026-12-21 16:19 UTC",
+  "generated_at": "2026-12-21 20:00 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-21T20:00:27.709013+00:00",
+      "level": "WATCH",
+      "count": 2,
+      "failed_count": 1,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 553,
+      "stale_count": 7,
+      "alert_id": "1221-1955",
+      "items": [
+        {
+          "title": "Russia\u2019s GRU Accused of Planning Attack in NATO Frontline Country - Newsweek",
+          "source": "Poland SKW counterintelligence (coverage, via GNews)",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS3kwczhvU08wbmRtMmNyRjczVXhWZ3VfMmo3ZXYzQ0dSdjFxclpZWWNqQmlyaldQbV9WRFR5WWVnZ2FLeG9jQUtqYl9qdXlzcDNZd2xtX1FMc25WZG9Ha2NaT3d5NFFGZVFLdFFKSVFQcG5IZHpBTklZUHgyWW9iWk5OdkpWeHg5SWtod2lLZ0xzOVAtRFF0TVpsWFJIRTA?oc=5",
+          "categories": [
+            "nato_conflict_risk"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "google"
+        },
+        {
+          "title": "Baltics and Poland warn again about potential Russian provocations / Article - Latvian Public Media",
+          "source": "LSM (Latvia)",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb0hFU01YZTlVNDFkRzdQRzRuSHBPTkVzLV9KWWJOQ09memVaSVNoQ0JralRCNmJZdWNPMmhCUC1oWmp4NXNuN2xnMU1NVDBsMmhrWXdXd3VsWHhORVl4V1NsZ0NzN0dvNGpkWDZKOXJnUHJYclFzN3pPUGNMeGR4elBiSG5PRUpVVGtiLTdLUk52LWFKOVIyQ0RKbkFCQWhYazMtY0JneUgzdGw3Z0hOX1dULWdRVjdYdWhpTHVuV2M4eWxZUzM1Xw?oc=5",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "google"
+        }
+      ]
+    },
     {
       "ts": "2026-12-21T16:19:30.471453+00:00",
       "level": "WATCH",
@@ -699,69 +743,40 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-12-18T13:47:57.196560+00:00",
-      "level": "WATCH",
-      "count": 3,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": true,
-      "new_items_count": 462,
-      "stale_count": 7,
-      "alert_id": "1218-1345",
-      "items": [
-        {
-          "title": "Lithuania rejects Kyiv\u2019s claim of planned Russian troop buildup in Kaliningrad - LRT",
-          "source": "LRT (Lithuania)",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWFVWajNETGFzdkVLc1EzS2RFdlhEMjBocnVnX0N6M3J5X3JNa3JaR09fMjc4ZGFxbUgxeS1CWWFsRjhUMnhWQk80RXJzLW4xbFNmenBXWEUzWEJ6Wkl3VThjNlR2b3RVRF9PaDVlNUlGTWpxZWtqckVmZHIwMDVXb2pXM2tDaGVlSlhPRWJRaHR1cFpISHRKcF9OQjdhdmhhR3lua0I5TUs2aXN3RlFyS0hJMDhsLXF5RThUaC1BdDVUUG9UVkE?oc=5",
-          "categories": [
-            "troop_movement",
-            "baltic_specific"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        },
-        {
-          "title": "Baltic Sea ministers urge faster intel sharing to thwart Russian sabotage - ERR",
-          "source": "General wire coverage",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdF9XX1BsdDh4a3NZOTFWcmZPZFJTNjlRb0xYNW92cFFvVnEtT0FsWWNBeGI2ZWMxeFlkTXhvb2RaQmQ3Ujk1TzVrY0ExbFZsNzlDSTZJamVPVmY1NHhKOHVQWjl1TWNnemFZRU03Z205bzlzRFJBUzRkcWVyS1lWWG9ILXQxS2N1b29jdkowdlhnZ3NaejF5WWxrWnBqYVZiYnRaTmFVQQ?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        },
-        {
-          "title": "Baltijas j\u016bras valstu ministri aicina pa\u0101trin\u0101t izl\u016bko\u0161anas datu apmai\u0146u, lai nov\u0113rstu Krievijas sabot\u0101\u017eas m\u0113\u0123in\u0101jumus - Sargs.lv",
-          "source": "Latvian-language general (via GNews)",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObzJURlZyNTNqc0treW5tTTVxQTdKXzhWb3BTeERHUjBiS0ZXeEJZUFN6RnU1NXR1blY3UDRTdVVFcDZrOTRKc3VXQzQzMXg3NW1GRkM0cURCQktnbEhOWUJpcTdiaDlIQl9mU01PYmlpM3Q1d0hJZU9yTlJjcTZxa2hHc2J2ZWpXZk1FV2Jfd1VPSHVjTkJOcmhaRXhvTFFtV0hDZ3VoZTJQcm5xdDJRcUd1UUFsWW8?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        }
-      ]
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-21T20:00:27.737044+00:00",
+      "level": "WATCH",
+      "title": "Baltics and Poland warn again about potential Russian provocations / Article - Latvian Public Media",
+      "source": "LSM (Latvia)",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb0hFU01YZTlVNDFkRzdQRzRuSHBPTkVzLV9KWWJOQ09memVaSVNoQ0JralRCNmJZdWNPMmhCUC1oWmp4NXNuN2xnMU1NVDBsMmhrWXdXd3VsWHhORVl4V1NsZ0NzN0dvNGpkWDZKOXJnUHJYclFzN3pPUGNMeGR4elBiSG5PRUpVVGtiLTdLUk52LWFKOVIyQ0RKbkFCQWhYazMtY0JneUgzdGw3Z0hOX1dULWdRVjdYdWhpTHVuV2M4eWxZUzM1Xw?oc=5",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
+    {
+      "ts": "2026-12-21T20:00:27.737044+00:00",
+      "level": "WATCH",
+      "title": "Russia\u2019s GRU Accused of Planning Attack in NATO Frontline Country - Newsweek",
+      "source": "Poland SKW counterintelligence (coverage, via GNews)",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS3kwczhvU08wbmRtMmNyRjczVXhWZ3VfMmo3ZXYzQ0dSdjFxclpZWWNqQmlyaldQbV9WRFR5WWVnZ2FLeG9jQUtqYl9qdXlzcDNZd2xtX1FMc25WZG9Ha2NaT3d5NFFGZVFLdFFKSVFQcG5IZHpBTklZUHgyWW9iWk5OdkpWeHg5SWtod2lLZ0xzOVAtRFF0TVpsWFJIRTA?oc=5",
+      "categories": [
+        "nato_conflict_risk"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
     {
       "ts": "2026-12-21T13:51:05.179667+00:00",
       "level": "WATCH",
@@ -965,38 +980,6 @@
         "hybrid_incident"
       ],
       "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-18T19:58:10.385251+00:00",
-      "level": "WARN",
-      "title": "Lithuania\u2019s security chief warns of growing recruitment for sabotage through Telegram - LRT",
-      "source": "LRT (Lithuania)",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPemVycjBVWjN2TlB4bHpjTlNjU0NQVF9ZVVFCeF9UUUJpemlHaDVzSjVFWWFTU0FqaWgwY0VXWXV2XzAyVUJXUVR2ZDRRdGpxQ1JCYXViNEpOOERCZW16YS1EUzZRVWdFOUNUWVJTQ3ZweWJtaElkYVM4TVg3dHNMRDV3TFVYcW1STzVQS2s3YWdxU2RIVlNTQkU3NnkwRWdZQ2ZkVzhGSWVyLUtBSGVCSldGTFo0Vm94blBDZmxaVGI2amo0M1NjbU91b3RLdjA?oc=5",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-18T19:58:10.385251+00:00",
-      "level": "WARN",
-      "title": "Latvia\u2019s Spy Agency Warns of Russian False-Flag Plots in Europe - Bloomberg.com",
-      "source": "BNS (via GNews)",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMDFHTWptNWJ1YW0xUE14cEdMc2VETFRvaGlTLUs3cExVeTBrZXJKbmlPYkwwOVctc3UzMkd2VkoySXl0cEtFc0EwWHh0MHBvME9GRDNIdkttckF4VHlkdE82T0dFNVRTQkpYQlAzRTB4VGQ0cEFtWXp3ZDJhNEtXZVcyMUVFSTh2X3ZDaHk2TTE4SkZYeVUycF9oTzQwRHVwT0JTazcxdm5FMTdPem1rVEU2LVM?oc=5",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier1",
       "gdelt_category": "",
       "gdelt_subcategory": "",
       "gdelt_event_code": "",
@@ -1586,17 +1569,17 @@
     "window_days": 30,
     "scans": 181,
     "alerting_scans": 124,
-    "held_back_total": 210,
+    "held_back_total": 212,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 144
+        "count": 146
       },
       {
         "reason": "already alerted",
         "label": "Same story already alerted",
-        "count": 37
+        "count": 36
       },
       {
         "reason": "speculation",
@@ -1606,7 +1589,7 @@
       {
         "reason": "reassurance",
         "label": "Denial / no-threat framing",
-        "count": 6
+        "count": 7
       },
       {
         "reason": "scheduled exercise",
