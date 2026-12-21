@@ -1,20 +1,34 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-20T20:00:30.964339+00:00",
-  "last_level": "WATCH",
-  "freshness_msg": "Last scan: 2.8h ago",
+  "last_run_utc": "2026-12-21T01:17:55.857229+00:00",
+  "last_level": "QUIET",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 983,
-  "quiet_count": 426,
+  "total_scans": 984,
+  "quiet_count": 427,
   "watch_count": 506,
   "warn_count": 51,
   "correction_count": 4,
-  "generated_at": "2026-12-20 22:46 UTC",
+  "generated_at": "2026-12-21 01:17 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-21T01:17:55.876717+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": false,
+      "new_items_count": 122,
+      "stale_count": 2,
+      "alert_id": null,
+      "items": []
+    },
     {
       "ts": "2026-12-20T20:00:30.995142+00:00",
       "level": "WATCH",
@@ -715,36 +729,6 @@
           "gdelt_event_code": "130",
           "goldstein": -4.4,
           "route": "gdelt"
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-17T19:56:46.414393+00:00",
-      "level": "WATCH",
-      "count": 1,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 137,
-      "stale_count": 0,
-      "alert_id": "1217-1955",
-      "items": [
-        {
-          "title": "What Russia\u2019s Military Buildup in the Baltic Sea Means for NATO - Newsweek",
-          "source": "Baltic MoDs (via GNews)",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc09YZ1Bpbk1zYWFGbmNlTHJQWXB1S2hrVUgzd0ZKLXVBZ3FpR1Z0eDFBeU1LNTZ4SGNYZHpIME9nY2FlNUlwYk9YSTlDWFkxalg4RXBtakQ1cUxfQnJIVHRWeF8zd0ZzbGRwOFo2UHN1RWVqekg3bC1lZGpOd1QwQ1NmYTU3REs0a18yVUpHcnNxMVhvbDRHNmk3Q2g?oc=5",
-          "categories": [
-            "troop_movement",
-            "baltic_specific"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
         }
       ]
     }
@@ -1531,32 +1515,32 @@
   "last_fastscan_utc": "2026-12-20T22:46:20.938407+00:00",
   "fastscan_feeds_ok": 58,
   "longterm": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "window_days": 30,
     "trend_days": 7,
     "news": {
-      "level": "NORMAL",
+      "level": "LOW",
       "trend": "down",
-      "since": "2026-12-15",
-      "value": 82,
+      "since": "2026-12-20",
+      "value": 65,
       "thresholds": [
         66.0,
-        121.2
+        121.0
       ],
       "baseline_from": "2026-09-14",
-      "baseline_days": 68
+      "baseline_days": 69
     },
     "sensors": {
       "level": "LOW",
       "trend": "flat",
       "since": "2026-10-09",
-      "value": 0.93,
+      "value": 0.92,
       "thresholds": [
-        0.86,
+        0.87,
         1.23
       ],
       "baseline_from": "2026-08-14",
-      "baseline_days": 99,
+      "baseline_days": 100,
       "seasonal_adjusted": false
     },
     "breaks": [
@@ -1573,7 +1557,7 @@
   "filter_record": {
     "window_days": 30,
     "scans": 181,
-    "alerting_scans": 126,
+    "alerting_scans": 125,
     "held_back_total": 202,
     "held_back_by_reason": [
       {
