@@ -1,20 +1,34 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-22T07:56:30.419748+00:00",
-  "last_level": "WATCH",
-  "freshness_msg": "Last scan: 2.7h ago",
+  "last_run_utc": "2026-12-22T13:49:29.343343+00:00",
+  "last_level": "QUIET",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 992,
-  "quiet_count": 429,
+  "total_scans": 993,
+  "quiet_count": 430,
   "watch_count": 511,
   "warn_count": 52,
   "correction_count": 4,
-  "generated_at": "2026-12-22 10:39 UTC",
+  "generated_at": "2026-12-22 13:49 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-22T13:49:29.367085+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": false,
+      "new_items_count": 539,
+      "stale_count": 4,
+      "alert_id": null,
+      "items": []
+    },
     {
       "ts": "2026-12-22T07:56:30.440070+00:00",
       "level": "WATCH",
@@ -641,51 +655,6 @@
           "title": "Misst\u00e4nkt svensk h\u00e4ktad f\u00f6r m\u00e4nniskosmuggling i Estland",
           "source": "Sveriges Radio Ekot",
           "link": "https://www.sverigesradio.se/artikel/9368570",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-19T07:54:11.944570+00:00",
-      "level": "WATCH",
-      "count": 2,
-      "failed_count": 0,
-      "tier3_count": 2,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": true,
-      "new_items_count": 270,
-      "stale_count": 2,
-      "alert_id": "1219-0752",
-      "items": [
-        {
-          "title": "Kauno oro uoste \u012f stovint\u012f \u201eRyanair\u201c l\u0117ktuv\u0105 atsitrenk\u0117 kontrabandinis balionas",
-          "source": "Delfi Lithuania",
-          "link": "https://www.delfi.lt/naujienos/lietuvoje/kauno-oro-uoste-i-stovinti-ryanair-lektuva-atsitrenke-kontrabandinis-balionas-120350622",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        },
-        {
-          "title": "Naktinis incidentas Kauno oro uoste: \u012f \u201eRyanair\u201c orlaiv\u012f atsitrenk\u0117 kontrabandinis balionas",
-          "source": "15min (Lithuania)",
-          "link": "https://www.15min.lt/naujiena/aktualu/lietuva/kauno-oro-uoste-i-ryanair-orlaivi-atsitrenke-kontrabandinis-balionas-56-2832480?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
           "categories": [
             "baltic_specific",
             "hybrid_incident"
@@ -1523,13 +1492,13 @@
   "filter_record": {
     "window_days": 30,
     "scans": 181,
-    "alerting_scans": 123,
-    "held_back_total": 215,
+    "alerting_scans": 122,
+    "held_back_total": 220,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 151
+        "count": 155
       },
       {
         "reason": "already alerted",
@@ -1539,7 +1508,7 @@
       {
         "reason": "speculation",
         "label": "Analysis or scenario piece",
-        "count": 18
+        "count": 19
       },
       {
         "reason": "reassurance",
