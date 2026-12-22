@@ -6922,6 +6922,13 @@
       "count": 2,
       "tier3_count": 0,
       "tone": -5.6761904761904765
+    },
+    {
+      "ts": "2026-12-22T01:18:31.048744+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "tier3_count": 0,
+      "tone": null
     }
   ],
   "gpsjam_points": [
@@ -7452,6 +7459,10 @@
     {
       "ts": "2026-12-20T00:00:00+00:00",
       "count": 161
+    },
+    {
+      "ts": "2026-12-21T00:00:00+00:00",
+      "count": 141
     }
   ],
   "ais_points": [
@@ -9694,6 +9705,10 @@
     {
       "ts": "2026-12-21T19:56:08.781325+00:00",
       "count": 182
+    },
+    {
+      "ts": "2026-12-22T01:14:31.129188+00:00",
+      "count": 180
     }
   ],
   "military_points": [
@@ -12108,6 +12123,10 @@
     {
       "ts": "2026-12-21T19:56:09.130952+00:00",
       "count": 0
+    },
+    {
+      "ts": "2026-12-22T01:14:31.464480+00:00",
+      "count": 0
     }
   ],
   "firms_points": [
@@ -14201,6 +14220,10 @@
     },
     {
       "ts": "2026-12-21T19:56:11.705927+00:00",
+      "count": 0
+    },
+    {
+      "ts": "2026-12-22T01:14:33.923008+00:00",
       "count": 0
     }
   ],
@@ -27848,6 +27871,28 @@
     {
       "ts": "2026-12-21T19:59:55.748175+00:00",
       "deviation_pct": -29.708285188491217,
+      "sources_included": 3,
+      "narrative": "thermal hotspots 100% below baseline; GPS jamming, AIS vessel activity steady; military aircraft not reporting.",
+      "band": "moderately below normal",
+      "narrative_parts": {
+        "moved": [
+          {
+            "signal": "firms",
+            "pct": 100,
+            "direction": "below"
+          }
+        ],
+        "steady": [
+          "gpsjam",
+          "ais"
+        ]
+      },
+      "band_key": "moderate_below",
+      "band_record_scans": null
+    },
+    {
+      "ts": "2026-12-22T01:18:03.165986+00:00",
+      "deviation_pct": -34.28996115070992,
       "sources_included": 3,
       "narrative": "thermal hotspots 100% below baseline; GPS jamming, AIS vessel activity steady; military aircraft not reporting.",
       "band": "moderately below normal",

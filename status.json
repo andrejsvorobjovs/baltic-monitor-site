@@ -1,20 +1,34 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-21T20:00:27.693079+00:00",
-  "last_level": "WATCH",
-  "freshness_msg": "Last scan: 2.8h ago",
+  "last_run_utc": "2026-12-22T01:18:31.034582+00:00",
+  "last_level": "QUIET",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 989,
-  "quiet_count": 428,
+  "total_scans": 990,
+  "quiet_count": 429,
   "watch_count": 509,
   "warn_count": 52,
   "correction_count": 4,
-  "generated_at": "2026-12-21 22:46 UTC",
+  "generated_at": "2026-12-22 01:18 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-22T01:18:31.048744+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": false,
+      "new_items_count": 216,
+      "stale_count": 4,
+      "alert_id": null,
+      "items": []
+    },
     {
       "ts": "2026-12-21T20:00:27.709013+00:00",
       "level": "WATCH",
@@ -681,66 +695,6 @@
           "gdelt_event_code": "",
           "goldstein": null,
           "route": "google"
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-18T19:58:10.346260+00:00",
-      "level": "WARN",
-      "count": 3,
-      "failed_count": 0,
-      "tier3_count": 1,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 455,
-      "stale_count": 10,
-      "alert_id": "1218-1956",
-      "items": [
-        {
-          "title": "Latvia\u2019s Spy Agency Warns of Russian False-Flag Plots in Europe - Bloomberg.com",
-          "source": "BNS (via GNews)",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMDFHTWptNWJ1YW0xUE14cEdMc2VETFRvaGlTLUs3cExVeTBrZXJKbmlPYkwwOVctc3UzMkd2VkoySXl0cEtFc0EwWHh0MHBvME9GRDNIdkttckF4VHlkdE82T0dFNVRTQkpYQlAzRTB4VGQ0cEFtWXp3ZDJhNEtXZVcyMUVFSTh2X3ZDaHk2TTE4SkZYeVUycF9oTzQwRHVwT0JTazcxdm5FMTdPem1rVEU2LVM?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier1",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        },
-        {
-          "title": "Lithuania\u2019s security chief warns of growing recruitment for sabotage through Telegram - LRT",
-          "source": "LRT (Lithuania)",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPemVycjBVWjN2TlB4bHpjTlNjU0NQVF9ZVVFCeF9UUUJpemlHaDVzSjVFWWFTU0FqaWgwY0VXWXV2XzAyVUJXUVR2ZDRRdGpxQ1JCYXViNEpOOERCZW16YS1EUzZRVWdFOUNUWVJTQ3ZweWJtaElkYVM4TVg3dHNMRDV3TFVYcW1STzVQS2s3YWdxU2RIVlNTQkU3NnkwRWdZQ2ZkVzhGSWVyLUtBSGVCSldGTFo0Vm94blBDZmxaVGI2amo0M1NjbU91b3RLdjA?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        },
-        {
-          "title": "Dienos akcentai: kibernetiniai incidentai Lietuvoje ir 1 mlrd. Eur finansavimas Baltijos \u0161ali\u0173 verslui",
-          "source": "Verslo zinios (Lithuania)",
-          "link": "https://www.vz.lt/verslo-aplinka/2026/12/18/dienos-akcentai-kibernetiniai-incidentai-lietuvoje-ir-1-mlrd-eur-finansavimas-baltijos-saliu-verslui-594419",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
         }
       ]
     }
@@ -1526,32 +1480,32 @@
   "last_fastscan_utc": "2026-12-21T22:46:14.956996+00:00",
   "fastscan_feeds_ok": 58,
   "longterm": {
-    "as_of": "2026-12-20",
+    "as_of": "2026-12-21",
     "window_days": 30,
     "trend_days": 7,
     "news": {
       "level": "LOW",
       "trend": "down",
       "since": "2026-12-20",
-      "value": 65,
+      "value": 69,
       "thresholds": [
         66.0,
-        121.0
+        120.0
       ],
       "baseline_from": "2026-09-14",
-      "baseline_days": 69
+      "baseline_days": 70
     },
     "sensors": {
       "level": "LOW",
-      "trend": "flat",
+      "trend": "down",
       "since": "2026-10-09",
       "value": 0.92,
       "thresholds": [
         0.87,
-        1.23
+        1.24
       ],
       "baseline_from": "2026-08-14",
-      "baseline_days": 100,
+      "baseline_days": 101,
       "seasonal_adjusted": false
     },
     "breaks": [
@@ -1568,13 +1522,13 @@
   "filter_record": {
     "window_days": 30,
     "scans": 180,
-    "alerting_scans": 123,
-    "held_back_total": 210,
+    "alerting_scans": 122,
+    "held_back_total": 213,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 146
+        "count": 149
       },
       {
         "reason": "already alerted",
