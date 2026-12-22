@@ -1,20 +1,50 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-22T01:18:31.034582+00:00",
-  "last_level": "QUIET",
+  "last_run_utc": "2026-12-22T03:30:58.130092+00:00",
+  "last_level": "WATCH",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 990,
+  "total_scans": 991,
   "quiet_count": 429,
-  "watch_count": 509,
+  "watch_count": 510,
   "warn_count": 52,
   "correction_count": 4,
-  "generated_at": "2026-12-22 01:18 UTC",
+  "generated_at": "2026-12-22 03:30 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-22T03:30:58.101114+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 4,
+      "tier3_count": 0,
+      "sources_scanned": 54,
+      "scan_type": "fast",
+      "gdelt_ran": false,
+      "new_items_count": 21,
+      "stale_count": 2,
+      "alert_id": "1222-0330",
+      "items": [
+        {
+          "title": "Svensk sjukv\u00e5rd r\u00e4cker inte till vid ett storskaligt krig",
+          "source": "Sveriges Radio Ekot",
+          "link": "https://www.sverigesradio.se/artikel/9369456",
+          "categories": [
+            "baltic_specific",
+            "nato_conflict_risk"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-22T01:18:31.048744+00:00",
       "level": "QUIET",
@@ -652,51 +682,6 @@
       "stale_count": 2,
       "alert_id": null,
       "items": []
-    },
-    {
-      "ts": "2026-12-18T22:51:33.540828+00:00",
-      "level": "WATCH",
-      "count": 2,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": true,
-      "new_items_count": 226,
-      "stale_count": 2,
-      "alert_id": "1218-2249",
-      "items": [
-        {
-          "title": "Russian Troop Buildup on NATO Frontier Continues Amid \u2018Hybrid Warfare\u2019 Attacks - The National Interest",
-          "source": "Baltic MoDs (via GNews)",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLUJ3R0dfOXdpT0w2blNKRnBIelo0V1ZvQlRhYXEwYlNKRmFmOERCa0V3S0JYSHloZnNBREhnLWJrbUx3OXpxR3cwaEZoaXJwaV8zbEZTMm5NNkVoTll4RVl3SFAzZXdQM0RRRFRGUEx4bHZkc1ltSldMeUJUU19VMm5ONUpzQm5CMWFwSjI5SkxfZTQ1WFM1cVltMHBmek4xSl8yRVBGLTVrcmpPbEtxM2tKQ3VpWS1D?oc=5",
-          "categories": [
-            "troop_movement",
-            "hybrid_incident",
-            "nato_conflict_risk"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        },
-        {
-          "title": "A NATO Country's Defense Minister Says Moscow Has 'Begun Preparations For a Possible Attack Against NATO' - International Business Times",
-          "source": "Baltic MoDs (via GNews)",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ3ZKSHhEY1NqU3JXOHVjUVJuVHFNel92Ymk2SHl4bDY0ZFZ5OE95ak9KRF9GVjlGV2xsRlBIX3B0SjFFZXZaR091V0RzMXBaU2wzOWd3Ny1CWEdpS3NuWG50a1Rmc0tLWkZFZy0xc2NJeGc2SXdsOXFBZkpxVUFMM3cyYmRJRkFXemhaUDVn?oc=5",
-          "categories": [
-            "nato_conflict_risk"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        }
-      ]
     }
   ],
   "recent_items": [
@@ -1477,8 +1462,8 @@
   "entsoe_outage_count": 0,
   "entsoe_active_outages": [],
   "direct_feed_sources": 58,
-  "last_fastscan_utc": "2026-12-21T22:46:14.956996+00:00",
-  "fastscan_feeds_ok": 58,
+  "last_fastscan_utc": "2026-12-22T03:30:58.138767+00:00",
+  "fastscan_feeds_ok": 54,
   "longterm": {
     "as_of": "2026-12-21",
     "window_days": 30,
@@ -1521,8 +1506,8 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 180,
-    "alerting_scans": 122,
+    "scans": 181,
+    "alerting_scans": 123,
     "held_back_total": 213,
     "held_back_by_reason": [
       {
