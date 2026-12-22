@@ -1,20 +1,65 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-22T13:49:29.343343+00:00",
-  "last_level": "QUIET",
+  "last_run_utc": "2026-12-22T16:19:46.475209+00:00",
+  "last_level": "WATCH",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 993,
+  "total_scans": 994,
   "quiet_count": 430,
-  "watch_count": 511,
+  "watch_count": 512,
   "warn_count": 52,
   "correction_count": 4,
-  "generated_at": "2026-12-22 13:49 UTC",
+  "generated_at": "2026-12-22 16:19 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-22T16:19:46.433001+00:00",
+      "level": "WATCH",
+      "count": 2,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 58,
+      "scan_type": "fast",
+      "gdelt_ran": false,
+      "new_items_count": 280,
+      "stale_count": 0,
+      "alert_id": "1222-1619",
+      "items": [
+        {
+          "title": "Kaunas: programi\u0161iai \u012fsilau\u017e\u0117 \u012f KAM ir Lietuvos kariuomen\u0117s serverius",
+          "source": "Delfi Lithuania",
+          "link": "https://www.delfi.lt/naujienos/politika/kaunas-programisiai-isilauze-i-kam-ir-lietuvos-kariuomenes-serverius-120352123",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "Robertas Kaunas: kibernetinis incidentas paveik\u0117 KAM ir kariuomen\u0117s serverius",
+          "source": "15min (Lithuania)",
+          "link": "https://www.15min.lt/naujiena/aktualu/lietuva/robertas-kaunas-kibernetinis-incidentas-paveike-kam-ir-kariuomenes-serverius-56-2834934?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-22T13:49:29.367085+00:00",
       "level": "QUIET",
@@ -610,51 +655,6 @@
           "title": "\"Ryanair\" lidma\u0161\u012bn\u0101 Kau\u0146\u0101 ietriecies kontrabandas balons",
           "source": "Jauns.lv (Latvia)",
           "link": "https://jauns.lv/raksts/arzemes/743234-ryanair-lidmasina-kauna-ietriecies-kontrabandas-balons",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-19T10:18:04.257957+00:00",
-      "level": "WATCH",
-      "count": 2,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 58,
-      "scan_type": "fast",
-      "gdelt_ran": false,
-      "new_items_count": 151,
-      "stale_count": 0,
-      "alert_id": "1219-1018",
-      "items": [
-        {
-          "title": "Tiesiogiai \u2013 komentarai d\u0117l kontrabandinio baliono incidento Kauno oro uoste",
-          "source": "Delfi Lithuania",
-          "link": "https://www.delfi.lt/tv/transliacijos/tiesiogiai-komentarai-del-kontrabandinio-baliono-incidento-kauno-oro-uoste-120350656",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        },
-        {
-          "title": "Misst\u00e4nkt svensk h\u00e4ktad f\u00f6r m\u00e4nniskosmuggling i Estland",
-          "source": "Sveriges Radio Ekot",
-          "link": "https://www.sverigesradio.se/artikel/9368570",
           "categories": [
             "baltic_specific",
             "hybrid_incident"
@@ -1447,7 +1447,7 @@
   "entsoe_outage_count": 0,
   "entsoe_active_outages": [],
   "direct_feed_sources": 58,
-  "last_fastscan_utc": "2026-12-22T10:39:00.346786+00:00",
+  "last_fastscan_utc": "2026-12-22T16:19:46.486492+00:00",
   "fastscan_feeds_ok": 58,
   "longterm": {
     "as_of": "2026-12-21",
@@ -1493,12 +1493,12 @@
     "window_days": 30,
     "scans": 181,
     "alerting_scans": 122,
-    "held_back_total": 220,
+    "held_back_total": 226,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 155
+        "count": 162
       },
       {
         "reason": "already alerted",
@@ -1518,7 +1518,7 @@
       {
         "reason": "scheduled exercise",
         "label": "Announced allied exercise",
-        "count": 3
+        "count": 2
       }
     ],
     "scans_before_tracking": 0
