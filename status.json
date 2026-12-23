@@ -1,20 +1,50 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-23T01:17:48.201612+00:00",
-  "last_level": "QUIET",
-  "freshness_msg": "Last scan: 4.6h ago",
+  "last_run_utc": "2026-12-23T07:57:35.634102+00:00",
+  "last_level": "WATCH",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 996,
+  "total_scans": 997,
   "quiet_count": 431,
-  "watch_count": 513,
+  "watch_count": 514,
   "warn_count": 52,
   "correction_count": 4,
-  "generated_at": "2026-12-23 05:56 UTC",
+  "generated_at": "2026-12-23 07:57 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-23T07:57:35.651051+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 509,
+      "stale_count": 5,
+      "alert_id": "1223-0753",
+      "items": [
+        {
+          "title": "Lietuvos bankas: bankuose laikomi pinigai saug\u016bs, bet \u017emon\u0117s raginami tur\u0117ti gryn\u0173j\u0173",
+          "source": "Delfi Lithuania",
+          "link": "https://www.delfi.lt/verslas/naujienos/lb-finansu-sektoriuje-kibernetiniu-incidentu-siemet-dvigubejo-zmones-raginami-tureti-grynuju-120352278",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-23T01:17:48.244131+00:00",
       "level": "QUIET",
@@ -576,39 +606,25 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-12-19T19:57:21.764985+00:00",
-      "level": "WATCH",
-      "count": 1,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": true,
-      "new_items_count": 377,
-      "stale_count": 3,
-      "alert_id": "1219-1956",
-      "items": [
-        {
-          "title": "Russia is preparing for war with Nato, Estonian defence minister claims - The Independent",
-          "source": "Baltic MoDs (via GNews)",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUnR6eklPSVRyYUFacDRsa2RCMnJvaldFV0taaTJ6cEtGZEdUSHlGZUlWcDVrSThaOTRvSmphazNPX3loNGZYSjZMTVllRFJOOTBtZFQ0bU5iUkJ0V2NtUHZkRGZVSjdQeFNPd0p5Zl9BdTJJREFKM0dpazlwVnY3dUM3TDBLTGNkcmxUN2FyZkdWc1RULXF1aGdNbF9lMUdFbXZBWUh3Yw?oc=5",
-          "categories": [
-            "baltic_specific",
-            "nato_conflict_risk"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        }
-      ]
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-23T07:57:35.682633+00:00",
+      "level": "WATCH",
+      "title": "Lietuvos bankas: bankuose laikomi pinigai saug\u016bs, bet \u017emon\u0117s raginami tur\u0117ti gryn\u0173j\u0173",
+      "source": "Delfi Lithuania",
+      "link": "https://www.delfi.lt/verslas/naujienos/lb-finansu-sektoriuje-kibernetiniu-incidentu-siemet-dvigubejo-zmones-raginami-tureti-grynuju-120352278",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
     {
       "ts": "2026-12-22T20:01:10.077863+00:00",
       "level": "WATCH",
@@ -825,21 +841,6 @@
       "categories": [
         "baltic_specific",
         "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-18T22:51:33.570813+00:00",
-      "level": "WATCH",
-      "title": "A NATO Country's Defense Minister Says Moscow Has 'Begun Preparations For a Possible Attack Against NATO' - International Business Times",
-      "source": "Baltic MoDs (via GNews)",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ3ZKSHhEY1NqU3JXOHVjUVJuVHFNel92Ymk2SHl4bDY0ZFZ5OE95ak9KRF9GVjlGV2xsRlBIX3B0SjFFZXZaR091V0RzMXBaU2wzOWd3Ny1CWEdpS3NuWG50a1Rmc0tLWkZFZy0xc2NJeGc2SXdsOXFBZkpxVUFMM3cyYmRJRkFXemhaUDVn?oc=5",
-      "categories": [
-        "nato_conflict_risk"
       ],
       "tier": "tier2",
       "gdelt_category": "",
@@ -1429,14 +1430,14 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 180,
-    "alerting_scans": 121,
-    "held_back_total": 226,
+    "scans": 181,
+    "alerting_scans": 122,
+    "held_back_total": 228,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 162
+        "count": 164
       },
       {
         "reason": "already alerted",
