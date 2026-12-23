@@ -1,20 +1,125 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-23T07:57:35.634102+00:00",
-  "last_level": "WATCH",
-  "freshness_msg": "Last scan: 2.7h ago",
+  "last_run_utc": "2026-12-23T13:50:23.117253+00:00",
+  "last_level": "WARN",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 997,
+  "total_scans": 998,
   "quiet_count": 431,
   "watch_count": 514,
-  "warn_count": 52,
+  "warn_count": 53,
   "correction_count": 4,
-  "generated_at": "2026-12-23 10:39 UTC",
+  "generated_at": "2026-12-23 13:50 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-23T13:50:23.139960+00:00",
+      "level": "WARN",
+      "count": 6,
+      "failed_count": 1,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": false,
+      "new_items_count": 527,
+      "stale_count": 7,
+      "alert_id": "1223-1346",
+      "items": [
+        {
+          "title": "Soome h\u00e4vitaja tulistas alla riigi \u00f5huruumi sisenenud drooni",
+          "source": "ERR Eesti (Estonian-language)",
+          "link": "https://www.err.ee/1610232787/soome-havitaja-tulistas-alla-riigi-ohuruumi-sisenenud-drooni",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "Somijas Gaisa sp\u0113ki notriec valst\u012b ielidoju\u0161u dronu",
+          "source": "LSM Latvian-language",
+          "link": "https://www.lsm.lv/raksts/zinas/arzemes/23.12.2026-somijas-gaisa-speki-notriec-valsti-ielidojusu-dronu.a677460/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "Suomijos naikintuvai numu\u0161\u0117 \u012f \u0161alies oro erdv\u0119 \u012fskridus\u012f \u012ftariam\u0105 dron\u0105",
+          "source": "Delfi Lithuania",
+          "link": "https://www.delfi.lt/naujienos/uzsienyje/suomijos-naikintuvai-numuse-i-salies-oro-erdve-iskridusi-itariama-drona-120352549",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "\u0424\u0438\u043d\u0441\u043a\u0438\u0439 \u0438\u0441\u0442\u0440\u0435\u0431\u0438\u0442\u0435\u043b\u044c \u0441\u0431\u0438\u043b \u0431\u0435\u0441\u043f\u0438\u043b\u043e\u0442\u043d\u0438\u043a, \u0432\u0442\u043e\u0440\u0433\u0448\u0438\u0439\u0441\u044f \u0432 \u0432\u043e\u0437\u0434\u0443\u0448\u043d\u043e\u0435 \u043f\u0440\u043e\u0441\u0442\u0440\u0430\u043d\u0441\u0442\u0432\u043e \u0441\u0442\u0440\u0430\u043d\u044b",
+          "source": "ERR Russian-language",
+          "link": "https://rus.err.ee/1610232814/finskij-istrebitel-sbil-bespilotnik-vtorgshijsja-v-vozdushnoe-prostranstvo-strany",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "Soome tulistas alla riigi \u00f5huruumi sisenenud drooni",
+          "source": "Postimees Estonian-language",
+          "link": "https://maailm.postimees.ee/8606698/soome-tulistas-alla-riigi-ohuruumi-sisenenud-drooni",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "Soome \u00f5huv\u00e4gi tulistas oma \u00f5huruumis alla tundmatu drooni",
+          "source": "Ohtuleht (Estonia)",
+          "link": "https://www.ohtuleht.ee/1174477/soome-ohuvagi-tulistas-oma-ohuruumis-alla-tundmatu-drooni",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-23T07:57:35.651051+00:00",
       "level": "WATCH",
@@ -576,39 +681,105 @@
       "stale_count": 2,
       "alert_id": null,
       "items": []
-    },
-    {
-      "ts": "2026-12-19T22:47:00.766606+00:00",
-      "level": "WATCH",
-      "count": 1,
-      "failed_count": 2,
-      "tier3_count": 0,
-      "sources_scanned": 56,
-      "scan_type": "fast",
-      "gdelt_ran": false,
-      "new_items_count": 71,
-      "stale_count": 0,
-      "alert_id": "1219-2246",
-      "items": [
-        {
-          "title": "Pirmasis toks incidentas Lietuvoje \u2013 aviacijos ekspertai sunerim\u0119",
-          "source": "Delfi Lithuania",
-          "link": "https://www.delfi.lt/naujienos/lietuvoje/pirmasis-toks-incidentas-lietuvoje-aviacijos-ekspertai-sunerime-120350807",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-23T13:50:23.179656+00:00",
+      "level": "WARN",
+      "title": "Soome \u00f5huv\u00e4gi tulistas oma \u00f5huruumis alla tundmatu drooni",
+      "source": "Ohtuleht (Estonia)",
+      "link": "https://www.ohtuleht.ee/1174477/soome-ohuvagi-tulistas-oma-ohuruumis-alla-tundmatu-drooni",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
+    {
+      "ts": "2026-12-23T13:50:23.179656+00:00",
+      "level": "WARN",
+      "title": "Soome tulistas alla riigi \u00f5huruumi sisenenud drooni",
+      "source": "Postimees Estonian-language",
+      "link": "https://maailm.postimees.ee/8606698/soome-tulistas-alla-riigi-ohuruumi-sisenenud-drooni",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
+    {
+      "ts": "2026-12-23T13:50:23.179656+00:00",
+      "level": "WARN",
+      "title": "\u0424\u0438\u043d\u0441\u043a\u0438\u0439 \u0438\u0441\u0442\u0440\u0435\u0431\u0438\u0442\u0435\u043b\u044c \u0441\u0431\u0438\u043b \u0431\u0435\u0441\u043f\u0438\u043b\u043e\u0442\u043d\u0438\u043a, \u0432\u0442\u043e\u0440\u0433\u0448\u0438\u0439\u0441\u044f \u0432 \u0432\u043e\u0437\u0434\u0443\u0448\u043d\u043e\u0435 \u043f\u0440\u043e\u0441\u0442\u0440\u0430\u043d\u0441\u0442\u0432\u043e \u0441\u0442\u0440\u0430\u043d\u044b",
+      "source": "ERR Russian-language",
+      "link": "https://rus.err.ee/1610232814/finskij-istrebitel-sbil-bespilotnik-vtorgshijsja-v-vozdushnoe-prostranstvo-strany",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
+    {
+      "ts": "2026-12-23T13:50:23.179656+00:00",
+      "level": "WARN",
+      "title": "Suomijos naikintuvai numu\u0161\u0117 \u012f \u0161alies oro erdv\u0119 \u012fskridus\u012f \u012ftariam\u0105 dron\u0105",
+      "source": "Delfi Lithuania",
+      "link": "https://www.delfi.lt/naujienos/uzsienyje/suomijos-naikintuvai-numuse-i-salies-oro-erdve-iskridusi-itariama-drona-120352549",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
+    {
+      "ts": "2026-12-23T13:50:23.179656+00:00",
+      "level": "WARN",
+      "title": "Somijas Gaisa sp\u0113ki notriec valst\u012b ielidoju\u0161u dronu",
+      "source": "LSM Latvian-language",
+      "link": "https://www.lsm.lv/raksts/zinas/arzemes/23.12.2026-somijas-gaisa-speki-notriec-valsti-ielidojusu-dronu.a677460/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
+    {
+      "ts": "2026-12-23T13:50:23.179656+00:00",
+      "level": "WARN",
+      "title": "Soome h\u00e4vitaja tulistas alla riigi \u00f5huruumi sisenenud drooni",
+      "source": "ERR Eesti (Estonian-language)",
+      "link": "https://www.err.ee/1610232787/soome-havitaja-tulistas-alla-riigi-ohuruumi-sisenenud-drooni",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
     {
       "ts": "2026-12-23T07:57:35.682633+00:00",
       "level": "WATCH",
@@ -745,102 +916,6 @@
       "categories": [
         "baltic_specific",
         "nato_conflict_risk"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-19T13:47:57.374383+00:00",
-      "level": "WATCH",
-      "title": "Policija: Prien\u0173 rajone nukrito du kontrabandiniai balionai, sulaikyti du latviai",
-      "source": "Verslo zinios (Lithuania)",
-      "link": "https://www.vz.lt/verslo-aplinka/2026/12/19/policija-prienu-rajone-nukrito-du-kontrabandiniai-balionai-sulaikyti-du-latviai-594449",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-19T13:47:57.374383+00:00",
-      "level": "WATCH",
-      "title": "NKVC vadovas pateik\u0117 daugiau detali\u0173 apie neeilin\u012f incident\u0105 Kauno oro uoste: pirmas toks atvejis",
-      "source": "15min (Lithuania)",
-      "link": "https://www.15min.lt/naujiena/aktualu/lietuva/vilmantas-vitkauskas-kontrabandinio-krovinio-nukritimas-i-oro-uosta-yra-neeilinis-atvejis-56-2832570?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-19T13:47:57.374383+00:00",
-      "level": "WATCH",
-      "title": "Policija: Prien\u0173 rajone nukrito du kontrabandiniai balionai \u2013 sulaikyti du latviai",
-      "source": "15min (Lithuania)",
-      "link": "https://www.15min.lt/naujiena/aktualu/lietuva/policija-prienu-rajone-nukrito-du-kontrabandiniai-balionai-sulaikyti-du-latviai-56-2832604?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-19T13:47:57.374383+00:00",
-      "level": "WATCH",
-      "title": "Estonia faces a growing Russian threat on two fronts: Military escalation and a hybrid strategy of sabotage and espionage - EL PA\u00cdS English",
-      "source": "General wire coverage",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOOG9vM0xla1RyRmZMelVWa2R5OVA1UlFhcThKdng4SWZnVnhYejdqZjBmYkJnQkxwX0lyaFJfTXozMWwtbURiN2gzODNISXJnSDNkZk1ySVR3akhhMWQ1M3ZvblJPaFFPZDJvZWlDOEhqazVrQmJneE1rOHk1TnVMQndmNHlnSUsyTUU5eUZKQjFCTDJqbnlxaWtPTVByX0ktekFZQmpjOWFYUGlYS0NpbHFhZ002QlNJWjNObkd4di01blRUaDhXSkR4M29YWExWeEQ3LV9KeXRBc3ZBdFQ5Z2JBQXRlLUZnVHZmSENVY3JLZEMwcU5TR2RWNnlfTTVfVzY2Z1hKdznSAZwCQVVfeXFMTlRCc1VNcUt0VExIUC02Z0N0TjZva05HUnhJNWZ6YU5rMzE5cXJPYlhwVTdTNkwzbVI4cXhwZ0c0cmhIQmpyalRoYWRadDhrWVB1XzR6QzFoSnFkVmVOR2doZXFsWW9TYmxmMG1rMG9TWktKTmI4cXlrUFJabVBrRlJ3Rk9nOXI0RWJoWFBHLTdvTmV3eEpzNjZBTDBmc1o0eHljcUQ3VlBYU1pKR20xTE9QZDBLdGhnN0g0NnFMM0ZadUV5dnR5c2dqWDNWTEdlTFpydG5kM1JCTmd6M0FlTXRaeV9MSXhDamE2RUhjd3ZVUHN1aEU5QnhUa0FnY2kwbVdYaTl4ZGJJN2hFS1ZBOVpCeDJuWURObXp5Ylo?oc=5",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-19T07:54:11.964522+00:00",
-      "level": "WATCH",
-      "title": "Naktinis incidentas Kauno oro uoste: \u012f \u201eRyanair\u201c orlaiv\u012f atsitrenk\u0117 kontrabandinis balionas",
-      "source": "15min (Lithuania)",
-      "link": "https://www.15min.lt/naujiena/aktualu/lietuva/kauno-oro-uoste-i-ryanair-orlaivi-atsitrenke-kontrabandinis-balionas-56-2832480?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-19T07:54:11.964522+00:00",
-      "level": "WATCH",
-      "title": "Kauno oro uoste \u012f stovint\u012f \u201eRyanair\u201c l\u0117ktuv\u0105 atsitrenk\u0117 kontrabandinis balionas",
-      "source": "Delfi Lithuania",
-      "link": "https://www.delfi.lt/naujienos/lietuvoje/kauno-oro-uoste-i-stovinti-ryanair-lektuva-atsitrenke-kontrabandinis-balionas-120350622",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
       ],
       "tier": "tier2",
       "gdelt_category": "",
@@ -1430,14 +1505,14 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 180,
-    "alerting_scans": 121,
-    "held_back_total": 227,
+    "scans": 181,
+    "alerting_scans": 122,
+    "held_back_total": 231,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 164
+        "count": 166
       },
       {
         "reason": "already alerted",
@@ -1447,7 +1522,7 @@
       {
         "reason": "speculation",
         "label": "Analysis or scenario piece",
-        "count": 19
+        "count": 21
       },
       {
         "reason": "reassurance",
