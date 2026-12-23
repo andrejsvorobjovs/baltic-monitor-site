@@ -1,20 +1,351 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-23T16:19:30.098801+00:00",
-  "last_level": "WATCH",
-  "freshness_msg": "Last scan: 2.6h ago",
+  "last_run_utc": "2026-12-23T20:00:07.211253+00:00",
+  "last_level": "WARN",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 999,
+  "total_scans": 1000,
   "quiet_count": 431,
   "watch_count": 515,
-  "warn_count": 53,
+  "warn_count": 54,
   "correction_count": 4,
-  "generated_at": "2026-12-23 18:58 UTC",
+  "generated_at": "2026-12-23 20:00 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-23T20:00:07.242995+00:00",
+      "level": "WARN",
+      "count": 21,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 505,
+      "stale_count": 14,
+      "alert_id": "1223-1956",
+      "items": [
+        {
+          "title": "Finland shoots down flying object in latest security scare - Reuters",
+          "source": "Reuters (via GNews)",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlF1Y01QVDJnMjNvMl9HYkhqWHpEazBkdjFDSmllUjhCeDJVbGZjWUotVm9mczhjaXFBeDdSUmV4WkVxbG5UbkhpeTRVWGw3VWlLaVlDLXhWWUZ2R3NwRHBpUExfQ1I3Z3VCaFBXVUF5eWNGTlJnenMwMUM4YTdBYjdrYk1fVGc5aWloREt3NGRnejVFdEcwVGV3b19tMEhXOUVKbV9kdW16QWxUZkI4bDFwZ0VWMGxZcEhtbA?oc=5",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier1",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "google"
+        },
+        {
+          "title": "Finland shoots down probable drone suspected of violating Finnish airspace - Yle",
+          "source": "Yle News (Finland)",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9ialUzUjFtbHo2QkdjczVmVHM3X0FjNjNRNXVLMmEzWDlITE1mWGdFeUVYa1NLcE03YWRnVC1XM1Bjdw?oc=5",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "google"
+        },
+        {
+          "title": "Finland shoots down suspected drone - TVP World",
+          "source": "TVP World (Poland)",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlp6UzFHYVo2dDFvaHVlanlUWnZoa1RHMkFtZUZDM2E0a0ZSUnQwX3FZWFozUXlKZVgxRmxpd1hVMmR2NmJ6Mi0yV3I1MHN6cGstRmp4U0M1ZkNjSjg5M3FETTBGX2pxanBWdS1kVy03OVFRWF83VG1EeS1PLUw5RFBRdjI1YVJmRENZbVh4eWxhemhQZHc?oc=5",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "google"
+        },
+        {
+          "title": "Finland shoots down drone",
+          "source": "GDELT (thetimes-tribune.com)",
+          "link": "https://www.thetimes-tribune.com/2026/12/23/finland-shoots-down-drone/",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "fighting",
+          "gdelt_subcategory": "Pihtipudas, Keski-Suomi, Finland",
+          "gdelt_event_code": "195",
+          "goldstein": -10.0,
+          "route": "gdelt"
+        },
+        {
+          "title": "Finland fighter jet shoots down drone in latest security scare",
+          "source": "GDELT (internazionale.it)",
+          "link": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/23/finland-fighter-jet-shoots-down-drone-in-latest-security-scare",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "fighting",
+          "gdelt_subcategory": "Helsinki, Etel\u00e4uomen L\u00e4i, Finland",
+          "gdelt_event_code": "195",
+          "goldstein": -10.0,
+          "route": "gdelt"
+        },
+        {
+          "title": "NATO fighter jet shoots down drone Finland 5Hjdpqd 2",
+          "source": "GDELT (lbc.co.uk)",
+          "link": "https://www.lbc.co.uk/article/nato-fighter-jet-shoots-down-drone-finland-5Hjdpqd_2/",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "fighting",
+          "gdelt_subcategory": "Pihtipudas, Keski-Suomi, Finland",
+          "gdelt_event_code": "193",
+          "goldstein": -10.0,
+          "route": "gdelt"
+        },
+        {
+          "title": "Finland fighter jet shoots down drone in latest security scare",
+          "source": "GDELT (ksevradio.com)",
+          "link": "https://ksevradio.com/finland-fighter-jet-shoots-down-drone-in-latest-security-scare/",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "fighting",
+          "gdelt_subcategory": "Stockholm, Stockholm, Sweden",
+          "gdelt_event_code": "193",
+          "goldstein": -10.0,
+          "route": "gdelt"
+        },
+        {
+          "title": "Finlands air force says it shot down suspected drone over central region",
+          "source": "GDELT (euronews.com)",
+          "link": "https://www.euronews.com/2026/12/23/finlands-air-force-says-it-shot-down-suspected-drone-over-central-region",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "fighting",
+          "gdelt_subcategory": "Pihtipudas, Keski-Suomi, Finland",
+          "gdelt_event_code": "190",
+          "goldstein": -10.0,
+          "route": "gdelt"
+        },
+        {
+          "title": "Finland shoots down suspected drone as Ukraine war threatens to spill across NATO border",
+          "source": "GDELT (londonlovesbusiness.com)",
+          "link": "https://londonlovesbusiness.com/finland-shoots-down-suspected-drone-as-ukraine-war-threatens-to-spill-across-nato-border/",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "fighting",
+          "gdelt_subcategory": "Pihtipudas, Keski-Suomi, Finland",
+          "gdelt_event_code": "195",
+          "goldstein": -10.0,
+          "route": "gdelt"
+        },
+        {
+          "title": "Finland shoots down suspected drone flying in its airspace",
+          "source": "GDELT (politico.eu)",
+          "link": "https://www.politico.eu/article/finland-shoots-down-suspected-drone-flying-in-its-airspace/",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "fighting",
+          "gdelt_subcategory": "Antti, Southwest Finland, Finland",
+          "gdelt_event_code": "190",
+          "goldstein": -10.0,
+          "route": "gdelt"
+        },
+        {
+          "title": "Finland fighter jet shoots down drone in latest security scare",
+          "source": "GDELT (straitstimes.com)",
+          "link": "https://www.straitstimes.com/world/europe/finland-fighter-jet-shoots-down-drone-in-latest-security-scare",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "fighting",
+          "gdelt_subcategory": "Helsinki, Etel\u00e4uomen L\u00e4i, Finland",
+          "gdelt_event_code": "195",
+          "goldstein": -10.0,
+          "route": "gdelt"
+        },
+        {
+          "title": "Finland fighter jet shoots down unmanned aircraft",
+          "source": "GDELT (examiner.com.au)",
+          "link": "https://www.examiner.com.au/story/9413791/finland-fighter-jet-shoots-down-unmanned-aircraft/",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "fighting",
+          "gdelt_subcategory": "Helsinki, Etel\u00e4uomen L\u00e4i, Finland",
+          "gdelt_event_code": "193",
+          "goldstein": -10.0,
+          "route": "gdelt"
+        },
+        {
+          "title": "2026 12 23 Finland says it has shot down unmanned object that crossed from its eastern border with Russia",
+          "source": "GDELT (the-star.co.ke)",
+          "link": "https://www.the-star.co.ke/news/world/2026-12-23-finland-says-it-has-shot-down-unmanned-object-that-crossed-from-its-eastern-border-with-russia",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "a rejection",
+          "gdelt_subcategory": "Helsinki, Etel\u00e4uomen L\u00e4i, Finland",
+          "gdelt_event_code": "120",
+          "goldstein": -4.0,
+          "route": "gdelt"
+        },
+        {
+          "title": "Finland shoots down flying object just two days before christmas in latest security scare",
+          "source": "GDELT (nypost.com)",
+          "link": "https://nypost.com/2026/12/23/us-news/finland-shoots-down-flying-object-just-two-days-before-christmas-in-latest-security-scare/",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "a rejection",
+          "gdelt_subcategory": "Pihtipudas, Keski-Suomi, Finland",
+          "gdelt_event_code": "120",
+          "goldstein": -4.0,
+          "route": "gdelt"
+        },
+        {
+          "title": "Finnish fighter jets shoot down suspected drone in NATO airspace 2",
+          "source": "GDELT (newsweek.com)",
+          "link": "https://www.newsweek.com/finnish-fighter-jets-shoot-down-suspected-drone-in-nato-airspace-2-12860895",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "disapproval",
+          "gdelt_subcategory": "Rovaniemi, Lapland, Finland",
+          "gdelt_event_code": "111",
+          "goldstein": -2.0,
+          "route": "gdelt"
+        },
+        {
+          "title": "Finland shoots down unidentified object as Russian bombards Ukraine p61ol7",
+          "source": "GDELT (brisbanetimes.com.au)",
+          "link": "https://www.brisbanetimes.com.au/world/europe/finland-shoots-down-unidentified-object-as-russian-bombards-ukraine-20261224-p61ol7.html",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "disapproval",
+          "gdelt_subcategory": "Warsaw, (PL67), Poland",
+          "gdelt_event_code": "111",
+          "goldstein": -2.0,
+          "route": "gdelt"
+        },
+        {
+          "title": "Finland shoots down suspected drone airspace",
+          "source": "GDELT (ibtimes.com)",
+          "link": "https://www.ibtimes.com/finland-shoots-down-suspected-drone-airspace-3811242",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "fighting",
+          "gdelt_subcategory": "Kaliningrad, Kaliningradskaya Oblast', Russia",
+          "gdelt_event_code": "193",
+          "goldstein": -10.0,
+          "route": "gdelt"
+        },
+        {
+          "title": "Finnish fighter jets shoot down suspected drone flying over finlands airspace",
+          "source": "GDELT (wral.com)",
+          "link": "https://www.wral.com/news/ap/60327-finnish-fighter-jets-shoot-down-suspected-drone-flying-over-finlands-airspace/",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "a force posture",
+          "gdelt_subcategory": "Moscow, Moskva, Russia",
+          "gdelt_event_code": "151",
+          "goldstein": -7.2,
+          "route": "gdelt"
+        },
+        {
+          "title": "Finnish fighter jets shoot down suspected drone in country s airspace",
+          "source": "GDELT (hindustantimes.com)",
+          "link": "https://www.hindustantimes.com/world-news/finnish-fighter-jets-shoot-down-suspected-drone-in-country-s-airspace-101798043351265.html",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "disapproval",
+          "gdelt_subcategory": "Moscow, Moskva, Russia",
+          "gdelt_event_code": "112",
+          "goldstein": -2.0,
+          "route": "gdelt"
+        },
+        {
+          "title": "Finnish Hornets shoot down a drone. First shoot-down in eight decades",
+          "source": "Defence24",
+          "link": "https://defence24.com/armed-forces/finnish-hornets-shoot-down-a-drone-first-shoot-down-in-eight-decades",
+          "categories": [
+            "troop_movement",
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "\u201cKar\u0161 notiek net\u0101lu no m\u016bsu robe\u017e\u0101m, un m\u0113s izj\u016btam t\u0101 sekas.\u201d Somij\u0101 notriektais objekts, iesp\u0113jams, nemaz nav bijis drons",
+          "source": "LA.LV (Latvijas Avize)",
+          "link": "https://www.la.lv/kars-notiek-netalu-no-musu-robezam-un-mes-izjutam-ta-sekas-somija-notriektais-objekts-iespejams-nemaz-nav-bijis-drons",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-23T16:19:30.075096+00:00",
       "level": "WATCH",
@@ -697,45 +1028,15 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-12-20T07:54:24.041185+00:00",
-      "level": "WATCH",
-      "count": 1,
-      "failed_count": 1,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": true,
-      "new_items_count": 255,
-      "stale_count": 2,
-      "alert_id": "1220-0752",
-      "items": [
-        {
-          "title": "Lithuania: Parked Ryanair jet hit by cigarette-smuggling balloon - DW.com",
-          "source": "Deutsche Welle (Germany)",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUp5Nm9QV2ZOVHdhdUEzX2U4UDVVTEt2SEZabjdGeVFPUE9EVEJ5d2RScUEzUWI1ZWNsa3doYVlpZV9TZUNZODFSTmkwa1lqS3NkbTgzTnBJU1VPYUtuMWFSaXBEb2UtRTVSa2RCQ1JGYXk5UUpheHJSbnFfT01GOU9OOE5EcUx2ay04ZmppdGVNWkRkQXZyT29tTnPSAZwBQVVfeXFMTWNpTTljQWNpY2JEWHZxREVJMjBDSUxoVG5abnhudUp5WFpVQ1N2TXhaRDYtTGs0dEZTUmFnelBEbjAyWjZobU1OXzZqeVpnWlFzMGFkWmJ1M0RJM2hsSzZhYVBMVVg0TTI0XzJsdUN0RFpScm5tTWZhSEF2X3IxVXNiY2tfV1J1azEteGpySmFWTDhFaU5OQUQ2aHd1?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        }
-      ]
     }
   ],
   "recent_items": [
     {
-      "ts": "2026-12-23T13:50:23.179656+00:00",
+      "ts": "2026-12-23T20:00:07.265113+00:00",
       "level": "WARN",
-      "title": "Soome \u00f5huv\u00e4gi tulistas oma \u00f5huruumis alla tundmatu drooni",
-      "source": "Ohtuleht (Estonia)",
-      "link": "https://www.ohtuleht.ee/1174477/soome-ohuvagi-tulistas-oma-ohuruumis-alla-tundmatu-drooni",
+      "title": "\u201cKar\u0161 notiek net\u0101lu no m\u016bsu robe\u017e\u0101m, un m\u0113s izj\u016btam t\u0101 sekas.\u201d Somij\u0101 notriektais objekts, iesp\u0113jams, nemaz nav bijis drons",
+      "source": "LA.LV (Latvijas Avize)",
+      "link": "https://www.la.lv/kars-notiek-netalu-no-musu-robezam-un-mes-izjutam-ta-sekas-somija-notriektais-objekts-iespejams-nemaz-nav-bijis-drons",
       "categories": [
         "baltic_specific",
         "hybrid_incident"
@@ -747,12 +1048,13 @@
       "goldstein": null
     },
     {
-      "ts": "2026-12-23T13:50:23.179656+00:00",
+      "ts": "2026-12-23T20:00:07.265113+00:00",
       "level": "WARN",
-      "title": "Soome tulistas alla riigi \u00f5huruumi sisenenud drooni",
-      "source": "Postimees Estonian-language",
-      "link": "https://maailm.postimees.ee/8606698/soome-tulistas-alla-riigi-ohuruumi-sisenenud-drooni",
+      "title": "Finnish Hornets shoot down a drone. First shoot-down in eight decades",
+      "source": "Defence24",
+      "link": "https://defence24.com/armed-forces/finnish-hornets-shoot-down-a-drone-first-shoot-down-in-eight-decades",
       "categories": [
+        "troop_movement",
         "baltic_specific",
         "hybrid_incident"
       ],
@@ -763,211 +1065,212 @@
       "goldstein": null
     },
     {
-      "ts": "2026-12-23T13:50:23.179656+00:00",
+      "ts": "2026-12-23T20:00:07.265113+00:00",
       "level": "WARN",
-      "title": "\u0424\u0438\u043d\u0441\u043a\u0438\u0439 \u0438\u0441\u0442\u0440\u0435\u0431\u0438\u0442\u0435\u043b\u044c \u0441\u0431\u0438\u043b \u0431\u0435\u0441\u043f\u0438\u043b\u043e\u0442\u043d\u0438\u043a, \u0432\u0442\u043e\u0440\u0433\u0448\u0438\u0439\u0441\u044f \u0432 \u0432\u043e\u0437\u0434\u0443\u0448\u043d\u043e\u0435 \u043f\u0440\u043e\u0441\u0442\u0440\u0430\u043d\u0441\u0442\u0432\u043e \u0441\u0442\u0440\u0430\u043d\u044b",
-      "source": "ERR Russian-language",
-      "link": "https://rus.err.ee/1610232814/finskij-istrebitel-sbil-bespilotnik-vtorgshijsja-v-vozdushnoe-prostranstvo-strany",
+      "title": "Finnish fighter jets shoot down suspected drone in country s airspace",
+      "source": "GDELT (hindustantimes.com)",
+      "link": "https://www.hindustantimes.com/world-news/finnish-fighter-jets-shoot-down-suspected-drone-in-country-s-airspace-101798043351265.html",
       "categories": [
         "baltic_specific",
         "hybrid_incident"
       ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
+      "tier": "gdelt",
+      "gdelt_category": "disapproval",
+      "gdelt_subcategory": "Moscow, Moskva, Russia",
+      "gdelt_event_code": "112",
+      "goldstein": -2.0
     },
     {
-      "ts": "2026-12-23T13:50:23.179656+00:00",
+      "ts": "2026-12-23T20:00:07.265113+00:00",
       "level": "WARN",
-      "title": "Suomijos naikintuvai numu\u0161\u0117 \u012f \u0161alies oro erdv\u0119 \u012fskridus\u012f \u012ftariam\u0105 dron\u0105",
-      "source": "Delfi Lithuania",
-      "link": "https://www.delfi.lt/naujienos/uzsienyje/suomijos-naikintuvai-numuse-i-salies-oro-erdve-iskridusi-itariama-drona-120352549",
+      "title": "Finnish fighter jets shoot down suspected drone flying over finlands airspace",
+      "source": "GDELT (wral.com)",
+      "link": "https://www.wral.com/news/ap/60327-finnish-fighter-jets-shoot-down-suspected-drone-flying-over-finlands-airspace/",
       "categories": [
         "baltic_specific",
         "hybrid_incident"
       ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
+      "tier": "gdelt",
+      "gdelt_category": "a force posture",
+      "gdelt_subcategory": "Moscow, Moskva, Russia",
+      "gdelt_event_code": "151",
+      "goldstein": -7.2
     },
     {
-      "ts": "2026-12-23T13:50:23.179656+00:00",
+      "ts": "2026-12-23T20:00:07.265113+00:00",
       "level": "WARN",
-      "title": "Somijas Gaisa sp\u0113ki notriec valst\u012b ielidoju\u0161u dronu",
-      "source": "LSM Latvian-language",
-      "link": "https://www.lsm.lv/raksts/zinas/arzemes/23.12.2026-somijas-gaisa-speki-notriec-valsti-ielidojusu-dronu.a677460/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+      "title": "Finland shoots down suspected drone airspace",
+      "source": "GDELT (ibtimes.com)",
+      "link": "https://www.ibtimes.com/finland-shoots-down-suspected-drone-airspace-3811242",
       "categories": [
         "baltic_specific",
         "hybrid_incident"
       ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
+      "tier": "gdelt",
+      "gdelt_category": "fighting",
+      "gdelt_subcategory": "Kaliningrad, Kaliningradskaya Oblast', Russia",
+      "gdelt_event_code": "193",
+      "goldstein": -10.0
     },
     {
-      "ts": "2026-12-23T13:50:23.179656+00:00",
+      "ts": "2026-12-23T20:00:07.265113+00:00",
       "level": "WARN",
-      "title": "Soome h\u00e4vitaja tulistas alla riigi \u00f5huruumi sisenenud drooni",
-      "source": "ERR Eesti (Estonian-language)",
-      "link": "https://www.err.ee/1610232787/soome-havitaja-tulistas-alla-riigi-ohuruumi-sisenenud-drooni",
+      "title": "Finland shoots down unidentified object as Russian bombards Ukraine p61ol7",
+      "source": "GDELT (brisbanetimes.com.au)",
+      "link": "https://www.brisbanetimes.com.au/world/europe/finland-shoots-down-unidentified-object-as-russian-bombards-ukraine-20261224-p61ol7.html",
       "categories": [
         "baltic_specific",
         "hybrid_incident"
       ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
+      "tier": "gdelt",
+      "gdelt_category": "disapproval",
+      "gdelt_subcategory": "Warsaw, (PL67), Poland",
+      "gdelt_event_code": "111",
+      "goldstein": -2.0
     },
     {
-      "ts": "2026-12-23T07:57:35.682633+00:00",
-      "level": "WATCH",
-      "title": "Lietuvos bankas: bankuose laikomi pinigai saug\u016bs, bet \u017emon\u0117s raginami tur\u0117ti gryn\u0173j\u0173",
-      "source": "Delfi Lithuania",
-      "link": "https://www.delfi.lt/verslas/naujienos/lb-finansu-sektoriuje-kibernetiniu-incidentu-siemet-dvigubejo-zmones-raginami-tureti-grynuju-120352278",
+      "ts": "2026-12-23T20:00:07.265113+00:00",
+      "level": "WARN",
+      "title": "Finnish fighter jets shoot down suspected drone in NATO airspace 2",
+      "source": "GDELT (newsweek.com)",
+      "link": "https://www.newsweek.com/finnish-fighter-jets-shoot-down-suspected-drone-in-nato-airspace-2-12860895",
       "categories": [
         "baltic_specific",
         "hybrid_incident"
       ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
+      "tier": "gdelt",
+      "gdelt_category": "disapproval",
+      "gdelt_subcategory": "Rovaniemi, Lapland, Finland",
+      "gdelt_event_code": "111",
+      "goldstein": -2.0
     },
     {
-      "ts": "2026-12-22T20:01:10.077863+00:00",
-      "level": "WATCH",
-      "title": "Three People Arrested in Vilnius on Suspicion of Smuggling Cigarettes From Belarus Using Weather Balloons - REFORM.news",
-      "source": "Lithuanian State Border Guard Service (coverage, via GNews)",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTTlJMGJxcXBkc1h6bDg0ampWN0FjUko5Umg3bGZneFNKa2VxbWNVRHIwZGFSdkQ5SzRxT3pFLVpwTFdVR2MxWGNlcUhwMlIta0ZITFZJekx3bGY4TW9rd2JaX0JPWGdBRGkzdGpJWTFRNlFjSVFrc2tReHRjR3NydTAxMnUzOUQ0cVMzc2FkLXRxR1hleVViZnlOZklURE52U0dCZzdfWGZzenQzM0oxdm1rMTdYYjVfNy1EMThXaXFjWHdaYURBT9IBzgFBVV95cUxPZG1NX2x6R0FHZkdnN1ktaXVQTndRdzc5Mzh4S09YUnVnYjhQeWgzaGw1NHZFcHQwTnJMaHBlcnQxaTR4dHNNbXlQZm12bFY5YWdiNjM4WmVRS1JZQzVTYU1jblg4U2UzQmRybkg4dlFyQ0NMaGNidlBOWDF1M2FYeWtIb3h6emNMZDJJS21pT1k1eEVFSWZnVUd0QkFEZzZrYWd5TEZteTZhQkxVMUY2by1SM3BPUmZ6ak1wQmF3ZGJNU1BMcDFXSnVUbzZMdw?oc=5",
+      "ts": "2026-12-23T20:00:07.265113+00:00",
+      "level": "WARN",
+      "title": "Finland shoots down flying object just two days before christmas in latest security scare",
+      "source": "GDELT (nypost.com)",
+      "link": "https://nypost.com/2026/12/23/us-news/finland-shoots-down-flying-object-just-two-days-before-christmas-in-latest-security-scare/",
       "categories": [
         "baltic_specific",
         "hybrid_incident"
       ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
+      "tier": "gdelt",
+      "gdelt_category": "a rejection",
+      "gdelt_subcategory": "Pihtipudas, Keski-Suomi, Finland",
+      "gdelt_event_code": "120",
+      "goldstein": -4.0
     },
     {
-      "ts": "2026-12-22T07:56:30.480351+00:00",
-      "level": "WATCH",
-      "title": "Latvij\u0101 aiztur\u0113tais It\u0101lijas pilsonis, iesp\u0113jams, koordin\u0113jis ar\u012b sabot\u0101\u017eas pl\u0101nu Gda\u0146sk\u0101 - Lasi.lv",
-      "source": "LSM (Latvian-language, via GNews)",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSnBXbEdHVmNiZmRZVTJRejM2ZzVWZTlHRFo0NVNMaHlvMlBBSW81VzdFbi0wWnI5QmwwNWszY0pOQ0JLRFFKdEVmV2FWRDFhZmZWRGJRRG5jVDRpMERNQW9UbXZHM3h4ekx3SmQ2SjZJakNmendOdTRrZjEteWhac3BRQUlUTHA0QlBuR3VUeFREZ1RaQ0RfWEMya2hjanpHQlVzbHQ1Z25lbDZkQ0MtVjRtZzVXbjdBUVIwalhBR3JtaDN4aDNQUQ?oc=5",
+      "ts": "2026-12-23T20:00:07.265113+00:00",
+      "level": "WARN",
+      "title": "2026 12 23 Finland says it has shot down unmanned object that crossed from its eastern border with Russia",
+      "source": "GDELT (the-star.co.ke)",
+      "link": "https://www.the-star.co.ke/news/world/2026-12-23-finland-says-it-has-shot-down-unmanned-object-that-crossed-from-its-eastern-border-with-russia",
       "categories": [
         "baltic_specific",
         "hybrid_incident"
       ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
+      "tier": "gdelt",
+      "gdelt_category": "a rejection",
+      "gdelt_subcategory": "Helsinki, Etel\u00e4uomen L\u00e4i, Finland",
+      "gdelt_event_code": "120",
+      "goldstein": -4.0
     },
     {
-      "ts": "2026-12-21T20:00:27.737044+00:00",
-      "level": "WATCH",
-      "title": "Baltics and Poland warn again about potential Russian provocations / Article - Latvian Public Media",
-      "source": "LSM (Latvia)",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb0hFU01YZTlVNDFkRzdQRzRuSHBPTkVzLV9KWWJOQ09memVaSVNoQ0JralRCNmJZdWNPMmhCUC1oWmp4NXNuN2xnMU1NVDBsMmhrWXdXd3VsWHhORVl4V1NsZ0NzN0dvNGpkWDZKOXJnUHJYclFzN3pPUGNMeGR4elBiSG5PRUpVVGtiLTdLUk52LWFKOVIyQ0RKbkFCQWhYazMtY0JneUgzdGw3Z0hOX1dULWdRVjdYdWhpTHVuV2M4eWxZUzM1Xw?oc=5",
+      "ts": "2026-12-23T20:00:07.265113+00:00",
+      "level": "WARN",
+      "title": "Finland fighter jet shoots down unmanned aircraft",
+      "source": "GDELT (examiner.com.au)",
+      "link": "https://www.examiner.com.au/story/9413791/finland-fighter-jet-shoots-down-unmanned-aircraft/",
       "categories": [
         "baltic_specific",
         "hybrid_incident"
       ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
+      "tier": "gdelt",
+      "gdelt_category": "fighting",
+      "gdelt_subcategory": "Helsinki, Etel\u00e4uomen L\u00e4i, Finland",
+      "gdelt_event_code": "193",
+      "goldstein": -10.0
     },
     {
-      "ts": "2026-12-21T20:00:27.737044+00:00",
-      "level": "WATCH",
-      "title": "Russia\u2019s GRU Accused of Planning Attack in NATO Frontline Country - Newsweek",
-      "source": "Poland SKW counterintelligence (coverage, via GNews)",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS3kwczhvU08wbmRtMmNyRjczVXhWZ3VfMmo3ZXYzQ0dSdjFxclpZWWNqQmlyaldQbV9WRFR5WWVnZ2FLeG9jQUtqYl9qdXlzcDNZd2xtX1FMc25WZG9Ha2NaT3d5NFFGZVFLdFFKSVFQcG5IZHpBTklZUHgyWW9iWk5OdkpWeHg5SWtod2lLZ0xzOVAtRFF0TVpsWFJIRTA?oc=5",
-      "categories": [
-        "nato_conflict_risk"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-21T13:51:05.179667+00:00",
-      "level": "WATCH",
-      "title": "Igaunija br\u012bdina Krieviju: ja t\u0101 uzbruks NATO, m\u0113s izdar\u012bsim to, no k\u0101 Maskava baid\u0101s visvair\u0101k - LA.LV",
-      "source": "Latvian-language general (via GNews)",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa2ItTk9pWDE0TnF6czMzUmtuLXBjWWZvT0RtU2pJQnltMmtQM1BaNEdNdUtMQTVGQ1FUczJVSkFoaHVuc1plZjlqVlNockxNT09rdGV1T09HQ2FNOWhiV1B5X0RhOEJZeXU5ZmpwVUp6WHpsajg0MnB5REVZeXR5Yk5nd0puaFNKdGZ0WTlLRUw1d2xGXzEwTU1Bay1IdUJRSTIzd0hUTEFBZVVWWUlj?oc=5",
-      "categories": [
-        "baltic_specific",
-        "nato_conflict_risk"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
-    },
-    {
-      "ts": "2026-12-20T20:00:31.028716+00:00",
-      "level": "WATCH",
-      "title": "Lithuania Intercepts Six Shipments of Cigarettes Smuggled From Belarus by Weather Balloons in 24 Hours - REFORM.news",
-      "source": "Lithuanian State Border Guard Service (coverage, via GNews)",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNnZCbW4tUFVMUy1YNC1EeUJvT2sydjVDbHdiQ1FEa1J6clYxT0F6d3pJdkI0VE9QQXFweVFqMTFBLTU3ZGszZ2RUaFVZd05nc29OTDZZS3dSVFJZajlza3VRWGRlUkg5MzRSTEZkTW5yZzdzODF0eFJ6VGFfRXQ2YXNOcEdsd000RDdoY2IzY0lsUlNvSy1Pc3BBcUJhQVAzSjg3bFkzb3ZPWHdYVm9TSUVmczh1THJ2Tmh5NVBVejE4SW9Y0gHKAUFVX3lxTE4wU2ptcThpSWxYMHJaLWFsYWtUbExHaDZQcGFncThwWDlUWXp0RjhoQW9qNWJXV1QwVlRRcHQwSWxGTE5ONWFxb1NTb3RaS2xEOFZTOUlpTGJNalBpY25jOGo0MGpJb29tbjQyTXVPNWVWN1pCNTNhbmtEbEZoeVdaZTA0b0NNSjMyc0dyZDBjUlRHdUlaanBlelNFXzRSSndJWVJJcEhHMmxEN2pOclRuUVZobllab3MxTU8zTE9zdXFpbFBhVEZOZ0E?oc=5",
+      "ts": "2026-12-23T20:00:07.265113+00:00",
+      "level": "WARN",
+      "title": "Finland shoots down suspected drone flying in its airspace",
+      "source": "GDELT (politico.eu)",
+      "link": "https://www.politico.eu/article/finland-shoots-down-suspected-drone-flying-in-its-airspace/",
       "categories": [
         "baltic_specific",
         "hybrid_incident"
       ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
+      "tier": "gdelt",
+      "gdelt_category": "fighting",
+      "gdelt_subcategory": "Antti, Southwest Finland, Finland",
+      "gdelt_event_code": "190",
+      "goldstein": -10.0
     },
     {
-      "ts": "2026-12-20T07:54:24.079762+00:00",
-      "level": "WATCH",
-      "title": "Lithuania: Parked Ryanair jet hit by cigarette-smuggling balloon - DW.com",
-      "source": "Deutsche Welle (Germany)",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUp5Nm9QV2ZOVHdhdUEzX2U4UDVVTEt2SEZabjdGeVFPUE9EVEJ5d2RScUEzUWI1ZWNsa3doYVlpZV9TZUNZODFSTmkwa1lqS3NkbTgzTnBJU1VPYUtuMWFSaXBEb2UtRTVSa2RCQ1JGYXk5UUpheHJSbnFfT01GOU9OOE5EcUx2ay04ZmppdGVNWkRkQXZyT29tTnPSAZwBQVVfeXFMTWNpTTljQWNpY2JEWHZxREVJMjBDSUxoVG5abnhudUp5WFpVQ1N2TXhaRDYtTGs0dEZTUmFnelBEbjAyWjZobU1OXzZqeVpnWlFzMGFkWmJ1M0RJM2hsSzZhYVBMVVg0TTI0XzJsdUN0RFpScm5tTWZhSEF2X3IxVXNiY2tfV1J1azEteGpySmFWTDhFaU5OQUQ2aHd1?oc=5",
+      "ts": "2026-12-23T20:00:07.265113+00:00",
+      "level": "WARN",
+      "title": "Finland shoots down suspected drone as Ukraine war threatens to spill across NATO border",
+      "source": "GDELT (londonlovesbusiness.com)",
+      "link": "https://londonlovesbusiness.com/finland-shoots-down-suspected-drone-as-ukraine-war-threatens-to-spill-across-nato-border/",
       "categories": [
         "baltic_specific",
         "hybrid_incident"
       ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
+      "tier": "gdelt",
+      "gdelt_category": "fighting",
+      "gdelt_subcategory": "Pihtipudas, Keski-Suomi, Finland",
+      "gdelt_event_code": "195",
+      "goldstein": -10.0
     },
     {
-      "ts": "2026-12-19T19:57:21.785192+00:00",
-      "level": "WATCH",
-      "title": "Russia is preparing for war with Nato, Estonian defence minister claims - The Independent",
-      "source": "Baltic MoDs (via GNews)",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUnR6eklPSVRyYUFacDRsa2RCMnJvaldFV0taaTJ6cEtGZEdUSHlGZUlWcDVrSThaOTRvSmphazNPX3loNGZYSjZMTVllRFJOOTBtZFQ0bU5iUkJ0V2NtUHZkRGZVSjdQeFNPd0p5Zl9BdTJJREFKM0dpazlwVnY3dUM3TDBLTGNkcmxUN2FyZkdWc1RULXF1aGdNbF9lMUdFbXZBWUh3Yw?oc=5",
+      "ts": "2026-12-23T20:00:07.265113+00:00",
+      "level": "WARN",
+      "title": "Finlands air force says it shot down suspected drone over central region",
+      "source": "GDELT (euronews.com)",
+      "link": "https://www.euronews.com/2026/12/23/finlands-air-force-says-it-shot-down-suspected-drone-over-central-region",
       "categories": [
         "baltic_specific",
-        "nato_conflict_risk"
+        "hybrid_incident"
       ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null
+      "tier": "gdelt",
+      "gdelt_category": "fighting",
+      "gdelt_subcategory": "Pihtipudas, Keski-Suomi, Finland",
+      "gdelt_event_code": "190",
+      "goldstein": -10.0
+    },
+    {
+      "ts": "2026-12-23T20:00:07.265113+00:00",
+      "level": "WARN",
+      "title": "NATO fighter jet shoots down drone Finland 5Hjdpqd 2",
+      "source": "GDELT (lbc.co.uk)",
+      "link": "https://www.lbc.co.uk/article/nato-fighter-jet-shoots-down-drone-finland-5Hjdpqd_2/",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "gdelt",
+      "gdelt_category": "fighting",
+      "gdelt_subcategory": "Pihtipudas, Keski-Suomi, Finland",
+      "gdelt_event_code": "193",
+      "goldstein": -10.0
+    },
+    {
+      "ts": "2026-12-23T20:00:07.265113+00:00",
+      "level": "WARN",
+      "title": "Finland fighter jet shoots down drone in latest security scare",
+      "source": "GDELT (internazionale.it)",
+      "link": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/23/finland-fighter-jet-shoots-down-drone-in-latest-security-scare",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "gdelt",
+      "gdelt_category": "fighting",
+      "gdelt_subcategory": "Helsinki, Etel\u00e4uomen L\u00e4i, Finland",
+      "gdelt_event_code": "195",
+      "goldstein": -10.0
     }
   ],
   "recent_corrections": [
@@ -1558,7 +1861,7 @@
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 166
+        "count": 168
       },
       {
         "reason": "already alerted",
@@ -1568,7 +1871,7 @@
       {
         "reason": "speculation",
         "label": "Analysis or scenario piece",
-        "count": 21
+        "count": 19
       },
       {
         "reason": "reassurance",
