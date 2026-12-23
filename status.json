@@ -1,20 +1,80 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-23T13:50:23.117253+00:00",
-  "last_level": "WARN",
+  "last_run_utc": "2026-12-23T16:19:30.098801+00:00",
+  "last_level": "WATCH",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 998,
+  "total_scans": 999,
   "quiet_count": 431,
-  "watch_count": 514,
+  "watch_count": 515,
   "warn_count": 53,
   "correction_count": 4,
-  "generated_at": "2026-12-23 13:50 UTC",
+  "generated_at": "2026-12-23 16:19 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-23T16:19:30.075096+00:00",
+      "level": "WATCH",
+      "count": 3,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 58,
+      "scan_type": "fast",
+      "gdelt_ran": false,
+      "new_items_count": 191,
+      "stale_count": 0,
+      "alert_id": "1223-1619",
+      "items": [
+        {
+          "title": "Suomijos oro paj\u0117gos: numu\u0161tas skraidantis objektas atskrido i\u0161 Rusijos",
+          "source": "15min (Lithuania)",
+          "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/suomijos-oro-pajegos-numustas-skraidantis-objektas-atskrido-is-rusijos-57-2835842?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "Satrauco\u0161s incidents Somij\u0101 \u2013 pirmo reizi kop\u0161 Otr\u0101 pasaules kara Gaisa sp\u0113ki sav\u0101 gaisa telp\u0101 notrieku\u0161i lidojo\u0161u objektu",
+          "source": "LA.LV (Latvijas Avize)",
+          "link": "https://www.la.lv/somija-notriekts-drons-pirmo-reizi-kops-otra-pasaules-kara",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        },
+        {
+          "title": "Somijas izn\u012bcin\u0101t\u0101ji notrieku\u0161i valsts gaisa telp\u0101 konstat\u0113tu iesp\u0113jamu dronu",
+          "source": "Jauns.lv (Latvia)",
+          "link": "https://jauns.lv/raksts/arzemes/743870-somijas-iznicinataji-notriekusi-valsts-gaisa-telpa-konstatetu-iespejamu-dronu",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-23T13:50:23.139960+00:00",
       "level": "WARN",
@@ -667,20 +727,6 @@
           "route": "google"
         }
       ]
-    },
-    {
-      "ts": "2026-12-20T01:17:00.384389+00:00",
-      "level": "QUIET",
-      "count": 0,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 73,
-      "stale_count": 2,
-      "alert_id": null,
-      "items": []
     }
   ],
   "recent_items": [
@@ -1461,8 +1507,8 @@
   "entsoe_outage_count": 0,
   "entsoe_active_outages": [],
   "direct_feed_sources": 58,
-  "last_fastscan_utc": "2026-12-23T10:39:15.826537+00:00",
-  "fastscan_feeds_ok": 57,
+  "last_fastscan_utc": "2026-12-23T16:19:30.126441+00:00",
+  "fastscan_feeds_ok": 58,
   "longterm": {
     "as_of": "2026-12-22",
     "window_days": 30,
