@@ -2,14 +2,14 @@
   "status_text": "Operating normally",
   "last_run_utc": "2026-12-23T07:57:35.634102+00:00",
   "last_level": "WATCH",
-  "freshness_msg": "Last scan: 0.0h ago",
+  "freshness_msg": "Last scan: 2.7h ago",
   "since": "2026-07-19",
   "total_scans": 997,
   "quiet_count": 431,
   "watch_count": 514,
   "warn_count": 52,
   "correction_count": 4,
-  "generated_at": "2026-12-23 07:57 UTC",
+  "generated_at": "2026-12-23 10:39 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
@@ -1386,8 +1386,8 @@
   "entsoe_outage_count": 0,
   "entsoe_active_outages": [],
   "direct_feed_sources": 58,
-  "last_fastscan_utc": "2026-12-23T04:47:23.249705+00:00",
-  "fastscan_feeds_ok": 58,
+  "last_fastscan_utc": "2026-12-23T10:39:15.826537+00:00",
+  "fastscan_feeds_ok": 57,
   "longterm": {
     "as_of": "2026-12-22",
     "window_days": 30,
@@ -1430,9 +1430,9 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 181,
-    "alerting_scans": 122,
-    "held_back_total": 228,
+    "scans": 180,
+    "alerting_scans": 121,
+    "held_back_total": 227,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
@@ -1442,7 +1442,7 @@
       {
         "reason": "already alerted",
         "label": "Same story already alerted",
-        "count": 36
+        "count": 35
       },
       {
         "reason": "speculation",
