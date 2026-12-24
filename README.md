@@ -456,3 +456,17 @@ Translations are Claude's drafts: owner item L2b.
 Measured after: ru generators 236/236, 50/50, 63/63; map 37/37 × 4; CSP
 25/0; readout and sw checks pass; 25 pages at 390 and 1280 px: no sideways
 scroll. The translations are still Claude's drafts (owner item L2).
+
+### 2026-12-24 — The site answered over plain http
+
+* **Found:** `http://balticsignalmonitor.com/` returned 200 with the whole
+  page, `status.json` too, and `www.` redirected to the *http* address.
+  Anyone on the same Wi-Fi could show a reader a false QUIET or a false
+  WARN. Browser alerts cannot work there either (they need https).
+* **Cause:** "Always Use HTTPS" is off in Cloudflare. Only the owner can
+  switch it on (engine HANDOVER, S0). That is the real fix.
+* **Until then:** `lockdown.js`, the one script on every page, moves an http
+  visitor to the same address on https, alert link included. It protects a
+  reader who typed the bare address, not one whose page is already being
+  rewritten. Tested in a real browser and in `tools/check_https.js`, which
+  fails without the change and also checks that all pages load the script.
