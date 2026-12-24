@@ -2,14 +2,14 @@
   "status_text": "Operating normally",
   "last_run_utc": "2026-12-24T19:57:09.290645+00:00",
   "last_level": "WATCH",
-  "freshness_msg": "Last scan: 1.5h ago",
+  "freshness_msg": "Last scan: 2.6h ago",
   "since": "2026-07-19",
   "total_scans": 1006,
   "quiet_count": 431,
   "watch_count": 521,
   "warn_count": 54,
-  "correction_count": 5,
-  "generated_at": "2026-12-24 21:29 UTC",
+  "correction_count": 6,
+  "generated_at": "2026-12-24 22:36 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
@@ -1384,6 +1384,11 @@
     }
   ],
   "recent_corrections": [
+    {
+      "ts": "2026-12-24T22:36:04.320982+00:00",
+      "text": "Seven older WARNs were wrong, for the same reason as the three December WARNs we corrected on 24 December.\n\nThey went out on 27 August, on 13, 22 and 25 September, on 3 October, and on 10 and 11 November. Each one said that independent sources had confirmed the same event. They had not: the reports we joined were about different things. On 10 November, for example, we joined a report on new power plants in Lithuania with one on NATO deployments.\n\nSome of those reports described real events, such as Vilnius airport closing over a suspected drone on 3 October. What was wrong was the claim that they were confirmed. They should have been WATCH.\n\nCause: Google News puts the same code around every headline, and our comparison read that code as similarity between the stories. Fixed on 18 December.\n\nWe checked every WARN in our records for this fault. Two more had it, on 15 September and 16 October, but the events behind them were real and widely reported: a drone shot down over Lithuania, and attacks on ships in the Black Sea. We have left those as they are.",
+      "context": "WARN of 27 August 21:16 UTC and WARN alerts 0913-1259, 0922-1747, 0925-0614, 1003-1237, 1110-1541 and 1111-2018"
+    },
     {
       "ts": "2026-12-24T20:03:23.000334+00:00",
       "text": "Five recent alerts were wrong.\n\nThree WARNs, on 15, 17 and 18 December, should not have been WARNs. The news reports in them were real, but they were separate stories. We treated them as independent sources confirming one event. Cause: Google News puts the same code around every headline, and our comparison read that code as similarity between the stories. Fixed on 18 December.\n\nTwo WATCHes, on 22 and 24 December, should not have gone out at all. One was about hospitals in Sweden, the other about Sweden's defence industry. Cause: the Swedish word \"finns\" means \"there is\", and we read it as \"Finns\", the people of Finland. Fixed on 24 December.\n\nThis correction covers alerts since 15 December. The wrong alerts stay in the public record rather than being deleted.",
