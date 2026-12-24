@@ -521,6 +521,7 @@
   .item-meta .lvl { font-weight: 700; }
   .item-meta .lvl.watch { color: var(--watch); }
   .item-meta .lvl.warn { color: var(--warn); }
+  .item-english { font-size: var(--fs-sm); color: var(--ink-dim); margin: 2px 0; }
   .item-row .body { font-size: var(--fs-base); color: var(--ink-text); margin-top: 2px; }
   .item-row .title { font-weight: 600; font-size: var(--fs-base); color: var(--ink-text); margin-top: 4px; }
   .history-row .unreachable { color: var(--watch); margin-left: 6px; text-decoration: underline dotted; text-underline-offset: 2px; }
@@ -1005,6 +1006,10 @@
     <details class="qa" id="faq-gdelt">
       <summary class="q">What are the GDELT classification codes and "Goldstein" score I sometimes see?</summary>
       <p class="a">GDELT is a public database that automatically codes political and conflict-related news worldwide into structured categories, with a standard severity rating called the Goldstein scale (-10 to +10 — more negative means more hostile/conflictual). When a flagged item comes from GDELT, its category and Goldstein score are shown alongside it as extra context. This is just added detail on an item that already qualified: any GDELT-sourced item shown here has already passed the exact same relevance and corroboration checks as every other flagged item on this page — it is not raw or unfiltered data. (When a WATCH or WARN is posted, the Telegram channel automatically attaches a map — but it only plots the specific events that triggered that alert, not a general snapshot of regional activity.)</p>
+    </details>
+    <details class="qa" id="faq-ai">
+      <summary class="q">Does an AI decide what gets published?</summary>
+      <p class="a">Partly: it can hold things back, never add them. Fixed rules pick out possible signals. An AI model (Claude, made by Anthropic) then reads those articles and can take one off the alert list when it has read the full text and it is not a real security event here. If it is unsure, cannot open the article or is not working, the rules decide alone. It can never raise the level. What it takes off is counted above, under “What the filters actually held back”. It also writes the English sentence shown under some headlines in other languages. It gets the articles, never anything about you. It can be wrong, so open the source before you act.</p>
     </details>
     <details class="qa" id="faq-unreachable">
       <summary class="q">What does "N sources unreachable" mean?</summary>
@@ -1527,6 +1532,21 @@ function setLevelDisplay(level) {
       document.getElementById('generated-note').textContent =
         'Live data generated ' + d.generated_at + ', tracking since ' + d.since + '.';
 
+      // One English sentence under a headline in another language, written by
+      // the model that read the article in full. The engine sends it only when
+      // the headline is not English. textContent: it is outside text.
+      function addEnglish(parent, it) {
+        if (typeof it.english !== 'string' || !it.english) return;
+        var p = document.createElement('div');
+        p.className = 'item-english';
+        p.appendChild(document.createTextNode('In English (AI): '));
+        var text = document.createElement('span');
+        text.lang = 'en';
+        text.textContent = it.english;
+        p.appendChild(text);
+        parent.appendChild(p);
+      }
+
       // Same GDELT classification + Goldstein-scale intensity detail the
       // Telegram digest already shows per GDELT item — empty for every
       // other tier, which never has these fields set in the first place.
@@ -1682,6 +1702,7 @@ function setLevelDisplay(level) {
               itemMeta.textContent = ' — ' + tierPrefix + metaParts.join(' · ') + gdeltDetailText(it);
               itemRow.appendChild(itemMeta);
             }
+            addEnglish(itemRow, it);
 
             row.appendChild(itemRow);
           });
@@ -1732,6 +1753,7 @@ function setLevelDisplay(level) {
           }
 
           row.appendChild(link);
+          addEnglish(row, it);
           row.appendChild(meta);
           itemLog.appendChild(row);
         });

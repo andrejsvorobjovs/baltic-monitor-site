@@ -470,3 +470,16 @@ scroll. The translations are still Claude's drafts (owner item L2).
   reader who typed the bare address, not one whose page is already being
   rewritten. Tested in a real browser and in `tools/check_https.js`, which
   fails without the change and also checks that all pages load the script.
+
+### 2026-12-24 — The site now says an AI is involved
+
+* **New question in the FAQ, five languages:** "Does an AI decide what gets
+  published?" In December the model held back 173 items, counted on this
+  page, and no page said a model does that. The answer names it, says it can
+  only hold back and never add or raise, and that it can be wrong.
+* **English sentence under foreign headlines.** 19 of December's 63 alerts had
+  no English headline at all. `addEnglish()` shows the sentence the engine
+  sends, marked as AI, with `lang="en"` for screen readers and `textContent`
+  because it is outside text (tested with markup in it).
+* Checked at 390 px in all five languages: shown, no sideways scroll, no
+  script errors. Items logged before today have no sentence.

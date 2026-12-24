@@ -491,6 +491,7 @@
   .item-meta .lvl { font-weight: 700; }
   .item-meta .lvl.watch { color: var(--watch); }
   .item-meta .lvl.warn { color: var(--warn); }
+  .item-english { font-size: var(--fs-sm); color: var(--ink-dim); margin: 2px 0; }
   .item-row .body { font-size: var(--fs-base); color: var(--ink-text); margin-top: 2px; }
   .item-row .title { font-weight: 600; font-size: var(--fs-base); color: var(--ink-text); margin-top: 4px; }
   .history-row .unreachable { color: var(--watch); margin-left: 6px; text-decoration: underline dotted; text-underline-offset: 2px; }
@@ -979,6 +980,10 @@
     <details class="qa" id="faq-gdelt">
       <summary class="q">Mida tähendavad GDELT klassifikatsioonikoodid ja "Goldsteini" skoor, mida vahel näen?</summary>
       <p class="a">GDELT on avalik andmebaas, mis kodeerib automaatselt maailma poliitilisi ja konfliktiga seotud uudiseid struktureeritud kategooriatesse, koos standardse raskusastme hinnanguga nimega Goldsteini skaala (-10 kuni +10 — mida negatiivsem, seda vaenulikum/konfliktsem). Kui märgitud üksus pärineb GDELT-ist, näidatakse selle kategooriat ja Goldsteini skoori koos lisakontekstina. See on lihtsalt lisadetail üksuse kohta, mis on juba kvalifitseerunud: iga siin näidatud GDELT-põhine üksus on juba läbinud täpselt samad asjakohasuse ja kinnituse kontrollid nagu iga teine märgitud üksus sellel lehel — see ei ole töötlemata ega filtreerimata andmed. (Kui postitatakse WATCH või WARN, lisab Telegrami kanal automaatselt kaardi — kuid see kajastab ainult neid konkreetseid sündmusi, mis selle hoiatuse käivitasid, mitte üldist piirkonna hetkeseisu.)</p>
+    </details>
+    <details class="qa" id="faq-ai">
+      <summary class="q">Kas tehisintellekt otsustab, mida avaldatakse?</summary>
+      <p class="a">Osaliselt: ta saab midagi kinni pidada, kuid ei saa kunagi midagi lisada. Kindlad reeglid valivad välja võimalikud signaalid. Seejärel loeb tehisintellekti mudel (Claude, looja Anthropic) need artiklid läbi ja võib artikli hoiatuste nimekirjast eemaldada, kui ta on lugenud kogu teksti ja see ei räägi siinsest tegelikust julgeolekusündmusest. Kui mudel pole kindel, ei saa artiklit avada või ei tööta, otsustavad ainult reeglid. Ta ei saa kunagi taset tõsta. Eemaldatud artiklid on kokku loetud eespool, jaotises „Mida filtrid tegelikult kinni pidasid“. Ta kirjutab ka ingliskeelse lause, mida näete mõne muukeelse pealkirja all. Ta saab ainult artiklid, mitte midagi teie kohta. Ta võib eksida, seega avage enne tegutsemist allikas.</p>
     </details>
     <details class="qa" id="faq-unreachable">
       <summary class="q">Mida tähendab „N allikas(t) ei vastanud”?</summary>
@@ -1540,6 +1545,21 @@ function setLevelDisplay(level) {
       document.getElementById('generated-note').textContent =
         'Elavad andmed genereeritud ' + d.generated_at + ', jälgitud alates ' + d.since + '.';
 
+      // One English sentence under a headline in another language, written by
+      // the model that read the article in full. The engine sends it only when
+      // the headline is not English. textContent: it is outside text.
+      function addEnglish(parent, it) {
+        if (typeof it.english !== 'string' || !it.english) return;
+        var p = document.createElement('div');
+        p.className = 'item-english';
+        p.appendChild(document.createTextNode('Inglise keeles (TI): '));
+        var text = document.createElement('span');
+        text.lang = 'en';
+        text.textContent = it.english;
+        p.appendChild(text);
+        parent.appendChild(p);
+      }
+
       // Same GDELT classification + Goldstein-scale intensity detail the
       // Telegram digest already shows per GDELT item — empty for every
       // other tier, which never has these fields set in the first place.
@@ -1678,6 +1698,7 @@ function setLevelDisplay(level) {
               itemMeta.textContent = ' — ' + tierPrefix + metaParts.join(' · ') + gdeltDetailText(it);
               itemRow.appendChild(itemMeta);
             }
+            addEnglish(itemRow, it);
 
             row.appendChild(itemRow);
           });
@@ -1728,6 +1749,7 @@ function setLevelDisplay(level) {
           }
 
           row.appendChild(link);
+          addEnglish(row, it);
           row.appendChild(meta);
           itemLog.appendChild(row);
         });
