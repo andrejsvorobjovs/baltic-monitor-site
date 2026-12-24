@@ -2,14 +2,14 @@
   "status_text": "Operating normally",
   "last_run_utc": "2026-12-24T19:57:09.290645+00:00",
   "last_level": "WATCH",
-  "freshness_msg": "Last scan: 0.0h ago",
+  "freshness_msg": "Last scan: 0.1h ago",
   "since": "2026-07-19",
   "total_scans": 1006,
   "quiet_count": 431,
   "watch_count": 521,
   "warn_count": 54,
-  "correction_count": 4,
-  "generated_at": "2026-12-24 19:57 UTC",
+  "correction_count": 5,
+  "generated_at": "2026-12-24 20:03 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
@@ -1384,6 +1384,11 @@
     }
   ],
   "recent_corrections": [
+    {
+      "ts": "2026-12-24T20:03:23.000334+00:00",
+      "text": "Five recent alerts were wrong.\n\nThree WARNs, on 15, 17 and 18 December, should not have been WARNs. The news reports in them were real, but they were separate stories. We treated them as independent sources confirming one event. Cause: Google News puts the same code around every headline, and our comparison read that code as similarity between the stories. Fixed on 18 December.\n\nTwo WATCHes, on 22 and 24 December, should not have gone out at all. One was about hospitals in Sweden, the other about Sweden's defence industry. Cause: the Swedish word \"finns\" means \"there is\", and we read it as \"Finns\", the people of Finland. Fixed on 24 December.\n\nThis correction covers alerts since 15 December. The wrong alerts stay in the public record rather than being deleted.",
+      "context": "WARN alerts 1215-1345, 1217-0059 and 1218-1956; WATCH alerts 1222-0330 and 1224-1630"
+    },
     {
       "ts": "2026-09-09T12:04:21.214404+00:00",
       "text": "Two more WATCH-level flags were wrong, both for the same reason. On 7 September a question-framed analysis piece about hybrid warfare, and on 9 September a television studio conversation about domestic tax policy, were each flagged as Baltic security signals. Neither reported that anything had happened. Cause: headlines phrased as a question are already treated as opinion rather than reporting, but that check only looked for a question mark at the very end of the headline. Both of these asked their question in the middle and then added a few words promising the answer, and went straight through. The rule now covers that shape too. Checked against every alert this project has published: three items are newly caught and all three were noise; no genuine alert is affected. Logged here without a separate notification, since the earlier correction today already went out to subscribers.",
