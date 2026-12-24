@@ -15,6 +15,18 @@
 // outage at Vercel can never put a false "compromised" banner on the site.
 // Checked on load and every 60 s, so it appears without a reload.
 // Text goes in with textContent only.
+
+// First, the secure address (2026-12-24). http://balticsignalmonitor.com
+// answered 200 with the whole site and www redirected TO http, because
+// "Always Use HTTPS" is off in Cloudflare. Over http anyone on the same
+// Wi-Fi can rewrite the level, and browser alerts do not work at all. It
+// lives here because this is the one script on every page. It helps the
+// reader nobody is attacking yet; it cannot stop someone already rewriting
+// the page, who would simply remove this line. The Cloudflare switch does.
+if (location.protocol === "http:" && location.hostname === "balticsignalmonitor.com") {
+  location.replace("https://" + location.host + location.pathname + location.search + location.hash);
+}
+
 (function () {
   "use strict";
   var URL_ = "https://baltic-monitor-push.vercel.app/api/lockdown";
