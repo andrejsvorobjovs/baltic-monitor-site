@@ -62,6 +62,11 @@ SCRIPT_PAIRS = [
      "pilnajiem skenējumiem",
      " прямых потоков изданий — быстрая проверка раннего предупреждения "
      "между полными сканированиями"),
+    # Reached the live Russian page in Latvian until 2026-12-24: no pair, and
+    # nothing checked for one (see latvian_left_in_script in ru_index.py).
+    (" avots(i) nesasniedzami", " источник(ов) недоступны"),
+    (" — tonis ", " — тон "),
+    ("'Nav pieejams'", "'Недоступно'"),
     (" avoti pārbaudīti (1./2./3. līmenis + GDELT)",
      " источников проверено (уровень 1/2/3 + GDELT)"),
     (" avoti pārbaudīti (1./2./3. līmenis)",
