@@ -7013,6 +7013,20 @@
       "count": 2,
       "tier3_count": 0,
       "tone": -5.803921568627451
+    },
+    {
+      "ts": "2026-12-24T10:39:42.522290+00:00",
+      "level": "WATCH",
+      "count": 3,
+      "tier3_count": 0,
+      "tone": null
+    },
+    {
+      "ts": "2026-12-24T13:48:25.455827+00:00",
+      "level": "WATCH",
+      "count": 4,
+      "tier3_count": 0,
+      "tone": null
     }
   ],
   "gpsjam_points": [
@@ -9837,6 +9851,10 @@
     {
       "ts": "2026-12-24T07:53:29.827393+00:00",
       "count": 244
+    },
+    {
+      "ts": "2026-12-24T13:46:28.242331+00:00",
+      "count": 257
     }
   ],
   "military_points": [
@@ -12291,6 +12309,10 @@
     {
       "ts": "2026-12-24T07:53:30.214324+00:00",
       "count": 0
+    },
+    {
+      "ts": "2026-12-24T13:46:28.568600+00:00",
+      "count": 0
     }
   ],
   "firms_points": [
@@ -14425,6 +14447,10 @@
     {
       "ts": "2026-12-24T07:53:34.081694+00:00",
       "count": 3
+    },
+    {
+      "ts": "2026-12-24T13:46:31.523669+00:00",
+      "count": 3
     }
   ],
   "entsoe_points": [
@@ -16490,6 +16516,10 @@
     },
     {
       "ts": "2026-12-23T01:17:19.157929+00:00",
+      "count": 0
+    },
+    {
+      "ts": "2026-12-24T13:47:52.672639+00:00",
       "count": 0
     }
   ],
@@ -28335,6 +28365,37 @@
           {
             "signal": "firms",
             "pct": 61,
+            "direction": "below"
+          }
+        ],
+        "steady": [
+          "gpsjam"
+        ]
+      },
+      "band_key": "moderate_below",
+      "band_record_scans": null
+    },
+    {
+      "ts": "2026-12-24T13:47:52.677496+00:00",
+      "deviation_pct": -26.354404243555184,
+      "sources_included": 4,
+      "narrative": "AIS vessel activity 54% above baseline; military aircraft 100% below baseline; thermal hotspots 60% below baseline; GPS jamming steady.",
+      "band": "moderately below normal",
+      "narrative_parts": {
+        "moved": [
+          {
+            "signal": "ais",
+            "pct": 54,
+            "direction": "above"
+          },
+          {
+            "signal": "military",
+            "pct": 100,
+            "direction": "below"
+          },
+          {
+            "signal": "firms",
+            "pct": 60,
             "direction": "below"
           }
         ],

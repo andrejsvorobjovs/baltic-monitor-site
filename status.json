@@ -1,20 +1,95 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-24T10:39:42.552783+00:00",
+  "last_run_utc": "2026-12-24T13:48:25.432139+00:00",
   "last_level": "WATCH",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1003,
+  "total_scans": 1004,
   "quiet_count": 431,
-  "watch_count": 518,
+  "watch_count": 519,
   "warn_count": 54,
   "correction_count": 4,
-  "generated_at": "2026-12-24 10:39 UTC",
+  "generated_at": "2026-12-24 13:48 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-24T13:48:25.455827+00:00",
+      "level": "WATCH",
+      "count": 4,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": false,
+      "new_items_count": 292,
+      "stale_count": 8,
+      "alert_id": "1224-1346",
+      "items": [
+        {
+          "title": "Finland investigates drone or missile shot down after crossing Russian border - Helsinki Times",
+          "source": "Baltic MoDs (via GNews)",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOFY4bWlmSXBkVjNPakxnaDJzZHQyOGVsUEsxMmZNcUxDbnlKSHdCcU1MLVhSMVNaRF9oVkx0Rm9xUXVtMk5iRDFBcGtvdHpHUExvUDdSNmpSS3IyandnOXVadDFOSDh0ZFJBWEtmWUFXbnRISE5yZmVRVjgydXA5bDVVdUp4aXlIMWhUWEZEeURGYlRLakZ4VGs5V2p1S1p3SzFjckVnOVNieFdnVVBZS2R4emZHeTVmRUpFblZ2ZTVOeEdlX0RCM1psVmc4YUEzQS04SEJRaUN2eTFURVR5eVFR?oc=5",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "google"
+        },
+        {
+          "title": "Europe must prepare for a war economy as Finland shoots down suspected drone - FIIA - Yahoo",
+          "source": "Baltic MoDs (via GNews)",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOC0zQjZseWtjWVQ2VUhUaWRLMXk3TUJFVHdnWWhwMElPS2ltYVNrYVliNFM2a1FwY3UtbEkyRk9ZdTlHM0JtUzJlZzY0eG5ScUpNUmdGejNBX2E4cHF4c0dUNnJ0UGxyTDFTSjRzM2NUZ0hPVm9RLXVFNVVjNS1Bb2F0aFljaU5yZVhnNE90dWV3Zw?oc=5",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "google"
+        },
+        {
+          "title": "Finland's air force shoots down suspected drone that crossed from Russia - Daily Mail",
+          "source": "Baltic MoDs (via GNews)",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX3BCMGh5QXNXMzMwb2gycmlpbFN1ZmNqZ2hDOFhXWmE0VHFIVDVBemUteFJ5NjNaeVV4S09oZUx0LWZES2Q3YTY0V2wycE80Yk5uX1pQaHJjWUU1SkFUQkVfOHR4bmdOZlh3alhvMnpwLUxVVEF0LTFLYU1Ya2tZV3pJcTFVSDhibHpQcEYzLWtGSzlKNnZlNjZSTmhXY3Ixc09QYTQ0bTdsV2VSR0RuOGthaG4?oc=5",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "google"
+        },
+        {
+          "title": "Soome kaitseminister: eilne juhtum oli varasematest t\u00f5sisem",
+          "source": "Postimees Estonian-language",
+          "link": "https://maailm.postimees.ee/8607111/soome-kaitseminister-eilne-juhtum-oli-varasematest-tosisem",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-24T10:39:42.522290+00:00",
       "level": "WATCH",
@@ -1075,23 +1150,73 @@
       "stale_count": 4,
       "alert_id": null,
       "items": []
-    },
-    {
-      "ts": "2026-12-21T01:17:55.876717+00:00",
-      "level": "QUIET",
-      "count": 0,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 122,
-      "stale_count": 2,
-      "alert_id": null,
-      "items": []
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-24T13:48:25.496194+00:00",
+      "level": "WATCH",
+      "title": "Soome kaitseminister: eilne juhtum oli varasematest t\u00f5sisem",
+      "source": "Postimees Estonian-language",
+      "link": "https://maailm.postimees.ee/8607111/soome-kaitseminister-eilne-juhtum-oli-varasematest-tosisem",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
+    {
+      "ts": "2026-12-24T13:48:25.496194+00:00",
+      "level": "WATCH",
+      "title": "Finland's air force shoots down suspected drone that crossed from Russia - Daily Mail",
+      "source": "Baltic MoDs (via GNews)",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX3BCMGh5QXNXMzMwb2gycmlpbFN1ZmNqZ2hDOFhXWmE0VHFIVDVBemUteFJ5NjNaeVV4S09oZUx0LWZES2Q3YTY0V2wycE80Yk5uX1pQaHJjWUU1SkFUQkVfOHR4bmdOZlh3alhvMnpwLUxVVEF0LTFLYU1Ya2tZV3pJcTFVSDhibHpQcEYzLWtGSzlKNnZlNjZSTmhXY3Ixc09QYTQ0bTdsV2VSR0RuOGthaG4?oc=5",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
+    {
+      "ts": "2026-12-24T13:48:25.496194+00:00",
+      "level": "WATCH",
+      "title": "Europe must prepare for a war economy as Finland shoots down suspected drone - FIIA - Yahoo",
+      "source": "Baltic MoDs (via GNews)",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOC0zQjZseWtjWVQ2VUhUaWRLMXk3TUJFVHdnWWhwMElPS2ltYVNrYVliNFM2a1FwY3UtbEkyRk9ZdTlHM0JtUzJlZzY0eG5ScUpNUmdGejNBX2E4cHF4c0dUNnJ0UGxyTDFTSjRzM2NUZ0hPVm9RLXVFNVVjNS1Bb2F0aFljaU5yZVhnNE90dWV3Zw?oc=5",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
+    {
+      "ts": "2026-12-24T13:48:25.496194+00:00",
+      "level": "WATCH",
+      "title": "Finland investigates drone or missile shot down after crossing Russian border - Helsinki Times",
+      "source": "Baltic MoDs (via GNews)",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOFY4bWlmSXBkVjNPakxnaDJzZHQyOGVsUEsxMmZNcUxDbnlKSHdCcU1MLVhSMVNaRF9oVkx0Rm9xUXVtMk5iRDFBcGtvdHpHUExvUDdSNmpSS3IyandnOXVadDFOSDh0ZFJBWEtmWUFXbnRISE5yZmVRVjgydXA5bDVVdUp4aXlIMWhUWEZEeURGYlRLakZ4VGs5V2p1S1p3SzFjckVnOVNieFdnVVBZS2R4emZHeTVmRUpFblZ2ZTVOeEdlX0RCM1psVmc4YUEzQS04SEJRaUN2eTFURVR5eVFR?oc=5",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
     {
       "ts": "2026-12-24T07:57:06.785454+00:00",
       "level": "WATCH",
@@ -1268,70 +1393,6 @@
       "gdelt_subcategory": "Pihtipudas, Keski-Suomi, Finland",
       "gdelt_event_code": "120",
       "goldstein": -4.0
-    },
-    {
-      "ts": "2026-12-23T20:00:07.265113+00:00",
-      "level": "WARN",
-      "title": "2026 12 23 Finland says it has shot down unmanned object that crossed from its eastern border with Russia",
-      "source": "GDELT (the-star.co.ke)",
-      "link": "https://www.the-star.co.ke/news/world/2026-12-23-finland-says-it-has-shot-down-unmanned-object-that-crossed-from-its-eastern-border-with-russia",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "gdelt",
-      "gdelt_category": "a rejection",
-      "gdelt_subcategory": "Helsinki, Etel\u00e4uomen L\u00e4i, Finland",
-      "gdelt_event_code": "120",
-      "goldstein": -4.0
-    },
-    {
-      "ts": "2026-12-23T20:00:07.265113+00:00",
-      "level": "WARN",
-      "title": "Finland fighter jet shoots down unmanned aircraft",
-      "source": "GDELT (examiner.com.au)",
-      "link": "https://www.examiner.com.au/story/9413791/finland-fighter-jet-shoots-down-unmanned-aircraft/",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "gdelt",
-      "gdelt_category": "fighting",
-      "gdelt_subcategory": "Helsinki, Etel\u00e4uomen L\u00e4i, Finland",
-      "gdelt_event_code": "193",
-      "goldstein": -10.0
-    },
-    {
-      "ts": "2026-12-23T20:00:07.265113+00:00",
-      "level": "WARN",
-      "title": "Finland shoots down suspected drone flying in its airspace",
-      "source": "GDELT (politico.eu)",
-      "link": "https://www.politico.eu/article/finland-shoots-down-suspected-drone-flying-in-its-airspace/",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "gdelt",
-      "gdelt_category": "fighting",
-      "gdelt_subcategory": "Antti, Southwest Finland, Finland",
-      "gdelt_event_code": "190",
-      "goldstein": -10.0
-    },
-    {
-      "ts": "2026-12-23T20:00:07.265113+00:00",
-      "level": "WARN",
-      "title": "Finland shoots down suspected drone as Ukraine war threatens to spill across NATO border",
-      "source": "GDELT (londonlovesbusiness.com)",
-      "link": "https://londonlovesbusiness.com/finland-shoots-down-suspected-drone-as-ukraine-war-threatens-to-spill-across-nato-border/",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "gdelt",
-      "gdelt_category": "fighting",
-      "gdelt_subcategory": "Pihtipudas, Keski-Suomi, Finland",
-      "gdelt_event_code": "195",
-      "goldstein": -10.0
     }
   ],
   "recent_corrections": [
@@ -1915,14 +1976,14 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 179,
-    "alerting_scans": 121,
-    "held_back_total": 233,
+    "scans": 178,
+    "alerting_scans": 120,
+    "held_back_total": 235,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 171
+        "count": 173
       },
       {
         "reason": "already alerted",
