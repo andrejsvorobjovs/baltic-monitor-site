@@ -483,3 +483,20 @@ scroll. The translations are still Claude's drafts (owner item L2).
   because it is outside text (tested with markup in it).
 * Checked at 390 px in all five languages: shown, no sideways scroll, no
   script errors. Items logged before today have no sentence.
+
+### 2026-12-24 — Poland on every page
+
+The engine counts Poland since today (owner's decision), so the site says so
+in the same change, not nine days later as happened with Finland.
+
+* Intro of the five homepages, and every official-warnings line (home, FAQ,
+  ladder, map: 15 pages), now with gov.pl/web/rcb, the Government Centre for
+  Security, which sends Poland's "Alert RCB" texts. gov.pl does not answer
+  this session's machine; that it is the official page comes from other
+  Polish authorities' own gov.pl pages, found by search, not from opening it.
+* "Polish jets up as a precaution" is a new filter reason. It is translated
+  on the four other pages, so the table shows no internal key.
+* Checked: ru generators 241/241, 50/50, 63/63; map 37 pairs × 4; CSP 25/0;
+  readout, sw and https checks pass; 10 pages at 390 and 1280 px: no
+  sideways scroll, no script errors. The translations are Claude's drafts
+  (owner item L2).
