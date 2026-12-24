@@ -428,3 +428,31 @@ Translations are Claude's drafts: owner item L2b.
   on a page loaded after this deploy, the cause is not the HTTP cache. The
   next suspect is Chrome restoring the page's JS state. Report it with the
   time; judge on any recurrence.
+
+### 2026-12-24 — Full audit: Finland was missing, "open source code intelligence", Latvian on the Russian page
+
+* **Finland.** The engine has alerted on Finland since 2026-12-15 and
+  today's WATCH is about Finland, but no page said so, and the "official
+  warnings" lines listed only Estonia, Latvia and Lithuania. A reader in
+  Finland was told to check an official channel and given none. Added to the
+  intro of all five homepages and to every official-warnings line (home,
+  FAQ, ladder, map: 15 pages) with 112.fi.
+  112.fi answers 403 to this session's machine, so the link goes to the
+  front page only; that it is the official channel comes from Finnish
+  authorities' own pages, not from opening it.
+* **A real mistranslation, on the front page in three languages.** OSINT
+  was given as "open source CODE intelligence" (et "avatud lähtekoodiga
+  luure", lv "atklātā pirmkoda izlūkošana", lt "atvirojo kodo žvalgyba"),
+  which means software. Now "avalike allikate luure" (the term Sõnaveeb
+  recommends), "atklāto avotu izlūkošana" (as on Latvian Wikipedia) and
+  "atvirųjų šaltinių žvalgyba" (as KPMG Lithuania). Russian was right.
+* **Latvian text on the Russian page.** The scan history said "avots(i)
+  nesasniedzami". `ru_index.py` reported only pairs that stopped matching;
+  a Latvian script string that never HAD a pair passed silently. It now
+  fails the build (`latvian_left_in_script`). Run against the old page the
+  check found that string and two nobody had noticed: "tonis" and "Nav
+  pieejams".
+
+Measured after: ru generators 236/236, 50/50, 63/63; map 37/37 × 4; CSP
+25/0; readout and sw checks pass; 25 pages at 390 and 1280 px: no sideways
+scroll. The translations are still Claude's drafts (owner item L2).

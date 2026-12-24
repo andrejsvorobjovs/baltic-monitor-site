@@ -667,7 +667,7 @@
       <p class="eyebrow">Независимый · Бесплатный · Не связан ни с одним правительством</p>
       <h1 class="serif">Сигнал, а не тревога, на балтийском рубеже</h1>
       <p class="lede">
-        Автоматизированная разведка по открытым источникам (OSINT), отслеживающая сигналы безопасности по линии Россия — Балтия по <span id="source-count">152</span> источникам — государственным службам безопасности, информационным агентствам и трекерам дезинформации — и оценивающая результаты по независимому подтверждению, прежде чем что-либо будет отмечено.
+        Автоматизированная разведка по открытым источникам (OSINT), отслеживающая угрозы безопасности Эстонии, Латвии, Литвы и Финляндии по <span id="source-count">152</span> источникам — государственным службам безопасности, информационным агентствам и трекерам дезинформации — и оценивающая результаты по независимому подтверждению, прежде чем что-либо будет отмечено.
       </p>
       <div class="cta-row">
         <a class="btn primary" href="https://t.me/baltic_signal_monitor">Присоединиться в Telegram</a>
@@ -711,7 +711,7 @@
 <div class="wrap">
   <div class="safety" id="safety">
     <h2>Это не служба экстренной помощи</h2>
-    <p><span class="em">В экстренной ситуации звони 112.</span> Официальные предупреждения поступают от государственных органов твоей страны — в Эстонии <a href="https://www.kriis.ee/en" target="_blank" rel="noopener">kriis.ee</a>, в Латвии <a href="https://www.vugd.gov.lv" target="_blank" rel="noopener">vugd.gov.lv</a>, в Литве <a href="https://lt72.lt" target="_blank" rel="noopener">lt72.lt</a>. Этот сайт не является одним из них и не говорит от имени какого-либо правительства.</p>
+    <p><span class="em">В экстренной ситуации звони 112.</span> Официальные предупреждения поступают от государственных органов твоей страны — в Эстонии <a href="https://www.kriis.ee/en" target="_blank" rel="noopener">kriis.ee</a>, в Латвии <a href="https://www.vugd.gov.lv" target="_blank" rel="noopener">vugd.gov.lv</a>, в Литве <a href="https://lt72.lt" target="_blank" rel="noopener">lt72.lt</a>, в Финляндии <a href="https://112.fi" target="_blank" rel="noopener">112.fi</a>. Этот сайт не является одним из них и не говорит от имени какого-либо правительства.</p>
     <p>Это автоматический монитор. Он может ошибаться и ошибался — каждая опубликованная ошибка перечислена в <a href="#corrections-log">исправлениях</a>. Он также может молчать, пока что-то происходит, потому что сканирование может не сработать или задержаться. <span class="em">Молчание здесь не означает, что всё в порядке.</span></p>
     <p>Предоставляется как есть, без гарантий точности, полноты или доступности. Используй его как один из нескольких источников, никогда как единственный.</p>
   </div>
@@ -975,7 +975,7 @@
     </details>
     <details class="qa">
       <summary class="q">Это официальная система оповещения?</summary>
-      <p class="a">Нет. Если вы обеспокоены реальной чрезвычайной ситуацией, всегда сначала проверяйте официальные каналы своей страны: Эстония — kriis.ee · Латвия — vugd.gov.lv · Литва — lt72.lt.</p>
+      <p class="a">Нет. Если вы обеспокоены реальной чрезвычайной ситуацией, всегда сначала проверяйте официальные каналы своей страны: Эстония — kriis.ee · Латвия — vugd.gov.lv · Литва — lt72.lt · Финляндия — 112.fi.</p>
     </details>
   </div>
 </section>
@@ -1591,7 +1591,7 @@ function setLevelDisplay(level) {
             unreachable.className = 'unreachable';
             unreachable.href = '#faq-unreachable';
             unreachable.title = 'Почему источники иногда отказывают все сразу — смотри вопросы ниже';
-            unreachable.textContent = '— ' + h.failed_count + ' avots(i) nesasniedzami';
+            unreachable.textContent = '— ' + h.failed_count + ' источник(ов) недоступны';
             lvl.appendChild(unreachable);
           }
 
@@ -1930,7 +1930,7 @@ function setLevelDisplay(level) {
         fill: LEVEL_COLOR[p.level] || 'var(--ink-dim)',
       })).appendChild(svgEl('title', {})).textContent =
         shortDate(p.ts) + ' — ' + (p.level || 'unknown') +
-        (typeof p.tone === 'number' ? ' — tonis ' + p.tone.toFixed(2) : '');
+        (typeof p.tone === 'number' ? ' — тон ' + p.tone.toFixed(2) : '');
     });
 
     svg.appendChild(svgEl('text', { x: PAD_L, y: H - 6, 'font-size': 10, fill: 'var(--ink-dim)' }))
@@ -2265,7 +2265,7 @@ function eidxBand(point) {
         emptyChart(document.getElementById(id), 'Данные диаграммы временно недоступны.');
       });
       document.getElementById('eidx-value').textContent = '—';
-      document.getElementById('eidx-sources').textContent = 'Nav pieejams';
+      document.getElementById('eidx-sources').textContent = 'Недоступно';
     });
 })();
 </script>

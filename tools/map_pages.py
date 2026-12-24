@@ -130,7 +130,7 @@ EN_KEYS = [
     ("p_off", """<h3>Not an official warning system</h3>
       <p>If you're worried about an actual emergency, always check your
       own country's official channels first: Estonia — kriis.ee · Latvia —
-      vugd.gov.lv · Lithuania — lt72.lt.</p>"""),
+      vugd.gov.lv · Lithuania — lt72.lt · Finland — 112.fi.</p>"""),
     ("back", "← Back to the main page</a>"),
     ("footer", """Baltic Signal Monitor is an independent, personally-built monitoring
       tool — not an official government, NATO, or intelligence source, and
@@ -180,7 +180,7 @@ TR["lv"] = {
     "p_cable_1": "<p>Statisks atsauces slānis, nevis skenējumu dati — reāli zemūdens telekomunikāciju kabeļu maršruti un krasta pieslēguma punkti Baltijas reģionā no",
     "p_cable_link": ">TeleGeography",
     "p_cable_2": "Submarine Cable Map</a> (© TeleGeography, CC BY-NC-SA 3.0), apgriezti līdz šim reģionam un iekļauti vietnē, nevis ielādēti tiešsaistē. Parādīti kontekstam — tā ir infrastruktūra, kas šajā reģionā laiku pa laikam ir bojāta, — nevis tāpēc, ka kaut kas virs tās attēlotais būtu ar to saistīts.</p>",
-    "p_off": "<h3>Nav oficiāla brīdināšanas sistēma</h3>\n      <p>Ja uztraucaties par reālu ārkārtas situāciju, vienmēr vispirms pārbaudiet savas valsts oficiālos kanālus: Igaunija — kriis.ee · Latvija — vugd.gov.lv · Lietuva — lt72.lt.</p>",
+    "p_off": "<h3>Nav oficiāla brīdināšanas sistēma</h3>\n      <p>Ja uztraucaties par reālu ārkārtas situāciju, vienmēr vispirms pārbaudiet savas valsts oficiālos kanālus: Igaunija — kriis.ee · Latvija — vugd.gov.lv · Lietuva — lt72.lt · Somija — 112.fi.</p>",
     "back": "← Atpakaļ uz galveno lapu</a>",
     "footer": "Baltic Signal Monitor ir neatkarīgs, personīgi veidots pārraudzības rīks — nevis oficiāls valdības, NATO vai izlūkošanas avots, un nav saistīts ar nevienu no tiem.",
     "sec": "Atklāji drošības problēmu?",
@@ -220,7 +220,7 @@ TR["et"] = {
     "p_cable_1": "<p>Staatiline viitekiht, mitte skanniandmed — Balti piirkonna tegelikud veealuste sidekaablite trassid ja maabumiskohad allikast",
     "p_cable_link": ">TeleGeography",
     "p_cable_2": "Submarine Cable Map</a> (© TeleGeography, CC BY-NC-SA 3.0), kärbitud selle piirkonna järgi ja lisatud saidile, mitte laaditud reaalajas. Näidatud konteksti jaoks — see on taristu, mida selles piirkonnas on aeg-ajalt kahjustatud — mitte seetõttu, et miski selle kohal näidatu oleks sellega seotud.</p>",
-    "p_off": "<h3>Ei ole ametlik hoiatussüsteem</h3>\n      <p>Kui oled mures tegeliku hädaolukorra pärast, kontrolli alati kõigepealt oma riigi ametlikke kanaleid: Eesti — kriis.ee · Läti — vugd.gov.lv · Leedu — lt72.lt.</p>",
+    "p_off": "<h3>Ei ole ametlik hoiatussüsteem</h3>\n      <p>Kui oled mures tegeliku hädaolukorra pärast, kontrolli alati kõigepealt oma riigi ametlikke kanaleid: Eesti — kriis.ee · Läti — vugd.gov.lv · Leedu — lt72.lt · Soome — 112.fi.</p>",
     "back": "← Tagasi avalehele</a>",
     "footer": "Baltic Signal Monitor on sõltumatu, isiklikult ehitatud jälgimistööriist — mitte ametlik valitsuse, NATO ega luureallikas, ega ole nendega seotud.",
     "sec": "Leidsid turvaprobleemi?",
@@ -260,7 +260,7 @@ TR["lt"] = {
     "p_cable_1": "<p>Statinis informacinis sluoksnis, ne nuskaitymų duomenys — tikri povandeninių telekomunikacijų kabelių maršrutai ir išėjimo į krantą taškai Baltijos regione iš",
     "p_cable_link": ">TeleGeography",
     "p_cable_2": "Submarine Cable Map</a> (© TeleGeography, CC BY-NC-SA 3.0), apkirpti iki šio regiono ir įtraukti į svetainę, o ne įkeliami tiesiogiai. Rodomi dėl konteksto — tai infrastruktūra, kuri šiame regione kartais buvo pažeista, — o ne todėl, kad kas nors virš jos pavaizduota būtų su ja susiję.</p>",
-    "p_off": "<h3>Tai nėra oficiali perspėjimo sistema</h3>\n      <p>Jei nerimaujate dėl tikros ekstremalios situacijos, visada pirmiausia patikrinkite savo šalies oficialius kanalus: Estija — kriis.ee · Latvija — vugd.gov.lv · Lietuva — lt72.lt.</p>",
+    "p_off": "<h3>Tai nėra oficiali perspėjimo sistema</h3>\n      <p>Jei nerimaujate dėl tikros ekstremalios situacijos, visada pirmiausia patikrinkite savo šalies oficialius kanalus: Estija — kriis.ee · Latvija — vugd.gov.lv · Lietuva — lt72.lt · Suomija — 112.fi.</p>",
     "back": "← Atgal į pagrindinį puslapį</a>",
     "footer": "Baltic Signal Monitor yra nepriklausomas, asmeniškai sukurtas stebėjimo įrankis — ne oficialus vyriausybės, NATO ar žvalgybos šaltinis, ir nesusijęs su jokiu iš jų.",
     "sec": "Radai saugumo problemą?",
@@ -300,7 +300,7 @@ TR["ru"] = {
     "p_cable_1": "<p>Статический справочный слой, а не данные сканирования — реальные маршруты подводных телекоммуникационных кабелей и точки их выхода на берег в Балтийском регионе по данным",
     "p_cable_link": ">TeleGeography",
     "p_cable_2": "Submarine Cable Map</a> (© TeleGeography, CC BY-NC-SA 3.0), обрезанные по этому региону и встроенные в сайт, а не загружаемые в реальном времени. Показаны для контекста — это инфраструктура, которая в этом регионе время от времени повреждалась, — а не потому, что что-либо нанесённое поверх неё с ней связано.</p>",
-    "p_off": "<h3>Не официальная система оповещения</h3>\n      <p>Если вы беспокоитесь о реальной чрезвычайной ситуации, всегда сначала проверяйте официальные каналы своей страны: Эстония — kriis.ee · Латвия — vugd.gov.lv · Литва — lt72.lt.</p>",
+    "p_off": "<h3>Не официальная система оповещения</h3>\n      <p>Если вы беспокоитесь о реальной чрезвычайной ситуации, всегда сначала проверяйте официальные каналы своей страны: Эстония — kriis.ee · Латвия — vugd.gov.lv · Литва — lt72.lt · Финляндия — 112.fi.</p>",
     "back": "← Назад на главную</a>",
     "footer": "Baltic Signal Monitor — независимый инструмент наблюдения, созданный частным лицом, а не официальный источник правительства, НАТО или разведки, и не связан ни с одним из них.",
     "sec": "Нашёл проблему безопасности?",

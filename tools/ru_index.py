@@ -42,8 +42,8 @@ PAIRS = [
  "Независимый · Бесплатный · Не связан ни с одним правительством"),
 ("Signāls, nevis trauksme, Baltijas pierobežā",
  "Сигнал, а не тревога, на балтийском рубеже"),
-("Automatizēta atklātā pirmkoda izlūkošana (OSINT), kas seko Krievijas/Baltijas drošības signāliem, izmantojot",
- "Автоматизированная разведка по открытым источникам (OSINT), отслеживающая сигналы безопасности по линии Россия — Балтия по"),
+("Automatizēta atklāto avotu izlūkošana (OSINT), kas seko Igaunijas, Latvijas, Lietuvas un Somijas drošības apdraudējumiem, izmantojot",
+ "Автоматизированная разведка по открытым источникам (OSINT), отслеживающая угрозы безопасности Эстонии, Латвии, Литвы и Финляндии по"),
 ("avotus — valsts drošības dienestus, ziņu aģentūras un dezinformācijas izsekotājus — un vērtē rezultātus pēc neatkarīga apstiprinājuma, pirms kaut kas tiek atzīmēts.",
  "источникам — государственным службам безопасности, информационным агентствам и трекерам дезинформации — и оценивающая результаты по независимому подтверждению, прежде чем что-либо будет отмечено."),
 ("Pievienojies Telegram", "Присоединиться в Telegram"),
@@ -70,6 +70,7 @@ PAIRS = [
  "Официальные предупреждения поступают от государственных органов твоей страны — в Эстонии"),
 (", Latvijā", ", в Латвии"),
 (", Lietuvā", ", в Литве"),
+(", Somijā", ", в Финляндии"),
 (". Šī vietne nav viena no tām un nerunā nevienas valdības vārdā.",
  ". Этот сайт не является одним из них и не говорит от имени какого-либо правительства."),
 ("Šis ir automatizēts monitors. Tas var kļūdīties, un ir kļūdījies — katra publicētā kļūda ir uzskaitīta",
@@ -97,7 +98,7 @@ PAIRS = [
 ("Skenē publiskus avotus un vērtē tos pēc neatkarīga apstiprinājuma. Veidojis un uztur viens cilvēks; tas var kaut ko palaist garām un var kļūdīties.",
  "Сканирует публичные источники и оценивает их по независимому подтверждению. Создан и поддерживается одним человеком; он может что-то пропустить и может ошибиться."),
 ("Ko tas dara", "Что он делает"),
-("OSINT (atklātā pirmkoda izlūkošanas) rīks: skenē publiskās ziņas, oficiālus valdības avotus un strukturētus notikumu datus, meklējot Baltijas/Krievijas drošības signālus, un vērtē rezultātus pēc tā, cik daudz neatkarīgu avotu apstiprina to pašu stāstu, pirms kaut kas tiek atzīmēts kā reāls brīdinājums. Viss šeit nāk no publiski pieejamiem avotiem — nekas slepens, nekas slēpts.",
+("OSINT (atklāto avotu izlūkošanas) rīks: skenē publiskās ziņas, oficiālus valdības avotus un strukturētus notikumu datus, meklējot Baltijas/Krievijas drošības signālus, un vērtē rezultātus pēc tā, cik daudz neatkarīgu avotu apstiprina to pašu stāstu, pirms kaut kas tiek atzīmēts kā reāls brīdinājums. Viss šeit nāk no publiski pieejamiem avotiem — nekas slepens, nekas slēpts.",
  "Инструмент OSINT (разведки по открытым источникам): сканирует публичные новости, официальные государственные источники и структурированные данные о событиях в поисках сигналов безопасности по линии Балтия/Россия и оценивает результаты по тому, сколько независимых источников подтверждают одну и ту же историю, прежде чем что-либо будет отмечено как реальное предупреждение. Всё здесь берётся из общедоступных источников — ничего секретного, ничего скрытого."),
 ("Kas tas nav", "Чем он не является"),
 ("Nav oficiāls valdības, NATO vai izlūkošanas avots un nav ar tiem saistīts. Nav pārbaudīta izlūkinformācija vai nākotnes prognoze — tas ir viena cilvēka veidots un uzturēts atslēgvārdu un apstiprinājuma vērtēšanas rīks. Tas var kaut ko palaist garām un dažkārt kļūdīties.",
@@ -210,8 +211,8 @@ PAIRS = [
 ("Vai tas paliks bezmaksas?", "Останется ли это бесплатным?"),
 ("finansējuma lapā", "на странице финансирования"),
 ("Vai šī ir oficiāla brīdināšanas sistēma?", "Это официальная система оповещения?"),
-("Nē. Ja uztraucaties par reālu ārkārtas situāciju, vienmēr vispirms pārbaudiet savas valsts oficiālos kanālus: Igaunija — kriis.ee · Latvija — vugd.gov.lv · Lietuva — lt72.lt.",
- "Нет. Если вы обеспокоены реальной чрезвычайной ситуацией, всегда сначала проверяйте официальные каналы своей страны: Эстония — kriis.ee · Латвия — vugd.gov.lv · Литва — lt72.lt."),
+("Nē. Ja uztraucaties par reālu ārkārtas situāciju, vienmēr vispirms pārbaudiet savas valsts oficiālos kanālus: Igaunija — kriis.ee · Latvija — vugd.gov.lv · Lietuva — lt72.lt · Somija — 112.fi.",
+ "Нет. Если вы обеспокоены реальной чрезвычайной ситуацией, всегда сначала проверяйте официальные каналы своей страны: Эстония — kriis.ee · Латвия — vugd.gov.lv · Литва — lt72.lt · Финляндия — 112.fi."),
 # --- other ways to follow ---------------------------------------------------
 ("Citi veidi, kā sekot līdzi", "Другие способы следить"),
 ("RSS plūsma", "RSS-лента"),
@@ -268,7 +269,7 @@ _QUOTE_CLASS = '["\u201e\u201c\u201d]'
 HEAD_PAIRS = [
     ("Neatkar\u012bgi Baltijas dro\u0161\u012bbas sign\u0101li",
      "\u041d\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043c\u044b\u0435 \u0441\u0438\u0433\u043d\u0430\u043b\u044b \u0431\u0435\u0437\u043e\u043f\u0430\u0441\u043d\u043e\u0441\u0442\u0438 \u0411\u0430\u043b\u0442\u0438\u0438"),
-    ('Bezmaksas, neatkarīgs OSINT (atklātā pirmkoda izlūkošana) agrīnās brīdināšanas kanāls, kas seko Baltijas jūras reģiona un Krievijas drošības signāliem, izmantojot desmitiem uzticamu avotu — oficiālus dienestus, ziņu aģentūras un dezinformācijas izsekotājus. Nav saistīts ar nevienu valdību.',
+    ('Bezmaksas, neatkarīgs OSINT (atklāto avotu izlūkošana) agrīnās brīdināšanas kanāls, kas seko Baltijas jūras reģiona un Krievijas drošības signāliem, izmantojot desmitiem uzticamu avotu — oficiālus dienestus, ziņu aģentūras un dezinformācijas izsekotājus. Nav saistīts ar nevienu valdību.',
      'Бесплатный независимый канал раннего предупреждения на основе OSINT (разведка по открытым источникам), который отслеживает сигналы безопасности в регионе Балтийского моря и в России по десяткам надёжных источников — официальным службам, новостным агентствам и трекерам дезинформации. Не связан ни с одним правительством.'),
     ('Bezmaksas, neatkarīgs OSINT agrīnās brīdināšanas kanāls, kas seko Baltijas jūras reģiona un Krievijas drošības signāliem, izmantojot desmitiem uzticamu avotu.',
      'Бесплатный независимый канал раннего предупреждения на основе OSINT, который отслеживает сигналы безопасности в регионе Балтийского моря и в России по десяткам надёжных источников.'),
@@ -307,6 +308,34 @@ def split_code(text):
         pos = m.end()
     out.append((False, text[pos:]))
     return out
+
+
+# Strings the two pages share on purpose: engine data being compared or
+# replaced, not text shown to anyone.
+SHARED_LITERALS = {"Russian state media", "general press", "Rumor-tracking",
+                   "Attention needed", "scheduled exercise", "reassurance",
+                   "speculation", "already alerted", "read and judged off-topic",
+                   " \\u00b7 Goldstein: "}
+
+
+def script_literals(page):
+    """Every quoted string in the page's scripts, minus comments and minus
+    SRC_L10N, which holds all languages side by side on every page."""
+    code = "\n".join(re.findall(r"<script(?![^>]*ld\+json)[^>]*>(.*?)</script>", page, re.S))
+    code = re.sub(r"^\s*//.*$", "", code, flags=re.M)
+    code = re.sub(r"var SRC_L10N = \{.*?\n\};", "", code, flags=re.S)
+    return {m[1] for m in re.findall(r"(['\"`])((?:\\.|(?!\1).)*)\1", code)}
+
+
+def latvian_left_in_script(ru, lv, en):
+    """Strings still identical to the Latvian page and absent from the
+    English one, so they are neither translated nor code.
+
+    The missing-pair check above only sees pairs that no longer match. A NEW
+    Latvian string with no pair at all passed silently: "avots(i)
+    nesasniedzami" was on the live Russian page until 2026-12-24."""
+    left = (script_literals(ru) & script_literals(lv)) - script_literals(en) - SHARED_LITERALS
+    return sorted(x for x in left if re.search(r"[a-zāčēģīķļņšūž]{3}", x))
 
 
 def main():
@@ -395,7 +424,11 @@ def main():
     print("pairs applied: %d / %d" % (total - len(missed), total))
     for m in missed:
         print("  MISSED: %r" % m[:88])
-    return 1 if missed else 0
+    english = io.open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
+    left = latvian_left_in_script(t, source, english)
+    for x in left:
+        print("  LATVIAN LEFT IN SCRIPT: %r" % x[:88])
+    return 1 if missed or left else 0
 
 
 if __name__ == "__main__":
