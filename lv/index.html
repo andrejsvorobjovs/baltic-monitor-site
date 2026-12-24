@@ -491,6 +491,7 @@
   .item-meta .lvl { font-weight: 700; }
   .item-meta .lvl.watch { color: var(--watch); }
   .item-meta .lvl.warn { color: var(--warn); }
+  .item-english { font-size: var(--fs-sm); color: var(--ink-dim); margin: 2px 0; }
   .item-row .body { font-size: var(--fs-base); color: var(--ink-text); margin-top: 2px; }
   .item-row .title { font-weight: 600; font-size: var(--fs-base); color: var(--ink-text); margin-top: 4px; }
   .history-row .unreachable { color: var(--watch); margin-left: 6px; text-decoration: underline dotted; text-underline-offset: 2px; }
@@ -979,6 +980,10 @@
     <details class="qa" id="faq-gdelt">
       <summary class="q">Ko nozīmē GDELT klasifikācijas kodi un "Goldsteina" rādītājs, ko dažkārt redzu?</summary>
       <p class="a">GDELT ir publiska datubāze, kas automātiski kodē pasaules politiskās un konfliktu ziņas strukturētās kategorijās, ar standarta smaguma novērtējumu, ko sauc par Goldsteina skalu (-10 līdz +10 — jo negatīvāks, jo naidīgāks/konfliktējošāks). Kad atzīmētā vienība nāk no GDELT, tās kategorija un Goldsteina rādītājs tiek parādīti līdzās kā papildu konteksts. Tā ir tikai papildu informācija par vienību, kas jau ir kvalificējusies: jebkura šeit redzamā GDELT vienība jau ir izgājusi tieši tādas pašas atbilstības un apstiprinājuma pārbaudes kā jebkura cita atzīmētā vienība šajā lapā — tie nav neapstrādāti vai nefiltrēti dati. (Kad tiek publicēts WATCH vai WARN, Telegram kanāls automātiski pievieno karti — taču tā parāda tikai konkrētos notikumus, kas izraisīja šo brīdinājumu, nevis vispārēju reģiona momentuzņēmumu.)</p>
+    </details>
+    <details class="qa" id="faq-ai">
+      <summary class="q">Vai mākslīgais intelekts izlemj, kas tiek publicēts?</summary>
+      <p class="a">Daļēji: tas var kaut ko aizturēt, bet nekad nevar neko pievienot. Nemainīgi noteikumi atlasa iespējamos signālus. Pēc tam mākslīgā intelekta modelis (Claude, izstrādātājs Anthropic) izlasa šos rakstus un var izņemt rakstu no brīdinājumu saraksta, ja ir izlasījis pilnu tekstu un tas nav par reālu drošības notikumu šeit. Ja modelis nav pārliecināts, nevar atvērt rakstu vai nedarbojas, izlemj tikai noteikumi. Tas nekad nevar paaugstināt līmeni. Izņemtie raksti ir saskaitīti iepriekš, sadaļā “Ko filtri patiešām apturēja”. Tas raksta arī teikumu angļu valodā, ko redzat zem dažiem virsrakstiem citās valodās. Tas saņem tikai rakstus, nekad neko par jums. Tas var kļūdīties, tāpēc pirms rīkojaties, atveriet avotu.</p>
     </details>
     <details class="qa" id="faq-unreachable">
       <summary class="q">Ko nozīmē „N avots(i) nav sasniedzami”?</summary>
@@ -1540,6 +1545,21 @@ function setLevelDisplay(level) {
       document.getElementById('generated-note').textContent =
         'Dzīvie dati ģenerēti ' + d.generated_at + ', seko kopš ' + d.since + '.';
 
+      // One English sentence under a headline in another language, written by
+      // the model that read the article in full. The engine sends it only when
+      // the headline is not English. textContent: it is outside text.
+      function addEnglish(parent, it) {
+        if (typeof it.english !== 'string' || !it.english) return;
+        var p = document.createElement('div');
+        p.className = 'item-english';
+        p.appendChild(document.createTextNode('Angliski (MI): '));
+        var text = document.createElement('span');
+        text.lang = 'en';
+        text.textContent = it.english;
+        p.appendChild(text);
+        parent.appendChild(p);
+      }
+
       // Same GDELT classification + Goldstein-scale intensity detail the
       // Telegram digest already shows per GDELT item — empty for every
       // other tier, which never has these fields set in the first place.
@@ -1678,6 +1698,7 @@ function setLevelDisplay(level) {
               itemMeta.textContent = ' — ' + tierPrefix + metaParts.join(' · ') + gdeltDetailText(it);
               itemRow.appendChild(itemMeta);
             }
+            addEnglish(itemRow, it);
 
             row.appendChild(itemRow);
           });
@@ -1728,6 +1749,7 @@ function setLevelDisplay(level) {
           }
 
           row.appendChild(link);
+          addEnglish(row, it);
           row.appendChild(meta);
           itemLog.appendChild(row);
         });
