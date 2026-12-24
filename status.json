@@ -1,20 +1,50 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-23T20:00:07.211253+00:00",
-  "last_level": "WARN",
-  "freshness_msg": "Last scan: 2.8h ago",
+  "last_run_utc": "2026-12-24T01:18:57.948521+00:00",
+  "last_level": "WATCH",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1000,
+  "total_scans": 1001,
   "quiet_count": 431,
-  "watch_count": 515,
+  "watch_count": 516,
   "warn_count": 54,
   "correction_count": 4,
-  "generated_at": "2026-12-23 22:46 UTC",
+  "generated_at": "2026-12-24 01:18 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-24T01:18:57.967481+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 1,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": false,
+      "new_items_count": 231,
+      "stale_count": 6,
+      "alert_id": "1224-0114",
+      "items": [
+        {
+          "title": "Finland shoots down unidentified aerial object that entered airspace from Russia - The Kyiv Independent",
+          "source": "Kyiv Independent",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQkJtM3lubDRsWGFscUVMVnBxLU5aWTRYbVR4WllUUTFHMVFmdGN6dXlYRXdfLWg2Ym5BeEs2YkVJLVlpMVVTUVE5Rl9UeUd5M25WMzRzSVRJMUFudHNBNTNxLXZTdTAyRTRuVmdxTXBGRjQ1YkRhcmt4VXhMNU8yMkNsS3MxUGdkMDUwR1lHcjZldHJ0VDNWc1I5ZGJxYTlLdGZvSXlTNElTYmg2NXc?oc=5",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "route": "google"
+        }
+      ]
+    },
     {
       "ts": "2026-12-23T20:00:07.242995+00:00",
       "level": "WARN",
@@ -998,39 +1028,25 @@
       "stale_count": 10,
       "alert_id": null,
       "items": []
-    },
-    {
-      "ts": "2026-12-20T10:24:53.604002+00:00",
-      "level": "WATCH",
-      "count": 1,
-      "failed_count": 3,
-      "tier3_count": 0,
-      "sources_scanned": 55,
-      "scan_type": "fast",
-      "gdelt_ran": false,
-      "new_items_count": 145,
-      "stale_count": 0,
-      "alert_id": "1220-1024",
-      "items": [
-        {
-          "title": "\u0160e\u0161tadien\u012f perimti \u0161e\u0161i i\u0161 Baltarusijos balionais skraidinti t\u016bkstantiniai kontrabandos kroviniai",
-          "source": "15min (Lithuania)",
-          "link": "https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/sestadieni-perimti-sesi-is-baltarusijos-balionais-skraidinti-tukstantiniai-kontrabandos-kroviniai-59-2832864?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-24T01:18:57.999346+00:00",
+      "level": "WATCH",
+      "title": "Finland shoots down unidentified aerial object that entered airspace from Russia - The Kyiv Independent",
+      "source": "Kyiv Independent",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQkJtM3lubDRsWGFscUVMVnBxLU5aWTRYbVR4WllUUTFHMVFmdGN6dXlYRXdfLWg2Ym5BeEs2YkVJLVlpMVVTUVE5Rl9UeUd5M25WMzRzSVRJMUFudHNBNTNxLXZTdTAyRTRuVmdxTXBGRjQ1YkRhcmt4VXhMNU8yMkNsS3MxUGdkMDUwR1lHcjZldHJ0VDNWc1I5ZGJxYTlLdGZvSXlTNElTYmg2NXc?oc=5",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null
+    },
     {
       "ts": "2026-12-23T20:00:07.265113+00:00",
       "level": "WARN",
@@ -1254,22 +1270,6 @@
       "gdelt_category": "fighting",
       "gdelt_subcategory": "Pihtipudas, Keski-Suomi, Finland",
       "gdelt_event_code": "193",
-      "goldstein": -10.0
-    },
-    {
-      "ts": "2026-12-23T20:00:07.265113+00:00",
-      "level": "WARN",
-      "title": "Finland fighter jet shoots down drone in latest security scare",
-      "source": "GDELT (internazionale.it)",
-      "link": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/23/finland-fighter-jet-shoots-down-drone-in-latest-security-scare",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "gdelt",
-      "gdelt_category": "fighting",
-      "gdelt_subcategory": "Helsinki, Etel\u00e4uomen L\u00e4i, Finland",
-      "gdelt_event_code": "195",
       "goldstein": -10.0
     }
   ],
@@ -1813,32 +1813,32 @@
   "last_fastscan_utc": "2026-12-23T22:46:09.440494+00:00",
   "fastscan_feeds_ok": 58,
   "longterm": {
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "window_days": 30,
     "trend_days": 7,
     "news": {
       "level": "LOW",
-      "trend": "down",
+      "trend": "up",
       "since": "2026-12-20",
-      "value": 69,
+      "value": 80,
       "thresholds": [
         66.0,
-        119.0
+        118.0
       ],
       "baseline_from": "2026-09-14",
-      "baseline_days": 71
+      "baseline_days": 72
     },
     "sensors": {
       "level": "LOW",
-      "trend": "flat",
+      "trend": "down",
       "since": "2026-10-09",
-      "value": 0.91,
+      "value": 0.9,
       "thresholds": [
         0.87,
         1.24
       ],
       "baseline_from": "2026-08-14",
-      "baseline_days": 102,
+      "baseline_days": 103,
       "seasonal_adjusted": false
     },
     "breaks": [
@@ -1855,8 +1855,8 @@
   "filter_record": {
     "window_days": 30,
     "scans": 180,
-    "alerting_scans": 121,
-    "held_back_total": 231,
+    "alerting_scans": 122,
+    "held_back_total": 230,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
@@ -1866,7 +1866,7 @@
       {
         "reason": "already alerted",
         "label": "Same story already alerted",
-        "count": 35
+        "count": 34
       },
       {
         "reason": "speculation",
