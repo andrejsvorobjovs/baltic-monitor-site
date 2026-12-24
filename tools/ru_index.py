@@ -42,8 +42,8 @@ PAIRS = [
  "Независимый · Бесплатный · Не связан ни с одним правительством"),
 ("Signāls, nevis trauksme, Baltijas pierobežā",
  "Сигнал, а не тревога, на балтийском рубеже"),
-("Automatizēta atklāto avotu izlūkošana (OSINT), kas seko Igaunijas, Latvijas, Lietuvas un Somijas drošības apdraudējumiem, izmantojot",
- "Автоматизированная разведка по открытым источникам (OSINT), отслеживающая угрозы безопасности Эстонии, Латвии, Литвы и Финляндии по"),
+("Automatizēta atklāto avotu izlūkošana (OSINT), kas seko Igaunijas, Latvijas, Lietuvas, Somijas un Polijas drošības apdraudējumiem, izmantojot",
+ "Автоматизированная разведка по открытым источникам (OSINT), отслеживающая угрозы безопасности Эстонии, Латвии, Литвы, Финляндии и Польши по"),
 ("avotus — valsts drošības dienestus, ziņu aģentūras un dezinformācijas izsekotājus — un vērtē rezultātus pēc neatkarīga apstiprinājuma, pirms kaut kas tiek atzīmēts.",
  "источникам — государственным службам безопасности, информационным агентствам и трекерам дезинформации — и оценивающая результаты по независимому подтверждению, прежде чем что-либо будет отмечено."),
 ("Pievienojies Telegram", "Присоединиться в Telegram"),
@@ -71,6 +71,7 @@ PAIRS = [
 (", Latvijā", ", в Латвии"),
 (", Lietuvā", ", в Литве"),
 (", Somijā", ", в Финляндии"),
+(", Polijā", ", в Польше"),
 (". Šī vietne nav viena no tām un nerunā nevienas valdības vārdā.",
  ". Этот сайт не является одним из них и не говорит от имени какого-либо правительства."),
 ("Šis ir automatizēts monitors. Tas var kļūdīties, un ir kļūdījies — katra publicētā kļūda ir uzskaitīta",
@@ -212,8 +213,8 @@ PAIRS = [
 ("Vai tas paliks bezmaksas?", "Останется ли это бесплатным?"),
 ("finansējuma lapā", "на странице финансирования"),
 ("Vai šī ir oficiāla brīdināšanas sistēma?", "Это официальная система оповещения?"),
-("Nē. Ja uztraucaties par reālu ārkārtas situāciju, vienmēr vispirms pārbaudiet savas valsts oficiālos kanālus: Igaunija — kriis.ee · Latvija — vugd.gov.lv · Lietuva — lt72.lt · Somija — 112.fi.",
- "Нет. Если вы обеспокоены реальной чрезвычайной ситуацией, всегда сначала проверяйте официальные каналы своей страны: Эстония — kriis.ee · Латвия — vugd.gov.lv · Литва — lt72.lt · Финляндия — 112.fi."),
+("Nē. Ja uztraucaties par reālu ārkārtas situāciju, vienmēr vispirms pārbaudiet savas valsts oficiālos kanālus: Igaunija — kriis.ee · Latvija — vugd.gov.lv · Lietuva — lt72.lt · Somija — 112.fi · Polija — gov.pl/web/rcb.",
+ "Нет. Если вы обеспокоены реальной чрезвычайной ситуацией, всегда сначала проверяйте официальные каналы своей страны: Эстония — kriis.ee · Латвия — vugd.gov.lv · Литва — lt72.lt · Финляндия — 112.fi · Польша — gov.pl/web/rcb."),
 # --- other ways to follow ---------------------------------------------------
 ("Citi veidi, kā sekot līdzi", "Другие способы следить"),
 ("RSS plūsma", "RSS-лента"),
@@ -316,7 +317,7 @@ def split_code(text):
 # Strings the two pages share on purpose: engine data being compared or
 # replaced, not text shown to anyone.
 SHARED_LITERALS = {"Russian state media", "general press", "Rumor-tracking",
-                   "Attention needed", "scheduled exercise", "reassurance",
+                   "Attention needed", "scheduled exercise", "precautionary scramble", "reassurance",
                    "speculation", "already alerted", "read and judged off-topic",
                    " \\u00b7 Goldstein: "}
 

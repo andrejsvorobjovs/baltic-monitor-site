@@ -39,6 +39,7 @@ SCRIPT_PAIRS = [
     ("Nepieciešama uzmanība", "Требуется внимание"),
     # --- held-back reasons ---
     ("Izsludinātas sabiedroto mācības", "Объявленные учения союзников"),
+    ("Polijas iznīcinātāji gaisā piesardzības dēļ", "Польские истребители подняты из предосторожности"),
     ("Analīzes vai scenārija raksts", "Аналитическая или сценарная статья"),
     ("Par šo stāstu jau brīdināts", "Об этой истории уже предупреждали"),
     (" būtiski ieraksti apturēti ", " значимых записей задержано в "),

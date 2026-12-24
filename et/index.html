@@ -669,7 +669,7 @@
       <h1 class="serif">Signaal, mitte alarm, Balti piiril</h1>
       <p class="lede">
         Automatiseeritud avalike allikate luure (OSINT), mis jälgib
-        Eesti, Läti, Leedu ja Soome julgeolekuohte <span id="source-count">152</span> allika põhjal —
+        Eesti, Läti, Leedu, Soome ja Poola julgeolekuohte <span id="source-count">152</span> allika põhjal —
         riiklikud julgeolekuteenistused, uudisteagentuurid ja
         desinformatsiooni jälgijad — ning hindab tulemusi sõltumatu
         kinnituse järgi, enne kui midagi märgitakse hoiatusena.
@@ -718,7 +718,7 @@
 <div class="wrap">
   <div class="safety" id="safety">
     <h2>See ei ole hädaabiteenus</h2>
-    <p><span class="em">Hädaolukorras helista 112.</span> Ametlikud hoiatused tulevad sinu riigi ametiasutustelt — Eestis <a href="https://www.kriis.ee/en" target="_blank" rel="noopener">kriis.ee</a>, Lätis <a href="https://www.vugd.gov.lv" target="_blank" rel="noopener">vugd.gov.lv</a>, Leedus <a href="https://lt72.lt" target="_blank" rel="noopener">lt72.lt</a>, Soomes <a href="https://112.fi" target="_blank" rel="noopener">112.fi</a>. See sait ei ole üks neist ega räägi ühegi valitsuse nimel.</p>
+    <p><span class="em">Hädaolukorras helista 112.</span> Ametlikud hoiatused tulevad sinu riigi ametiasutustelt — Eestis <a href="https://www.kriis.ee/en" target="_blank" rel="noopener">kriis.ee</a>, Lätis <a href="https://www.vugd.gov.lv" target="_blank" rel="noopener">vugd.gov.lv</a>, Leedus <a href="https://lt72.lt" target="_blank" rel="noopener">lt72.lt</a>, Soomes <a href="https://112.fi" target="_blank" rel="noopener">112.fi</a>, Poolas <a href="https://www.gov.pl/web/rcb" target="_blank" rel="noopener">gov.pl/web/rcb</a>. See sait ei ole üks neist ega räägi ühegi valitsuse nimel.</p>
     <p>See on automaatne monitor. See võib eksida ja on eksinud — iga avaldatud viga on loetletud <a href="#corrections-log">parandustes</a>. See võib ka vaikida, kui midagi toimub, sest skaneerimine võib ebaõnnestuda või hilineda. <span class="em">Vaikus siin ei tähenda, et kõik on korras.</span></p>
     <p>Pakutakse sellisena, nagu see on, ilma täpsuse, täielikkuse või kättesaadavuse garantiita. Kasuta seda ühe allikana mitmest, mitte kunagi ainsana.</p>
   </div>
@@ -1007,7 +1007,7 @@
     </details>
     <details class="qa">
       <summary class="q">Kas see on ametlik hoiatussüsteem?</summary>
-      <p class="a">Ei. Kui muretsed tegeliku hädaolukorra pärast, kontrolli alati kõigepealt oma riigi ametlikke kanaleid: Eesti — kriis.ee · Läti — vugd.gov.lv · Leedu — lt72.lt · Soome — 112.fi.</p>
+      <p class="a">Ei. Kui muretsed tegeliku hädaolukorra pärast, kontrolli alati kõigepealt oma riigi ametlikke kanaleid: Eesti — kriis.ee · Läti — vugd.gov.lv · Leedu — lt72.lt · Soome — 112.fi · Poola — gov.pl/web/rcb.</p>
     </details>
   </div>
 </section>
@@ -1511,6 +1511,7 @@ function setLevelDisplay(level) {
           // stable reason key and fall back to whatever it sent.
           var FR_LABELS = {
             'scheduled exercise': 'Väljakuulutatud liitlaste õppus',
+            'precautionary scramble': 'Poola hävitajad õhus ettevaatusabinõuna',
             'reassurance': 'Eitus / ohu puudumise raamistus',
             'speculation': 'Analüüsi- või stsenaariumilugu',
             'already alerted': 'Sama lugu on juba teavitatud',
