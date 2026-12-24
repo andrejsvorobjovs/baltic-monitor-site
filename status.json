@@ -1,20 +1,65 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-24T01:18:57.948521+00:00",
+  "last_run_utc": "2026-12-24T07:57:06.735692+00:00",
   "last_level": "WATCH",
-  "freshness_msg": "Last scan: 4.7h ago",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1001,
+  "total_scans": 1002,
   "quiet_count": 431,
-  "watch_count": 516,
+  "watch_count": 517,
   "warn_count": 54,
   "correction_count": 4,
-  "generated_at": "2026-12-24 05:58 UTC",
+  "generated_at": "2026-12-24 07:57 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-24T07:57:06.753131+00:00",
+      "level": "WATCH",
+      "count": 2,
+      "failed_count": 1,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 277,
+      "stale_count": 4,
+      "alert_id": "1224-0753",
+      "items": [
+        {
+          "title": "Finnish fighter jet shoots down suspected drone",
+          "source": "GDELT (asiaone.com)",
+          "link": "https://www.asiaone.com/world/finnish-fighter-jet-shoots-down-suspected-drone",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "fighting",
+          "gdelt_subcategory": "Helsinki, Etel\u00e4uomen L\u00e4i, Finland",
+          "gdelt_event_code": "193",
+          "goldstein": -10.0,
+          "route": "gdelt"
+        },
+        {
+          "title": "Finland shoots down flying object probes suspected airspace violation",
+          "source": "GDELT (aljazeera.com)",
+          "link": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "fighting",
+          "gdelt_subcategory": "Warsaw, (PL67), Poland",
+          "gdelt_event_code": "194",
+          "goldstein": -10.0,
+          "route": "gdelt"
+        }
+      ]
+    },
     {
       "ts": "2026-12-24T01:18:57.967481+00:00",
       "level": "WATCH",
@@ -1014,23 +1059,41 @@
           "route": "google"
         }
       ]
-    },
-    {
-      "ts": "2026-12-20T13:48:06.513539+00:00",
-      "level": "QUIET",
-      "count": 0,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 355,
-      "stale_count": 10,
-      "alert_id": null,
-      "items": []
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-24T07:57:06.785454+00:00",
+      "level": "WATCH",
+      "title": "Finland shoots down flying object probes suspected airspace violation",
+      "source": "GDELT (aljazeera.com)",
+      "link": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "gdelt",
+      "gdelt_category": "fighting",
+      "gdelt_subcategory": "Warsaw, (PL67), Poland",
+      "gdelt_event_code": "194",
+      "goldstein": -10.0
+    },
+    {
+      "ts": "2026-12-24T07:57:06.785454+00:00",
+      "level": "WATCH",
+      "title": "Finnish fighter jet shoots down suspected drone",
+      "source": "GDELT (asiaone.com)",
+      "link": "https://www.asiaone.com/world/finnish-fighter-jet-shoots-down-suspected-drone",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "gdelt",
+      "gdelt_category": "fighting",
+      "gdelt_subcategory": "Helsinki, Etel\u00e4uomen L\u00e4i, Finland",
+      "gdelt_event_code": "193",
+      "goldstein": -10.0
+    },
     {
       "ts": "2026-12-24T01:18:57.999346+00:00",
       "level": "WATCH",
@@ -1238,38 +1301,6 @@
       "gdelt_category": "fighting",
       "gdelt_subcategory": "Pihtipudas, Keski-Suomi, Finland",
       "gdelt_event_code": "195",
-      "goldstein": -10.0
-    },
-    {
-      "ts": "2026-12-23T20:00:07.265113+00:00",
-      "level": "WARN",
-      "title": "Finlands air force says it shot down suspected drone over central region",
-      "source": "GDELT (euronews.com)",
-      "link": "https://www.euronews.com/2026/12/23/finlands-air-force-says-it-shot-down-suspected-drone-over-central-region",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "gdelt",
-      "gdelt_category": "fighting",
-      "gdelt_subcategory": "Pihtipudas, Keski-Suomi, Finland",
-      "gdelt_event_code": "190",
-      "goldstein": -10.0
-    },
-    {
-      "ts": "2026-12-23T20:00:07.265113+00:00",
-      "level": "WARN",
-      "title": "NATO fighter jet shoots down drone Finland 5Hjdpqd 2",
-      "source": "GDELT (lbc.co.uk)",
-      "link": "https://www.lbc.co.uk/article/nato-fighter-jet-shoots-down-drone-finland-5Hjdpqd_2/",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "gdelt",
-      "gdelt_category": "fighting",
-      "gdelt_subcategory": "Pihtipudas, Keski-Suomi, Finland",
-      "gdelt_event_code": "193",
       "goldstein": -10.0
     }
   ],
@@ -1856,7 +1887,7 @@
     "window_days": 30,
     "scans": 178,
     "alerting_scans": 120,
-    "held_back_total": 229,
+    "held_back_total": 230,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
@@ -1866,7 +1897,7 @@
       {
         "reason": "already alerted",
         "label": "Same story already alerted",
-        "count": 33
+        "count": 34
       },
       {
         "reason": "speculation",
