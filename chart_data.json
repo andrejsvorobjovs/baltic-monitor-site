@@ -7041,6 +7041,13 @@
       "count": 1,
       "tier3_count": 1,
       "tone": -5.5076086956521735
+    },
+    {
+      "ts": "2026-12-25T01:18:36.665299+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "tier3_count": 0,
+      "tone": null
     }
   ],
   "gpsjam_points": [
@@ -7583,6 +7590,10 @@
     {
       "ts": "2026-12-23T00:00:00+00:00",
       "count": 154
+    },
+    {
+      "ts": "2026-12-24T00:00:00+00:00",
+      "count": 131
     }
   ],
   "ais_points": [
@@ -9872,6 +9883,10 @@
     },
     {
       "ts": "2026-12-24T19:55:53.007083+00:00",
+      "count": 245
+    },
+    {
+      "ts": "2026-12-25T01:14:44.593042+00:00",
       "count": 245
     }
   ],
@@ -12335,6 +12350,10 @@
     {
       "ts": "2026-12-24T19:55:53.501458+00:00",
       "count": 0
+    },
+    {
+      "ts": "2026-12-25T01:14:45.027907+00:00",
+      "count": 0
     }
   ],
   "firms_points": [
@@ -14476,6 +14495,10 @@
     },
     {
       "ts": "2026-12-24T19:55:57.253211+00:00",
+      "count": 3
+    },
+    {
+      "ts": "2026-12-25T01:14:49.731475+00:00",
       "count": 3
     }
   ],
@@ -28439,6 +28462,32 @@
     {
       "ts": "2026-12-24T19:56:36.059668+00:00",
       "deviation_pct": -4.276482723439418,
+      "sources_included": 3,
+      "narrative": "AIS vessel activity 46% above baseline; thermal hotspots 60% below baseline; GPS jamming steady; military aircraft not reporting.",
+      "band": "within normal range",
+      "narrative_parts": {
+        "moved": [
+          {
+            "signal": "ais",
+            "pct": 46,
+            "direction": "above"
+          },
+          {
+            "signal": "firms",
+            "pct": 60,
+            "direction": "below"
+          }
+        ],
+        "steady": [
+          "gpsjam"
+        ]
+      },
+      "band_key": "normal",
+      "band_record_scans": null
+    },
+    {
+      "ts": "2026-12-25T01:18:05.753307+00:00",
+      "deviation_pct": -9.32233394735731,
       "sources_included": 3,
       "narrative": "AIS vessel activity 46% above baseline; thermal hotspots 60% below baseline; GPS jamming steady; military aircraft not reporting.",
       "band": "within normal range",

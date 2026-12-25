@@ -1,20 +1,51 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-24T19:57:09.290645+00:00",
+  "last_run_utc": "2026-12-25T01:18:36.651378+00:00",
   "last_level": "WATCH",
-  "freshness_msg": "Last scan: 2.8h ago",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1006,
+  "total_scans": 1007,
   "quiet_count": 431,
-  "watch_count": 521,
+  "watch_count": 522,
   "warn_count": 54,
   "correction_count": 6,
-  "generated_at": "2026-12-24 22:46 UTC",
+  "generated_at": "2026-12-25 01:18 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-25T01:18:36.665299+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 1,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": false,
+      "new_items_count": 185,
+      "stale_count": 13,
+      "alert_id": "1225-0114",
+      "items": [
+        {
+          "title": "Finland prevented cable cut attempt in Baltic Sea, magazine reports",
+          "source": "Yle",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBLdE0zbUNxRXBnY2V4YTZMZThXcG9FSklWc0gycGxOUEtDa0JEcEt3UTJaaGNBU2VibUtqMUZDSWM4UQ?oc=5",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "google"
+        }
+      ]
+    },
     {
       "ts": "2026-12-24T19:57:09.310755+00:00",
       "level": "WATCH",
@@ -1093,39 +1124,26 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-12-21T13:51:05.139038+00:00",
-      "level": "WATCH",
-      "count": 1,
-      "failed_count": 3,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 537,
-      "stale_count": 26,
-      "alert_id": "1221-1346",
-      "items": [
-        {
-          "title": "Igaunija br\u012bdina Krieviju: ja t\u0101 uzbruks NATO, m\u0113s izdar\u012bsim to, no k\u0101 Maskava baid\u0101s visvair\u0101k",
-          "source": "LA.LV",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa2ItTk9pWDE0TnF6czMzUmtuLXBjWWZvT0RtU2pJQnltMmtQM1BaNEdNdUtMQTVGQ1FUczJVSkFoaHVuc1plZjlqVlNockxNT09rdGV1T09HQ2FNOWhiV1B5X0RhOEJZeXU5ZmpwVUp6WHpsajg0MnB5REVZeXR5Yk5nd0puaFNKdGZ0WTlLRUw1d2xGXzEwTU1Bay1IdUJRSTIzd0hUTEFBZVVWWUlj?oc=5",
-          "categories": [
-            "baltic_specific",
-            "nato_conflict_risk"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        }
-      ]
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-25T01:18:36.689351+00:00",
+      "level": "WATCH",
+      "title": "Finland prevented cable cut attempt in Baltic Sea, magazine reports",
+      "source": "Yle",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBLdE0zbUNxRXBnY2V4YTZMZThXcG9FSklWc0gycGxOUEtDa0JEcEt3UTJaaGNBU2VibUtqMUZDSWM4UQ?oc=5",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null,
+      "english": ""
+    },
     {
       "ts": "2026-12-24T19:57:09.352024+00:00",
       "level": "WATCH",
@@ -1361,23 +1379,6 @@
       "tier": "gdelt",
       "gdelt_category": "disapproval",
       "gdelt_subcategory": "Warsaw, (PL67), Poland",
-      "gdelt_event_code": "111",
-      "goldstein": -2.0,
-      "english": ""
-    },
-    {
-      "ts": "2026-12-23T20:00:07.265113+00:00",
-      "level": "WARN",
-      "title": "Finnish fighter jets shoot down suspected drone in NATO airspace 2",
-      "source": "newsweek.com",
-      "link": "https://www.newsweek.com/finnish-fighter-jets-shoot-down-suspected-drone-in-nato-airspace-2-12860895",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "gdelt",
-      "gdelt_category": "disapproval",
-      "gdelt_subcategory": "Rovaniemi, Lapland, Finland",
       "gdelt_event_code": "111",
       "goldstein": -2.0,
       "english": ""
@@ -1933,32 +1934,32 @@
   "last_fastscan_utc": "2026-12-24T22:46:42.268090+00:00",
   "fastscan_feeds_ok": 57,
   "longterm": {
-    "as_of": "2026-12-23",
+    "as_of": "2026-12-24",
     "window_days": 30,
     "trend_days": 7,
     "news": {
-      "level": "LOW",
+      "level": "NORMAL",
       "trend": "up",
-      "since": "2026-12-20",
+      "since": "2026-12-15",
       "value": 80,
       "thresholds": [
-        66.0,
-        118.0
+        64.0,
+        115.8
       ],
       "baseline_from": "2026-09-14",
-      "baseline_days": 72
+      "baseline_days": 73
     },
     "sensors": {
       "level": "LOW",
       "trend": "down",
       "since": "2026-10-09",
-      "value": 0.9,
+      "value": 0.89,
       "thresholds": [
         0.87,
         1.24
       ],
       "baseline_from": "2026-08-14",
-      "baseline_days": 103,
+      "baseline_days": 104,
       "seasonal_adjusted": false
     },
     "breaks": [
