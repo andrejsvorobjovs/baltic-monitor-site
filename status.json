@@ -1,20 +1,67 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-25T07:57:02.320397+00:00",
+  "last_run_utc": "2026-12-25T10:38:42.697263+00:00",
   "last_level": "WATCH",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1008,
+  "total_scans": 1009,
   "quiet_count": 431,
-  "watch_count": 523,
+  "watch_count": 524,
   "warn_count": 54,
   "correction_count": 6,
-  "generated_at": "2026-12-25 07:57 UTC",
+  "generated_at": "2026-12-25 10:38 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-25T10:38:42.655100+00:00",
+      "level": "WATCH",
+      "count": 2,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 58,
+      "scan_type": "fast",
+      "gdelt_ran": false,
+      "new_items_count": 192,
+      "stale_count": 0,
+      "alert_id": "1225-1038",
+      "items": [
+        {
+          "title": "K\u016b\u010di\u0173 vakar\u0105 fiksuotos kontrabandini\u0173 balion\u0173 at\u017eymos",
+          "source": "Delfi Lithuania",
+          "link": "https://www.delfi.lt/naujienos/lietuvoje/kuciu-vakara-fiksuotos-kontrabandiniu-balionu-atzymos-120353021",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "Lithuania's crisis centre reports four smuggling balloons from Belarus entered Lithuanian airspace on Christmas Eve, triggering airspace warnings and delaying a landing at Vilnius \u2014 part of an ongoing hybrid pattern that has already hit an\u2026",
+          "route": "direct"
+        },
+        {
+          "title": "K\u016b\u010di\u0173 vakar\u0105 fiksuotos kontrabandini\u0173 balion\u0173 at\u017eymos: \u201eL\u0117ktuvui teko kiek luktel\u0117ti ore\u201c",
+          "source": "15min (Lithuania)",
+          "link": "https://www.15min.lt/naujiena/aktualu/lietuva/kuciu-vakara-lietuvos-oro-erdveje-fiksuotos-keturios-kontrabandiniu-balionu-atzymos-56-2836322?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "Lithuania's crisis centre reported four smuggling-balloon radar tracks from Belarus on Christmas Eve, which triggered pilot warnings and held a Riga\u2013Vilnius flight before landing, part of an ongoing hybrid airspace campaign.",
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-25T07:57:02.343244+00:00",
       "level": "WATCH",
@@ -1051,50 +1098,6 @@
       "stale_count": 4,
       "alert_id": null,
       "items": []
-    },
-    {
-      "ts": "2026-12-21T20:00:27.709013+00:00",
-      "level": "WATCH",
-      "count": 2,
-      "failed_count": 3,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": true,
-      "new_items_count": 553,
-      "stale_count": 7,
-      "alert_id": "1221-1955",
-      "items": [
-        {
-          "title": "Russia\u2019s GRU Accused of Planning Attack in NATO Frontline Country",
-          "source": "Newsweek",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS3kwczhvU08wbmRtMmNyRjczVXhWZ3VfMmo3ZXYzQ0dSdjFxclpZWWNqQmlyaldQbV9WRFR5WWVnZ2FLeG9jQUtqYl9qdXlzcDNZd2xtX1FMc25WZG9Ha2NaT3d5NFFGZVFLdFFKSVFQcG5IZHpBTklZUHgyWW9iWk5OdkpWeHg5SWtod2lLZ0xzOVAtRFF0TVpsWFJIRTA?oc=5",
-          "categories": [
-            "nato_conflict_risk"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        },
-        {
-          "title": "Baltics and Poland warn again about potential Russian provocations / Article",
-          "source": "Latvian Public Media",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb0hFU01YZTlVNDFkRzdQRzRuSHBPTkVzLV9KWWJOQ09memVaSVNoQ0JralRCNmJZdWNPMmhCUC1oWmp4NXNuN2xnMU1NVDBsMmhrWXdXd3VsWHhORVl4V1NsZ0NzN0dvNGpkWDZKOXJnUHJYclFzN3pPUGNMeGR4elBiSG5PRUpVVGtiLTdLUk52LWFKOVIyQ0RKbkFCQWhYazMtY0JneUgzdGw3Z0hOX1dULWdRVjdYdWhpTHVuV2M4eWxZUzM1Xw?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        }
-      ]
     }
   ],
   "recent_items": [
@@ -1902,7 +1905,7 @@
   "entsoe_outage_count": 0,
   "entsoe_active_outages": [],
   "direct_feed_sources": 58,
-  "last_fastscan_utc": "2026-12-25T04:47:20.125364+00:00",
+  "last_fastscan_utc": "2026-12-25T10:38:42.708708+00:00",
   "fastscan_feeds_ok": 58,
   "longterm": {
     "as_of": "2026-12-24",
@@ -1948,7 +1951,7 @@
     "window_days": 30,
     "scans": 177,
     "alerting_scans": 120,
-    "held_back_total": 240,
+    "held_back_total": 241,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
@@ -1963,7 +1966,7 @@
       {
         "reason": "speculation",
         "label": "Analysis or scenario piece",
-        "count": 19
+        "count": 20
       },
       {
         "reason": "reassurance",
