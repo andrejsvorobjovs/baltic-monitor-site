@@ -7055,6 +7055,20 @@
       "count": 1,
       "tier3_count": 1,
       "tone": -5.8125
+    },
+    {
+      "ts": "2026-12-25T10:38:42.655100+00:00",
+      "level": "WATCH",
+      "count": 2,
+      "tier3_count": 0,
+      "tone": null
+    },
+    {
+      "ts": "2026-12-25T13:50:47.788225+00:00",
+      "level": "WARN",
+      "count": 22,
+      "tier3_count": 0,
+      "tone": null
     }
   ],
   "gpsjam_points": [
@@ -9899,6 +9913,10 @@
     {
       "ts": "2026-12-25T07:53:54.200323+00:00",
       "count": 244
+    },
+    {
+      "ts": "2026-12-25T13:48:31.147902+00:00",
+      "count": 226
     }
   ],
   "military_points": [
@@ -12369,6 +12387,10 @@
     {
       "ts": "2026-12-25T07:53:54.696557+00:00",
       "count": 0
+    },
+    {
+      "ts": "2026-12-25T13:48:31.638151+00:00",
+      "count": 0
     }
   ],
   "firms_points": [
@@ -14519,6 +14541,10 @@
     {
       "ts": "2026-12-25T07:53:58.415235+00:00",
       "count": 1
+    },
+    {
+      "ts": "2026-12-25T13:48:35.911179+00:00",
+      "count": 1
     }
   ],
   "entsoe_points": [
@@ -16597,6 +16623,10 @@
     {
       "ts": "2026-12-25T07:56:28.544950+00:00",
       "count": 0
+    },
+    {
+      "ts": "2026-12-25T13:50:16.311874+00:00",
+      "count": 1
     }
   ],
   "escalation_index_points": [
@@ -28560,6 +28590,33 @@
         ],
         "steady": [
           "gpsjam"
+        ]
+      },
+      "band_key": "moderate_below",
+      "band_record_scans": null
+    },
+    {
+      "ts": "2026-12-25T13:50:16.318428+00:00",
+      "deviation_pct": -41.63479676038484,
+      "sources_included": 4,
+      "narrative": "military aircraft 100% below baseline; thermal hotspots 86% below baseline; GPS jamming, AIS vessel activity steady.",
+      "band": "moderately below normal",
+      "narrative_parts": {
+        "moved": [
+          {
+            "signal": "military",
+            "pct": 100,
+            "direction": "below"
+          },
+          {
+            "signal": "firms",
+            "pct": 86,
+            "direction": "below"
+          }
+        ],
+        "steady": [
+          "gpsjam",
+          "ais"
         ]
       },
       "band_key": "moderate_below",
