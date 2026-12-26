@@ -1,20 +1,116 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-26T07:55:43.016688+00:00",
-  "last_level": "WARN",
-  "freshness_msg": "Last scan: 2.7h ago",
+  "last_run_utc": "2026-12-26T13:51:17.837259+00:00",
+  "last_level": "WATCH",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1015,
+  "total_scans": 1016,
   "quiet_count": 431,
-  "watch_count": 525,
+  "watch_count": 526,
   "warn_count": 59,
   "correction_count": 6,
-  "generated_at": "2026-12-26 10:38 UTC",
+  "generated_at": "2026-12-26 13:51 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-26T13:51:17.854911+00:00",
+      "level": "WATCH",
+      "count": 5,
+      "failed_count": 2,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": false,
+      "new_items_count": 366,
+      "stale_count": 11,
+      "alert_id": "1226-1346",
+      "items": [
+        {
+          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "source": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rQ0hJRGdMWHRXRG9WNUcxdmE3UWMxbTE0b3lLQllfOWlYQzlRSmdKMXFRVndiUDhyRHotc1FpU2lSNkRhazZydERXU1R5UDZ0Wi12UW5teG9zYW8?oc=5",
+          "categories": [
+            "troop_movement",
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "google"
+        },
+        {
+          "title": "NATO backs Finland after air force downs suspected Russian cruise missile",
+          "source": "The Jerusalem Post",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WVnNJR1pKWlpocENRTjBEdXEzOWdfSGRHSElBa2l1S19mUzROOU9Ta1RHVGt6b04tOTlhb09ZNE1BZkJOdGpFSHJXSGM2eUlSeW11aE9OLUZsUFZSV253?oc=5",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "google"
+        },
+        {
+          "title": "\u0160iaur\u0117s ir Baltijos \u0161ali\u0173 vadovai i\u0161rei\u0161k\u0117 solidarum\u0105 su Suomija d\u0117l numu\u0161tos Rusijos raketos",
+          "source": "Bernardinai.lt",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVnA0SzU3QkxGajE0XzB2Zmk3TXRhXzlOUm5RWUZTelFKcThwbUFvajJmX0xCTWVSaWpBZURMaHZZcHJrQ2QxUnZpemNyQkZ3MGdscHR3QjhVM3pET0gwME93RW5Eb3I5THZvMi1LZnJtTjA2R19pTTJleDhSS1RWRWFIR1N5WDk0c1lPSFhB?oc=5",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "google"
+        },
+        {
+          "title": "\u0160iaur\u0117s ir Baltijos \u0161ali\u0173 vadovai i\u0161rei\u0161k\u0117 solidarum\u0105 su Suomija d\u0117l oro erdv\u0117s pa\u017eeidimo",
+          "source": "Delfi",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYS1nd0JIUEZCRkhjb3ZwT1NWVjhRbUIyVTZCRC1BLVRVMXhLd0RLdGpCRFhsT3RzR0h6NmpGZnpUNWFEWTJ1TF85VHlTX0NnSjhDLVRNWnNBMks4MnhLTEFKaUxRTE1aam5wTE1PRUVKOGhMSUxCbGRYLUYtVHExeGk5S3Y3MldFem8wTUw0WmhFSU1zbVMtc2Y4cVo5NDZSYnJxeDl2X0MzUnl2Sm9JYml1dHpLT0h0U2ZBT2JSY243Z0hwYTlPUzFWRjdwSlV4U1Z4SmJGSQ?oc=5",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "google"
+        },
+        {
+          "title": "Vadovai remia Suomij\u0105 po galimo oro erdv\u0117s pa\u017eeidimo",
+          "source": "Lrytas",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORXB5cl9pWXFJLVVUM1l6OGtDSUpudklteFF1THhSd2NQejdMOVZYZ1c5WjNHbUdHdjB2dUZBNGxfOXB3WFNZUGU2UHoyVzFMdHRYVU1kZ2tVb0hycTM1bTBqZ0lPak5ZTUxqcWNYcks5cU5mOWI0X2dEdHBQRGsyRlVHZkdjTjNUQXFvMXZwTjh5V3V2OENCbTB0cmpPeHQyOFd0Z1Vqb1JPelN2ZktkUlJEZ3dZQWxZeWhOUkZqcEp1cnA5ZktmQWhtaw?oc=5",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "google"
+        }
+      ]
+    },
     {
       "ts": "2026-12-26T07:55:43.039323+00:00",
       "level": "WARN",
@@ -1834,23 +1930,78 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-12-23T01:17:48.244131+00:00",
-      "level": "QUIET",
-      "count": 0,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 286,
-      "stale_count": 7,
-      "alert_id": null,
-      "items": []
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-26T13:51:17.888421+00:00",
+      "level": "WATCH",
+      "title": "Vadovai remia Suomij\u0105 po galimo oro erdv\u0117s pa\u017eeidimo",
+      "source": "Lrytas",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORXB5cl9pWXFJLVVUM1l6OGtDSUpudklteFF1THhSd2NQejdMOVZYZ1c5WjNHbUdHdjB2dUZBNGxfOXB3WFNZUGU2UHoyVzFMdHRYVU1kZ2tVb0hycTM1bTBqZ0lPak5ZTUxqcWNYcks5cU5mOWI0X2dEdHBQRGsyRlVHZkdjTjNUQXFvMXZwTjh5V3V2OENCbTB0cmpPeHQyOFd0Z1Vqb1JPelN2ZktkUlJEZ3dZQWxZeWhOUkZqcEp1cnA5ZktmQWhtaw?oc=5",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null,
+      "english": ""
+    },
+    {
+      "ts": "2026-12-26T13:51:17.888421+00:00",
+      "level": "WATCH",
+      "title": "\u0160iaur\u0117s ir Baltijos \u0161ali\u0173 vadovai i\u0161rei\u0161k\u0117 solidarum\u0105 su Suomija d\u0117l numu\u0161tos Rusijos raketos",
+      "source": "Bernardinai.lt",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVnA0SzU3QkxGajE0XzB2Zmk3TXRhXzlOUm5RWUZTelFKcThwbUFvajJmX0xCTWVSaWpBZURMaHZZcHJrQ2QxUnZpemNyQkZ3MGdscHR3QjhVM3pET0gwME93RW5Eb3I5THZvMi1LZnJtTjA2R19pTTJleDhSS1RWRWFIR1N5WDk0c1lPSFhB?oc=5",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null,
+      "english": ""
+    },
+    {
+      "ts": "2026-12-26T13:51:17.888421+00:00",
+      "level": "WATCH",
+      "title": "NATO backs Finland after air force downs suspected Russian cruise missile",
+      "source": "The Jerusalem Post",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WVnNJR1pKWlpocENRTjBEdXEzOWdfSGRHSElBa2l1S19mUzROOU9Ta1RHVGt6b04tOTlhb09ZNE1BZkJOdGpFSHJXSGM2eUlSeW11aE9OLUZsUFZSV253?oc=5",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null,
+      "english": ""
+    },
+    {
+      "ts": "2026-12-26T13:51:17.888421+00:00",
+      "level": "WATCH",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rQ0hJRGdMWHRXRG9WNUcxdmE3UWMxbTE0b3lLQllfOWlYQzlRSmdKMXFRVndiUDhyRHotc1FpU2lSNkRhazZydERXU1R5UDZ0Wi12UW5teG9zYW8?oc=5",
+      "categories": [
+        "troop_movement",
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null,
+      "english": ""
+    },
     {
       "ts": "2026-12-26T07:55:43.083847+00:00",
       "level": "WARN",
@@ -2030,74 +2181,6 @@
       "title": "P\u00f5hjamaade ja Balti riikide juhtide \u00fchisavaldus: Soome lendas Vene tiibrakett",
       "source": "eestinen",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaUdWNW9YU2hFRm8zVzhiX2VCUkNFbTNoTXB5WUtiUHFseV9qUGp5MTk5aHVoWF9iOVU3Vm5KeUhlWXV6YTctakdKaFBfUlozeV8zak82M1lZLVFsb0lMa3VSdGxmUk1sUUdKeHRDaEs5elpmaGYyb3NjanRVS0pqS0ZMY3dPbzQyU05rblpoVjM4MVZlSkxEYkVtckpiSXY2RFdtX0RoN3A?oc=5",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null,
-      "english": ""
-    },
-    {
-      "ts": "2026-12-25T19:59:00.118627+00:00",
-      "level": "WARN",
-      "title": "Finland shoots down suspected Russian cruise missile in rare NATO incident",
-      "source": "Ynetnews",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtMHJoZVM5NFhORzdGdnNqUWtkbFJvSEpEclhWN1B3dXJhMlhENmx1WVVtSkpZbFNDVlZtcVMzZ3lGTUVBSG1BOUNhREhXQVFGd1M4OXln?oc=5",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null,
-      "english": ""
-    },
-    {
-      "ts": "2026-12-25T19:59:00.118627+00:00",
-      "level": "WARN",
-      "title": "Nato vows to strengthen defences after \u2018Russian missile\u2019 shot down in Finland",
-      "source": "The Times",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa09QejhvenlGbjhYVFc0bXVQYTF3dUstanBsek9MWUFONFE4c1piT1lYRE9DUVpPdjJiOHFiNHJtZ2RSU2ZpcGpXNlpHUDhaYUwwNks0bVlTSlh1aGt2VVlzOUI4dnZvQ3dfTGZRWDVDckdkTlY0QlFOc2JzWjlmTmRQVUJoTktFQnE0TlBBcw?oc=5",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null,
-      "english": ""
-    },
-    {
-      "ts": "2026-12-25T19:59:00.118627+00:00",
-      "level": "WARN",
-      "title": "Allies condemn Russia over 'violation' of Finland's airspace",
-      "source": "Euronews.com",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbWRod2NOakRQUHFMLV9SV2Fub1pFTWROSDZwbDhDeE1JWjIxdXI5UExIR09ZNVJuSGlqNUZETUFxSFlhS3Y4Q0JORmh2bWJzbGhBQjY0c2x1bC1rMUxSeXFUZjVSUnFUT3ZERDY1TkI2TXNQUE1qVmhpekNlSTJzbHlyZ2pZWDV1NndfbHZCS1lkWnU0S25BajJ3?oc=5",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null,
-      "english": ""
-    },
-    {
-      "ts": "2026-12-25T19:59:00.118627+00:00",
-      "level": "WARN",
-      "title": "Finland says it likely shot down an armed Russian cruise missile",
-      "source": "Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXdfZEEtWDRUR2JNZzlZZGdsSVdhWDd6azl4X2MxWlEyTXRySUtBLVlFM0NJaEFRTUtXQnZURmdEbnUwd3p3N1ZZZ09FWU9VODVFR3hERHFiRlJWYVZIVEZfbjh4VldTemR0MjVqOUhBYmJZQjVYd0xuX3FxaVhuTTMzcjFxWUhfbnlNc1hpbURSVnNXRG52blZvbTB3dkNULUdidHNYNlpId9IBrwFBVV95cUxNc04wcERMVzRyMk5VOVNtQmZORENxdTAtSkxyem5ycnFUaTVfdEwyMU5hT0NuVG1Jbk5BTG1ZMVVsV2JDNFNDLUIwV2NSVHNucGl6ME95WmxmU1lWZkFYLW1xWmJ5TG91MlEzS1l3eWtObWFhclNsR3dIeWhwOG1NQzhxTXY3ZTUtSjByUUVsQmdQMk1scDZrUEh5X0s5NU1YMXVDWWFPWHIxXzZXUkpB?oc=5",
       "categories": [
         "baltic_specific",
         "hybrid_incident"
@@ -2709,19 +2792,19 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 177,
-    "alerting_scans": 121,
-    "held_back_total": 301,
+    "scans": 178,
+    "alerting_scans": 122,
+    "held_back_total": 310,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 182
+        "count": 184
       },
       {
         "reason": "already alerted",
         "label": "Same story already alerted",
-        "count": 89
+        "count": 96
       },
       {
         "reason": "speculation",
