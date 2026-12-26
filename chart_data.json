@@ -7097,6 +7097,13 @@
       "count": 2,
       "tier3_count": 0,
       "tone": null
+    },
+    {
+      "ts": "2026-12-26T07:55:43.039323+00:00",
+      "level": "WARN",
+      "count": 5,
+      "tier3_count": 0,
+      "tone": -6.039189189189189
     }
   ],
   "gpsjam_points": [
@@ -9957,6 +9964,10 @@
     {
       "ts": "2026-12-26T01:15:35.972594+00:00",
       "count": 215
+    },
+    {
+      "ts": "2026-12-26T07:54:20.316053+00:00",
+      "count": 253
     }
   ],
   "military_points": [
@@ -12439,6 +12450,10 @@
     {
       "ts": "2026-12-26T01:15:36.421572+00:00",
       "count": 0
+    },
+    {
+      "ts": "2026-12-26T07:54:20.795042+00:00",
+      "count": 0
     }
   ],
   "firms_points": [
@@ -14601,6 +14616,10 @@
     {
       "ts": "2026-12-26T01:15:43.110253+00:00",
       "count": 1
+    },
+    {
+      "ts": "2026-12-26T07:54:24.580575+00:00",
+      "count": 8
     }
   ],
   "entsoe_points": [
@@ -16690,6 +16709,10 @@
     },
     {
       "ts": "2026-12-26T01:16:17.940152+00:00",
+      "count": 1
+    },
+    {
+      "ts": "2026-12-26T07:55:10.116094+00:00",
       "count": 1
     }
   ],
@@ -28736,6 +28759,37 @@
         ]
       },
       "band_key": "moderate_below",
+      "band_record_scans": null
+    },
+    {
+      "ts": "2026-12-26T07:55:10.121130+00:00",
+      "deviation_pct": -14.129692152069213,
+      "sources_included": 4,
+      "narrative": "GPS jamming 17% below baseline; AIS vessel activity 49% above baseline; military aircraft 100% below baseline; thermal hotspots steady.",
+      "band": "within normal range",
+      "narrative_parts": {
+        "moved": [
+          {
+            "signal": "gpsjam",
+            "pct": 17,
+            "direction": "below"
+          },
+          {
+            "signal": "ais",
+            "pct": 49,
+            "direction": "above"
+          },
+          {
+            "signal": "military",
+            "pct": 100,
+            "direction": "below"
+          }
+        ],
+        "steady": [
+          "firms"
+        ]
+      },
+      "band_key": "normal",
       "band_record_scans": null
     }
   ]
