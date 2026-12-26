@@ -7083,6 +7083,20 @@
       "count": 13,
       "tier3_count": 1,
       "tone": -6.276404494382023
+    },
+    {
+      "ts": "2026-12-25T21:35:03.488306+00:00",
+      "level": "WARN",
+      "count": 6,
+      "tier3_count": 0,
+      "tone": null
+    },
+    {
+      "ts": "2026-12-26T01:16:47.277380+00:00",
+      "level": "WARN",
+      "count": 2,
+      "tier3_count": 0,
+      "tone": null
     }
   ],
   "gpsjam_points": [
@@ -7629,6 +7643,10 @@
     {
       "ts": "2026-12-24T00:00:00+00:00",
       "count": 131
+    },
+    {
+      "ts": "2026-12-25T00:00:00+00:00",
+      "count": 126
     }
   ],
   "ais_points": [
@@ -9935,6 +9953,10 @@
     {
       "ts": "2026-12-25T19:57:45.018776+00:00",
       "count": 251
+    },
+    {
+      "ts": "2026-12-26T01:15:35.972594+00:00",
+      "count": 215
     }
   ],
   "military_points": [
@@ -12413,6 +12435,10 @@
     {
       "ts": "2026-12-25T19:57:45.478970+00:00",
       "count": 1
+    },
+    {
+      "ts": "2026-12-26T01:15:36.421572+00:00",
+      "count": 0
     }
   ],
   "firms_points": [
@@ -14571,6 +14597,10 @@
     {
       "ts": "2026-12-25T19:57:49.088488+00:00",
       "count": 1
+    },
+    {
+      "ts": "2026-12-26T01:15:43.110253+00:00",
+      "count": 1
     }
   ],
   "entsoe_points": [
@@ -16656,6 +16686,10 @@
     },
     {
       "ts": "2026-12-25T19:58:25.500364+00:00",
+      "count": 1
+    },
+    {
+      "ts": "2026-12-26T01:16:17.940152+00:00",
       "count": 1
     }
   ],
@@ -28676,6 +28710,32 @@
         ]
       },
       "band_key": "normal",
+      "band_record_scans": null
+    },
+    {
+      "ts": "2026-12-26T01:16:17.945487+00:00",
+      "deviation_pct": -25.43158500700432,
+      "sources_included": 3,
+      "narrative": "GPS jamming 17% below baseline; thermal hotspots 86% below baseline; AIS vessel activity steady; military aircraft not reporting.",
+      "band": "moderately below normal",
+      "narrative_parts": {
+        "moved": [
+          {
+            "signal": "gpsjam",
+            "pct": 17,
+            "direction": "below"
+          },
+          {
+            "signal": "firms",
+            "pct": 86,
+            "direction": "below"
+          }
+        ],
+        "steady": [
+          "ais"
+        ]
+      },
+      "band_key": "moderate_below",
       "band_record_scans": null
     }
   ]
