@@ -7118,6 +7118,20 @@
       "count": 8,
       "tier3_count": 0,
       "tone": -6.186746987951807
+    },
+    {
+      "ts": "2026-12-26T22:46:38.826451+00:00",
+      "level": "WARN",
+      "count": 5,
+      "tier3_count": 0,
+      "tone": null
+    },
+    {
+      "ts": "2026-12-27T01:16:48.434232+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "tier3_count": 0,
+      "tone": null
     }
   ],
   "gpsjam_points": [
@@ -7668,6 +7682,10 @@
     {
       "ts": "2026-12-25T00:00:00+00:00",
       "count": 126
+    },
+    {
+      "ts": "2026-12-26T00:00:00+00:00",
+      "count": 148
     }
   ],
   "ais_points": [
@@ -9990,6 +10008,10 @@
     {
       "ts": "2026-12-26T19:57:18.455949+00:00",
       "count": 220
+    },
+    {
+      "ts": "2026-12-27T01:15:33.033145+00:00",
+      "count": 238
     }
   ],
   "military_points": [
@@ -12484,6 +12506,10 @@
     {
       "ts": "2026-12-26T19:57:18.889964+00:00",
       "count": 0
+    },
+    {
+      "ts": "2026-12-27T01:15:33.356858+00:00",
+      "count": 0
     }
   ],
   "firms_points": [
@@ -14658,6 +14684,10 @@
     {
       "ts": "2026-12-26T19:57:23.025727+00:00",
       "count": 8
+    },
+    {
+      "ts": "2026-12-27T01:15:35.925184+00:00",
+      "count": 5
     }
   ],
   "entsoe_points": [
@@ -16755,6 +16785,10 @@
     },
     {
       "ts": "2026-12-26T19:58:00.715020+00:00",
+      "count": 1
+    },
+    {
+      "ts": "2026-12-27T01:16:16.253185+00:00",
       "count": 1
     }
   ],
@@ -28881,6 +28915,28 @@
         ],
         "steady": [
           "ais",
+          "firms"
+        ]
+      },
+      "band_key": "normal",
+      "band_record_scans": null
+    },
+    {
+      "ts": "2026-12-27T01:16:16.257201+00:00",
+      "deviation_pct": 2.743125545565139,
+      "sources_included": 3,
+      "narrative": "AIS vessel activity 41% above baseline; GPS jamming, thermal hotspots steady; military aircraft not reporting.",
+      "band": "within normal range",
+      "narrative_parts": {
+        "moved": [
+          {
+            "signal": "ais",
+            "pct": 41,
+            "direction": "above"
+          }
+        ],
+        "steady": [
+          "gpsjam",
           "firms"
         ]
       },
