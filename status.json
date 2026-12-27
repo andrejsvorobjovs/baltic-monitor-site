@@ -1,20 +1,51 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-27T07:57:17.333453+00:00",
+  "last_run_utc": "2026-12-27T10:38:53.833477+00:00",
   "last_level": "WATCH",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1020,
+  "total_scans": 1021,
   "quiet_count": 431,
-  "watch_count": 529,
+  "watch_count": 530,
   "warn_count": 60,
   "correction_count": 6,
-  "generated_at": "2026-12-27 07:57 UTC",
+  "generated_at": "2026-12-27 10:38 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-27T10:38:53.808826+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 58,
+      "scan_type": "fast",
+      "gdelt_ran": false,
+      "new_items_count": 168,
+      "stale_count": 0,
+      "alert_id": "1227-1038",
+      "items": [
+        {
+          "title": "\u0423\u043a\u0440\u0430\u0438\u043d\u0441\u043a\u0438\u0435 \u0432\u043e\u0439\u0441\u043a\u0430 \u0430\u0442\u0430\u043a\u043e\u0432\u0430\u043b\u0438 \u043e\u0431\u043e\u0440\u043e\u043d\u043d\u044b\u0439 \u0437\u0430\u0432\u043e\u0434 \u043f\u043e\u0434 \u0411\u0440\u044f\u043d\u0441\u043a\u043e\u043c \u0438 \u0432\u043e\u0435\u043d\u043d\u044b\u0435 \u0430\u044d\u0440\u043e\u0434\u0440\u043e\u043c\u044b \u0432 \u041a\u0440\u0430\u0441\u043d\u043e\u0434\u0430\u0440\u0441\u043a\u043e\u043c \u043a\u0440\u0430\u0435",
+          "source": "Novaya Gazeta Europe",
+          "link": "https://novayagazeta.eu/articles/2026/12/27/ukrainskie-voiska-atakovali-oboronnyi-zavod-pod-brianskom-i-voennye-aerodromy-v-krasnodarskom-krae-news",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "Poland's defence minister reports a suspected Russian drone crashed on Polish territory about 20 km from the Ukrainian border, an incursion into a monitored country.",
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-27T07:57:17.352931+00:00",
       "level": "WATCH",
@@ -1676,36 +1707,6 @@
           "route": "gdelt"
         }
       ]
-    },
-    {
-      "ts": "2026-12-24T01:18:57.967481+00:00",
-      "level": "WATCH",
-      "count": 1,
-      "failed_count": 1,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 231,
-      "stale_count": 6,
-      "alert_id": "1224-0114",
-      "items": [
-        {
-          "title": "Finland shoots down unidentified aerial object that entered airspace from Russia",
-          "source": "The Kyiv Independent",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQkJtM3lubDRsWGFscUVMVnBxLU5aWTRYbVR4WllUUTFHMVFmdGN6dXlYRXdfLWg2Ym5BeEs2YkVJLVlpMVVTUVE5Rl9UeUd5M25WMzRzSVRJMUFudHNBNTNxLXZTdTAyRTRuVmdxTXBGRjQ1YkRhcmt4VXhMNU8yMkNsS3MxUGdkMDUwR1lHcjZldHJ0VDNWc1I5ZGJxYTlLdGZvSXlTNElTYmg2NXc?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        }
-      ]
     }
   ],
   "recent_items": [
@@ -2524,7 +2525,7 @@
     }
   ],
   "direct_feed_sources": 58,
-  "last_fastscan_utc": "2026-12-27T04:47:37.235560+00:00",
+  "last_fastscan_utc": "2026-12-27T10:38:53.853455+00:00",
   "fastscan_feeds_ok": 58,
   "longterm": {
     "as_of": "2026-12-26",
@@ -2570,17 +2571,17 @@
     "window_days": 30,
     "scans": 177,
     "alerting_scans": 121,
-    "held_back_total": 337,
+    "held_back_total": 341,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 194
+        "count": 195
       },
       {
         "reason": "already alerted",
         "label": "Same story already alerted",
-        "count": 112
+        "count": 115
       },
       {
         "reason": "speculation",
