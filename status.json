@@ -1,20 +1,115 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-27T13:48:49.107233+00:00",
-  "last_level": "WATCH",
-  "freshness_msg": "Last scan: 4.2h ago",
+  "last_run_utc": "2026-12-27T19:58:26.476730+00:00",
+  "last_level": "WARN",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1022,
+  "total_scans": 1023,
   "quiet_count": 431,
   "watch_count": 531,
-  "warn_count": 60,
+  "warn_count": 61,
   "correction_count": 6,
-  "generated_at": "2026-12-27 18:02 UTC",
+  "generated_at": "2026-12-27 19:58 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-27T19:58:26.499379+00:00",
+      "level": "WARN",
+      "count": 5,
+      "failed_count": 2,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 339,
+      "stale_count": 2,
+      "alert_id": "1227-1956",
+      "items": [
+        {
+          "title": "Russian drone that crashed in Poland was armed with a warhead, officials say",
+          "source": "TVP World",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkltdHEwU2JQbEpoWHVtZmRuc0RXbWxiYjVQU0FlSUVUa1VoQ2JWYWtqa0syVWZrUHBMNktMa00xYWY1QVZyNlk0d3BSdk5kQnFhcEpIeVp3VEVackZDTzVJOVE0QTdUcTd1RnZCVGxub0dZLXgxREYwc29EZmFReEd5NXhnX0IzU0V2bmFZSGY1aGFBTFcwMDJ6QmlCaEJ4SHh4cg?oc=5",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "google"
+        },
+        {
+          "title": "Russian strikes kill 10 across Ukraine as moldova Poland report drone incursions article",
+          "source": "moneycontrol.com",
+          "link": "https://www.moneycontrol.com/world/russian-strikes-kill-10-across-ukraine-as-moldova-poland-report-drone-incursions-article-14112003.html",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "a rejection",
+          "gdelt_subcategory": "Antti, Southwest Finland, Finland",
+          "gdelt_event_code": "128",
+          "goldstein": -5.0,
+          "english": "",
+          "route": "gdelt"
+        },
+        {
+          "title": "Poland says Russian drone crashed on its territory",
+          "source": "omanobserver.om",
+          "link": "https://www.omanobserver.om/article/1201711/world/europe/poland-says-russian-drone-crashed-on-its-territory",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "a rejection",
+          "gdelt_subcategory": "Hrubieszow, Lubelskie, Poland",
+          "gdelt_event_code": "120",
+          "goldstein": -4.0,
+          "english": "",
+          "route": "gdelt"
+        },
+        {
+          "title": "Russia Ukraine war Poland drone attack",
+          "source": "newsday.com",
+          "link": "https://www.newsday.com/news/nation/russia-ukraine-war-poland-drone-attack-p65467",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "disapproval",
+          "gdelt_subcategory": "Bryansk, Bryanskaya Oblast', Russia",
+          "gdelt_event_code": "112",
+          "goldstein": -2.0,
+          "english": "",
+          "route": "gdelt"
+        },
+        {
+          "title": "Polij\u0101 nokritu\u0161ais drons bijis apr\u012bkots ar kaujas galvi\u0146u",
+          "source": "LA.LV (Latvijas Avize)",
+          "link": "https://www.la.lv/polija-nokritusais-drons-bijis-aprikots-ar-kaujas-galvinu",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "A Russian drone carrying a warhead violated Polish airspace on 26 December and exploded in a village in Lublin province, damaging windows at three farms.",
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-27T13:48:49.125735+00:00",
       "level": "WATCH",
@@ -1697,69 +1792,94 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-12-24T10:39:42.522290+00:00",
-      "level": "WATCH",
-      "count": 3,
-      "failed_count": 4,
-      "tier3_count": 0,
-      "sources_scanned": 54,
-      "scan_type": "fast",
-      "gdelt_ran": false,
-      "new_items_count": 179,
-      "stale_count": 0,
-      "alert_id": "1224-1039",
-      "items": [
-        {
-          "title": "Soome politsei leidis kolmap\u00e4eval allatulistatud objekti t\u00fckid",
-          "source": "ERR Eesti (Estonian-language)",
-          "link": "https://www.err.ee/1610233237/soome-politsei-leidis-kolmapaeval-allatulistatud-objekti-tukid",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        },
-        {
-          "title": "Suomija u\u017ekirto keli\u0105 galimam sabota\u017eui Baltijos j\u016broje, skelbia \u017einiasklaida",
-          "source": "Delfi Lithuania",
-          "link": "https://www.delfi.lt/naujienos/uzsienyje/suomija-uzkirto-kelia-galimam-sabotazui-baltijos-juroje-skelbia-ziniasklaida-120352811",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        },
-        {
-          "title": "\u0412 \u0424\u0438\u043d\u043b\u044f\u043d\u0434\u0438\u0438 \u043e\u0431\u043d\u0430\u0440\u0443\u0436\u0438\u043b\u0438 \u043e\u0431\u043b\u043e\u043c\u043a\u0438 \u0441\u0431\u0438\u0442\u043e\u0433\u043e \u043d\u0430\u043a\u0430\u043d\u0443\u043d\u0435 \u0431\u0435\u0441\u043f\u0438\u043b\u043e\u0442\u043d\u0438\u043a\u0430",
-          "source": "ERR Russian-language",
-          "link": "https://rus.err.ee/1610233252/v-finljandii-obnaruzhili-oblomki-sbitogo-nakanune-bespilotnika",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-27T19:58:26.541050+00:00",
+      "level": "WARN",
+      "title": "Polij\u0101 nokritu\u0161ais drons bijis apr\u012bkots ar kaujas galvi\u0146u",
+      "source": "LA.LV (Latvijas Avize)",
+      "link": "https://www.la.lv/polija-nokritusais-drons-bijis-aprikots-ar-kaujas-galvinu",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null,
+      "english": "A Russian drone carrying a warhead violated Polish airspace on 26 December and exploded in a village in Lublin province, damaging windows at three farms."
+    },
+    {
+      "ts": "2026-12-27T19:58:26.541050+00:00",
+      "level": "WARN",
+      "title": "Russia Ukraine war Poland drone attack",
+      "source": "newsday.com",
+      "link": "https://www.newsday.com/news/nation/russia-ukraine-war-poland-drone-attack-p65467",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "gdelt",
+      "gdelt_category": "disapproval",
+      "gdelt_subcategory": "Bryansk, Bryanskaya Oblast', Russia",
+      "gdelt_event_code": "112",
+      "goldstein": -2.0,
+      "english": ""
+    },
+    {
+      "ts": "2026-12-27T19:58:26.541050+00:00",
+      "level": "WARN",
+      "title": "Poland says Russian drone crashed on its territory",
+      "source": "omanobserver.om",
+      "link": "https://www.omanobserver.om/article/1201711/world/europe/poland-says-russian-drone-crashed-on-its-territory",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "gdelt",
+      "gdelt_category": "a rejection",
+      "gdelt_subcategory": "Hrubieszow, Lubelskie, Poland",
+      "gdelt_event_code": "120",
+      "goldstein": -4.0,
+      "english": ""
+    },
+    {
+      "ts": "2026-12-27T19:58:26.541050+00:00",
+      "level": "WARN",
+      "title": "Russian strikes kill 10 across Ukraine as moldova Poland report drone incursions article",
+      "source": "moneycontrol.com",
+      "link": "https://www.moneycontrol.com/world/russian-strikes-kill-10-across-ukraine-as-moldova-poland-report-drone-incursions-article-14112003.html",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "gdelt",
+      "gdelt_category": "a rejection",
+      "gdelt_subcategory": "Antti, Southwest Finland, Finland",
+      "gdelt_event_code": "128",
+      "goldstein": -5.0,
+      "english": ""
+    },
+    {
+      "ts": "2026-12-27T19:58:26.541050+00:00",
+      "level": "WARN",
+      "title": "Russian drone that crashed in Poland was armed with a warhead, officials say",
+      "source": "TVP World",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkltdHEwU2JQbEpoWHVtZmRuc0RXbWxiYjVQU0FlSUVUa1VoQ2JWYWtqa0syVWZrUHBMNktMa00xYWY1QVZyNlk0d3BSdk5kQnFhcEpIeVp3VEVackZDTzVJOVE0QTdUcTd1RnZCVGxub0dZLXgxREYwc29EZmFReEd5NXhnX0IzU0V2bmFZSGY1aGFBTFcwMDJ6QmlCaEJ4SHh4cg?oc=5",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null,
+      "english": ""
+    },
     {
       "ts": "2026-12-27T13:48:49.157053+00:00",
       "level": "WATCH",
@@ -1920,92 +2040,6 @@
       "title": "Finland Says Russia Has Violated Its Airspace a Second Time This Week",
       "source": "WSJ",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVjdHdFlGU2pYQ0JDLWEwTHlFYWJ0WEdIbG1sckdwRFNwMmtJQzJfYjhHYVFqZVY1Wk5aX0VwblFrSHVQSkt1dF9qcWxDSUpKTlR1NTB5a2VIWUVjcTEwbmJQWE1mT01XMnRyRUcwblBoc2RkQVpQME1yVEpyLUxBZTRlY19hb2toM2hLSGhPSEpjU3hfZ3BVS1pPTGxWTmx5cVc4eHZtQkg2WDJaT0M2QzNyQzRidw?oc=5",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null,
-      "english": ""
-    },
-    {
-      "ts": "2026-12-26T19:58:29.683678+00:00",
-      "level": "WATCH",
-      "title": "Polish fighter jets intercept Russian aircraft over Baltic Sea",
-      "source": "The Kyiv Independent",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc1VTdGxua0pnczV4TE5LeVM2cmZ1VFdMdlVJNHUtU3VBQ1gzVHE4cVVlblZpazZqWHoxOTBtdzR0TUFMMk52RzB5MmN3YlE5VlBCWEFUY253RmhRS2ZxQUZiX3JSWkFqMzR6WXFIOXdvVkdXTGF3T1dMSzViYkxkbmp4cEpxdWJTbFBYOE5SVXVBSlV5dGc?oc=5",
-      "categories": [
-        "troop_movement",
-        "baltic_specific"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null,
-      "english": ""
-    },
-    {
-      "ts": "2026-12-26T19:58:29.683678+00:00",
-      "level": "WATCH",
-      "title": "Finland investigates suspected Russian airspace violation on Christmas evening, minister says",
-      "source": "The Kyiv Independent",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTEVMdEtFUkN0TTEzTmQ1ZERRaTdwYlBwci1tZU9HbGQyT3E4X3FQSXhpRzNCRi05QkMtX0tlajk4aGhHV005V01nQlFucTQzWnQ3RjNxc1NKVWVzNHJfR0xUb2kwQUJZZHpscjZ1SzRPWTV3a3IzSHVHMXdDcXN5b3RqZUNwd0dnTk9UWmF6VmtOT2FuazRlTm5lVElWVmZYRXZqRjFOSTlZVzR0S3Ywak9DNXMtbGhkeV9LMjJB?oc=5",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null,
-      "english": ""
-    },
-    {
-      "ts": "2026-12-26T19:58:29.683678+00:00",
-      "level": "WATCH",
-      "title": "Poland issues air raid alert in Lublin Voivodeship and scrambles air defence amid Russian strikes",
-      "source": "UkrMedia News",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcTFBLXg1SUJaOWVfR3RnR0k5WkhqakZuWWRzTklOdlNmeU91OVRIZnluVlBTQi1UUmc2d01hWVZDcDBjTnNPc2JBVEJMdDZWREpLUTNiV2FEekpGS0pyaXJJckliWU11R1d3TGl3dlFTVzdjMEl1OGMycFpOV2hydUJJdE5Dd2c?oc=5",
-      "categories": [
-        "baltic_specific",
-        "diplomatic",
-        "troop_movement"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null,
-      "english": ""
-    },
-    {
-      "ts": "2026-12-26T13:51:17.888421+00:00",
-      "level": "WATCH",
-      "title": "Vadovai remia Suomij\u0105 po galimo oro erdv\u0117s pa\u017eeidimo",
-      "source": "Lrytas",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORXB5cl9pWXFJLVVUM1l6OGtDSUpudklteFF1THhSd2NQejdMOVZYZ1c5WjNHbUdHdjB2dUZBNGxfOXB3WFNZUGU2UHoyVzFMdHRYVU1kZ2tVb0hycTM1bTBqZ0lPak5ZTUxqcWNYcks5cU5mOWI0X2dEdHBQRGsyRlVHZkdjTjNUQXFvMXZwTjh5V3V2OENCbTB0cmpPeHQyOFd0Z1Vqb1JPelN2ZktkUlJEZ3dZQWxZeWhOUkZqcEp1cnA5ZktmQWhtaw?oc=5",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null,
-      "english": ""
-    },
-    {
-      "ts": "2026-12-26T13:51:17.888421+00:00",
-      "level": "WATCH",
-      "title": "\u0160iaur\u0117s ir Baltijos \u0161ali\u0173 vadovai i\u0161rei\u0161k\u0117 solidarum\u0105 su Suomija d\u0117l numu\u0161tos Rusijos raketos",
-      "source": "Bernardinai.lt",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVnA0SzU3QkxGajE0XzB2Zmk3TXRhXzlOUm5RWUZTelFKcThwbUFvajJmX0xCTWVSaWpBZURMaHZZcHJrQ2QxUnZpemNyQkZ3MGdscHR3QjhVM3pET0gwME93RW5Eb3I5THZvMi1LZnJtTjA2R19pTTJleDhSS1RWRWFIR1N5WDk0c1lPSFhB?oc=5",
       "categories": [
         "baltic_specific",
         "hybrid_incident"
@@ -2617,19 +2651,19 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 176,
-    "alerting_scans": 120,
-    "held_back_total": 349,
+    "scans": 177,
+    "alerting_scans": 121,
+    "held_back_total": 355,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 197
+        "count": 202
       },
       {
         "reason": "already alerted",
         "label": "Same story already alerted",
-        "count": 119
+        "count": 120
       },
       {
         "reason": "speculation",

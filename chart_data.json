@@ -7153,6 +7153,13 @@
       "count": 5,
       "tier3_count": 0,
       "tone": null
+    },
+    {
+      "ts": "2026-12-27T19:58:26.499379+00:00",
+      "level": "WARN",
+      "count": 5,
+      "tier3_count": 0,
+      "tone": -5.315584415584416
     }
   ],
   "gpsjam_points": [
@@ -10041,6 +10048,10 @@
     {
       "ts": "2026-12-27T13:46:49.971987+00:00",
       "count": 266
+    },
+    {
+      "ts": "2026-12-27T19:56:54.499496+00:00",
+      "count": 239
     }
   ],
   "military_points": [
@@ -12547,6 +12558,10 @@
     {
       "ts": "2026-12-27T13:46:50.382654+00:00",
       "count": 2
+    },
+    {
+      "ts": "2026-12-27T19:56:55.031730+00:00",
+      "count": 0
     }
   ],
   "firms_points": [
@@ -14733,6 +14748,10 @@
     {
       "ts": "2026-12-27T13:46:53.904285+00:00",
       "count": 0
+    },
+    {
+      "ts": "2026-12-27T19:56:59.099723+00:00",
+      "count": 0
     }
   ],
   "entsoe_points": [
@@ -16838,6 +16857,10 @@
     },
     {
       "ts": "2026-12-27T13:48:19.684552+00:00",
+      "count": 1
+    },
+    {
+      "ts": "2026-12-27T19:57:54.099914+00:00",
       "count": 1
     }
   ],
@@ -29040,6 +29063,32 @@
             "signal": "military",
             "pct": 58,
             "direction": "below"
+          },
+          {
+            "signal": "firms",
+            "pct": 100,
+            "direction": "below"
+          }
+        ],
+        "steady": [
+          "gpsjam"
+        ]
+      },
+      "band_key": "moderate_below",
+      "band_record_scans": null
+    },
+    {
+      "ts": "2026-12-27T19:57:54.107319+00:00",
+      "deviation_pct": -20.62715175621952,
+      "sources_included": 3,
+      "narrative": "AIS vessel activity 40% above baseline; thermal hotspots 100% below baseline; GPS jamming steady; military aircraft not reporting.",
+      "band": "moderately below normal",
+      "narrative_parts": {
+        "moved": [
+          {
+            "signal": "ais",
+            "pct": 40,
+            "direction": "above"
           },
           {
             "signal": "firms",
