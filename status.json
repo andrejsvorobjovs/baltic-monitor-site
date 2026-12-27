@@ -1,20 +1,51 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-27T19:58:26.476730+00:00",
-  "last_level": "WARN",
+  "last_run_utc": "2026-12-27T21:00:07.114955+00:00",
+  "last_level": "WATCH",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1023,
+  "total_scans": 1024,
   "quiet_count": 431,
-  "watch_count": 531,
+  "watch_count": 532,
   "warn_count": 61,
   "correction_count": 6,
-  "generated_at": "2026-12-27 19:58 UTC",
+  "generated_at": "2026-12-27 21:00 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-27T21:00:07.076545+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 1,
+      "tier3_count": 0,
+      "sources_scanned": 57,
+      "scan_type": "fast",
+      "gdelt_ran": false,
+      "new_items_count": 50,
+      "stale_count": 0,
+      "alert_id": "1227-2100",
+      "items": [
+        {
+          "title": "Nato Ylelle: Nato l\u00e4hett\u00e4\u00e4 tutkavalvontakoneensa Pohjoismaiden ylle tammikuussa",
+          "source": "Yle News (Finland)",
+          "link": "https://yle.fi/a/74-20264121?origin=rss",
+          "categories": [
+            "hybrid_incident",
+            "baltic_specific"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "Finland's air force shot down a Russian cruise missile inside Finnish airspace this week, and a Russian drone fell in Poland; NATO is responding by moving an AWACS surveillance plane north.",
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-27T19:58:26.499379+00:00",
       "level": "WARN",
@@ -1717,81 +1748,6 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-12-24T13:48:25.455827+00:00",
-      "level": "WATCH",
-      "count": 4,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 292,
-      "stale_count": 8,
-      "alert_id": "1224-1346",
-      "items": [
-        {
-          "title": "Finland investigates drone or missile shot down after crossing Russian border",
-          "source": "Helsinki Times",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOFY4bWlmSXBkVjNPakxnaDJzZHQyOGVsUEsxMmZNcUxDbnlKSHdCcU1MLVhSMVNaRF9oVkx0Rm9xUXVtMk5iRDFBcGtvdHpHUExvUDdSNmpSS3IyandnOXVadDFOSDh0ZFJBWEtmWUFXbnRISE5yZmVRVjgydXA5bDVVdUp4aXlIMWhUWEZEeURGYlRLakZ4VGs5V2p1S1p3SzFjckVnOVNieFdnVVBZS2R4emZHeTVmRUpFblZ2ZTVOeEdlX0RCM1psVmc4YUEzQS04SEJRaUN2eTFURVR5eVFR?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        },
-        {
-          "title": "Europe must prepare for a war economy as Finland shoots down suspected drone - FIIA",
-          "source": "Yahoo",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOC0zQjZseWtjWVQ2VUhUaWRLMXk3TUJFVHdnWWhwMElPS2ltYVNrYVliNFM2a1FwY3UtbEkyRk9ZdTlHM0JtUzJlZzY0eG5ScUpNUmdGejNBX2E4cHF4c0dUNnJ0UGxyTDFTSjRzM2NUZ0hPVm9RLXVFNVVjNS1Bb2F0aFljaU5yZVhnNE90dWV3Zw?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        },
-        {
-          "title": "Finland's air force shoots down suspected drone that crossed from Russia",
-          "source": "Daily Mail",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX3BCMGh5QXNXMzMwb2gycmlpbFN1ZmNqZ2hDOFhXWmE0VHFIVDVBemUteFJ5NjNaeVV4S09oZUx0LWZES2Q3YTY0V2wycE80Yk5uX1pQaHJjWUU1SkFUQkVfOHR4bmdOZlh3alhvMnpwLUxVVEF0LTFLYU1Ya2tZV3pJcTFVSDhibHpQcEYzLWtGSzlKNnZlNjZSTmhXY3Ixc09QYTQ0bTdsV2VSR0RuOGthaG4?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "google"
-        },
-        {
-          "title": "Soome kaitseminister: eilne juhtum oli varasematest t\u00f5sisem",
-          "source": "Postimees Estonian-language",
-          "link": "https://maailm.postimees.ee/8607111/soome-kaitseminister-eilne-juhtum-oli-varasematest-tosisem",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
@@ -2607,8 +2563,8 @@
     }
   ],
   "direct_feed_sources": 58,
-  "last_fastscan_utc": "2026-12-27T16:19:39.334044+00:00",
-  "fastscan_feeds_ok": 58,
+  "last_fastscan_utc": "2026-12-27T21:00:07.136575+00:00",
+  "fastscan_feeds_ok": 57,
   "longterm": {
     "as_of": "2026-12-26",
     "window_days": 30,
@@ -2651,19 +2607,19 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 177,
-    "alerting_scans": 121,
-    "held_back_total": 355,
+    "scans": 178,
+    "alerting_scans": 122,
+    "held_back_total": 357,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 202
+        "count": 203
       },
       {
         "reason": "already alerted",
         "label": "Same story already alerted",
-        "count": 120
+        "count": 121
       },
       {
         "reason": "speculation",
