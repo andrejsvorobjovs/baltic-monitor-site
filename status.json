@@ -1,20 +1,180 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-28T16:19:50.232095+00:00",
-  "last_level": "WATCH",
+  "last_run_utc": "2026-12-28T20:00:13.113875+00:00",
+  "last_level": "WARN",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1029,
+  "total_scans": 1030,
   "quiet_count": 432,
   "watch_count": 536,
-  "warn_count": 61,
+  "warn_count": 62,
   "correction_count": 6,
-  "generated_at": "2026-12-28 16:19 UTC",
+  "generated_at": "2026-12-28 20:00 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-28T20:00:13.135202+00:00",
+      "level": "WARN",
+      "count": 9,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 411,
+      "stale_count": 5,
+      "alert_id": "1228-1957",
+      "items": [
+        {
+          "title": "Putin Blames \u2018Technical Malfunction\u2019 for Missile Entering Finland in Call With Finnish President",
+          "source": "The Moscow Times",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa3pGa1gxMXJwbzJaOGpqbDVzSFItWGpHa2dSelRMRnhUZnFGbVEybFJUcDZyNHpOVXBFQU1GVldQQ0MyNVNMT1lDUzZ1eHZaZ3ppem9BVThuRDI3MnpVWUJwNXYxaDhwcFlILWF1a2VoZWlkWWVuR3Y3NmIxOXRhTTRRMnI5Q1NwMGZBdjI4LXE2SWtucTRBOG5GUzVBTUVPZ3BXeElmX295VzAxZ19iVnNpckV0YW5jSVljVkpNRlRCLVhu?oc=5",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "google"
+        },
+        {
+          "title": "Putin tells Finnish president Russian missile entered its airspace by mistake",
+          "source": "The Kyiv Independent",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMGI4c2VtQThxbnM1YmctZ3l5bzJlTVJzQkotcVc4OW1vLUx5RGdIZDFTaWdoOGdMck4xdTRoR1dUSVhmM3JDZDV4VTh2QkI0ZGFyenZpMUlpaXFXemI2ZDJnUHNjZnhPWmVLS0I4RFlHMUFOS3lQT3JYcHNjcktRaWlIbFU1TnBZaEVybXZfOW9wS3lIb1pSTmRKWlF2Q0xHZkJkRGl3RlhJdw?oc=5",
+          "categories": [
+            "troop_movement",
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "google"
+        },
+        {
+          "title": "MPs demand better briefing after Russian missile shot down over Finland",
+          "source": "Yle",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB0T2VZclNyZW5Vc01jT3E2S1NBSzNEeWt2VWtKRUNvSFlwT2VXTEs2ZGV4MEIxc0gySTJmNkRPN2U2QQ?oc=5",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "google"
+        },
+        {
+          "title": "Putin confirms Russian missile crossed into Finland last week in unintentional incident",
+          "source": "brandonsun.com",
+          "link": "https://www.brandonsun.com/world/2026/12/28/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "fighting",
+          "gdelt_subcategory": "Kaliningrad, Kaliningradskaya Oblast', Russia",
+          "gdelt_event_code": "192",
+          "goldstein": -9.5,
+          "english": "",
+          "route": "gdelt"
+        },
+        {
+          "title": "Putin confirms Russian missile crossed into Finland last week in unintentional incident",
+          "source": "winnipegfreepress.com",
+          "link": "https://www.winnipegfreepress.com/world/2026/12/28/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "fighting",
+          "gdelt_subcategory": "Moscow, Moskva, Russia",
+          "gdelt_event_code": "192",
+          "goldstein": -9.5,
+          "english": "",
+          "route": "gdelt"
+        },
+        {
+          "title": "Putin acknowledges Russian missile Finnish airspace",
+          "source": "ibtimes.com",
+          "link": "https://www.ibtimes.com/putin-acknowledges-russian-missile-finnish-airspace-3811349",
+          "categories": [
+            "troop_movement",
+            "baltic_specific"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "disapproval",
+          "gdelt_subcategory": "Kaliningrad, Kaliningradskaya Oblast', Russia",
+          "gdelt_event_code": "112",
+          "goldstein": -2.0,
+          "english": "",
+          "route": "gdelt"
+        },
+        {
+          "title": "Putins atvainojies par ra\u0137etes ielido\u0161anu Somij\u0101, skaidro to ar tehnisk\u0101m probl\u0113m\u0101m",
+          "source": "LSM Latvian-language",
+          "link": "https://www.lsm.lv/raksts/zinas/arzemes/28.12.2026-putins-atvainojies-par-raketes-ielidosanu-somija-skaidro-to-ar-tehniskam-problemam.a677865/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "Finland confirms a Russian Kh-101 cruise missile entered its airspace and crashed on 23 December, and Putin has now admitted it was Russian, a serious recent airspace incident.",
+          "route": "direct"
+        },
+        {
+          "title": "Putins pazi\u0146o, ka Krievijas ra\u0137ete ielidojusi Somij\u0101 \u201ctehniskas k\u013c\u016bmes\u201d d\u0113\u013c",
+          "source": "TVNET (Latvia)",
+          "link": "https://www.tvnet.lv/8608693/putins-pazino-ka-krievijas-rakete-ielidojusi-somija-tehniskas-klumes-del",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "Putin has acknowledged that an armed Russian Kh-101 cruise missile entered Finnish airspace and was shot down, and that a Russian An-124 also violated Finland's airspace.",
+          "route": "direct"
+        },
+        {
+          "title": "Putins sazvan\u012bjies ar Stubu: Somijas prezidents izkl\u0101sta sarunas deta\u013cas",
+          "source": "LA.LV (Latvijas Avize)",
+          "link": "https://www.la.lv/putins-sazvanijies-ar-stubu-somijas-prezidents-izklasta-sarunas-detalas",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "Finland confirmed a Russian Kh-101 cruise missile entered its airspace and crashed there on 23 December, and Putin has now called Finland's president about it.",
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-28T16:19:50.193825+00:00",
       "level": "WATCH",
@@ -1394,378 +1554,146 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-12-25T13:50:47.788225+00:00",
-      "level": "WARN",
-      "count": 22,
-      "failed_count": 1,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 267,
-      "stale_count": 10,
-      "alert_id": "1225-1348",
-      "items": [
-        {
-          "title": "Finland says object it shot down was likely to have been a Russian cruise missile",
-          "source": "Reuters",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier1",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        },
-        {
-          "title": "Stubb: Object shot down by Finland \"highly likely\" a Russian cruise missile",
-          "source": "Yle",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5hSFBDRTFtUGp1WFA0V0txNnRwWmFKMWZZT2pLaEFpdUxWendKVEEwa3QycGhRbDNuZWZLY2xpdXNyUQ?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        },
-        {
-          "title": "P\u00f5hjamaade ja Balti riikide juhtide \u00fchisavaldus: Soome lendas Vene tiibrakett - L\u00f5unaeestlane",
-          "source": "L\u00f5una-Eesti uudised",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMUo5ZWFxUkJjNHAtRVBVVXB2S1FOVVN1YXUyY2xpTm9uUVEyeU9iSXJERTJHb21VWWtwWlNSazVxWnVlRFJkdmcwcEhKdlhiNmNPa2FhY0tjeVRaSnpEQ0E3Y2QtajhmT1ZaZDFPQ25ldjNKeHlQMl9SRlhDYnpneWJObC14QUVVdnBZUGtMTVBEQVA3dG1HLWd6eEtuQXllVDVvVQ?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        },
-        {
-          "title": "\u0160iaur\u0117s ir Baltijos \u0161ali\u0173 vadovai i\u0161rei\u0161k\u0117 solidarum\u0105 su Suomija d\u0117l oro erdv\u0117s pa\u017eeidimo",
-          "source": "Diena.lt",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeEhoLUtxS2FhTGlqMGVSbVpiWmt6MXJHQzdiSm4xODdHMEhPb0x2VkFVd1hpNUEwdzA3M0pjbjcwQUxPaGg3SWRvOG1KbERMNEVCcHNjMGprVVJ6RXl4ODk1dldxVzNaOE9aX2hHaXpSQ25lVjhTOEtucjJMUzdZMHZlRHlQZi1iSFEyUmUwR1owaEN4aFFkNXBlWEVOOThhV2tvbXhPcTFzUEJXZnBScnphbWpLcFhwX3FIXzJUbThmWHdieEU4T1hpdEVCLVlSblUtaXNvOGhqSXB4S2x2Mk1kUXBRM184NW1r?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        },
-        {
-          "title": "Lietuvos politikai kritikuoja ultimatum\u0105 d\u0117l susitarimo su Rusija",
-          "source": "Lrytas",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbi1EYlA2bGMyTktTSnJmazhNYnB6bFR2MEVqWlBnNF9RdVZvcjRUVnFVdGRpbkdWUkt0Vy04ZExJdUxGWHZmT1ZOeG56dkNUYnRvS3o5NWQ0UGt1X1pWeWZFaWRqV2NfdTEtelFtUV9EZm0takFYVGRIMlJXUTNaTTFVUUlORTNuLTRvMXlWc0VfS0hrZElJWEZocmNEUU5Ya2pqbDZuS0R2ejcxMmJLenIyNUotaXA4dkh3Y1hFNjYxTkVVamtTWmM0TUg2NloyWEZn?oc=5",
-          "categories": [
-            "baltic_specific",
-            "diplomatic"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        },
-        {
-          "title": "Eurooppa kriisiss\u00e4 | Kaapelirikot, harhautuneet droonit ja iskut It\u00e4merell\u00e4: Sota on ollut kotiovellamme jo kauan",
-          "source": "HS.fi",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IOUFIc09NN3BJaDJqVXpqVnBFNmw5U0pOaWVFRUU3OTBQY2dGS3hJWWZmMkl0YkI2MXl3eE1FOEk3bk1Jc1BtMnJVUHJ2WEwtNFRXWTRfNk1oQQ?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        },
-        {
-          "title": "Stubb: Soome \u00f5huruumi tunginud objekt oli t\u00f5en\u00e4oliselt Vene tiibrakett",
-          "source": "ERR Eesti (Estonian-language)",
-          "link": "https://www.err.ee/1610233654/stubb-soome-ohuruumi-tunginud-objekt-oli-toenaoliselt-vene-tiibrakett",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "Finland's president says a Russian Kh-101 cruise missile, possibly armed, entered Finnish airspace heading for an ammunition depot and was shot down this week.",
-          "route": "direct"
-        },
-        {
-          "title": "Somijas prezidents: Virs Somijas notriektais objekts, visticam\u0101k, bija Krievijas sp\u0101rnot\u0101 ra\u0137ete H-101",
-          "source": "LSM Latvian-language",
-          "link": "https://www.lsm.lv/raksts/zinas/arzemes/25.12.2026-somijas-prezidents-virs-somijas-notriektais-objekts-visticamak-bija-krievijas-sparnota-rakete-h-101.a677594/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "Finland's president says the object shot down over Finland on Wednesday was most likely an armed Russian Kh-101 cruise missile, a serious airspace incident in a Baltic-region NATO state first confirmed today.",
-          "route": "direct"
-        },
-        {
-          "title": "Suomijoje numu\u0161tas objektas grei\u010diausiai buvo Rusijos raketa",
-          "source": "Delfi Lithuania",
-          "link": "https://www.delfi.lt/naujienos/uzsienyje/suomijoje-numustas-objektas-greiciausiai-buvo-rusijos-raketa-120353059",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "Finland's president says the object its jets shot down over central Finland was most likely an armed Russian cruise missile that crossed the eastern border, the first time Finland has fired on a hostile target on its own soil since the Sec\u2026",
-          "route": "direct"
-        },
-        {
-          "title": "Po oro erdv\u0117s pa\u017eeidimo Suomijos URM i\u0161kviet\u0117 Rusijos ambasadori\u0173",
-          "source": "15min (Lithuania)",
-          "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/po-oro-erdves-pazeidimo-suomijos-urm-iskviete-rusijos-ambasadoriu-57-2836418?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "Finland summoned Russia's ambassador after its president said an object shot down over central Finland two days earlier was very likely an armed Russian Kh-101 cruise missile.",
-          "route": "direct"
-        },
-        {
-          "title": "Suomija: numu\u0161tas bepilotis objektas veikiausiai buvo Rusijos raketa",
-          "source": "15min (Lithuania)",
-          "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/suomija-numustas-bepilotis-objektas-veikiausiai-buvo-rusijos-raketa-57-2836378?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "Finland's president says an unmanned object shot down over Finland on Wednesday was most likely a Russian missile carrying explosives.",
-          "route": "direct"
-        },
-        {
-          "title": "\u0421\u0442\u0443\u0431\u0431: \u0432 \u0432\u043e\u0437\u0434\u0443\u0448\u043d\u043e\u0435 \u043f\u0440\u043e\u0441\u0442\u0440\u0430\u043d\u0441\u0442\u0432\u043e \u0424\u0438\u043d\u043b\u044f\u043d\u0434\u0438\u0438, \u0432\u0435\u0440\u043e\u044f\u0442\u043d\u043e, \u0437\u0430\u043b\u0435\u0442\u0435\u043b\u0430 \u0440\u043e\u0441\u0441\u0438\u0439\u0441\u043a\u0430\u044f \u0440\u0430\u043a\u0435\u0442\u0430 \u0425-101",
-          "source": "ERR Russian-language",
-          "link": "https://rus.err.ee/1610233663/stubb-v-vozdushnoe-prostranstvo-finljandii-verojatno-zaletela-rossijskaja-raketa-h-101",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "Finland's president says the object shot down over Finland on 23 December was likely an armed Russian Kh-101 cruise missile.",
-          "route": "direct"
-        },
-        {
-          "title": "Virs Somijas tre\u0161dien notriektais lidojo\u0161ais objekts, visticam\u0101k, bija Krievijas ra\u0137ete",
-          "source": "TVNET (Latvia)",
-          "link": "https://www.tvnet.lv/8607324/virs-somijas-tresdien-notriektais-lidojosais-objekts-visticamak-bija-krievijas-rakete",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "Finland's president says the object shot down over Finland on 23 December was most likely an explosive-laden Russian Kh-101 cruise missile that crossed the eastern border, a serious airspace violation now officially attributed for the firs\u2026",
-          "route": "direct"
-        },
-        {
-          "title": "Stubb: \u00f5huruumi rikkunud objekt oli suure t\u00f5en\u00e4osusega Vene tiibrakett",
-          "source": "Postimees Estonian-language",
-          "link": "https://maailm.postimees.ee/8607304/stubb-ohuruumi-rikkunud-objekt-oli-suure-toenaosusega-vene-tiibrakett",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "A Russian Kh-101 cruise missile carrying explosives entered Finnish airspace and was shot down by a Finnish fighter, a serious airspace incident directly affecting regional security.",
-          "route": "direct"
-        },
-        {
-          "title": "Finland's President Says Object Shot Down in Finland Was Russian Cruise Missile",
-          "source": "Moscow Times",
-          "link": "https://www.themoscowtimes.com/2026/12/25/finlands-president-says-object-shot-down-in-finland-was-russian-cruise-missile-a812617",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "direct"
-        },
-        {
-          "title": "Finland says it shot down a Russian missile \u2014 the first time it has fired on a hostile target within its borders since World War II",
-          "source": "Meduza",
-          "link": "https://meduza.io/en/news/2026/12/25/finland-says-it-shot-down-a-russian-missile-the-first-time-it-has-fired-on-a-hostile-target-within-its-borders-since-world-war-ii",
-          "categories": [
-            "troop_movement",
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "direct"
-        },
-        {
-          "title": "\u0412\u043b\u0430\u0441\u0442\u0438 \u0424\u0438\u043d\u043b\u044f\u043d\u0434\u0438\u0438 \u0437\u0430\u044f\u0432\u0438\u043b\u0438, \u0447\u0442\u043e \u0441\u0431\u0438\u0442\u044b\u0439 \u043d\u0430\u0434 \u0441\u0442\u0440\u0430\u043d\u043e\u0439 \u0434\u0432\u0430 \u0434\u043d\u044f \u043d\u0430\u0437\u0430\u0434 \u043e\u0431\u044a\u0435\u043a\u0442 \u0441 \u0432\u044b\u0441\u043e\u043a\u043e\u0439 \u0432\u0435\u0440\u043e\u044f\u0442\u043d\u043e\u0441\u0442\u044c\u044e \u0431\u044b\u043b \u0440\u043e\u0441\u0441\u0438\u0439\u0441\u043a\u043e\u0439 \u043a\u0440\u044b\u043b\u0430\u0442\u043e\u0439 \u0440\u0430\u043a\u0435\u0442\u043e\u0439 \u0425-101",
-          "source": "The Insider",
-          "link": "https://theins.ru/news/301075",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "direct"
-        },
-        {
-          "title": "\u0412\u043b\u0430\u0441\u0442\u0438 \u0424\u0438\u043d\u043b\u044f\u043d\u0434\u0438\u0438 \u0437\u0430\u044f\u0432\u0438\u043b\u0438, \u0447\u0442\u043e \u0441\u0431\u0438\u0442\u044b\u0439 \u043d\u0430\u0434 \u0441\u0442\u0440\u0430\u043d\u043e\u0439 \u043e\u0431\u044a\u0435\u043a\u0442, \u0432\u0435\u0440\u043e\u044f\u0442\u043d\u0435\u0435 \u0432\u0441\u0435\u0433\u043e, \u0431\u044b\u043b \u0440\u043e\u0441\u0441\u0438\u0439\u0441\u043a\u043e\u0439 \u0440\u0430\u043a\u0435\u0442\u043e\u0439 \u0425-101",
-          "source": "Novaya Gazeta Europe",
-          "link": "https://novayagazeta.eu/articles/2026/12/25/vlasti-finliandii-zaiavili-chto-sbityi-nad-stranoi-obekt-veroiatnee-vsego-byl-rossiiskoi-raketoi-kh-101-news",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident",
-            "troop_movement"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "direct"
-        },
-        {
-          "title": "Ebba Busch (KD) kallar upp Rysslands ambassad\u00f6r",
-          "source": "Sveriges Radio Ekot",
-          "link": "https://www.sverigesradio.se/artikel/9371520",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "direct"
-        },
-        {
-          "title": "Finland: Troligen en rysk robot i finskt luftrum",
-          "source": "Sveriges Radio Ekot",
-          "link": "https://www.sverigesradio.se/artikel/9371505",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "direct"
-        },
-        {
-          "title": "Visticam\u0101k, Krievijas ra\u0137ete! Stubs sniedz jaun\u0101ko inform\u0101ciju par virs Somijas notriekto objektu",
-          "source": "LA.LV (Latvijas Avize)",
-          "link": "https://www.la.lv/virs-somijas-notriekta-visticamak-krievijas-rakete-pazino-aleksands-stubs-somijas-prezidents",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "direct"
-        },
-        {
-          "title": "Soome president: alla tulistatud sihtm\u00e4rk oli suure t\u00f5en\u00e4osusega Vene tiibrakett",
-          "source": "Ohtuleht (Estonia)",
-          "link": "https://www.ohtuleht.ee/1174553/soome-president-alla-tulistatud-sihtmark-oli-suure-toenaosusega-vene-tiibrakett",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-28T20:00:13.178606+00:00",
+      "level": "WARN",
+      "title": "Putins sazvan\u012bjies ar Stubu: Somijas prezidents izkl\u0101sta sarunas deta\u013cas",
+      "source": "LA.LV (Latvijas Avize)",
+      "link": "https://www.la.lv/putins-sazvanijies-ar-stubu-somijas-prezidents-izklasta-sarunas-detalas",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null,
+      "english": "Finland confirmed a Russian Kh-101 cruise missile entered its airspace and crashed there on 23 December, and Putin has now called Finland's president about it."
+    },
+    {
+      "ts": "2026-12-28T20:00:13.178606+00:00",
+      "level": "WARN",
+      "title": "Putins pazi\u0146o, ka Krievijas ra\u0137ete ielidojusi Somij\u0101 \u201ctehniskas k\u013c\u016bmes\u201d d\u0113\u013c",
+      "source": "TVNET (Latvia)",
+      "link": "https://www.tvnet.lv/8608693/putins-pazino-ka-krievijas-rakete-ielidojusi-somija-tehniskas-klumes-del",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null,
+      "english": "Putin has acknowledged that an armed Russian Kh-101 cruise missile entered Finnish airspace and was shot down, and that a Russian An-124 also violated Finland's airspace."
+    },
+    {
+      "ts": "2026-12-28T20:00:13.178606+00:00",
+      "level": "WARN",
+      "title": "Putins atvainojies par ra\u0137etes ielido\u0161anu Somij\u0101, skaidro to ar tehnisk\u0101m probl\u0113m\u0101m",
+      "source": "LSM Latvian-language",
+      "link": "https://www.lsm.lv/raksts/zinas/arzemes/28.12.2026-putins-atvainojies-par-raketes-ielidosanu-somija-skaidro-to-ar-tehniskam-problemam.a677865/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null,
+      "english": "Finland confirms a Russian Kh-101 cruise missile entered its airspace and crashed on 23 December, and Putin has now admitted it was Russian, a serious recent airspace incident."
+    },
+    {
+      "ts": "2026-12-28T20:00:13.178606+00:00",
+      "level": "WARN",
+      "title": "Putin acknowledges Russian missile Finnish airspace",
+      "source": "ibtimes.com",
+      "link": "https://www.ibtimes.com/putin-acknowledges-russian-missile-finnish-airspace-3811349",
+      "categories": [
+        "troop_movement",
+        "baltic_specific"
+      ],
+      "tier": "gdelt",
+      "gdelt_category": "disapproval",
+      "gdelt_subcategory": "Kaliningrad, Kaliningradskaya Oblast', Russia",
+      "gdelt_event_code": "112",
+      "goldstein": -2.0,
+      "english": ""
+    },
+    {
+      "ts": "2026-12-28T20:00:13.178606+00:00",
+      "level": "WARN",
+      "title": "Putin confirms Russian missile crossed into Finland last week in unintentional incident",
+      "source": "brandonsun.com",
+      "link": "https://www.brandonsun.com/world/2026/12/28/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "gdelt",
+      "gdelt_category": "fighting",
+      "gdelt_subcategory": "Kaliningrad, Kaliningradskaya Oblast', Russia",
+      "gdelt_event_code": "192",
+      "goldstein": -9.5,
+      "english": ""
+    },
+    {
+      "ts": "2026-12-28T20:00:13.178606+00:00",
+      "level": "WARN",
+      "title": "MPs demand better briefing after Russian missile shot down over Finland",
+      "source": "Yle",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB0T2VZclNyZW5Vc01jT3E2S1NBSzNEeWt2VWtKRUNvSFlwT2VXTEs2ZGV4MEIxc0gySTJmNkRPN2U2QQ?oc=5",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null,
+      "english": ""
+    },
+    {
+      "ts": "2026-12-28T20:00:13.178606+00:00",
+      "level": "WARN",
+      "title": "Putin tells Finnish president Russian missile entered its airspace by mistake",
+      "source": "The Kyiv Independent",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMGI4c2VtQThxbnM1YmctZ3l5bzJlTVJzQkotcVc4OW1vLUx5RGdIZDFTaWdoOGdMck4xdTRoR1dUSVhmM3JDZDV4VTh2QkI0ZGFyenZpMUlpaXFXemI2ZDJnUHNjZnhPWmVLS0I4RFlHMUFOS3lQT3JYcHNjcktRaWlIbFU1TnBZaEVybXZfOW9wS3lIb1pSTmRKWlF2Q0xHZkJkRGl3RlhJdw?oc=5",
+      "categories": [
+        "troop_movement",
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null,
+      "english": ""
+    },
+    {
+      "ts": "2026-12-28T20:00:13.178606+00:00",
+      "level": "WARN",
+      "title": "Putin Blames \u2018Technical Malfunction\u2019 for Missile Entering Finland in Call With Finnish President",
+      "source": "The Moscow Times",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa3pGa1gxMXJwbzJaOGpqbDVzSFItWGpHa2dSelRMRnhUZnFGbVEybFJUcDZyNHpOVXBFQU1GVldQQ0MyNVNMT1lDUzZ1eHZaZ3ppem9BVThuRDI3MnpVWUJwNXYxaDhwcFlILWF1a2VoZWlkWWVuR3Y3NmIxOXRhTTRRMnI5Q1NwMGZBdjI4LXE2SWtucTRBOG5GUzVBTUVPZ3BXeElmX295VzAxZ19iVnNpckV0YW5jSVljVkpNRlRCLVhu?oc=5",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null,
+      "english": ""
+    },
     {
       "ts": "2026-12-28T13:49:05.046478+00:00",
       "level": "WATCH",
@@ -1884,143 +1812,6 @@
       "gdelt_event_code": "128",
       "goldstein": -5.0,
       "english": ""
-    },
-    {
-      "ts": "2026-12-27T19:58:26.541050+00:00",
-      "level": "WARN",
-      "title": "Russian drone that crashed in Poland was armed with a warhead, officials say",
-      "source": "TVP World",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkltdHEwU2JQbEpoWHVtZmRuc0RXbWxiYjVQU0FlSUVUa1VoQ2JWYWtqa0syVWZrUHBMNktMa00xYWY1QVZyNlk0d3BSdk5kQnFhcEpIeVp3VEVackZDTzVJOVE0QTdUcTd1RnZCVGxub0dZLXgxREYwc29EZmFReEd5NXhnX0IzU0V2bmFZSGY1aGFBTFcwMDJ6QmlCaEJ4SHh4cg?oc=5",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null,
-      "english": ""
-    },
-    {
-      "ts": "2026-12-27T13:48:49.157053+00:00",
-      "level": "WATCH",
-      "title": "Po drono sudu\u017eimo Pietry\u010di\u0173 Lenkijoje atnaujintas \u017de\u0161uvo oro uosto darbas",
-      "source": "15min (Lithuania)",
-      "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/po-drono-suduzimo-pietryciu-lenkijoje-atnaujintas-zesuvo-oro-uosto-darbas-57-2836956?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null,
-      "english": "Poland's armed forces command reported that a Russian drone violated Polish airspace and crashed in south-eastern Poland, briefly closing Rzesz\u00f3w airport."
-    },
-    {
-      "ts": "2026-12-27T13:48:49.157053+00:00",
-      "level": "WATCH",
-      "title": "Lenkijoje sudu\u017eus galimai rusi\u0161kam dronui, socialiniuose tinkluose fiksuojama dezinformacijos banga",
-      "source": "Delfi Lithuania",
-      "link": "https://www.delfi.lt/naujienos/uzsienyje/lenkijoje-suduzus-galimai-rusiskam-dronui-socialiniuose-tinkluose-fiksuojama-dezinformacijos-banga-120353428",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null,
-      "english": "Poland's military command confirmed that a Russian drone entered Polish airspace on Saturday evening and crashed in a field near Hrubiesz\u00f3w."
-    },
-    {
-      "ts": "2026-12-27T13:48:49.157053+00:00",
-      "level": "WATCH",
-      "title": "Lenkijoje sudu\u017eo galimai rusi\u0161kas dronas",
-      "source": "Lrytas",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbDFSTEd3azBTZ0pOXzRfV01Pd3RPM1A0WXR5Uk9LM01GZ0hSRjI0ZlNaTHBaWU56S3FpY2t3WWZwLWt6WkYzZktndkhjVGlzNGJIWm5zNkZWOG42QjJSQ093NVprd1hmUzUxN3pqVHN1cnlHdkc4aXJQSXJmZl9xSi1KU1pkek9CSkJ3U0JLZWp2d0dqZmlsNUJkTGVLVHlsOVVlZ3EtM3NHV0l6b0JEVE15T0stRnQwdkYw?oc=5",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null,
-      "english": ""
-    },
-    {
-      "ts": "2026-12-27T13:48:49.157053+00:00",
-      "level": "WATCH",
-      "title": "UPDATE: No injuries after Russian drone crashes in southeastern Poland",
-      "source": "Polskie Radio",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaWNyc3gxNUlpY0tBY0Iza2RiR1BOSzFaMVhFLWZuOUdQQ3NKalh1Z0d6WTJhYXdxSDNQN1gweWNWRHlYemJHYVZSWUlPY1o0MlBOejdHMzRuMWx0QVhINjd1SVp5S3Rsdk9XZlNhLWU1dDgyZ25kQkJCQzgxTUFNVTMxWk5TSEVZRlF4M1B4Wm02VG5VVkh6aUFhOExNdmZLZVZIUl9GWk1PR0JqUkc5cnUtN3ROM0lKQ05mYXdVSQ?oc=5",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null,
-      "english": ""
-    },
-    {
-      "ts": "2026-12-27T07:57:17.388288+00:00",
-      "level": "WATCH",
-      "title": "Another Russian drone enters NATO airspace Poland says",
-      "source": "washingtonexaminer.com",
-      "link": "https://www.washingtonexaminer.com/news/world/4844942/another-russian-drone-enters-nato-airspace-poland-says/",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "gdelt",
-      "gdelt_category": "a force posture",
-      "gdelt_subcategory": "Hrubieszow, Lubelskie, Poland",
-      "gdelt_event_code": "150",
-      "goldstein": -7.2,
-      "english": ""
-    },
-    {
-      "ts": "2026-12-27T01:16:48.470831+00:00",
-      "level": "WATCH",
-      "title": "Europe faces renewed threats after suspected Russian missile shot down over Finland",
-      "source": "Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQa3R2TjI0Um9nbHp4c1d3SG01bWdYMTlYUUw2djRRZzV6ZGRoallZcnpHeXI3QURwTlNXaUwyMzZxNHRoZHYyanE4Z2VxQ3M2Wk9oaGU4T25fcTFROFl6a25NVTdRdHF6eHhkdWhsX091NlBTaFVfOXMwNHFod0pFSzI0aWpPeXRIcWs5dDNZeVYxSVVlZ2dSd2RDbzFKaG1fV1BjOE5oSWE5TldVMC00NWZycVVwYUtYZ3BjTS1sODFvQmxGVzFKc0tyTFpsRG9QMFkwOWY2TUVSR0d0SS15cm85WGJlSnBwalNOS0xn?oc=5",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null,
-      "english": ""
-    },
-    {
-      "ts": "2026-12-26T19:58:29.683678+00:00",
-      "level": "WATCH",
-      "title": "Rusija v\u0117l provokuoja ir Lenkijos oro gynyb\u0105: vir\u0161 Baltijos j\u016bros perimtas \u017evalgybinis l\u0117ktuvas",
-      "source": "15min (Lithuania)",
-      "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/rusija-vel-provokuoja-ir-lenkijos-oro-gynyba-virs-baltijos-juros-perimtas-zvalgybinis-lektuvas-57-2836730?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-      "categories": [
-        "troop_movement",
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null,
-      "english": "Poland's defence minister reports that a Russian reconnaissance plane flying without its transponder or a flight plan was intercepted over the Baltic Sea, and Finland reported a separate Russian military aircraft incident."
     }
   ],
   "recent_corrections": [
@@ -2624,22 +2415,22 @@
     "window_days": 30,
     "scans": 178,
     "alerting_scans": 123,
-    "held_back_total": 374,
+    "held_back_total": 389,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 212
+        "count": 216
       },
       {
         "reason": "already alerted",
         "label": "Same story already alerted",
-        "count": 128
+        "count": 138
       },
       {
         "reason": "speculation",
         "label": "Analysis or scenario piece",
-        "count": 25
+        "count": 26
       },
       {
         "reason": "reassurance",
