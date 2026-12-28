@@ -7181,6 +7181,20 @@
       "count": 0,
       "tier3_count": 0,
       "tone": -5.718518518518518
+    },
+    {
+      "ts": "2026-12-28T10:38:52.752818+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "tier3_count": 0,
+      "tone": null
+    },
+    {
+      "ts": "2026-12-28T13:49:05.012443+00:00",
+      "level": "WATCH",
+      "count": 2,
+      "tier3_count": 0,
+      "tone": null
     }
   ],
   "gpsjam_points": [
@@ -10085,6 +10099,10 @@
     {
       "ts": "2026-12-28T07:53:37.935448+00:00",
       "count": 245
+    },
+    {
+      "ts": "2026-12-28T13:46:18.015558+00:00",
+      "count": 288
     }
   ],
   "military_points": [
@@ -12603,6 +12621,10 @@
     {
       "ts": "2026-12-28T07:53:38.428560+00:00",
       "count": 0
+    },
+    {
+      "ts": "2026-12-28T13:46:18.634750+00:00",
+      "count": 4
     }
   ],
   "firms_points": [
@@ -14801,6 +14823,10 @@
     {
       "ts": "2026-12-28T07:53:41.168189+00:00",
       "count": 24
+    },
+    {
+      "ts": "2026-12-28T13:46:21.962789+00:00",
+      "count": 24
     }
   ],
   "entsoe_points": [
@@ -16918,6 +16944,10 @@
     },
     {
       "ts": "2026-12-28T07:54:35.008039+00:00",
+      "count": 1
+    },
+    {
+      "ts": "2026-12-28T13:48:35.308634+00:00",
       "count": 1
     }
   ],
@@ -29215,6 +29245,33 @@
         ]
       },
       "band_key": "moderate_above",
+      "band_record_scans": null
+    },
+    {
+      "ts": "2026-12-28T13:48:35.312781+00:00",
+      "deviation_pct": 73.30803428278776,
+      "sources_included": 4,
+      "narrative": "AIS vessel activity 68% above baseline; thermal hotspots 239% above baseline; GPS jamming, military aircraft steady.",
+      "band": "highly elevated",
+      "narrative_parts": {
+        "moved": [
+          {
+            "signal": "ais",
+            "pct": 68,
+            "direction": "above"
+          },
+          {
+            "signal": "firms",
+            "pct": 239,
+            "direction": "above"
+          }
+        ],
+        "steady": [
+          "gpsjam",
+          "military"
+        ]
+      },
+      "band_key": "high_above",
       "band_record_scans": null
     }
   ]
