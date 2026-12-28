@@ -1,20 +1,67 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-28T13:49:04.992138+00:00",
+  "last_run_utc": "2026-12-28T16:19:50.232095+00:00",
   "last_level": "WATCH",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1028,
+  "total_scans": 1029,
   "quiet_count": 432,
-  "watch_count": 535,
+  "watch_count": 536,
   "warn_count": 61,
   "correction_count": 6,
-  "generated_at": "2026-12-28 13:49 UTC",
+  "generated_at": "2026-12-28 16:19 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-28T16:19:50.193825+00:00",
+      "level": "WATCH",
+      "count": 2,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 58,
+      "scan_type": "fast",
+      "gdelt_ran": false,
+      "new_items_count": 227,
+      "stale_count": 0,
+      "alert_id": "1228-1619",
+      "items": [
+        {
+          "title": "Putin called Finnish President Alexander Stubb about a Russian missile shot down in Finland and blamed the incident on a \u2018technical malfunction,\u2019 Helsinki says",
+          "source": "Meduza",
+          "link": "https://meduza.io/en/news/2026/12/28/putin-called-finnish-president-alexander-stubb-about-a-russian-missile-shot-down-in-finland-and-blamed-the-incident-on-a-technical-malfunction-helsinki-says",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "direct"
+        },
+        {
+          "title": "Stubb: Putin medger att roboten var rysk",
+          "source": "Sveriges Radio Ekot",
+          "link": "https://www.sverigesradio.se/artikel/9372378",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-28T13:49:05.012443+00:00",
       "level": "WATCH",
@@ -1716,53 +1763,6 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-12-25T10:38:42.655100+00:00",
-      "level": "WATCH",
-      "count": 2,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 58,
-      "scan_type": "fast",
-      "gdelt_ran": false,
-      "new_items_count": 192,
-      "stale_count": 0,
-      "alert_id": "1225-1038",
-      "items": [
-        {
-          "title": "K\u016b\u010di\u0173 vakar\u0105 fiksuotos kontrabandini\u0173 balion\u0173 at\u017eymos",
-          "source": "Delfi Lithuania",
-          "link": "https://www.delfi.lt/naujienos/lietuvoje/kuciu-vakara-fiksuotos-kontrabandiniu-balionu-atzymos-120353021",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "Lithuania's crisis centre reports four smuggling balloons from Belarus entered Lithuanian airspace on Christmas Eve, triggering airspace warnings and delaying a landing at Vilnius \u2014 part of an ongoing hybrid pattern that has already hit an\u2026",
-          "route": "direct"
-        },
-        {
-          "title": "K\u016b\u010di\u0173 vakar\u0105 fiksuotos kontrabandini\u0173 balion\u0173 at\u017eymos: \u201eL\u0117ktuvui teko kiek luktel\u0117ti ore\u201c",
-          "source": "15min (Lithuania)",
-          "link": "https://www.15min.lt/naujiena/aktualu/lietuva/kuciu-vakara-lietuvos-oro-erdveje-fiksuotos-keturios-kontrabandiniu-balionu-atzymos-56-2836322?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "Lithuania's crisis centre reported four smuggling-balloon radar tracks from Belarus on Christmas Eve, which triggered pilot warnings and held a Riga\u2013Vilnius flight before landing, part of an ongoing hybrid airspace campaign.",
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
@@ -2578,7 +2578,7 @@
     }
   ],
   "direct_feed_sources": 58,
-  "last_fastscan_utc": "2026-12-28T10:38:52.806660+00:00",
+  "last_fastscan_utc": "2026-12-28T16:19:50.246489+00:00",
   "fastscan_feeds_ok": 58,
   "longterm": {
     "as_of": "2026-12-27",
@@ -2623,18 +2623,18 @@
   "filter_record": {
     "window_days": 30,
     "scans": 178,
-    "alerting_scans": 122,
-    "held_back_total": 370,
+    "alerting_scans": 123,
+    "held_back_total": 374,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 208
+        "count": 212
       },
       {
         "reason": "already alerted",
         "label": "Same story already alerted",
-        "count": 127
+        "count": 128
       },
       {
         "reason": "speculation",
@@ -2644,7 +2644,7 @@
       {
         "reason": "reassurance",
         "label": "Denial / no-threat framing",
-        "count": 8
+        "count": 7
       },
       {
         "reason": "scheduled exercise",
