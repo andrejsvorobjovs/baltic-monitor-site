@@ -1,20 +1,51 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-28T07:55:03.954288+00:00",
-  "last_level": "QUIET",
+  "last_run_utc": "2026-12-28T10:38:52.787104+00:00",
+  "last_level": "WATCH",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1026,
+  "total_scans": 1027,
   "quiet_count": 432,
-  "watch_count": 533,
+  "watch_count": 534,
   "warn_count": 61,
   "correction_count": 6,
-  "generated_at": "2026-12-28 07:55 UTC",
+  "generated_at": "2026-12-28 10:38 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-28T10:38:52.752818+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 58,
+      "scan_type": "fast",
+      "gdelt_ran": false,
+      "new_items_count": 279,
+      "stale_count": 0,
+      "alert_id": "1228-1038",
+      "items": [
+        {
+          "title": "Lenk\u0173 URM: Lenkijos oro erdv\u0117s pa\u017eeidimas neliks be atsako",
+          "source": "15min (Lithuania)",
+          "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/lenku-urm-lenkijos-oro-erdves-pazeidimas-neliks-be-atsako-57-2837368?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "A Russian Geran-5 attack drone with a warhead entered Polish airspace and crashed in southeastern Poland at the weekend, and Warsaw says it will respond.",
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-28T07:55:04.064836+00:00",
       "level": "QUIET",
@@ -1716,37 +1747,6 @@
           "route": "gdelt"
         }
       ]
-    },
-    {
-      "ts": "2026-12-25T01:18:36.665299+00:00",
-      "level": "WATCH",
-      "count": 1,
-      "failed_count": 1,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 185,
-      "stale_count": 13,
-      "alert_id": "1225-0114",
-      "items": [
-        {
-          "title": "Finland prevented cable cut attempt in Baltic Sea, magazine reports",
-          "source": "Yle",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBLdE0zbUNxRXBnY2V4YTZMZThXcG9FSklWc0gycGxOUEtDa0JEcEt3UTJaaGNBU2VibUtqMUZDSWM4UQ?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        }
-      ]
     }
   ],
   "recent_items": [
@@ -2562,7 +2562,7 @@
     }
   ],
   "direct_feed_sources": 58,
-  "last_fastscan_utc": "2026-12-28T04:47:24.587618+00:00",
+  "last_fastscan_utc": "2026-12-28T10:38:52.806660+00:00",
   "fastscan_feeds_ok": 58,
   "longterm": {
     "as_of": "2026-12-27",
@@ -2608,12 +2608,12 @@
     "window_days": 30,
     "scans": 178,
     "alerting_scans": 122,
-    "held_back_total": 365,
+    "held_back_total": 367,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 206
+        "count": 208
       },
       {
         "reason": "already alerted",
