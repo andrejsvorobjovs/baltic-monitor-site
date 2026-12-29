@@ -1,20 +1,100 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-29T01:16:42.289627+00:00",
-  "last_level": "QUIET",
-  "freshness_msg": "Last scan: 5.7h ago",
+  "last_run_utc": "2026-12-29T07:55:01.150691+00:00",
+  "last_level": "WARN",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1031,
+  "total_scans": 1032,
   "quiet_count": 433,
   "watch_count": 536,
-  "warn_count": 62,
+  "warn_count": 63,
   "correction_count": 6,
-  "generated_at": "2026-12-29 07:00 UTC",
+  "generated_at": "2026-12-29 07:55 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-29T07:55:01.162913+00:00",
+      "level": "WARN",
+      "count": 4,
+      "failed_count": 2,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 410,
+      "stale_count": 9,
+      "alert_id": "1229-0753",
+      "items": [
+        {
+          "title": "Zieme\u013cvalstu un Baltijas valstu l\u012bderi pau\u017e solidarit\u0101ti ar Somiju p\u0113c tre\u0161dien notiku\u0161\u0101 gaisa telpas p\u0101rk\u0101puma",
+          "source": "TVNET",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdno2VFo5SF9LSW12eHdWV2ZnZjc4RkVmbWNlRkp2U1V0NlFpdGRzSEhqTVRHYlM5alpBQ0c3R1htUkJKRkhCRy10SFdQN1VkT0lNVW5sMktmSE5Ea1BWYy0td1E4VEdKYXpxNTVvOHFzMzBaeE1CNkRsMnVkdlBHVHVlTkk1eGh2bzNNYTlZZGpzSjVqS0szVExzc1RzV0tCRk1oVDlYb1NaQmh3b0xiYWVKdF81clBiRW5MV25icDdhT0hac1UwZjdabk9VZVY5Q0RRZ0p1cw?oc=5",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "google"
+        },
+        {
+          "title": "Putin apologizes for Russian cruise missile that entered finlands airspace",
+          "source": "bnonews.com",
+          "link": "https://bnonews.com/index.php/2026/12/putin-apologizes-for-russian-cruise-missile-that-entered-finlands-airspace/",
+          "categories": [
+            "troop_movement",
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "fighting",
+          "gdelt_subcategory": "Helsinki, Etel\u00e4uomen L\u00e4i, Finland",
+          "gdelt_event_code": "190",
+          "goldstein": -10.0,
+          "english": "",
+          "route": "gdelt"
+        },
+        {
+          "title": "Putin admits Russian missile entered Finland cites malfunction",
+          "source": "hngn.com",
+          "link": "https://www.hngn.com/articles/274264/20261228/putin-admits-russian-missile-entered-finland-cites-malfunction.htm",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "fighting",
+          "gdelt_subcategory": "Helsinki, Etel\u00e4uomen L\u00e4i, Finland",
+          "gdelt_event_code": "192",
+          "goldstein": -9.5,
+          "english": "",
+          "route": "gdelt"
+        },
+        {
+          "title": "Putin issues rare apology after Russian cruise missile crosses into Finland article",
+          "source": "moneycontrol.com",
+          "link": "https://www.moneycontrol.com/world/putin-issues-rare-apology-after-russian-cruise-missile-crosses-into-finland-article-14112810.html",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "a force posture",
+          "gdelt_subcategory": "Helsinki, Etel\u00e4uomen L\u00e4i, Finland",
+          "gdelt_event_code": "150",
+          "goldstein": -7.2,
+          "english": "",
+          "route": "gdelt"
+        }
+      ]
+    },
     {
       "ts": "2026-12-29T01:16:42.309179+00:00",
       "level": "QUIET",
@@ -1279,235 +1359,78 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-12-25T19:59:00.086215+00:00",
-      "level": "WARN",
-      "count": 13,
-      "failed_count": 1,
-      "tier3_count": 1,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": true,
-      "new_items_count": 306,
-      "stale_count": 6,
-      "alert_id": "1225-1957",
-      "items": [
-        {
-          "title": "Finland's President Says Object Shot Down in Finland Was Russian Cruise Missile",
-          "source": "The Moscow Times",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdTg4bDc2Ym9YM211aTQtTkp1R0xxV2Q2SlF3ZnlmT293cHk2R3lRVVFBSnRWd21ydk9SOTNlaWkzWG5DWXQ5b0MzblZLZ1VhZzZRa3VFbjU4Qzk5bVNRU2dReWV6SUhvMTZ4M0Z1WVllWmp4OFVKdDNXMF9FUHhQblgwNkZwRzZGdmlhdkkyMkU5NHBNLWVUZzVPZndsc0x5M29BQWNRNlZLcHBXVC1uS3dzVFNjc29ZbDBWRUdydlEzRFQwU2c4?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        },
-        {
-          "title": "Object shot down in Finnish airspace 'highly likely' Russian Kh-101 cruise missile, Stubb says",
-          "source": "The Kyiv Independent",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMjdVQndRclVrTnY4ZHV3dTZrLU55b3hQTGJtb0M5QTU3emJMWGlJcVRJSkxGQ0FpN1R4dnF0cExTbm5RMjhzYkc4aXJSMDdjbFVvdHQ1aDNydmJYV1pQR3dyc295OHpvMVB3ZlFYT2hCcjFRR3F6UHI4bTJuemNZRzlsQ3ExSmFiRlNmR0JrTTNZZzlhT0NtQ3NQT2lCNXg5U1hQZHhZSzRnam9JVEYxQzVFVHpadG5DMllCSg?oc=5",
-          "categories": [
-            "troop_movement",
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        },
-        {
-          "title": "EU and NATO rally behind Finland after it shot down Russian missile",
-          "source": "POLITICO.eu",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV2RXOWJDeXZjb1JQZEphRGJ5Vko0OV9pOWhldWJNT21Zd29wcjZpZ0FUN25lSW5zWHVzeGNjR3pwNHV1cmRZVXNuWlhCdkowc1ZZMm0xRFZiQlc1ZW93NGVlNGlYRzhlVnEwbkE1dGJSOVR0SzBxTmQyc1huSFZ6bVVpTUY4NW56S2xhYUV0bXFJMVZDLTd6ZmxZSDdueE41VjMtZmh1VWROb0FsSTNVUFVSNk1ieGt6algwWDZGcw?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        },
-        {
-          "title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
-          "source": "France 24",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaWU1RXR6V3RXM1ZWU3V6UXJXTzRoQ2lacjFVaEZvMlN3dDRxc01lNnE4QkRvbVU4X3VDd0JSdFVqY0EtbzVNS2dFTE9GUnhDNjJseG1WYlVXSlE4YzJQdnFWbGlOS1lvSTlINWtYdnVzTks0dTROci12ZFVQR2RoUzU4WmhHTGdaNWxhNnZSNHVLMW9lUlJNVjQ3ZFlBb2xrbW82bGk1TE1LQzVCOUJnRGE1VDFUZmROTDFHZmpiUmhZRXhLbWluZ3pxNnFkSDd2Z1ZzSG51OA?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident",
-            "diplomatic"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        },
-        {
-          "title": "Finland says it likely shot down an armed Russian cruise missile",
-          "source": "Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXdfZEEtWDRUR2JNZzlZZGdsSVdhWDd6azl4X2MxWlEyTXRySUtBLVlFM0NJaEFRTUtXQnZURmdEbnUwd3p3N1ZZZ09FWU9VODVFR3hERHFiRlJWYVZIVEZfbjh4VldTemR0MjVqOUhBYmJZQjVYd0xuX3FxaVhuTTMzcjFxWUhfbnlNc1hpbURSVnNXRG52blZvbTB3dkNULUdidHNYNlpId9IBrwFBVV95cUxNc04wcERMVzRyMk5VOVNtQmZORENxdTAtSkxyem5ycnFUaTVfdEwyMU5hT0NuVG1Jbk5BTG1ZMVVsV2JDNFNDLUIwV2NSVHNucGl6ME95WmxmU1lWZkFYLW1xWmJ5TG91MlEzS1l3eWtObWFhclNsR3dIeWhwOG1NQzhxTXY3ZTUtSjByUUVsQmdQMk1scDZrUEh5X0s5NU1YMXVDWWFPWHIxXzZXUkpB?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        },
-        {
-          "title": "Allies condemn Russia over 'violation' of Finland's airspace",
-          "source": "Euronews.com",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbWRod2NOakRQUHFMLV9SV2Fub1pFTWROSDZwbDhDeE1JWjIxdXI5UExIR09ZNVJuSGlqNUZETUFxSFlhS3Y4Q0JORmh2bWJzbGhBQjY0c2x1bC1rMUxSeXFUZjVSUnFUT3ZERDY1TkI2TXNQUE1qVmhpekNlSTJzbHlyZ2pZWDV1NndfbHZCS1lkWnU0S25BajJ3?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        },
-        {
-          "title": "Nato vows to strengthen defences after \u2018Russian missile\u2019 shot down in Finland",
-          "source": "The Times",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa09QejhvenlGbjhYVFc0bXVQYTF3dUstanBsek9MWUFONFE4c1piT1lYRE9DUVpPdjJiOHFiNHJtZ2RSU2ZpcGpXNlpHUDhaYUwwNks0bVlTSlh1aGt2VVlzOUI4dnZvQ3dfTGZRWDVDckdkTlY0QlFOc2JzWjlmTmRQVUJoTktFQnE0TlBBcw?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        },
-        {
-          "title": "Finland shoots down suspected Russian cruise missile in rare NATO incident",
-          "source": "Ynetnews",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtMHJoZVM5NFhORzdGdnNqUWtkbFJvSEpEclhWN1B3dXJhMlhENmx1WVVtSkpZbFNDVlZtcVMzZ3lGTUVBSG1BOUNhREhXQVFGd1M4OXln?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        },
-        {
-          "title": "Finland Says Object It Shot Down Was Likely to Have Been a Russian Cruise Missile",
-          "source": "U.S. News & World Report",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdVRfUlVuX3RUT0xkNVpGSmNKUGFuUXVnbUV6VTNnbnR4TVVWMXlsNUFJRlhoUDA2NXRyQVRQMXlRLUI1N3pJbGdIeTVKNl9Da0tGaWZleFdTRDJkb2h1aUlNVzBMREN1N1MwVUdqWXRLYVpZTmhteTJDbFVhUnRnODJzWTItWkIxYXI4RW1kYUE5R3dXbGZJYU1abnZpaFNXMVRpQndPUXV6eVJPQ1IyQUhyRkV6Q0JDU1ZsZUx3V2lEMG9kWDdfaWpSQVltUG8?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        },
-        {
-          "title": "P\u00f5hjamaade ja Balti riikide juhtide \u00fchisavaldus: Soome lendas Vene tiibrakett",
-          "source": "eestinen",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaUdWNW9YU2hFRm8zVzhiX2VCUkNFbTNoTXB5WUtiUHFseV9qUGp5MTk5aHVoWF9iOVU3Vm5KeUhlWXV6YTctakdKaFBfUlozeV8zak82M1lZLVFsb0lMa3VSdGxmUk1sUUdKeHRDaEs5elpmaGYyb3NjanRVS0pqS0ZMY3dPbzQyU05rblpoVjM4MVZlSkxEYkVtckpiSXY2RFdtX0RoN3A?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        },
-        {
-          "title": "Finland says object it shot down was likely to have been a Russian cruise missile",
-          "source": "arabnews.com",
-          "link": "https://www.arabnews.com/world/finland-says-object-it-shot-down-was-likely-to-have-been-a-russian-cruise-missile-3017756",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "a rejection",
-          "gdelt_subcategory": "Haapajarvi, Uusimaa Region, Finland",
-          "gdelt_event_code": "120",
-          "goldstein": -4.0,
-          "english": "",
-          "route": "gdelt"
-        },
-        {
-          "title": "Finland says Russian missile likely violated its airspace warns of escalation risks article",
-          "source": "moneycontrol.com",
-          "link": "https://www.moneycontrol.com/world/finland-says-russian-missile-likely-violated-its-airspace-warns-of-escalation-risks-article-14111416.html",
-          "categories": [
-            "troop_movement",
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "disapproval",
-          "gdelt_subcategory": "Moscow, Moskva, Russia",
-          "gdelt_event_code": "112",
-          "goldstein": -2.0,
-          "english": "",
-          "route": "gdelt"
-        },
-        {
-          "title": "Naus\u0117da apie \u012fsilau\u017eim\u0105 \u012f KAM ir kariuomen\u0117s sistemas: reikia greit\u0173 sprendim\u0173",
-          "source": "Delfi Lithuania",
-          "link": "https://www.delfi.lt/naujienos/politika/nauseda-apie-isilauzima-i-kam-ir-kariuomenes-sistemas-reikia-greitu-sprendimu-120353126",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-29T07:55:01.185863+00:00",
+      "level": "WARN",
+      "title": "Putin issues rare apology after Russian cruise missile crosses into Finland article",
+      "source": "moneycontrol.com",
+      "link": "https://www.moneycontrol.com/world/putin-issues-rare-apology-after-russian-cruise-missile-crosses-into-finland-article-14112810.html",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "gdelt",
+      "gdelt_category": "a force posture",
+      "gdelt_subcategory": "Helsinki, Etel\u00e4uomen L\u00e4i, Finland",
+      "gdelt_event_code": "150",
+      "goldstein": -7.2,
+      "english": ""
+    },
+    {
+      "ts": "2026-12-29T07:55:01.185863+00:00",
+      "level": "WARN",
+      "title": "Putin admits Russian missile entered Finland cites malfunction",
+      "source": "hngn.com",
+      "link": "https://www.hngn.com/articles/274264/20261228/putin-admits-russian-missile-entered-finland-cites-malfunction.htm",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "gdelt",
+      "gdelt_category": "fighting",
+      "gdelt_subcategory": "Helsinki, Etel\u00e4uomen L\u00e4i, Finland",
+      "gdelt_event_code": "192",
+      "goldstein": -9.5,
+      "english": ""
+    },
+    {
+      "ts": "2026-12-29T07:55:01.185863+00:00",
+      "level": "WARN",
+      "title": "Putin apologizes for Russian cruise missile that entered finlands airspace",
+      "source": "bnonews.com",
+      "link": "https://bnonews.com/index.php/2026/12/putin-apologizes-for-russian-cruise-missile-that-entered-finlands-airspace/",
+      "categories": [
+        "troop_movement",
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "gdelt",
+      "gdelt_category": "fighting",
+      "gdelt_subcategory": "Helsinki, Etel\u00e4uomen L\u00e4i, Finland",
+      "gdelt_event_code": "190",
+      "goldstein": -10.0,
+      "english": ""
+    },
+    {
+      "ts": "2026-12-29T07:55:01.185863+00:00",
+      "level": "WARN",
+      "title": "Zieme\u013cvalstu un Baltijas valstu l\u012bderi pau\u017e solidarit\u0101ti ar Somiju p\u0113c tre\u0161dien notiku\u0161\u0101 gaisa telpas p\u0101rk\u0101puma",
+      "source": "TVNET",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdno2VFo5SF9LSW12eHdWV2ZnZjc4RkVmbWNlRkp2U1V0NlFpdGRzSEhqTVRHYlM5alpBQ0c3R1htUkJKRkhCRy10SFdQN1VkT0lNVW5sMktmSE5Ea1BWYy0td1E4VEdKYXpxNTVvOHFzMzBaeE1CNkRsMnVkdlBHVHVlTkk1eGh2bzNNYTlZZGpzSjVqS0szVExzc1RzV0tCRk1oVDlYb1NaQmh3b0xiYWVKdF81clBiRW5MV25icDdhT0hac1UwZjdabk9VZVY5Q0RRZ0p1cw?oc=5",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null,
+      "english": ""
+    },
     {
       "ts": "2026-12-28T20:00:13.178606+00:00",
       "level": "WARN",
@@ -1694,74 +1617,6 @@
       "gdelt_subcategory": "",
       "gdelt_event_code": "",
       "goldstein": null,
-      "english": ""
-    },
-    {
-      "ts": "2026-12-27T19:58:26.541050+00:00",
-      "level": "WARN",
-      "title": "Polij\u0101 nokritu\u0161ais drons bijis apr\u012bkots ar kaujas galvi\u0146u",
-      "source": "LA.LV (Latvijas Avize)",
-      "link": "https://www.la.lv/polija-nokritusais-drons-bijis-aprikots-ar-kaujas-galvinu",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null,
-      "english": "A Russian drone carrying a warhead violated Polish airspace on 26 December and exploded in a village in Lublin province, damaging windows at three farms."
-    },
-    {
-      "ts": "2026-12-27T19:58:26.541050+00:00",
-      "level": "WARN",
-      "title": "Russia Ukraine war Poland drone attack",
-      "source": "newsday.com",
-      "link": "https://www.newsday.com/news/nation/russia-ukraine-war-poland-drone-attack-p65467",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "gdelt",
-      "gdelt_category": "disapproval",
-      "gdelt_subcategory": "Bryansk, Bryanskaya Oblast', Russia",
-      "gdelt_event_code": "112",
-      "goldstein": -2.0,
-      "english": ""
-    },
-    {
-      "ts": "2026-12-27T19:58:26.541050+00:00",
-      "level": "WARN",
-      "title": "Poland says Russian drone crashed on its territory",
-      "source": "omanobserver.om",
-      "link": "https://www.omanobserver.om/article/1201711/world/europe/poland-says-russian-drone-crashed-on-its-territory",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "gdelt",
-      "gdelt_category": "a rejection",
-      "gdelt_subcategory": "Hrubieszow, Lubelskie, Poland",
-      "gdelt_event_code": "120",
-      "goldstein": -4.0,
-      "english": ""
-    },
-    {
-      "ts": "2026-12-27T19:58:26.541050+00:00",
-      "level": "WARN",
-      "title": "Russian strikes kill 10 across Ukraine as moldova Poland report drone incursions article",
-      "source": "moneycontrol.com",
-      "link": "https://www.moneycontrol.com/world/russian-strikes-kill-10-across-ukraine-as-moldova-poland-report-drone-incursions-article-14112003.html",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "gdelt",
-      "gdelt_category": "a rejection",
-      "gdelt_subcategory": "Antti, Southwest Finland, Finland",
-      "gdelt_event_code": "128",
-      "goldstein": -5.0,
       "english": ""
     }
   ],
@@ -2309,16 +2164,8 @@
       }
     }
   ],
-  "entsoe_outage_count": 1,
-  "entsoe_active_outages": [
-    {
-      "zone": "Lithuania",
-      "asset": "Lietuvos elektrine",
-      "start": "2026-12-25T08:46Z",
-      "end": "2026-12-28T22:59Z",
-      "reason": "Failure"
-    }
-  ],
+  "entsoe_outage_count": 0,
+  "entsoe_active_outages": [],
   "direct_feed_sources": 58,
   "last_fastscan_utc": "2026-12-29T04:47:26.338283+00:00",
   "fastscan_feeds_ok": 58,
@@ -2364,24 +2211,24 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 176,
-    "alerting_scans": 120,
-    "held_back_total": 393,
+    "scans": 177,
+    "alerting_scans": 121,
+    "held_back_total": 405,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 218
+        "count": 221
       },
       {
         "reason": "already alerted",
         "label": "Same story already alerted",
-        "count": 140
+        "count": 147
       },
       {
         "reason": "speculation",
         "label": "Analysis or scenario piece",
-        "count": 26
+        "count": 28
       },
       {
         "reason": "reassurance",
