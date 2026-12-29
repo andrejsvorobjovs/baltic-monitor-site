@@ -7237,13 +7237,6 @@
       "count": 4,
       "tier3_count": 0,
       "tone": null
-    },
-    {
-      "ts": "2026-12-29T19:57:34.154767+00:00",
-      "level": "WARN",
-      "count": 18,
-      "tier3_count": 0,
-      "tone": -5.257627118644067
     }
   ],
   "gpsjam_points": [
@@ -10172,10 +10165,6 @@
     {
       "ts": "2026-12-29T13:45:56.486588+00:00",
       "count": 275
-    },
-    {
-      "ts": "2026-12-29T19:56:17.047052+00:00",
-      "count": 253
     }
   ],
   "military_points": [
@@ -12710,10 +12699,6 @@
     {
       "ts": "2026-12-29T13:45:56.846845+00:00",
       "count": 3
-    },
-    {
-      "ts": "2026-12-29T19:56:17.638293+00:00",
-      "count": 0
     }
   ],
   "firms_points": [
@@ -14932,10 +14917,6 @@
     {
       "ts": "2026-12-29T13:45:59.630880+00:00",
       "count": 7
-    },
-    {
-      "ts": "2026-12-29T19:56:21.262869+00:00",
-      "count": 7
     }
   ],
   "entsoe_points": [
@@ -17073,10 +17054,6 @@
     },
     {
       "ts": "2026-12-29T13:46:45.208561+00:00",
-      "count": 0
-    },
-    {
-      "ts": "2026-12-29T19:56:59.885314+00:00",
       "count": 0
     }
   ],
@@ -29499,28 +29476,6 @@
             "signal": "military",
             "pct": 38,
             "direction": "below"
-          }
-        ],
-        "steady": [
-          "gpsjam",
-          "firms"
-        ]
-      },
-      "band_key": "normal",
-      "band_record_scans": null
-    },
-    {
-      "ts": "2026-12-29T19:56:59.890287+00:00",
-      "deviation_pct": 12.43128363822315,
-      "sources_included": 3,
-      "narrative": "AIS vessel activity 45% above baseline; GPS jamming, thermal hotspots steady; military aircraft not reporting.",
-      "band": "within normal range",
-      "narrative_parts": {
-        "moved": [
-          {
-            "signal": "ais",
-            "pct": 45,
-            "direction": "above"
           }
         ],
         "steady": [
