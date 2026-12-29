@@ -1,20 +1,100 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-29T13:47:24.866989+00:00",
+  "last_run_utc": "2026-12-29T16:19:24.107391+00:00",
   "last_level": "WATCH",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1033,
+  "total_scans": 1034,
   "quiet_count": 433,
-  "watch_count": 537,
+  "watch_count": 538,
   "warn_count": 63,
   "correction_count": 6,
-  "generated_at": "2026-12-29 13:47 UTC",
+  "generated_at": "2026-12-29 16:19 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-29T16:19:24.060073+00:00",
+      "level": "WATCH",
+      "count": 4,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 58,
+      "scan_type": "fast",
+      "gdelt_ran": false,
+      "new_items_count": 231,
+      "stale_count": 0,
+      "alert_id": "1229-1619",
+      "items": [
+        {
+          "title": "L\u00e4ti tugevdab piirikaitset droonide ja droonit\u00f5rjes\u00fcsteemidega",
+          "source": "ERR Eesti (Estonian-language)",
+          "link": "https://www.err.ee/1610236393/lati-tugevdab-piirikaitset-droonide-ja-droonitorjesusteemidega",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "direct"
+        },
+        {
+          "title": "Herem Putini v\u00e4idetest: mitu p\u00e4eva venitamine j\u00e4tab kahtlase mulje",
+          "source": "Postimees Estonian-language",
+          "link": "https://www.postimees.ee/8609226/herem-putini-vaidetest-mitu-paeva-venitamine-jatab-kahtlase-mulje",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "direct"
+        },
+        {
+          "title": "Russian troops in Armenia tried to abduct a soldier who fled Russia",
+          "source": "Meduza",
+          "link": "https://meduza.io/en/news/2026/12/29/russian-troops-in-armenia-tried-to-abduct-a-soldier-who-fled-russia",
+          "categories": [
+            "troop_movement",
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "direct"
+        },
+        {
+          "title": "Downed drone \u201cunequivocally Russian and I\u2019ll send evidence to Kremlin,\u201d says Polish PM after Putin denial",
+          "source": "Notes from Poland",
+          "link": "https://notesfrompoland.com/2026/12/29/downed-drone-unequivocally-russian-and-ill-send-evidence-to-kremlin-says-polish-pm-after-putin-denial/",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-29T13:47:24.882635+00:00",
       "level": "WATCH",
@@ -1345,53 +1425,6 @@
           "route": "gdelt"
         }
       ]
-    },
-    {
-      "ts": "2026-12-26T01:16:47.277380+00:00",
-      "level": "WARN",
-      "count": 2,
-      "failed_count": 1,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 112,
-      "stale_count": 4,
-      "alert_id": "1226-0115",
-      "items": [
-        {
-          "title": "Nato vows to boost defences after Russian missile shot down over Finland",
-          "source": "The Telegraph",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNEJOU0pQR0tXNEg0VHRUMGpGSFRlaWJrS0pzeXBNdFNnNEF4TUZuUzJBX0FjVTdkWm1PUXVQaGxiSjdTQ2FoeG5XQzJxWkpJOVdSdWlDaVVXZ29VOVpFd2ZTX0xBa3VLTlFxVk43Ujk1UXZXUkZCcWdmd3dQSDhrYzFDRzE1QTNFYWRzN3RDcDdGQlIwai1GVmhWWEpscTNNVi0tM0t0OEVCUQ?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier1",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        },
-        {
-          "title": "Nato vows to bolster eastern defences after \u2018Russian missile\u2019 shot down over Finland",
-          "source": "The Independent",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLWFrY2VkTGl4cDZ3bXpKbTdDcm13QmZmLXNlX3hUYkpXQWg5VUlpb2RjRzA4Zk16UGlkVjllM3k3MTAxei1rVXA4WVVZMS1mbmhkZVZQRUowNG40OWxiOF9DRUlySnVhNHVjelBVdlhhV2xRUlR3bGtqY0M3N29JeXJJX1hHZ1BEbjRKc1JobGZKVEN2ZmhLUHk3WjhjeHN4ZDdjOEhDQjd0RXIzUzNYVnBHVUNKXzA?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        }
-      ]
     }
   ],
   "recent_items": [
@@ -2200,7 +2233,7 @@
   "entsoe_outage_count": 0,
   "entsoe_active_outages": [],
   "direct_feed_sources": 58,
-  "last_fastscan_utc": "2026-12-29T10:38:51.818630+00:00",
+  "last_fastscan_utc": "2026-12-29T16:19:24.118686+00:00",
   "fastscan_feeds_ok": 58,
   "longterm": {
     "as_of": "2026-12-28",
@@ -2244,8 +2277,8 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 176,
-    "alerting_scans": 121,
+    "scans": 177,
+    "alerting_scans": 122,
     "held_back_total": 410,
     "held_back_by_reason": [
       {
