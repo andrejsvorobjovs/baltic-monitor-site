@@ -1,20 +1,51 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-30T16:19:31.695727+00:00",
+  "last_run_utc": "2026-12-30T19:56:54.295894+00:00",
   "last_level": "WATCH",
-  "freshness_msg": "Last scan: 3.1h ago",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1041,
+  "total_scans": 1042,
   "quiet_count": 435,
-  "watch_count": 542,
+  "watch_count": 543,
   "warn_count": 64,
   "correction_count": 6,
-  "generated_at": "2026-12-30 19:28 UTC",
+  "generated_at": "2026-12-30 19:56 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-30T19:56:54.311494+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 449,
+      "stale_count": 17,
+      "alert_id": "1230-1955",
+      "items": [
+        {
+          "title": "Putin admits Russian missile entered Finland by mistake",
+          "source": "bignewsnetwork.com",
+          "link": "http://www.bignewsnetwork.com/news/279532165/putin-admits-russian-missile-entered-finland-by-mistake",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "disapproval",
+          "gdelt_subcategory": "Porvoo, Uusimaa Region, Finland",
+          "gdelt_event_code": "112",
+          "goldstein": -2.0,
+          "english": "",
+          "route": "gdelt"
+        }
+      ]
+    },
     {
       "ts": "2026-12-30T16:19:31.656697+00:00",
       "level": "WATCH",
@@ -1376,104 +1407,26 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-12-27T13:48:49.125735+00:00",
-      "level": "WATCH",
-      "count": 5,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 257,
-      "stale_count": 3,
-      "alert_id": "1227-1346",
-      "items": [
-        {
-          "title": "UPDATE: No injuries after Russian drone crashes in southeastern Poland",
-          "source": "Polskie Radio",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaWNyc3gxNUlpY0tBY0Iza2RiR1BOSzFaMVhFLWZuOUdQQ3NKalh1Z0d6WTJhYXdxSDNQN1gweWNWRHlYemJHYVZSWUlPY1o0MlBOejdHMzRuMWx0QVhINjd1SVp5S3Rsdk9XZlNhLWU1dDgyZ25kQkJCQzgxTUFNVTMxWk5TSEVZRlF4M1B4Wm02VG5VVkh6aUFhOExNdmZLZVZIUl9GWk1PR0JqUkc5cnUtN3ROM0lKQ05mYXdVSQ?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        },
-        {
-          "title": "Lenkijoje sudu\u017eo galimai rusi\u0161kas dronas",
-          "source": "Lrytas",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbDFSTEd3azBTZ0pOXzRfV01Pd3RPM1A0WXR5Uk9LM01GZ0hSRjI0ZlNaTHBaWU56S3FpY2t3WWZwLWt6WkYzZktndkhjVGlzNGJIWm5zNkZWOG42QjJSQ093NVprd1hmUzUxN3pqVHN1cnlHdkc4aXJQSXJmZl9xSi1KU1pkek9CSkJ3U0JLZWp2d0dqZmlsNUJkTGVLVHlsOVVlZ3EtM3NHV0l6b0JEVE15T0stRnQwdkYw?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        },
-        {
-          "title": "Lenkijoje sudu\u017eus galimai rusi\u0161kam dronui, socialiniuose tinkluose fiksuojama dezinformacijos banga",
-          "source": "Delfi Lithuania",
-          "link": "https://www.delfi.lt/naujienos/uzsienyje/lenkijoje-suduzus-galimai-rusiskam-dronui-socialiniuose-tinkluose-fiksuojama-dezinformacijos-banga-120353428",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "Poland's military command confirmed that a Russian drone entered Polish airspace on Saturday evening and crashed in a field near Hrubiesz\u00f3w.",
-          "route": "direct"
-        },
-        {
-          "title": "Lenkijoje sudu\u017eo galimai rusi\u0161kas dronas",
-          "source": "Delfi Lithuania",
-          "link": "https://www.delfi.lt/zinios-visiems/naujienos/lenkijoje-suduzo-galimai-rusiskas-dronas-120353385",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "Poland's defence minister reports a suspected Russian drone crashed in a field inside Poland, about 20 km from the Ukrainian border.",
-          "route": "direct"
-        },
-        {
-          "title": "Po drono sudu\u017eimo Pietry\u010di\u0173 Lenkijoje atnaujintas \u017de\u0161uvo oro uosto darbas",
-          "source": "15min (Lithuania)",
-          "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/po-drono-suduzimo-pietryciu-lenkijoje-atnaujintas-zesuvo-oro-uosto-darbas-57-2836956?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "Poland's armed forces command reported that a Russian drone violated Polish airspace and crashed in south-eastern Poland, briefly closing Rzesz\u00f3w airport.",
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-30T19:56:54.338318+00:00",
+      "level": "WATCH",
+      "title": "Putin admits Russian missile entered Finland by mistake",
+      "source": "bignewsnetwork.com",
+      "link": "http://www.bignewsnetwork.com/news/279532165/putin-admits-russian-missile-entered-finland-by-mistake",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "gdelt",
+      "gdelt_category": "disapproval",
+      "gdelt_subcategory": "Porvoo, Uusimaa Region, Finland",
+      "gdelt_event_code": "112",
+      "goldstein": -2.0,
+      "english": ""
+    },
     {
       "ts": "2026-12-30T07:54:04.955988+00:00",
       "level": "WATCH",
@@ -1711,23 +1664,6 @@
       "gdelt_category": "disapproval",
       "gdelt_subcategory": "Moscow, Moskva, Russia",
       "gdelt_event_code": "112",
-      "goldstein": -2.0,
-      "english": ""
-    },
-    {
-      "ts": "2026-12-29T19:57:34.196695+00:00",
-      "level": "WARN",
-      "title": "Poland says crashed drone is Russian",
-      "source": "politicalwire.com",
-      "link": "https://politicalwire.com/2026/12/29/poland-says-crashed-drone-is-russian/",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "gdelt",
-      "gdelt_category": "disapproval",
-      "gdelt_subcategory": "Kremlin, Moskva, Russia",
-      "gdelt_event_code": "110",
       "goldstein": -2.0,
       "english": ""
     }
@@ -2282,7 +2218,7 @@
       "zone": "Lithuania",
       "asset": "Lietuvos elektrine",
       "start": "2026-12-30T08:24Z",
-      "end": "2026-12-31T23:00Z",
+      "end": "2027-01-01T23:00Z",
       "reason": "Failure"
     }
   ],
@@ -2331,9 +2267,9 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 178,
-    "alerting_scans": 122,
-    "held_back_total": 412,
+    "scans": 179,
+    "alerting_scans": 123,
+    "held_back_total": 413,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
@@ -2353,7 +2289,7 @@
       {
         "reason": "reassurance",
         "label": "Denial / no-threat framing",
-        "count": 6
+        "count": 7
       },
       {
         "reason": "scheduled exercise",
