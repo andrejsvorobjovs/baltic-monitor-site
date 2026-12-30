@@ -1,20 +1,68 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-30T07:54:04.890473+00:00",
+  "last_run_utc": "2026-12-30T10:39:07.287782+00:00",
   "last_level": "WATCH",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1038,
+  "total_scans": 1039,
   "quiet_count": 434,
-  "watch_count": 540,
+  "watch_count": 541,
   "warn_count": 64,
   "correction_count": 6,
-  "generated_at": "2026-12-30 07:54 UTC",
+  "generated_at": "2026-12-30 10:39 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-30T10:39:07.261411+00:00",
+      "level": "WATCH",
+      "count": 2,
+      "failed_count": 3,
+      "tier3_count": 0,
+      "sources_scanned": 55,
+      "scan_type": "fast",
+      "gdelt_ran": false,
+      "new_items_count": 229,
+      "stale_count": 0,
+      "alert_id": "1230-1039",
+      "items": [
+        {
+          "title": "Verslo klas\u0117s hibridinio sedano istorija: dingo Jungtin\u0117je Karalyst\u0117je, atsirado Lietuvoje",
+          "source": "15min (Lithuania)",
+          "link": "https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/verslo-klases-hibridinio-sedano-istorija-dingo-jungtineje-karalysteje-atsirado-lietuvoje-59-2838934?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "direct"
+        },
+        {
+          "title": "Multi-million-pound radar contract. Russia\u2019s neighbour strengthens its defences against drones",
+          "source": "Defence24",
+          "link": "https://defence24.com/defence-policy/multi-million-pound-radar-contract-russias-neighbour-strengthens-its-defences-against-drones",
+          "categories": [
+            "troop_movement",
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-30T07:54:04.912352+00:00",
       "level": "WATCH",
@@ -1424,37 +1472,6 @@
           "route": "gdelt"
         }
       ]
-    },
-    {
-      "ts": "2026-12-27T01:16:48.434232+00:00",
-      "level": "WATCH",
-      "count": 1,
-      "failed_count": 1,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 102,
-      "stale_count": 7,
-      "alert_id": "1227-0115",
-      "items": [
-        {
-          "title": "Europe faces renewed threats after suspected Russian missile shot down over Finland",
-          "source": "Le Monde.fr",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQa3R2TjI0Um9nbHp4c1d3SG01bWdYMTlYUUw2djRRZzV6ZGRoallZcnpHeXI3QURwTlNXaUwyMzZxNHRoZHYyanE4Z2VxQ3M2Wk9oaGU4T25fcTFROFl6a25NVTdRdHF6eHhkdWhsX091NlBTaFVfOXMwNHFod0pFSzI0aWpPeXRIcWs5dDNZeVYxSVVlZ2dSd2RDbzFKaG1fV1BjOE5oSWE5TldVMC00NWZycVVwYUtYZ3BjTS1sODFvQmxGVzFKc0tyTFpsRG9QMFkwOWY2TUVSR0d0SS15cm85WGJlSnBwalNOS0xn?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        }
-      ]
     }
   ],
   "recent_items": [
@@ -2263,8 +2280,8 @@
   "entsoe_outage_count": 0,
   "entsoe_active_outages": [],
   "direct_feed_sources": 58,
-  "last_fastscan_utc": "2026-12-30T04:47:23.688606+00:00",
-  "fastscan_feeds_ok": 58,
+  "last_fastscan_utc": "2026-12-30T10:39:07.295208+00:00",
+  "fastscan_feeds_ok": 55,
   "longterm": {
     "as_of": "2026-12-29",
     "window_days": 30,
