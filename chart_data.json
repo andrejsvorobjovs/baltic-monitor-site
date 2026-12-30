@@ -7258,6 +7258,13 @@
       "count": 0,
       "tier3_count": 0,
       "tone": null
+    },
+    {
+      "ts": "2026-12-30T07:54:04.912352+00:00",
+      "level": "WATCH",
+      "count": 6,
+      "tier3_count": 0,
+      "tone": -5.633333333333334
     }
   ],
   "gpsjam_points": [
@@ -10198,6 +10205,10 @@
     {
       "ts": "2026-12-30T01:15:00.560908+00:00",
       "count": 255
+    },
+    {
+      "ts": "2026-12-30T07:52:58.579445+00:00",
+      "count": 287
     }
   ],
   "military_points": [
@@ -12740,6 +12751,10 @@
     {
       "ts": "2026-12-30T01:15:00.993331+00:00",
       "count": 0
+    },
+    {
+      "ts": "2026-12-30T07:52:59.365729+00:00",
+      "count": 0
     }
   ],
   "firms_points": [
@@ -14966,6 +14981,10 @@
     {
       "ts": "2026-12-30T01:15:04.166609+00:00",
       "count": 7
+    },
+    {
+      "ts": "2026-12-30T07:53:01.919548+00:00",
+      "count": 9
     }
   ],
   "entsoe_points": [
@@ -17111,6 +17130,10 @@
     },
     {
       "ts": "2026-12-30T01:15:43.497192+00:00",
+      "count": 0
+    },
+    {
+      "ts": "2026-12-30T07:53:34.359609+00:00",
       "count": 0
     }
   ],
@@ -29582,6 +29605,37 @@
             "signal": "ais",
             "pct": 45,
             "direction": "above"
+          }
+        ],
+        "steady": [
+          "firms"
+        ]
+      },
+      "band_key": "normal",
+      "band_record_scans": null
+    },
+    {
+      "ts": "2026-12-30T07:53:34.364701+00:00",
+      "deviation_pct": -9.49124434110159,
+      "sources_included": 4,
+      "narrative": "GPS jamming 22% below baseline; AIS vessel activity 63% above baseline; military aircraft 100% below baseline; thermal hotspots steady.",
+      "band": "within normal range",
+      "narrative_parts": {
+        "moved": [
+          {
+            "signal": "gpsjam",
+            "pct": 22,
+            "direction": "below"
+          },
+          {
+            "signal": "ais",
+            "pct": 63,
+            "direction": "above"
+          },
+          {
+            "signal": "military",
+            "pct": 100,
+            "direction": "below"
           }
         ],
         "steady": [

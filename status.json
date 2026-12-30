@@ -1,20 +1,132 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-30T01:16:13.477586+00:00",
-  "last_level": "QUIET",
-  "freshness_msg": "Last scan: 5.0h ago",
+  "last_run_utc": "2026-12-30T07:54:04.890473+00:00",
+  "last_level": "WATCH",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1037,
+  "total_scans": 1038,
   "quiet_count": 434,
-  "watch_count": 539,
+  "watch_count": 540,
   "warn_count": 64,
   "correction_count": 6,
-  "generated_at": "2026-12-30 06:14 UTC",
+  "generated_at": "2026-12-30 07:54 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-30T07:54:04.912352+00:00",
+      "level": "WATCH",
+      "count": 6,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 411,
+      "stale_count": 5,
+      "alert_id": "1230-0752",
+      "items": [
+        {
+          "title": "Finland shoots nuclear capable Russian missile first wwii Putin warning",
+          "source": "foxnews.com",
+          "link": "https://www.foxnews.com/world/finland-shoots-nuclear-capable-russian-missile-first-wwii-putin-warning",
+          "categories": [
+            "baltic_specific",
+            "diplomatic",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "a rejection",
+          "gdelt_subcategory": "Porvoo, Uusimaa Region, Finland",
+          "gdelt_event_code": "120",
+          "goldstein": -4.0,
+          "english": "",
+          "route": "gdelt"
+        },
+        {
+          "title": "Polands pm airspace violations are a Russian plot to split NATO",
+          "source": "oann.com",
+          "link": "https://www.oann.com/newsroom/polands-pm-airspace-violations-are-a-russian-plot-to-split-nato/",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "fighting",
+          "gdelt_subcategory": "Kremlin, Moskva, Russia",
+          "gdelt_event_code": "190",
+          "goldstein": -10.0,
+          "english": "",
+          "route": "gdelt"
+        },
+        {
+          "title": "Russia threatened europe Finland missile Ukraine war ceasefire",
+          "source": "independent.co.uk",
+          "link": "https://www.independent.co.uk/news/world/europe/russia-threatened-europe-finland-missile-ukraine-war-ceasefire-b3109662.html",
+          "categories": [
+            "baltic_specific",
+            "diplomatic"
+          ],
+          "tier": "gdelt",
+          "gdelt_category": "disapproval",
+          "gdelt_subcategory": "Moscow, Moskva, Russia",
+          "gdelt_event_code": "112",
+          "goldstein": -2.0,
+          "english": "",
+          "route": "gdelt"
+        },
+        {
+          "title": "Drone debris continues to wash up on Estonia's beaches",
+          "source": "ERR News (Estonia)",
+          "link": "https://news.err.ee/1610236735/drone-debris-continues-to-wash-up-on-estonia-s-beaches",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "direct"
+        },
+        {
+          "title": "Minhenes dro\u0161\u012bbas konferences vad\u012bt\u0101js br\u012bdina par milit\u0101r\u0101s eskal\u0101cijas risku",
+          "source": "Diena (Latvia)",
+          "link": "https://diena.lv/raksts/pasaule/eiropa/minhenes-drosibas-konferences-vaditajs-bridina-par-militaras-eskalacijas-risku?utm_source=rss&utm_campaign=rss&utm_medium=links",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "direct"
+        },
+        {
+          "title": "\u00ab\u041a\u0440\u0430\u043c\u0430\u0442\u043e\u0440\u0441\u043a\u0430 \u043d\u0435 \u0431\u0443\u0434\u0435\u0442 \u2014 \u0438 \u0414\u043e\u043d\u0431\u0430\u0441\u0441\u0430 \u043d\u0435 \u0431\u0443\u0434\u0435\u0442\u00bb",
+          "source": "Novaya Gazeta Europe",
+          "link": "https://novayagazeta.eu/articles/2026/12/30/kramatorska-ne-budet-i-donbassa-ne-budet",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-30T01:16:13.497762+00:00",
       "level": "QUIET",
@@ -1343,104 +1455,112 @@
           "route": "google"
         }
       ]
-    },
-    {
-      "ts": "2026-12-26T22:46:38.826451+00:00",
-      "level": "WARN",
-      "count": 5,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 58,
-      "scan_type": "fast",
-      "gdelt_ran": false,
-      "new_items_count": 79,
-      "stale_count": 1,
-      "alert_id": "1226-2246",
-      "items": [
-        {
-          "title": "Poola teatel rikkus Venemaa droon nende \u00f5huruumi",
-          "source": "ERR Eesti (Estonian-language)",
-          "link": "https://www.err.ee/1610234161/poola-teatel-rikkus-venemaa-droon-nende-ohuruumi",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "Poland's military reports a Russian drone entered Polish airspace on Saturday and came down in south-eastern Poland, likely diverted by Ukrainian electronic warfare.",
-          "route": "direct"
-        },
-        {
-          "title": "Polijas gaisa telp\u0101 ielidojis Krievijas drons",
-          "source": "TVNET (Latvia)",
-          "link": "https://www.tvnet.lv/8607748/polijas-gaisa-telpa-ielidojis-krievijas-drons",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "A Russian drone entered Polish airspace and crashed near Hrubiesz\u00f3w, and the rules count a drone that actually entered Poland as a signal even if it was likely diverted by electronic warfare.",
-          "route": "direct"
-        },
-        {
-          "title": "Vene droon rikkus enne allakukkumist Poola \u00f5huruumi",
-          "source": "Postimees Estonian-language",
-          "link": "https://maailm.postimees.ee/8607746/vene-droon-rikkus-enne-allakukkumist-poola-ohuruumi",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "Polish officials report a Russian drone entered Polish airspace before crashing during a large strike on Ukraine.",
-          "route": "direct"
-        },
-        {
-          "title": "Polish Army Says Airspace Breached by Russian Drone",
-          "source": "Moscow Times",
-          "link": "https://www.themoscowtimes.com/2026/12/26/polish-army-says-airspace-breached-by-russian-drone-a812621",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "direct"
-        },
-        {
-          "title": "Vene droon sisenes Poola \u00f5huruumi",
-          "source": "Aripaev (Estonia)",
-          "link": "https://www.aripaev.ee/uudised/2026/12/26/vene-droon-sisenes-poola-ohuruumi",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "Polish forces report that a Russian drone entered Polish airspace on Saturday evening during a large attack on Ukraine.",
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-30T07:54:04.955988+00:00",
+      "level": "WATCH",
+      "title": "\u00ab\u041a\u0440\u0430\u043c\u0430\u0442\u043e\u0440\u0441\u043a\u0430 \u043d\u0435 \u0431\u0443\u0434\u0435\u0442 \u2014 \u0438 \u0414\u043e\u043d\u0431\u0430\u0441\u0441\u0430 \u043d\u0435 \u0431\u0443\u0434\u0435\u0442\u00bb",
+      "source": "Novaya Gazeta Europe",
+      "link": "https://novayagazeta.eu/articles/2026/12/30/kramatorska-ne-budet-i-donbassa-ne-budet",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null,
+      "english": ""
+    },
+    {
+      "ts": "2026-12-30T07:54:04.955988+00:00",
+      "level": "WATCH",
+      "title": "Minhenes dro\u0161\u012bbas konferences vad\u012bt\u0101js br\u012bdina par milit\u0101r\u0101s eskal\u0101cijas risku",
+      "source": "Diena (Latvia)",
+      "link": "https://diena.lv/raksts/pasaule/eiropa/minhenes-drosibas-konferences-vaditajs-bridina-par-militaras-eskalacijas-risku?utm_source=rss&utm_campaign=rss&utm_medium=links",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null,
+      "english": ""
+    },
+    {
+      "ts": "2026-12-30T07:54:04.955988+00:00",
+      "level": "WATCH",
+      "title": "Drone debris continues to wash up on Estonia's beaches",
+      "source": "ERR News (Estonia)",
+      "link": "https://news.err.ee/1610236735/drone-debris-continues-to-wash-up-on-estonia-s-beaches",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null,
+      "english": ""
+    },
+    {
+      "ts": "2026-12-30T07:54:04.955988+00:00",
+      "level": "WATCH",
+      "title": "Russia threatened europe Finland missile Ukraine war ceasefire",
+      "source": "independent.co.uk",
+      "link": "https://www.independent.co.uk/news/world/europe/russia-threatened-europe-finland-missile-ukraine-war-ceasefire-b3109662.html",
+      "categories": [
+        "baltic_specific",
+        "diplomatic"
+      ],
+      "tier": "gdelt",
+      "gdelt_category": "disapproval",
+      "gdelt_subcategory": "Moscow, Moskva, Russia",
+      "gdelt_event_code": "112",
+      "goldstein": -2.0,
+      "english": ""
+    },
+    {
+      "ts": "2026-12-30T07:54:04.955988+00:00",
+      "level": "WATCH",
+      "title": "Polands pm airspace violations are a Russian plot to split NATO",
+      "source": "oann.com",
+      "link": "https://www.oann.com/newsroom/polands-pm-airspace-violations-are-a-russian-plot-to-split-nato/",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "gdelt",
+      "gdelt_category": "fighting",
+      "gdelt_subcategory": "Kremlin, Moskva, Russia",
+      "gdelt_event_code": "190",
+      "goldstein": -10.0,
+      "english": ""
+    },
+    {
+      "ts": "2026-12-30T07:54:04.955988+00:00",
+      "level": "WATCH",
+      "title": "Finland shoots nuclear capable Russian missile first wwii Putin warning",
+      "source": "foxnews.com",
+      "link": "https://www.foxnews.com/world/finland-shoots-nuclear-capable-russian-missile-first-wwii-putin-warning",
+      "categories": [
+        "baltic_specific",
+        "diplomatic",
+        "hybrid_incident"
+      ],
+      "tier": "gdelt",
+      "gdelt_category": "a rejection",
+      "gdelt_subcategory": "Porvoo, Uusimaa Region, Finland",
+      "gdelt_event_code": "120",
+      "goldstein": -4.0,
+      "english": ""
+    },
     {
       "ts": "2026-12-29T19:57:34.196695+00:00",
       "level": "WARN",
@@ -1593,109 +1713,6 @@
       "gdelt_subcategory": "Kremlin, Moskva, Russia",
       "gdelt_event_code": "110",
       "goldstein": -2.0,
-      "english": ""
-    },
-    {
-      "ts": "2026-12-29T19:57:34.196695+00:00",
-      "level": "WARN",
-      "title": "Technical matter Putin admits second breach Finnish airspace two days after russias missile",
-      "source": "ibtimes.co.uk",
-      "link": "https://www.ibtimes.co.uk/technical-matter-putin-admits-second-breach-finnish-airspace-two-days-after-russias-missile-1841523",
-      "categories": [
-        "troop_movement",
-        "baltic_specific"
-      ],
-      "tier": "gdelt",
-      "gdelt_category": "a threat",
-      "gdelt_subcategory": "Moscow, Moskva, Russia",
-      "gdelt_event_code": "130",
-      "goldstein": -4.4,
-      "english": ""
-    },
-    {
-      "ts": "2026-12-29T19:57:34.196695+00:00",
-      "level": "WARN",
-      "title": "Putin admits Russian cruise missile entered Finnish airspace",
-      "source": "the-star.co.ke",
-      "link": "https://www.the-star.co.ke/news/world/2026-12-29-putin-admits-russian-cruise-missile-entered-finnish-airspace",
-      "categories": [
-        "troop_movement",
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "gdelt",
-      "gdelt_category": "a threat",
-      "gdelt_subcategory": "Moscow, Moskva, Russia",
-      "gdelt_event_code": "130",
-      "goldstein": -4.4,
-      "english": ""
-    },
-    {
-      "ts": "2026-12-29T19:57:34.196695+00:00",
-      "level": "WARN",
-      "title": "Polands tusk warns of Russian attempts to divide NATO with airspace violations",
-      "source": "ghanamma.com",
-      "link": "https://www.ghanamma.com/2026/12/29/polands-tusk-warns-of-russian-attempts-to-divide-nato-with-airspace-violations/",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "gdelt",
-      "gdelt_category": "a rejection",
-      "gdelt_subcategory": "Moscow, Moskva, Russia",
-      "gdelt_event_code": "128",
-      "goldstein": -5.0,
-      "english": ""
-    },
-    {
-      "ts": "2026-12-29T19:57:34.196695+00:00",
-      "level": "WARN",
-      "title": "Russias historic ultimatum to NATO return to 1997 borders as 50 cargo planes land in Kaliningrad",
-      "source": "bankingnews.gr",
-      "link": "https://www.bankingnews.gr/diethni/articles/919829/russias-historic-ultimatum-to-nato-return-to-1997-borders-as-50-cargo-planes-land-in-kaliningrad",
-      "categories": [
-        "baltic_specific",
-        "diplomatic"
-      ],
-      "tier": "gdelt",
-      "gdelt_category": "a threat",
-      "gdelt_subcategory": "Moscow, Moskva, Russia",
-      "gdelt_event_code": "139",
-      "goldstein": -7.0,
-      "english": ""
-    },
-    {
-      "ts": "2026-12-29T19:57:34.196695+00:00",
-      "level": "WARN",
-      "title": "Finland boosts air defences after shooting down Russian missile",
-      "source": "aljazeera.com",
-      "link": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "gdelt",
-      "gdelt_category": "fighting",
-      "gdelt_subcategory": "Moscow, Moskva, Russia",
-      "gdelt_event_code": "192",
-      "goldstein": -9.5,
-      "english": ""
-    },
-    {
-      "ts": "2026-12-29T19:57:34.196695+00:00",
-      "level": "WARN",
-      "title": "Putin nuclear threat Finland missile incursion",
-      "source": "newsweek.com",
-      "link": "https://www.newsweek.com/putin-nuclear-threat-finland-missile-incursion-12887093",
-      "categories": [
-        "baltic_specific",
-        "diplomatic"
-      ],
-      "tier": "gdelt",
-      "gdelt_category": "fighting",
-      "gdelt_subcategory": "Kremlin, Moskva, Russia",
-      "gdelt_event_code": "190",
-      "goldstein": -10.0,
       "english": ""
     }
   ],
@@ -2290,9 +2307,9 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 176,
-    "alerting_scans": 121,
-    "held_back_total": 412,
+    "scans": 177,
+    "alerting_scans": 122,
+    "held_back_total": 413,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
@@ -2302,7 +2319,7 @@
       {
         "reason": "already alerted",
         "label": "Same story already alerted",
-        "count": 148
+        "count": 149
       },
       {
         "reason": "speculation",
