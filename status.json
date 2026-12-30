@@ -1,20 +1,67 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-30T13:49:15.288184+00:00",
-  "last_level": "QUIET",
+  "last_run_utc": "2026-12-30T16:19:31.695727+00:00",
+  "last_level": "WATCH",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1040,
+  "total_scans": 1041,
   "quiet_count": 435,
-  "watch_count": 541,
+  "watch_count": 542,
   "warn_count": 64,
   "correction_count": 6,
-  "generated_at": "2026-12-30 13:49 UTC",
+  "generated_at": "2026-12-30 16:19 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-30T16:19:31.656697+00:00",
+      "level": "WATCH",
+      "count": 2,
+      "failed_count": 2,
+      "tier3_count": 0,
+      "sources_scanned": 56,
+      "scan_type": "fast",
+      "gdelt_ran": false,
+      "new_items_count": 189,
+      "stale_count": 0,
+      "alert_id": "1230-1619",
+      "items": [
+        {
+          "title": "Estijos Baltijos j\u016bros pakrant\u0117je aptiktos dron\u0173 nuolau\u017eos",
+          "source": "Delfi Lithuania",
+          "link": "https://www.delfi.lt/naujienos/uzsienyje/estijos-baltijos-juros-pakranteje-aptiktos-dronu-nuolauzos-120354954",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "direct"
+        },
+        {
+          "title": "Rusijos kariai Arm\u0117nijoje band\u0117 kai k\u0105 pagrobti",
+          "source": "15min (Lithuania)",
+          "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/rusijos-kariai-armenijoje-bande-kai-ka-pagrobti-57-2839260?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+          "categories": [
+            "baltic_specific",
+            "economic_military"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-30T13:49:15.310573+00:00",
       "level": "QUIET",
@@ -1424,37 +1471,6 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-12-27T10:38:53.808826+00:00",
-      "level": "WATCH",
-      "count": 1,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 58,
-      "scan_type": "fast",
-      "gdelt_ran": false,
-      "new_items_count": 168,
-      "stale_count": 0,
-      "alert_id": "1227-1038",
-      "items": [
-        {
-          "title": "\u0423\u043a\u0440\u0430\u0438\u043d\u0441\u043a\u0438\u0435 \u0432\u043e\u0439\u0441\u043a\u0430 \u0430\u0442\u0430\u043a\u043e\u0432\u0430\u043b\u0438 \u043e\u0431\u043e\u0440\u043e\u043d\u043d\u044b\u0439 \u0437\u0430\u0432\u043e\u0434 \u043f\u043e\u0434 \u0411\u0440\u044f\u043d\u0441\u043a\u043e\u043c \u0438 \u0432\u043e\u0435\u043d\u043d\u044b\u0435 \u0430\u044d\u0440\u043e\u0434\u0440\u043e\u043c\u044b \u0432 \u041a\u0440\u0430\u0441\u043d\u043e\u0434\u0430\u0440\u0441\u043a\u043e\u043c \u043a\u0440\u0430\u0435",
-          "source": "Novaya Gazeta Europe",
-          "link": "https://novayagazeta.eu/articles/2026/12/27/ukrainskie-voiska-atakovali-oboronnyi-zavod-pod-brianskom-i-voennye-aerodromy-v-krasnodarskom-krae-news",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "Poland's defence minister reports a suspected Russian drone crashed on Polish territory about 20 km from the Ukrainian border, an incursion into a monitored country.",
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
@@ -2271,8 +2287,8 @@
     }
   ],
   "direct_feed_sources": 58,
-  "last_fastscan_utc": "2026-12-30T10:39:07.295208+00:00",
-  "fastscan_feeds_ok": 55,
+  "last_fastscan_utc": "2026-12-30T16:19:31.705761+00:00",
+  "fastscan_feeds_ok": 56,
   "longterm": {
     "as_of": "2026-12-29",
     "window_days": 30,
@@ -2317,7 +2333,7 @@
     "window_days": 30,
     "scans": 178,
     "alerting_scans": 122,
-    "held_back_total": 413,
+    "held_back_total": 412,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
@@ -2337,7 +2353,7 @@
       {
         "reason": "reassurance",
         "label": "Denial / no-threat framing",
-        "count": 7
+        "count": 6
       },
       {
         "reason": "scheduled exercise",
