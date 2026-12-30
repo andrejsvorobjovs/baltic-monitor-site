@@ -1,20 +1,34 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-30T10:39:07.287782+00:00",
-  "last_level": "WATCH",
+  "last_run_utc": "2026-12-30T13:49:15.288184+00:00",
+  "last_level": "QUIET",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1039,
-  "quiet_count": 434,
+  "total_scans": 1040,
+  "quiet_count": 435,
   "watch_count": 541,
   "warn_count": 64,
   "correction_count": 6,
-  "generated_at": "2026-12-30 10:39 UTC",
+  "generated_at": "2026-12-30 13:49 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-30T13:49:15.310573+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": false,
+      "new_items_count": 391,
+      "stale_count": 8,
+      "alert_id": null,
+      "items": []
+    },
     {
       "ts": "2026-12-30T10:39:07.261411+00:00",
       "level": "WATCH",
@@ -1441,37 +1455,6 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-12-27T07:57:17.352931+00:00",
-      "level": "WATCH",
-      "count": 1,
-      "failed_count": 1,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": true,
-      "new_items_count": 224,
-      "stale_count": 1,
-      "alert_id": "1227-0752",
-      "items": [
-        {
-          "title": "Another Russian drone enters NATO airspace Poland says",
-          "source": "washingtonexaminer.com",
-          "link": "https://www.washingtonexaminer.com/news/world/4844942/another-russian-drone-enters-nato-airspace-poland-says/",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "a force posture",
-          "gdelt_subcategory": "Hrubieszow, Lubelskie, Poland",
-          "gdelt_event_code": "150",
-          "goldstein": -7.2,
-          "english": "",
-          "route": "gdelt"
-        }
-      ]
     }
   ],
   "recent_items": [
@@ -2277,8 +2260,16 @@
       }
     }
   ],
-  "entsoe_outage_count": 0,
-  "entsoe_active_outages": [],
+  "entsoe_outage_count": 1,
+  "entsoe_active_outages": [
+    {
+      "zone": "Lithuania",
+      "asset": "Lietuvos elektrine",
+      "start": "2026-12-30T08:24Z",
+      "end": "2026-12-31T23:00Z",
+      "reason": "Failure"
+    }
+  ],
   "direct_feed_sources": 58,
   "last_fastscan_utc": "2026-12-30T10:39:07.295208+00:00",
   "fastscan_feeds_ok": 55,
@@ -2324,7 +2315,7 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 177,
+    "scans": 178,
     "alerting_scans": 122,
     "held_back_total": 413,
     "held_back_by_reason": [
