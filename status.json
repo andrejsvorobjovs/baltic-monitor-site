@@ -1,20 +1,51 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-30T19:56:54.295894+00:00",
+  "last_run_utc": "2026-12-30T22:28:27.504263+00:00",
   "last_level": "WATCH",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1042,
+  "total_scans": 1043,
   "quiet_count": 435,
-  "watch_count": 543,
+  "watch_count": 544,
   "warn_count": 64,
   "correction_count": 6,
-  "generated_at": "2026-12-30 19:56 UTC",
+  "generated_at": "2026-12-30 22:28 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-30T22:28:27.478785+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 1,
+      "tier3_count": 0,
+      "sources_scanned": 57,
+      "scan_type": "fast",
+      "gdelt_ran": false,
+      "new_items_count": 102,
+      "stale_count": 1,
+      "alert_id": "1230-2228",
+      "items": [
+        {
+          "title": "Moscow is trying to scare Russians with talk of a NATO blockade of Kaliningrad. Meduza visited the exclave and met just one person who believes a major war is coming \u2014 a radical pro-Kremlin activist.",
+          "source": "Meduza",
+          "link": "https://meduza.io/en/feature/2026/12/30/moscow-is-trying-to-scare-russians-with-talk-of-a-nato-blockade-of-kaliningrad-meduza-visited-the-exclave-and-met-just-one-person-who-believes-a-major-war-is-coming-a-radical-pro-kremlin-activist",
+          "categories": [
+            "baltic_specific",
+            "diplomatic"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-30T19:56:54.311494+00:00",
       "level": "WATCH",
@@ -1312,101 +1343,6 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-12-27T19:58:26.499379+00:00",
-      "level": "WARN",
-      "count": 5,
-      "failed_count": 2,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": true,
-      "new_items_count": 339,
-      "stale_count": 2,
-      "alert_id": "1227-1956",
-      "items": [
-        {
-          "title": "Russian drone that crashed in Poland was armed with a warhead, officials say",
-          "source": "TVP World",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkltdHEwU2JQbEpoWHVtZmRuc0RXbWxiYjVQU0FlSUVUa1VoQ2JWYWtqa0syVWZrUHBMNktMa00xYWY1QVZyNlk0d3BSdk5kQnFhcEpIeVp3VEVackZDTzVJOVE0QTdUcTd1RnZCVGxub0dZLXgxREYwc29EZmFReEd5NXhnX0IzU0V2bmFZSGY1aGFBTFcwMDJ6QmlCaEJ4SHh4cg?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        },
-        {
-          "title": "Russian strikes kill 10 across Ukraine as moldova Poland report drone incursions article",
-          "source": "moneycontrol.com",
-          "link": "https://www.moneycontrol.com/world/russian-strikes-kill-10-across-ukraine-as-moldova-poland-report-drone-incursions-article-14112003.html",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "a rejection",
-          "gdelt_subcategory": "Antti, Southwest Finland, Finland",
-          "gdelt_event_code": "128",
-          "goldstein": -5.0,
-          "english": "",
-          "route": "gdelt"
-        },
-        {
-          "title": "Poland says Russian drone crashed on its territory",
-          "source": "omanobserver.om",
-          "link": "https://www.omanobserver.om/article/1201711/world/europe/poland-says-russian-drone-crashed-on-its-territory",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "a rejection",
-          "gdelt_subcategory": "Hrubieszow, Lubelskie, Poland",
-          "gdelt_event_code": "120",
-          "goldstein": -4.0,
-          "english": "",
-          "route": "gdelt"
-        },
-        {
-          "title": "Russia Ukraine war Poland drone attack",
-          "source": "newsday.com",
-          "link": "https://www.newsday.com/news/nation/russia-ukraine-war-poland-drone-attack-p65467",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "disapproval",
-          "gdelt_subcategory": "Bryansk, Bryanskaya Oblast', Russia",
-          "gdelt_event_code": "112",
-          "goldstein": -2.0,
-          "english": "",
-          "route": "gdelt"
-        },
-        {
-          "title": "Polij\u0101 nokritu\u0161ais drons bijis apr\u012bkots ar kaujas galvi\u0146u",
-          "source": "LA.LV (Latvijas Avize)",
-          "link": "https://www.la.lv/polija-nokritusais-drons-bijis-aprikots-ar-kaujas-galvinu",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "A Russian drone carrying a warhead violated Polish airspace on 26 December and exploded in a village in Lublin province, damaging windows at three farms.",
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
@@ -2223,8 +2159,8 @@
     }
   ],
   "direct_feed_sources": 58,
-  "last_fastscan_utc": "2026-12-30T16:19:31.705761+00:00",
-  "fastscan_feeds_ok": 56,
+  "last_fastscan_utc": "2026-12-30T22:28:27.513267+00:00",
+  "fastscan_feeds_ok": 57,
   "longterm": {
     "as_of": "2026-12-29",
     "window_days": 30,
@@ -2269,7 +2205,7 @@
     "window_days": 30,
     "scans": 179,
     "alerting_scans": 123,
-    "held_back_total": 413,
+    "held_back_total": 412,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
@@ -2284,7 +2220,7 @@
       {
         "reason": "speculation",
         "label": "Analysis or scenario piece",
-        "count": 29
+        "count": 28
       },
       {
         "reason": "reassurance",
