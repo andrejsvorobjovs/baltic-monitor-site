@@ -1,20 +1,51 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-30T22:28:27.504263+00:00",
+  "last_run_utc": "2026-12-31T01:15:13.610595+00:00",
   "last_level": "WATCH",
-  "freshness_msg": "Last scan: 0.3h ago",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1043,
+  "total_scans": 1044,
   "quiet_count": 435,
-  "watch_count": 544,
+  "watch_count": 545,
   "warn_count": 64,
   "correction_count": 6,
-  "generated_at": "2026-12-30 22:46 UTC",
+  "generated_at": "2026-12-31 01:15 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-31T01:15:13.631288+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 2,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": false,
+      "new_items_count": 66,
+      "stale_count": 5,
+      "alert_id": "1231-0114",
+      "items": [
+        {
+          "title": "Tusk potwierdza rosyjskie pochodzenie drona, kt\u00f3ry spad\u0142 w Polsce. \u201eDowody wy\u015bl\u0119 na Kreml\u201d",
+          "source": "Londynek.net",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53WTZQbU90bHhQcUZTbFQzWC1Vemw4Y3p1OEotZmpKMzk1TTBqam9IbE5mX2V4ZUlpMjdRMzBheUwyYzRPSUlFY0NtWlV6d3ZjOVR6aDFJWkt0MnB1VTNxanhmMHpoWmNwYzF3?oc=5",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "google"
+        }
+      ]
+    },
     {
       "ts": "2026-12-30T22:28:27.478785+00:00",
       "level": "WATCH",
@@ -1312,40 +1343,26 @@
           "route": "google"
         }
       ]
-    },
-    {
-      "ts": "2026-12-27T21:00:07.076545+00:00",
-      "level": "WATCH",
-      "count": 1,
-      "failed_count": 1,
-      "tier3_count": 0,
-      "sources_scanned": 57,
-      "scan_type": "fast",
-      "gdelt_ran": false,
-      "new_items_count": 50,
-      "stale_count": 0,
-      "alert_id": "1227-2100",
-      "items": [
-        {
-          "title": "Nato Ylelle: Nato l\u00e4hett\u00e4\u00e4 tutkavalvontakoneensa Pohjoismaiden ylle tammikuussa",
-          "source": "Yle News (Finland)",
-          "link": "https://yle.fi/a/74-20264121?origin=rss",
-          "categories": [
-            "hybrid_incident",
-            "baltic_specific"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "Finland's air force shot down a Russian cruise missile inside Finnish airspace this week, and a Russian drone fell in Poland; NATO is responding by moving an AWACS surveillance plane north.",
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
+    {
+      "ts": "2026-12-31T01:15:13.668865+00:00",
+      "level": "WATCH",
+      "title": "Tusk potwierdza rosyjskie pochodzenie drona, kt\u00f3ry spad\u0142 w Polsce. \u201eDowody wy\u015bl\u0119 na Kreml\u201d",
+      "source": "Londynek.net",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53WTZQbU90bHhQcUZTbFQzWC1Vemw4Y3p1OEotZmpKMzk1TTBqam9IbE5mX2V4ZUlpMjdRMzBheUwyYzRPSUlFY0NtWlV6d3ZjOVR6aDFJWkt0MnB1VTNxanhmMHpoWmNwYzF3?oc=5",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null,
+      "english": ""
+    },
     {
       "ts": "2026-12-30T19:56:54.338318+00:00",
       "level": "WATCH",
@@ -1584,23 +1601,6 @@
       "gdelt_subcategory": "",
       "gdelt_event_code": "",
       "goldstein": null,
-      "english": ""
-    },
-    {
-      "ts": "2026-12-29T19:57:34.196695+00:00",
-      "level": "WARN",
-      "title": "Trump NATO cuba attack alliance Russia Putin war military",
-      "source": "foreignpolicy.com",
-      "link": "https://foreignpolicy.com/2026/12/29/trump-nato-cuba-attack-alliance-russia-putin-war-military/",
-      "categories": [
-        "diplomatic",
-        "nato_conflict_risk"
-      ],
-      "tier": "gdelt",
-      "gdelt_category": "disapproval",
-      "gdelt_subcategory": "Moscow, Moskva, Russia",
-      "gdelt_event_code": "112",
-      "goldstein": -2.0,
       "english": ""
     }
   ],
@@ -2162,32 +2162,32 @@
   "last_fastscan_utc": "2026-12-30T22:46:09.889310+00:00",
   "fastscan_feeds_ok": 58,
   "longterm": {
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "window_days": 30,
     "trend_days": 7,
     "news": {
       "level": "ELEVATED",
       "trend": "up",
       "since": "2026-12-28",
-      "value": 142,
+      "value": 124,
       "thresholds": [
-        64.8,
+        65.0,
         119.0
       ],
       "baseline_from": "2026-09-14",
-      "baseline_days": 78
+      "baseline_days": 79
     },
     "sensors": {
       "level": "LOW",
       "trend": "down",
       "since": "2026-10-09",
-      "value": 0.88,
+      "value": 0.87,
       "thresholds": [
         0.88,
         1.25
       ],
       "baseline_from": "2026-08-14",
-      "baseline_days": 109,
+      "baseline_days": 110,
       "seasonal_adjusted": false
     },
     "breaks": [
