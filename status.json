@@ -1,20 +1,51 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-31T07:54:52.917599+00:00",
+  "last_run_utc": "2026-12-31T10:39:06.453544+00:00",
   "last_level": "WATCH",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1045,
+  "total_scans": 1046,
   "quiet_count": 435,
-  "watch_count": 546,
+  "watch_count": 547,
   "warn_count": 64,
   "correction_count": 6,
-  "generated_at": "2026-12-31 07:54 UTC",
+  "generated_at": "2026-12-31 10:39 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-31T10:39:06.415711+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 1,
+      "tier3_count": 0,
+      "sources_scanned": 57,
+      "scan_type": "fast",
+      "gdelt_ran": false,
+      "new_items_count": 253,
+      "stale_count": 2,
+      "alert_id": "1231-1039",
+      "items": [
+        {
+          "title": "Gads, kas main\u012bja politisko ainavu un p\u0101rbaud\u012bja pasaules dro\u0161\u012bbu. Atskats uz 2026. gada notikumiem",
+          "source": "LSM Latvian-language",
+          "link": "https://www.lsm.lv/raksts/zinas/latvija/31.12.2026-gads-kas-mainija-politisko-ainavu-un-parbaudija-pasaules-drosibu-atskats-uz-2026-gada-notikumiem.a677974/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-31T07:54:52.940974+00:00",
       "level": "WATCH",
@@ -1345,20 +1376,6 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-12-28T07:55:04.064836+00:00",
-      "level": "QUIET",
-      "count": 0,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": true,
-      "new_items_count": 457,
-      "stale_count": 5,
-      "alert_id": null,
-      "items": []
     }
   ],
   "recent_items": [
@@ -2167,8 +2184,8 @@
   "entsoe_outage_count": 0,
   "entsoe_active_outages": [],
   "direct_feed_sources": 58,
-  "last_fastscan_utc": "2026-12-31T04:47:54.989014+00:00",
-  "fastscan_feeds_ok": 55,
+  "last_fastscan_utc": "2026-12-31T10:39:06.463166+00:00",
+  "fastscan_feeds_ok": 57,
   "longterm": {
     "as_of": "2026-12-30",
     "window_days": 30,
