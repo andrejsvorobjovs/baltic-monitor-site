@@ -1,20 +1,51 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-31T19:58:15.685406+00:00",
+  "last_run_utc": "2026-12-31T22:46:10.243246+00:00",
   "last_level": "WATCH",
-  "freshness_msg": "Last scan: 2.2h ago",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1049,
+  "total_scans": 1050,
   "quiet_count": 435,
-  "watch_count": 550,
+  "watch_count": 551,
   "warn_count": 64,
   "correction_count": 6,
-  "generated_at": "2026-12-31 22:11 UTC",
+  "generated_at": "2026-12-31 22:46 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-31T22:46:10.196120+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 1,
+      "tier3_count": 0,
+      "sources_scanned": 57,
+      "scan_type": "fast",
+      "gdelt_ran": false,
+      "new_items_count": 104,
+      "stale_count": 0,
+      "alert_id": "1231-2246",
+      "items": [
+        {
+          "title": "Par spiego\u0161anu Krievijas lab\u0101 noties\u0101tais elektri\u0137is nev\u0113las s\u0113d\u0113t cietum\u0101 un p\u0101rs\u016bdz spriedumu",
+          "source": "Jauns.lv (Latvia)",
+          "link": "https://jauns.lv/raksts/zinas/744889-par-spiegosanu-krievijas-laba-notiesatais-elektrikis-nevelas-sedet-cietuma-un-parsudz-spriedumu",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-31T19:58:15.704095+00:00",
       "level": "WATCH",
@@ -1328,166 +1359,6 @@
       "stale_count": 13,
       "alert_id": null,
       "items": []
-    },
-    {
-      "ts": "2026-12-28T20:00:13.135202+00:00",
-      "level": "WARN",
-      "count": 9,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": true,
-      "new_items_count": 411,
-      "stale_count": 5,
-      "alert_id": "1228-1957",
-      "items": [
-        {
-          "title": "Putin Blames \u2018Technical Malfunction\u2019 for Missile Entering Finland in Call With Finnish President",
-          "source": "The Moscow Times",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa3pGa1gxMXJwbzJaOGpqbDVzSFItWGpHa2dSelRMRnhUZnFGbVEybFJUcDZyNHpOVXBFQU1GVldQQ0MyNVNMT1lDUzZ1eHZaZ3ppem9BVThuRDI3MnpVWUJwNXYxaDhwcFlILWF1a2VoZWlkWWVuR3Y3NmIxOXRhTTRRMnI5Q1NwMGZBdjI4LXE2SWtucTRBOG5GUzVBTUVPZ3BXeElmX295VzAxZ19iVnNpckV0YW5jSVljVkpNRlRCLVhu?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        },
-        {
-          "title": "Putin tells Finnish president Russian missile entered its airspace by mistake",
-          "source": "The Kyiv Independent",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMGI4c2VtQThxbnM1YmctZ3l5bzJlTVJzQkotcVc4OW1vLUx5RGdIZDFTaWdoOGdMck4xdTRoR1dUSVhmM3JDZDV4VTh2QkI0ZGFyenZpMUlpaXFXemI2ZDJnUHNjZnhPWmVLS0I4RFlHMUFOS3lQT3JYcHNjcktRaWlIbFU1TnBZaEVybXZfOW9wS3lIb1pSTmRKWlF2Q0xHZkJkRGl3RlhJdw?oc=5",
-          "categories": [
-            "troop_movement",
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        },
-        {
-          "title": "MPs demand better briefing after Russian missile shot down over Finland",
-          "source": "Yle",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB0T2VZclNyZW5Vc01jT3E2S1NBSzNEeWt2VWtKRUNvSFlwT2VXTEs2ZGV4MEIxc0gySTJmNkRPN2U2QQ?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        },
-        {
-          "title": "Putin confirms Russian missile crossed into Finland last week in unintentional incident",
-          "source": "brandonsun.com",
-          "link": "https://www.brandonsun.com/world/2026/12/28/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "fighting",
-          "gdelt_subcategory": "Kaliningrad, Kaliningradskaya Oblast', Russia",
-          "gdelt_event_code": "192",
-          "goldstein": -9.5,
-          "english": "",
-          "route": "gdelt"
-        },
-        {
-          "title": "Putin confirms Russian missile crossed into Finland last week in unintentional incident",
-          "source": "winnipegfreepress.com",
-          "link": "https://www.winnipegfreepress.com/world/2026/12/28/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "fighting",
-          "gdelt_subcategory": "Moscow, Moskva, Russia",
-          "gdelt_event_code": "192",
-          "goldstein": -9.5,
-          "english": "",
-          "route": "gdelt"
-        },
-        {
-          "title": "Putin acknowledges Russian missile Finnish airspace",
-          "source": "ibtimes.com",
-          "link": "https://www.ibtimes.com/putin-acknowledges-russian-missile-finnish-airspace-3811349",
-          "categories": [
-            "troop_movement",
-            "baltic_specific"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "disapproval",
-          "gdelt_subcategory": "Kaliningrad, Kaliningradskaya Oblast', Russia",
-          "gdelt_event_code": "112",
-          "goldstein": -2.0,
-          "english": "",
-          "route": "gdelt"
-        },
-        {
-          "title": "Putins atvainojies par ra\u0137etes ielido\u0161anu Somij\u0101, skaidro to ar tehnisk\u0101m probl\u0113m\u0101m",
-          "source": "LSM Latvian-language",
-          "link": "https://www.lsm.lv/raksts/zinas/arzemes/28.12.2026-putins-atvainojies-par-raketes-ielidosanu-somija-skaidro-to-ar-tehniskam-problemam.a677865/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "Finland confirms a Russian Kh-101 cruise missile entered its airspace and crashed on 23 December, and Putin has now admitted it was Russian, a serious recent airspace incident.",
-          "route": "direct"
-        },
-        {
-          "title": "Putins pazi\u0146o, ka Krievijas ra\u0137ete ielidojusi Somij\u0101 \u201ctehniskas k\u013c\u016bmes\u201d d\u0113\u013c",
-          "source": "TVNET (Latvia)",
-          "link": "https://www.tvnet.lv/8608693/putins-pazino-ka-krievijas-rakete-ielidojusi-somija-tehniskas-klumes-del",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "Putin has acknowledged that an armed Russian Kh-101 cruise missile entered Finnish airspace and was shot down, and that a Russian An-124 also violated Finland's airspace.",
-          "route": "direct"
-        },
-        {
-          "title": "Putins sazvan\u012bjies ar Stubu: Somijas prezidents izkl\u0101sta sarunas deta\u013cas",
-          "source": "LA.LV (Latvijas Avize)",
-          "link": "https://www.la.lv/putins-sazvanijies-ar-stubu-somijas-prezidents-izklasta-sarunas-detalas",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "Finland confirmed a Russian Kh-101 cruise missile entered its airspace and crashed there on 23 December, and Putin has now called Finland's president about it.",
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
@@ -2302,8 +2173,8 @@
     }
   ],
   "direct_feed_sources": 58,
-  "last_fastscan_utc": "2026-12-31T22:11:09.217471+00:00",
-  "fastscan_feeds_ok": 56,
+  "last_fastscan_utc": "2026-12-31T22:46:10.254486+00:00",
+  "fastscan_feeds_ok": 57,
   "longterm": {
     "as_of": "2026-12-30",
     "window_days": 30,
@@ -2346,8 +2217,8 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 180,
-    "alerting_scans": 124,
+    "scans": 181,
+    "alerting_scans": 125,
     "held_back_total": 406,
     "held_back_by_reason": [
       {
