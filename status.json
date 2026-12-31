@@ -1,20 +1,83 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2026-12-31T13:47:23.386368+00:00",
+  "last_run_utc": "2026-12-31T16:19:13.097096+00:00",
   "last_level": "WATCH",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1047,
+  "total_scans": 1048,
   "quiet_count": 435,
-  "watch_count": 548,
+  "watch_count": 549,
   "warn_count": 64,
   "correction_count": 6,
-  "generated_at": "2026-12-31 13:47 UTC",
+  "generated_at": "2026-12-31 16:19 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2026-12-31T16:19:13.051969+00:00",
+      "level": "WATCH",
+      "count": 3,
+      "failed_count": 1,
+      "tier3_count": 0,
+      "sources_scanned": 57,
+      "scan_type": "fast",
+      "gdelt_ran": false,
+      "new_items_count": 161,
+      "stale_count": 0,
+      "alert_id": "1231-1619",
+      "items": [
+        {
+          "title": "Zelenskis kalb\u0117josi su Tusku: aptar\u0117 oro erdv\u0117s pa\u017eeidimus",
+          "source": "Delfi Lithuania",
+          "link": "https://www.delfi.lt/naujienos/uzsienyje/zelenskis-kalbejosi-su-tusku-aptare-oro-erdves-pazeidimus-120355400",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "direct"
+        },
+        {
+          "title": "Ulfas Kristerssonas: vir\u0161 Suomijos numu\u0161ta Rusijos sparnuotoji raketa skriejo \u0160vedijos link",
+          "source": "15min (Lithuania)",
+          "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/ulfas-kristerssonas-virs-suomijos-numusta-rusijos-sparnuotoji-raketa-skriejo-svedijos-link-57-2840076?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "direct"
+        },
+        {
+          "title": "\u0420\u043e\u0441\u0441\u0438\u044f \u043f\u0435\u0440\u0435\u0431\u0440\u043e\u0441\u0438\u0442 \u0432 \u041a\u0430\u043b\u0438\u043d\u0438\u043d\u0433\u0440\u0430\u0434 \u0434\u043e 4000 \u0432\u043e\u0435\u043d\u043d\u044b\u0445, \u0443\u0442\u0432\u0435\u0440\u0436\u0434\u0430\u044e\u0442 \u0432 \u041d\u0410\u0422\u041e",
+          "source": "Novaya Gazeta Europe",
+          "link": "https://novayagazeta.eu/articles/2026/12/31/rossiia-perebrosit-v-kaliningrad-do-4000-voennykh-utverzhdaiut-v-nato-news",
+          "categories": [
+            "troop_movement",
+            "baltic_specific"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2026-12-31T13:47:23.413008+00:00",
       "level": "WATCH",
@@ -1329,53 +1392,6 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-12-28T13:49:05.012443+00:00",
-      "level": "WATCH",
-      "count": 2,
-      "failed_count": 1,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 439,
-      "stale_count": 9,
-      "alert_id": "1228-1345",
-      "items": [
-        {
-          "title": "Poland will respond to latest Russian drone incursion, Sikorski says",
-          "source": "Polska Agencja Prasowa SA",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTlJzZEtLMnAxYzFFN2R1R1gzdmxmOXJzcnhnY2F2N0RfTjBaajNOcU9rVG4zTmJrTWxHeHdybUZKd1ptQVJSZTloZUo4bXgtT1F1UXN6eDlRSEF6VFl6eTJMd0NTV0lhQ09Qczl6LWxyZTF0bS1UcGtVMTFqRk1TcUlwckYyelNSUUFHRndoZmZSZ1lxX3c?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        },
-        {
-          "title": "\u201eDuokite mums 48 valandas \u0161iam klausimui\u201c: Lenkija \u012fsp\u0117ja Rusij\u0105",
-          "source": "15min (Lithuania)",
-          "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/duokite-mums-48-valandas-siam-klausimui-lenkija-ispeja-rusija-57-2837578?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "A Russian drone violated Polish airspace and reportedly crashed in Poland over the weekend, and Poland's foreign minister says a response is coming within 48 hours.",
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
@@ -2184,7 +2200,7 @@
   "entsoe_outage_count": 0,
   "entsoe_active_outages": [],
   "direct_feed_sources": 58,
-  "last_fastscan_utc": "2026-12-31T10:39:06.463166+00:00",
+  "last_fastscan_utc": "2026-12-31T16:19:13.108032+00:00",
   "fastscan_feeds_ok": 57,
   "longterm": {
     "as_of": "2026-12-30",
@@ -2228,8 +2244,8 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 179,
-    "alerting_scans": 123,
+    "scans": 180,
+    "alerting_scans": 124,
     "held_back_total": 411,
     "held_back_by_reason": [
       {
