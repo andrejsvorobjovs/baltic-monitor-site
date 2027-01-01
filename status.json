@@ -1,20 +1,34 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2027-01-01T01:15:24.255308+00:00",
-  "last_level": "WATCH",
-  "freshness_msg": "Last scan: 5.5h ago",
+  "last_run_utc": "2027-01-01T07:53:24.889877+00:00",
+  "last_level": "QUIET",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1051,
-  "quiet_count": 435,
+  "total_scans": 1052,
+  "quiet_count": 436,
   "watch_count": 552,
   "warn_count": 64,
   "correction_count": 6,
-  "generated_at": "2027-01-01 06:46 UTC",
+  "generated_at": "2027-01-01 07:53 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2027-01-01T07:53:24.913265+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "failed_count": 1,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 226,
+      "stale_count": 3,
+      "alert_id": null,
+      "items": []
+    },
     {
       "ts": "2027-01-01T01:15:24.280678+00:00",
       "level": "WATCH",
@@ -1296,86 +1310,6 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-12-29T07:55:01.162913+00:00",
-      "level": "WARN",
-      "count": 4,
-      "failed_count": 2,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": true,
-      "new_items_count": 410,
-      "stale_count": 9,
-      "alert_id": "1229-0753",
-      "items": [
-        {
-          "title": "Zieme\u013cvalstu un Baltijas valstu l\u012bderi pau\u017e solidarit\u0101ti ar Somiju p\u0113c tre\u0161dien notiku\u0161\u0101 gaisa telpas p\u0101rk\u0101puma",
-          "source": "TVNET",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdno2VFo5SF9LSW12eHdWV2ZnZjc4RkVmbWNlRkp2U1V0NlFpdGRzSEhqTVRHYlM5alpBQ0c3R1htUkJKRkhCRy10SFdQN1VkT0lNVW5sMktmSE5Ea1BWYy0td1E4VEdKYXpxNTVvOHFzMzBaeE1CNkRsMnVkdlBHVHVlTkk1eGh2bzNNYTlZZGpzSjVqS0szVExzc1RzV0tCRk1oVDlYb1NaQmh3b0xiYWVKdF81clBiRW5MV25icDdhT0hac1UwZjdabk9VZVY5Q0RRZ0p1cw?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        },
-        {
-          "title": "Putin apologizes for Russian cruise missile that entered finlands airspace",
-          "source": "bnonews.com",
-          "link": "https://bnonews.com/index.php/2026/12/putin-apologizes-for-russian-cruise-missile-that-entered-finlands-airspace/",
-          "categories": [
-            "troop_movement",
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "fighting",
-          "gdelt_subcategory": "Helsinki, Etel\u00e4uomen L\u00e4i, Finland",
-          "gdelt_event_code": "190",
-          "goldstein": -10.0,
-          "english": "",
-          "route": "gdelt"
-        },
-        {
-          "title": "Putin admits Russian missile entered Finland cites malfunction",
-          "source": "hngn.com",
-          "link": "https://www.hngn.com/articles/274264/20261228/putin-admits-russian-missile-entered-finland-cites-malfunction.htm",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "fighting",
-          "gdelt_subcategory": "Helsinki, Etel\u00e4uomen L\u00e4i, Finland",
-          "gdelt_event_code": "192",
-          "goldstein": -9.5,
-          "english": "",
-          "route": "gdelt"
-        },
-        {
-          "title": "Putin issues rare apology after Russian cruise missile crosses into Finland article",
-          "source": "moneycontrol.com",
-          "link": "https://www.moneycontrol.com/world/putin-issues-rare-apology-after-russian-cruise-missile-crosses-into-finland-article-14112810.html",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "a force posture",
-          "gdelt_subcategory": "Helsinki, Etel\u00e4uomen L\u00e4i, Finland",
-          "gdelt_event_code": "150",
-          "goldstein": -7.2,
-          "english": "",
-          "route": "gdelt"
-        }
-      ]
     }
   ],
   "recent_items": [
@@ -2234,14 +2168,14 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 180,
+    "scans": 181,
     "alerting_scans": 124,
-    "held_back_total": 403,
+    "held_back_total": 405,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 226
+        "count": 228
       },
       {
         "reason": "already alerted",
