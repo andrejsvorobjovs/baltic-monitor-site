@@ -7370,6 +7370,13 @@
       "count": 0,
       "tier3_count": 0,
       "tone": null
+    },
+    {
+      "ts": "2027-01-01T19:56:37.927355+00:00",
+      "level": "WATCH",
+      "count": 2,
+      "tier3_count": 0,
+      "tone": -6.26
     }
   ],
   "gpsjam_points": [
@@ -12904,6 +12911,10 @@
     {
       "ts": "2027-01-01T13:45:29.753768+00:00",
       "count": 0
+    },
+    {
+      "ts": "2027-01-01T19:55:39.336652+00:00",
+      "count": 0
     }
   ],
   "firms_points": [
@@ -15170,6 +15181,10 @@
     {
       "ts": "2027-01-01T13:45:32.835098+00:00",
       "count": 1
+    },
+    {
+      "ts": "2027-01-01T19:55:43.310769+00:00",
+      "count": 1
     }
   ],
   "entsoe_points": [
@@ -17356,6 +17371,10 @@
     {
       "ts": "2027-01-01T13:46:18.713461+00:00",
       "count": 1
+    },
+    {
+      "ts": "2027-01-01T19:56:07.528316+00:00",
+      "count": 2
     }
   ],
   "escalation_index_points": [
@@ -30049,6 +30068,27 @@
         ]
       },
       "band_key": "well_below",
+      "band_record_scans": null
+    },
+    {
+      "ts": "2027-01-01T19:56:07.532615+00:00",
+      "deviation_pct": -44.71887306351161,
+      "sources_included": 2,
+      "narrative": "thermal hotspots 86% below baseline; GPS jamming steady; AIS vessel activity, military aircraft not reporting.",
+      "band": "moderately below normal",
+      "narrative_parts": {
+        "moved": [
+          {
+            "signal": "firms",
+            "pct": 86,
+            "direction": "below"
+          }
+        ],
+        "steady": [
+          "gpsjam"
+        ]
+      },
+      "band_key": "moderate_below",
       "band_record_scans": null
     }
   ]
