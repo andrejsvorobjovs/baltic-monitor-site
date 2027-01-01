@@ -1,20 +1,34 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2027-01-01T07:53:24.889877+00:00",
+  "last_run_utc": "2027-01-01T13:46:47.751003+00:00",
   "last_level": "QUIET",
-  "freshness_msg": "Last scan: 2.8h ago",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1052,
-  "quiet_count": 436,
+  "total_scans": 1053,
+  "quiet_count": 437,
   "watch_count": 552,
   "warn_count": 64,
   "correction_count": 6,
-  "generated_at": "2027-01-01 10:38 UTC",
+  "generated_at": "2027-01-01 13:46 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2027-01-01T13:46:47.765494+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "failed_count": 1,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": false,
+      "new_items_count": 398,
+      "stale_count": 11,
+      "alert_id": null,
+      "items": []
+    },
     {
       "ts": "2027-01-01T07:53:24.913265+00:00",
       "level": "QUIET",
@@ -1166,150 +1180,6 @@
           "route": "direct"
         }
       ]
-    },
-    {
-      "ts": "2026-12-29T13:47:24.882635+00:00",
-      "level": "WATCH",
-      "count": 8,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": false,
-      "new_items_count": 604,
-      "stale_count": 17,
-      "alert_id": "1229-1345",
-      "items": [
-        {
-          "title": "Tusk Presents Evidence That Russian Geran-5 Drone Crashed in Poland",
-          "source": "REFORM.news",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaUd1UlhyM2FSRnhkbzJfaFNhTXowWjBNTzV4U1NDWEluWGVxX1AySC1DX0NLTDBRd2Nuck52N3dxQl80RG84V0xneHN6UXp0T3ZkUnhyX01LRzdzWmE3bGtXNGZsZFN2SjNnNDJtZjJKNTNGRnJyM3pieGVIeTdOYnI5dWwySm1OTWdGeVJXdE1FMFc1Y0HSAZsBQVVfeXFMTWZzY3lxcVo4Ui1SczlZTWZaSFVobk92dnpFVklxZjZyeEFEeTZxb2JoY1QyTlA0bU01ZUFZQnJialV4RXU1NnBvcy15MmNtYmtoR3c2akpJZTZST1RXQ3J3U2RNOEtBV1ZNOVAtQVhGYUhid1lGU2JfWlktRGN2MWw3MWtaTzVYNmhhUk9WX2pVa0hGMEg1TzQ3Z3M?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        },
-        {
-          "title": "Ischingeris: pad\u0117tis pavojingesn\u0117 nei bet kada anks\u010diau",
-          "source": "Delfi Lithuania",
-          "link": "https://www.delfi.lt/naujienos/uzsienyje/po-suomijoje-numustos-rusijos-raketos-perspejimas-is-vokietijos-120354319",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "direct"
-        },
-        {
-          "title": "\u041b\u0430\u0442\u0432\u0438\u044f \u0437\u0430\u043a\u0443\u043f\u0438\u0442 \u0434\u0440\u043e\u043d\u044b \u0438 \u043f\u0440\u043e\u0442\u0438\u0432\u043e\u0434\u0440\u043e\u043d\u043e\u0432\u044b\u0435 \u0441\u0438\u0441\u0442\u0435\u043c\u044b \u0434\u043b\u044f \u043e\u0445\u0440\u0430\u043d\u044b \u0433\u0440\u0430\u043d\u0438\u0446\u044b \u0437\u0430 40 \u043c\u043b\u043d \u0435\u0432\u0440\u043e",
-          "source": "ERR Russian-language",
-          "link": "https://rus.err.ee/1610236282/latvija-zakupit-drony-i-protivodronovye-sistemy-dlja-ohrany-granicy-za-40-mln-evro",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "direct"
-        },
-        {
-          "title": "\u0414\u043b\u044f \u043e\u0445\u0440\u0430\u043d\u044b \u0433\u0440\u0430\u043d\u0438\u0446\u044b \u0437\u0430 40 \u043c\u0438\u043b\u043b\u0438\u043e\u043d\u043e\u0432 \u0435\u0432\u0440\u043e \u0437\u0430\u043a\u0443\u043f\u044f\u0442 \u0434\u0440\u043e\u043d\u044b \u0438 \u043f\u0440\u043e\u0442\u0438\u0432\u043e\u0434\u0440\u043e\u043d\u043e\u0432\u044b\u0435 \u0441\u0438\u0441\u0442\u0435\u043c\u044b",
-          "source": "LSM Russian-language",
-          "link": "https://rus.lsm.lv/statja/novosti/obschestvo/29.12.2026-dlia-oxrany-granicy-za-40-millionov-evro-zakupiat-drony-i-protivodronovye-sistemy.a677933/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "direct"
-        },
-        {
-          "title": "Tusk: Putin p\u00fc\u00fcab NATO riike erinevalt koheldes allianssi l\u00f5hestada",
-          "source": "Postimees Estonian-language",
-          "link": "https://maailm.postimees.ee/8609170/tusk-putin-puuab-nato-riike-erinevalt-koheldes-allianssi-lohestada",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "direct"
-        },
-        {
-          "title": "\u0413\u0435\u043e\u0433\u0440\u0430\u0444\u0438\u044f \u0441\u0442\u0440\u0430\u0445\u0430",
-          "source": "Novaya Gazeta Europe",
-          "link": "https://novayagazeta.eu/articles/2026/12/29/geografiia-strakha",
-          "categories": [
-            "troop_movement",
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "direct"
-        },
-        {
-          "title": "Sverige f\u00f6ljde rysk robot i realtid",
-          "source": "Sveriges Radio Ekot",
-          "link": "https://www.sverigesradio.se/artikel/9372767",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "direct"
-        },
-        {
-          "title": "Somij\u0101 notriekt\u0101 Krievijas ra\u0137ete: anal\u012bti\u0137i atkl\u0101j iesp\u0113jamo zemtekstu Putina izteikumos",
-          "source": "Jauns.lv (Latvia)",
-          "link": "https://jauns.lv/raksts/arzemes/744555-somija-notriekta-krievijas-rakete-analitiki-atklaj-iespejamo-zemtekstu-putina-izteikumos",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
@@ -2169,18 +2039,18 @@
   "filter_record": {
     "window_days": 30,
     "scans": 180,
-    "alerting_scans": 123,
-    "held_back_total": 405,
+    "alerting_scans": 122,
+    "held_back_total": 406,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 228
+        "count": 230
       },
       {
         "reason": "already alerted",
         "label": "Same story already alerted",
-        "count": 139
+        "count": 138
       },
       {
         "reason": "speculation",
