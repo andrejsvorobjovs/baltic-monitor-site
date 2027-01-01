@@ -1,67 +1,20 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2027-01-01T19:56:37.866715+00:00",
-  "last_level": "WATCH",
-  "freshness_msg": "Last scan: 0.0h ago",
+  "last_run_utc": "2027-01-01T13:46:47.751003+00:00",
+  "last_level": "QUIET",
+  "freshness_msg": "Last scan: 6.2h ago",
   "since": "2026-07-19",
-  "total_scans": 1054,
+  "total_scans": 1053,
   "quiet_count": 437,
-  "watch_count": 553,
+  "watch_count": 552,
   "warn_count": 64,
   "correction_count": 6,
-  "generated_at": "2027-01-01 19:56 UTC",
+  "generated_at": "2027-01-01 19:57 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
-    {
-      "ts": "2027-01-01T19:56:37.927355+00:00",
-      "level": "WATCH",
-      "count": 2,
-      "failed_count": 1,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": true,
-      "new_items_count": 377,
-      "stale_count": 10,
-      "alert_id": "0101-1955",
-      "items": [
-        {
-          "title": "Russia\u2019s Baltic Fleet Prioritizes Combat Readiness to Ensure Security on Western Front",
-          "source": "\u0412\u043e\u0435\u043d\u043d\u043e\u0435 \u0434\u0435\u043b\u043e",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWko0TUVMSTE2Mkw5Snhzb2lSX0R6cWZMM2RpQXlNQmxMZFFxNnZxbHFXX1B0Zm9DbHdLWmlRRTh5VW81Q3MwZVV3cG9UelZPVmxUQzhSRktUV2FidG5ZSlFqVHlwLUlxZUFtUE5BclZteTZfdmYwbkdkU2Y4SHhOZ2xXWVRZQkdNVEtiWkhGWEFHdVdnQmpBLWM2bVVaVFEwWTQ1NFB5Z1JTYndZZVNnellCYUY2WldnOUswR2o5dkRfZFV1b2c?oc=5",
-          "categories": [
-            "troop_movement",
-            "baltic_specific"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        },
-        {
-          "title": "Kibernetiniai nusikalt\u0117liai i\u0161 \u201eElektronini\u0173 vald\u017eios vart\u0173\u201c pasisavino 2,9 mln. naudotoj\u0173 duomenis",
-          "source": "Verslo zinios (Lithuania)",
-          "link": "https://www.vz.lt/verslo-aplinka/2027/01/01/kibernetiniai-nusikalteliai-is-elektroniniu-valdzios-vartu-pasisavino-29-mln-naudotoju-duomenis-594859",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "Hackers breached Lithuania's national e-government gateway, stealing data on 2.9 million users.",
-          "route": "direct"
-        }
-      ]
-    },
     {
       "ts": "2027-01-01T13:46:47.765494+00:00",
       "level": "QUIET",
@@ -1147,43 +1100,89 @@
           "route": "direct"
         }
       ]
+    },
+    {
+      "ts": "2026-12-29T16:19:24.060073+00:00",
+      "level": "WATCH",
+      "count": 4,
+      "failed_count": 0,
+      "tier3_count": 0,
+      "sources_scanned": 58,
+      "scan_type": "fast",
+      "gdelt_ran": false,
+      "new_items_count": 231,
+      "stale_count": 0,
+      "alert_id": "1229-1619",
+      "items": [
+        {
+          "title": "L\u00e4ti tugevdab piirikaitset droonide ja droonit\u00f5rjes\u00fcsteemidega",
+          "source": "ERR Eesti (Estonian-language)",
+          "link": "https://www.err.ee/1610236393/lati-tugevdab-piirikaitset-droonide-ja-droonitorjesusteemidega",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "direct"
+        },
+        {
+          "title": "Herem Putini v\u00e4idetest: mitu p\u00e4eva venitamine j\u00e4tab kahtlase mulje",
+          "source": "Postimees Estonian-language",
+          "link": "https://www.postimees.ee/8609226/herem-putini-vaidetest-mitu-paeva-venitamine-jatab-kahtlase-mulje",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "direct"
+        },
+        {
+          "title": "Russian troops in Armenia tried to abduct a soldier who fled Russia",
+          "source": "Meduza",
+          "link": "https://meduza.io/en/news/2026/12/29/russian-troops-in-armenia-tried-to-abduct-a-soldier-who-fled-russia",
+          "categories": [
+            "troop_movement",
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "direct"
+        },
+        {
+          "title": "Downed drone \u201cunequivocally Russian and I\u2019ll send evidence to Kremlin,\u201d says Polish PM after Putin denial",
+          "source": "Notes from Poland",
+          "link": "https://notesfrompoland.com/2026/12/29/downed-drone-unequivocally-russian-and-ill-send-evidence-to-kremlin-says-polish-pm-after-putin-denial/",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "",
+          "route": "direct"
+        }
+      ]
     }
   ],
   "recent_items": [
-    {
-      "ts": "2027-01-01T19:56:37.964015+00:00",
-      "level": "WATCH",
-      "title": "Kibernetiniai nusikalt\u0117liai i\u0161 \u201eElektronini\u0173 vald\u017eios vart\u0173\u201c pasisavino 2,9 mln. naudotoj\u0173 duomenis",
-      "source": "Verslo zinios (Lithuania)",
-      "link": "https://www.vz.lt/verslo-aplinka/2027/01/01/kibernetiniai-nusikalteliai-is-elektroniniu-valdzios-vartu-pasisavino-29-mln-naudotoju-duomenis-594859",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null,
-      "english": "Hackers breached Lithuania's national e-government gateway, stealing data on 2.9 million users."
-    },
-    {
-      "ts": "2027-01-01T19:56:37.964015+00:00",
-      "level": "WATCH",
-      "title": "Russia\u2019s Baltic Fleet Prioritizes Combat Readiness to Ensure Security on Western Front",
-      "source": "\u0412\u043e\u0435\u043d\u043d\u043e\u0435 \u0434\u0435\u043b\u043e",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWko0TUVMSTE2Mkw5Snhzb2lSX0R6cWZMM2RpQXlNQmxMZFFxNnZxbHFXX1B0Zm9DbHdLWmlRRTh5VW81Q3MwZVV3cG9UelZPVmxUQzhSRktUV2FidG5ZSlFqVHlwLUlxZUFtUE5BclZteTZfdmYwbkdkU2Y4SHhOZ2xXWVRZQkdNVEtiWkhGWEFHdVdnQmpBLWM2bVVaVFEwWTQ1NFB5Z1JTYndZZVNnellCYUY2WldnOUswR2o5dkRfZFV1b2c?oc=5",
-      "categories": [
-        "troop_movement",
-        "baltic_specific"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null,
-      "english": ""
-    },
     {
       "ts": "2027-01-01T01:15:24.326744+00:00",
       "level": "WATCH",
@@ -1403,6 +1402,40 @@
       "gdelt_subcategory": "",
       "gdelt_event_code": "",
       "goldstein": null,
+      "english": ""
+    },
+    {
+      "ts": "2026-12-31T01:15:13.668865+00:00",
+      "level": "WATCH",
+      "title": "Tusk potwierdza rosyjskie pochodzenie drona, kt\u00f3ry spad\u0142 w Polsce. \u201eDowody wy\u015bl\u0119 na Kreml\u201d",
+      "source": "Londynek.net",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53WTZQbU90bHhQcUZTbFQzWC1Vemw4Y3p1OEotZmpKMzk1TTBqam9IbE5mX2V4ZUlpMjdRMzBheUwyYzRPSUlFY0NtWlV6d3ZjOVR6aDFJWkt0MnB1VTNxanhmMHpoWmNwYzF3?oc=5",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null,
+      "english": ""
+    },
+    {
+      "ts": "2026-12-30T19:56:54.338318+00:00",
+      "level": "WATCH",
+      "title": "Putin admits Russian missile entered Finland by mistake",
+      "source": "bignewsnetwork.com",
+      "link": "http://www.bignewsnetwork.com/news/279532165/putin-admits-russian-missile-entered-finland-by-mistake",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "gdelt",
+      "gdelt_category": "disapproval",
+      "gdelt_subcategory": "Porvoo, Uusimaa Region, Finland",
+      "gdelt_event_code": "112",
+      "goldstein": -2.0,
       "english": ""
     }
   ],
@@ -1950,15 +1983,8 @@
       }
     }
   ],
-  "entsoe_outage_count": 2,
+  "entsoe_outage_count": 1,
   "entsoe_active_outages": [
-    {
-      "zone": "Estonia",
-      "asset": "Eesti Elektrijaam",
-      "start": "2027-01-01T15:15Z",
-      "end": "2027-01-06T23:00Z",
-      "reason": "Leakage in the boiler 8K-1"
-    },
     {
       "zone": "Lithuania",
       "asset": "Lietuvos elektrine",
@@ -2012,14 +2038,14 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 178,
-    "alerting_scans": 120,
-    "held_back_total": 409,
+    "scans": 177,
+    "alerting_scans": 119,
+    "held_back_total": 404,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 235
+        "count": 230
       },
       {
         "reason": "already alerted",
