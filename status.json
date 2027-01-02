@@ -1,20 +1,34 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2027-01-02T01:15:26.843811+00:00",
+  "last_run_utc": "2027-01-02T07:49:18.163809+00:00",
   "last_level": "QUIET",
-  "freshness_msg": "Last scan: 4.8h ago",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1055,
-  "quiet_count": 438,
+  "total_scans": 1056,
+  "quiet_count": 439,
   "watch_count": 553,
   "warn_count": 64,
   "correction_count": 6,
-  "generated_at": "2027-01-02 06:01 UTC",
+  "generated_at": "2027-01-02 07:49 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2027-01-02T07:49:18.189204+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "failed_count": 1,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": true,
+      "new_items_count": 228,
+      "stale_count": 2,
+      "alert_id": null,
+      "items": []
+    },
     {
       "ts": "2027-01-02T01:15:26.867203+00:00",
       "level": "QUIET",
@@ -824,37 +838,6 @@
       "stale_count": 13,
       "alert_id": null,
       "items": []
-    },
-    {
-      "ts": "2026-12-29T22:23:51.999553+00:00",
-      "level": "WATCH",
-      "count": 1,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 58,
-      "scan_type": "fast",
-      "gdelt_ran": false,
-      "new_items_count": 101,
-      "stale_count": 0,
-      "alert_id": "1229-2223",
-      "items": [
-        {
-          "title": "Suomijos ir Rusijos pasienio tarnybos sutar\u0117: raketos incidentas buvo \u201eneteis\u0117tas sienos kirtimas\u201c",
-          "source": "15min (Lithuania)",
-          "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/suomijos-ir-rusijos-pasienio-tarnybos-sutare-raketos-incidentas-buvo-neteisetas-sienos-kirtimas-57-2838630?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
@@ -1658,7 +1641,7 @@
       }
     }
   ],
-  "entsoe_outage_count": 2,
+  "entsoe_outage_count": 1,
   "entsoe_active_outages": [
     {
       "zone": "Estonia",
@@ -1666,13 +1649,6 @@
       "start": "2027-01-01T15:15Z",
       "end": "2027-01-06T23:00Z",
       "reason": "Leakage in the boiler 8K-1"
-    },
-    {
-      "zone": "Lithuania",
-      "asset": "Lietuvos elektrine",
-      "start": "2026-12-30T08:24Z",
-      "end": "2027-01-01T23:00Z",
-      "reason": "Failure"
     }
   ],
   "direct_feed_sources": 58,
@@ -1720,9 +1696,9 @@
   "direct_feed_new_outlets": 25,
   "filter_record": {
     "window_days": 30,
-    "scans": 178,
+    "scans": 179,
     "alerting_scans": 119,
-    "held_back_total": 412,
+    "held_back_total": 413,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
@@ -1732,7 +1708,7 @@
       {
         "reason": "already alerted",
         "label": "Same story already alerted",
-        "count": 140
+        "count": 141
       },
       {
         "reason": "speculation",
