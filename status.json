@@ -1,20 +1,51 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2027-01-02T10:39:04.912704+00:00",
+  "last_run_utc": "2027-01-02T13:46:57.897026+00:00",
   "last_level": "WATCH",
   "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1058,
+  "total_scans": 1059,
   "quiet_count": 440,
-  "watch_count": 554,
+  "watch_count": 555,
   "warn_count": 64,
   "correction_count": 6,
-  "generated_at": "2027-01-02 10:39 UTC",
+  "generated_at": "2027-01-02 13:46 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2027-01-02T13:46:57.916844+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "failed_count": 3,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": false,
+      "new_items_count": 214,
+      "stale_count": 4,
+      "alert_id": "0102-1345",
+      "items": [
+        {
+          "title": "Kibernetinio saugumo ekspertas: lietuvi\u0173 duomenys jau pardavin\u0117jami internete",
+          "source": "Delfi Lithuania",
+          "link": "https://www.delfi.lt/naujienos/lietuvoje/lietuviu-duomenys-jau-pardavinejami-internete-120355801",
+          "categories": [
+            "baltic_specific",
+            "hybrid_incident"
+          ],
+          "tier": "tier2",
+          "gdelt_category": "",
+          "gdelt_subcategory": "",
+          "gdelt_event_code": "",
+          "goldstein": null,
+          "english": "Data on 2.9 million users was stolen from Lithuania's state e-government gateway, a critical state system, and is now reportedly being sold online.",
+          "route": "direct"
+        }
+      ]
+    },
     {
       "ts": "2027-01-02T10:39:04.880822+00:00",
       "level": "WATCH",
@@ -709,57 +740,26 @@
       "stale_count": 8,
       "alert_id": null,
       "items": []
-    },
-    {
-      "ts": "2026-12-30T10:39:07.261411+00:00",
-      "level": "WATCH",
-      "count": 2,
-      "failed_count": 3,
-      "tier3_count": 0,
-      "sources_scanned": 55,
-      "scan_type": "fast",
-      "gdelt_ran": false,
-      "new_items_count": 229,
-      "stale_count": 0,
-      "alert_id": "1230-1039",
-      "items": [
-        {
-          "title": "Verslo klas\u0117s hibridinio sedano istorija: dingo Jungtin\u0117je Karalyst\u0117je, atsirado Lietuvoje",
-          "source": "15min (Lithuania)",
-          "link": "https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/verslo-klases-hibridinio-sedano-istorija-dingo-jungtineje-karalysteje-atsirado-lietuvoje-59-2838934?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "direct"
-        },
-        {
-          "title": "Multi-million-pound radar contract. Russia\u2019s neighbour strengthens its defences against drones",
-          "source": "Defence24",
-          "link": "https://defence24.com/defence-policy/multi-million-pound-radar-contract-russias-neighbour-strengthens-its-defences-against-drones",
-          "categories": [
-            "troop_movement",
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "direct"
-        }
-      ]
     }
   ],
   "recent_items": [
+    {
+      "ts": "2027-01-02T13:46:57.949973+00:00",
+      "level": "WATCH",
+      "title": "Kibernetinio saugumo ekspertas: lietuvi\u0173 duomenys jau pardavin\u0117jami internete",
+      "source": "Delfi Lithuania",
+      "link": "https://www.delfi.lt/naujienos/lietuvoje/lietuviu-duomenys-jau-pardavinejami-internete-120355801",
+      "categories": [
+        "baltic_specific",
+        "hybrid_incident"
+      ],
+      "tier": "tier2",
+      "gdelt_category": "",
+      "gdelt_subcategory": "",
+      "gdelt_event_code": "",
+      "goldstein": null,
+      "english": "Data on 2.9 million users was stolen from Lithuania's state e-government gateway, a critical state system, and is now reportedly being sold online."
+    },
     {
       "ts": "2027-01-01T19:56:37.964015+00:00",
       "level": "WATCH",
@@ -990,23 +990,6 @@
       "categories": [
         "baltic_specific",
         "diplomatic"
-      ],
-      "tier": "tier2",
-      "gdelt_category": "",
-      "gdelt_subcategory": "",
-      "gdelt_event_code": "",
-      "goldstein": null,
-      "english": ""
-    },
-    {
-      "ts": "2026-12-31T07:54:52.988473+00:00",
-      "level": "WATCH",
-      "title": "Criminals access Holm Bank customer data in cyber-attack",
-      "source": "ERR News (Estonia)",
-      "link": "https://news.err.ee/1610237677/criminals-access-holm-bank-customer-data-in-cyber-attack",
-      "categories": [
-        "baltic_specific",
-        "hybrid_incident"
       ],
       "tier": "tier2",
       "gdelt_category": "",
@@ -1566,7 +1549,7 @@
       "zone": "Estonia",
       "asset": "Eesti Elektrijaam",
       "start": "2027-01-01T15:15Z",
-      "end": "2027-01-06T23:00Z",
+      "end": "2027-01-03T13:00Z",
       "reason": "Leakage in the boiler 8K-1"
     }
   ],
@@ -1617,12 +1600,12 @@
     "window_days": 30,
     "scans": 180,
     "alerting_scans": 119,
-    "held_back_total": 414,
+    "held_back_total": 416,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
         "label": "Read in full, not a Baltic security event",
-        "count": 235
+        "count": 236
       },
       {
         "reason": "already alerted",
@@ -1632,7 +1615,7 @@
       {
         "reason": "speculation",
         "label": "Analysis or scenario piece",
-        "count": 30
+        "count": 31
       },
       {
         "reason": "reassurance",

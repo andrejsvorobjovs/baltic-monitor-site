@@ -7386,11 +7386,32 @@
       "tone": null
     },
     {
+      "ts": "2027-01-02T07:49:18.189204+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "tier3_count": 0,
+      "tone": -5.696666666666667
+    },
+    {
       "ts": "2027-01-02T07:58:45.253124+00:00",
       "level": "QUIET",
       "count": 0,
       "tier3_count": 0,
       "tone": -5.510000000000001
+    },
+    {
+      "ts": "2027-01-02T10:39:04.880822+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "tier3_count": 0,
+      "tone": null
+    },
+    {
+      "ts": "2027-01-02T13:46:57.916844+00:00",
+      "level": "WATCH",
+      "count": 1,
+      "tier3_count": 0,
+      "tone": null
     }
   ],
   "gpsjam_points": [
@@ -12939,8 +12960,16 @@
       "count": 0
     },
     {
+      "ts": "2027-01-02T07:48:09.920868+00:00",
+      "count": 0
+    },
+    {
       "ts": "2027-01-02T07:57:45.136053+00:00",
       "count": 0
+    },
+    {
+      "ts": "2027-01-02T13:45:29.870822+00:00",
+      "count": 2
     }
   ],
   "firms_points": [
@@ -15217,7 +15246,15 @@
       "count": 1
     },
     {
+      "ts": "2027-01-02T07:48:12.309398+00:00",
+      "count": 10
+    },
+    {
       "ts": "2027-01-02T07:57:49.385206+00:00",
+      "count": 10
+    },
+    {
+      "ts": "2027-01-02T13:45:33.702000+00:00",
       "count": 10
     }
   ],
@@ -17415,7 +17452,15 @@
       "count": 2
     },
     {
+      "ts": "2027-01-02T07:48:52.657196+00:00",
+      "count": 1
+    },
+    {
       "ts": "2027-01-02T07:58:18.670342+00:00",
+      "count": 1
+    },
+    {
+      "ts": "2027-01-02T13:46:24.074571+00:00",
       "count": 1
     }
   ],
@@ -30155,6 +30200,22 @@
       "band_record_scans": null
     },
     {
+      "ts": "2027-01-02T07:48:52.662440+00:00",
+      "deviation_pct": 21.58544281623397,
+      "sources_included": 2,
+      "narrative": "GPS jamming, thermal hotspots steady; AIS vessel activity, military aircraft not reporting.",
+      "band": "moderately elevated",
+      "narrative_parts": {
+        "moved": [],
+        "steady": [
+          "gpsjam",
+          "firms"
+        ]
+      },
+      "band_key": "moderate_above",
+      "band_record_scans": null
+    },
+    {
       "ts": "2027-01-02T07:58:18.673525+00:00",
       "deviation_pct": 21.58544281623397,
       "sources_included": 2,
@@ -30168,6 +30229,28 @@
         ]
       },
       "band_key": "moderate_above",
+      "band_record_scans": null
+    },
+    {
+      "ts": "2027-01-02T13:46:24.078662+00:00",
+      "deviation_pct": -4.127436610485183,
+      "sources_included": 3,
+      "narrative": "military aircraft 55% below baseline; GPS jamming, thermal hotspots steady; AIS vessel activity not reporting.",
+      "band": "within normal range",
+      "narrative_parts": {
+        "moved": [
+          {
+            "signal": "military",
+            "pct": 55,
+            "direction": "below"
+          }
+        ],
+        "steady": [
+          "gpsjam",
+          "firms"
+        ]
+      },
+      "band_key": "normal",
       "band_record_scans": null
     }
   ]
