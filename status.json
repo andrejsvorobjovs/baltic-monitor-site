@@ -1,20 +1,34 @@
 {
   "status_text": "Operating normally",
-  "last_run_utc": "2027-01-01T19:56:37.866715+00:00",
-  "last_level": "WATCH",
-  "freshness_msg": "Last scan: 2.8h ago",
+  "last_run_utc": "2027-01-02T01:15:26.843811+00:00",
+  "last_level": "QUIET",
+  "freshness_msg": "Last scan: 0.0h ago",
   "since": "2026-07-19",
-  "total_scans": 1054,
-  "quiet_count": 437,
+  "total_scans": 1055,
+  "quiet_count": 438,
   "watch_count": 553,
   "warn_count": 64,
   "correction_count": 6,
-  "generated_at": "2027-01-01 22:46 UTC",
+  "generated_at": "2027-01-02 01:15 UTC",
   "total_sources": 152,
   "tier1_sources": 33,
   "tier2_sources": 110,
   "tier3_sources": 9,
   "recent_history": [
+    {
+      "ts": "2027-01-02T01:15:26.867203+00:00",
+      "level": "QUIET",
+      "count": 0,
+      "failed_count": 1,
+      "tier3_count": 0,
+      "sources_scanned": 152,
+      "scan_type": "full",
+      "gdelt_ran": false,
+      "new_items_count": 128,
+      "stale_count": 4,
+      "alert_id": null,
+      "items": []
+    },
     {
       "ts": "2027-01-01T19:56:37.927355+00:00",
       "level": "WATCH",
@@ -828,312 +842,6 @@
           "title": "Suomijos ir Rusijos pasienio tarnybos sutar\u0117: raketos incidentas buvo \u201eneteis\u0117tas sienos kirtimas\u201c",
           "source": "15min (Lithuania)",
           "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/suomijos-ir-rusijos-pasienio-tarnybos-sutare-raketos-incidentas-buvo-neteisetas-sienos-kirtimas-57-2838630?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "direct"
-        }
-      ]
-    },
-    {
-      "ts": "2026-12-29T19:57:34.154767+00:00",
-      "level": "WARN",
-      "count": 18,
-      "failed_count": 0,
-      "tier3_count": 0,
-      "sources_scanned": 152,
-      "scan_type": "full",
-      "gdelt_ran": true,
-      "new_items_count": 473,
-      "stale_count": 9,
-      "alert_id": "1229-1955",
-      "items": [
-        {
-          "title": "Putin tells Stubb missile entered Finland due to technical fault",
-          "source": "Yle",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9KNm5LLXVUVjQ2OWdvcXd1eHh4TDkwdHRXdnZQa01YNlY0MTRKN1lUYUt6YWRYQTkzSS1VNTZsODdEUQ?oc=5",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "google"
-        },
-        {
-          "title": "Putin confirms Russian missile crossed into Finland last week in unintentional incident",
-          "source": "brandonsun.com",
-          "link": "https://www.brandonsun.com/local/2026/12/28/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "disapproval",
-          "gdelt_subcategory": "Antti, Southwest Finland, Finland",
-          "gdelt_event_code": "112",
-          "goldstein": -2.0,
-          "english": "",
-          "route": "gdelt"
-        },
-        {
-          "title": "Oops Putin admits Russian cruise missile crossed into Finnish airspace by mistake",
-          "source": "breitbart.com",
-          "link": "https://www.breitbart.com/europe/2026/12/29/oops-putin-admits-russian-cruise-missile-crossed-into-finnish-airspace-by-mistake/",
-          "categories": [
-            "troop_movement",
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "fighting",
-          "gdelt_subcategory": "Moscow, Moskva, Russia",
-          "gdelt_event_code": "190",
-          "goldstein": -10.0,
-          "english": "",
-          "route": "gdelt"
-        },
-        {
-          "title": "Putin nuclear threat Finland missile incursion",
-          "source": "newsweek.com",
-          "link": "https://www.newsweek.com/putin-nuclear-threat-finland-missile-incursion-12887093",
-          "categories": [
-            "baltic_specific",
-            "diplomatic"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "fighting",
-          "gdelt_subcategory": "Kremlin, Moskva, Russia",
-          "gdelt_event_code": "190",
-          "goldstein": -10.0,
-          "english": "",
-          "route": "gdelt"
-        },
-        {
-          "title": "Finland boosts air defences after shooting down Russian missile",
-          "source": "aljazeera.com",
-          "link": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "fighting",
-          "gdelt_subcategory": "Moscow, Moskva, Russia",
-          "gdelt_event_code": "192",
-          "goldstein": -9.5,
-          "english": "",
-          "route": "gdelt"
-        },
-        {
-          "title": "Russias historic ultimatum to NATO return to 1997 borders as 50 cargo planes land in Kaliningrad",
-          "source": "bankingnews.gr",
-          "link": "https://www.bankingnews.gr/diethni/articles/919829/russias-historic-ultimatum-to-nato-return-to-1997-borders-as-50-cargo-planes-land-in-kaliningrad",
-          "categories": [
-            "baltic_specific",
-            "diplomatic"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "a threat",
-          "gdelt_subcategory": "Moscow, Moskva, Russia",
-          "gdelt_event_code": "139",
-          "goldstein": -7.0,
-          "english": "",
-          "route": "gdelt"
-        },
-        {
-          "title": "Polands tusk warns of Russian attempts to divide NATO with airspace violations",
-          "source": "ghanamma.com",
-          "link": "https://www.ghanamma.com/2026/12/29/polands-tusk-warns-of-russian-attempts-to-divide-nato-with-airspace-violations/",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "a rejection",
-          "gdelt_subcategory": "Moscow, Moskva, Russia",
-          "gdelt_event_code": "128",
-          "goldstein": -5.0,
-          "english": "",
-          "route": "gdelt"
-        },
-        {
-          "title": "Putin admits Russian cruise missile entered Finnish airspace",
-          "source": "the-star.co.ke",
-          "link": "https://www.the-star.co.ke/news/world/2026-12-29-putin-admits-russian-cruise-missile-entered-finnish-airspace",
-          "categories": [
-            "troop_movement",
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "a threat",
-          "gdelt_subcategory": "Moscow, Moskva, Russia",
-          "gdelt_event_code": "130",
-          "goldstein": -4.4,
-          "english": "",
-          "route": "gdelt"
-        },
-        {
-          "title": "Technical matter Putin admits second breach Finnish airspace two days after russias missile",
-          "source": "ibtimes.co.uk",
-          "link": "https://www.ibtimes.co.uk/technical-matter-putin-admits-second-breach-finnish-airspace-two-days-after-russias-missile-1841523",
-          "categories": [
-            "troop_movement",
-            "baltic_specific"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "a threat",
-          "gdelt_subcategory": "Moscow, Moskva, Russia",
-          "gdelt_event_code": "130",
-          "goldstein": -4.4,
-          "english": "",
-          "route": "gdelt"
-        },
-        {
-          "title": "Poland says crashed drone is Russian",
-          "source": "politicalwire.com",
-          "link": "https://politicalwire.com/2026/12/29/poland-says-crashed-drone-is-russian/",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "disapproval",
-          "gdelt_subcategory": "Kremlin, Moskva, Russia",
-          "gdelt_event_code": "110",
-          "goldstein": -2.0,
-          "english": "",
-          "route": "gdelt"
-        },
-        {
-          "title": "Trump NATO cuba attack alliance Russia Putin war military",
-          "source": "foreignpolicy.com",
-          "link": "https://foreignpolicy.com/2026/12/29/trump-nato-cuba-attack-alliance-russia-putin-war-military/",
-          "categories": [
-            "diplomatic",
-            "nato_conflict_risk"
-          ],
-          "tier": "gdelt",
-          "gdelt_category": "disapproval",
-          "gdelt_subcategory": "Moscow, Moskva, Russia",
-          "gdelt_event_code": "112",
-          "goldstein": -2.0,
-          "english": "",
-          "route": "gdelt"
-        },
-        {
-          "title": "Suomijos prezidentas: Putinas pokalbio metu ai\u0161kiai atsipra\u0161\u0117",
-          "source": "Delfi Lithuania",
-          "link": "https://www.delfi.lt/naujienos/uzsienyje/suomijos-prezidentas-putinas-pokalbio-metu-aiskiai-atsiprase-120354476",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "direct"
-        },
-        {
-          "title": "Supyk\u0119s Tuskas nusprend\u0117 pasi\u0173sti kai k\u0105 \u012f Kremli\u0173",
-          "source": "15min (Lithuania)",
-          "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/supykes-tuskas-nusprende-pasiusti-kai-ka-i-kremliu-57-2838570?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "direct"
-        },
-        {
-          "title": "Rusija atsipra\u0161\u0117 Suomijos ir pateik\u0117 paai\u0161kinim\u0105",
-          "source": "15min (Lithuania)",
-          "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/rusija-atsiprase-suomijos-ir-pateike-paaiskinima-57-2838608?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "direct"
-        },
-        {
-          "title": "P\u0113c gaisa telpas p\u0101rk\u0101pumiem Somija stiprin\u0101s radaru sist\u0113mu",
-          "source": "TVNET (Latvia)",
-          "link": "https://www.tvnet.lv/8609340/pec-gaisa-telpas-parkapumiem-somija-stiprinas-radaru-sistemu",
-          "categories": [
-            "baltic_specific",
-            "hybrid_incident"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "direct"
-        },
-        {
-          "title": "Putin began 2026 with an advancing army, a rapport with Trump, and 80% approval. He\u2019s ending it with a slowing offensive, a fuel crisis, and threats of war with NATO.",
-          "source": "Meduza",
-          "link": "https://meduza.io/en/feature/2026/12/29/putin-began-2026-with-an-advancing-army-a-rapport-with-trump-and-80-approval-he-s-ending-it-with-a-slowing-offensive-a-fuel-crisis-and-threats-of-war-with-nato",
-          "categories": [
-            "nato_conflict_risk"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "direct"
-        },
-        {
-          "title": "\u0423\u0434\u0430\u0440 \u043d\u0430 \u0432\u0441\u044f\u043a\u0438\u0439 \u0441\u043b\u0443\u0447\u0430\u0439",
-          "source": "Novaya Gazeta Europe",
-          "link": "https://novayagazeta.eu/articles/2026/12/29/udar-na-vsiakii-sluchai",
-          "categories": [
-            "troop_movement",
-            "baltic_specific",
-            "hybrid_incident",
-            "diplomatic"
-          ],
-          "tier": "tier2",
-          "gdelt_category": "",
-          "gdelt_subcategory": "",
-          "gdelt_event_code": "",
-          "goldstein": null,
-          "english": "",
-          "route": "direct"
-        },
-        {
-          "title": "\"Situ\u0101cija ir b\u012bstam\u0101ka nek\u0101 jebkad agr\u0101k!\" Dro\u0161\u012bbas eksperts br\u012bdina par milit\u0101r\u0101s eskal\u0101cijas risku",
-          "source": "Jauns.lv (Latvia)",
-          "link": "https://jauns.lv/raksts/arzemes/744608-situacija-ir-bistamaka-neka-jebkad-agrak-drosibas-eksperts-bridina-par-militaras-eskalacijas-risku",
           "categories": [
             "baltic_specific",
             "hybrid_incident"
@@ -1971,32 +1679,32 @@
   "last_fastscan_utc": "2027-01-01T22:46:46.689393+00:00",
   "fastscan_feeds_ok": 56,
   "longterm": {
-    "as_of": "2026-12-31",
+    "as_of": "2027-01-01",
     "window_days": 30,
     "trend_days": 7,
     "news": {
       "level": "ELEVATED",
       "trend": "up",
       "since": "2026-12-28",
-      "value": 113,
+      "value": 105,
       "thresholds": [
-        65.2,
+        65.4,
         119.0
       ],
       "baseline_from": "2026-09-14",
-      "baseline_days": 80
+      "baseline_days": 81
     },
     "sensors": {
       "level": "LOW",
       "trend": "down",
       "since": "2026-10-09",
-      "value": 0.83,
+      "value": 0.81,
       "thresholds": [
-        0.88,
+        0.89,
         1.25
       ],
       "baseline_from": "2026-08-14",
-      "baseline_days": 111,
+      "baseline_days": 112,
       "seasonal_adjusted": false
     },
     "breaks": [
@@ -2013,8 +1721,8 @@
   "filter_record": {
     "window_days": 30,
     "scans": 178,
-    "alerting_scans": 120,
-    "held_back_total": 409,
+    "alerting_scans": 119,
+    "held_back_total": 412,
     "held_back_by_reason": [
       {
         "reason": "read and judged off-topic",
@@ -2024,7 +1732,7 @@
       {
         "reason": "already alerted",
         "label": "Same story already alerted",
-        "count": 137
+        "count": 140
       },
       {
         "reason": "speculation",
